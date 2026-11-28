@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 19 (target 50 by 2026-12-10)
+Subscribers: 21 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -45,7 +45,7 @@ Subscribers: 19 (target 50 by 2026-12-10)
 | 010 | yW8PX8vxzT8 | 28 | due 2026-12-17 | - | - | - | - | - | - |
 | 011 | lBZsX8m3KO4 | 7 | measured | - | 4.2% | 72 | - | - | - |
 | 011 | lBZsX8m3KO4 | 28 | due 2026-12-18 | - | - | - | - | - | - |
-| 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 23% | 154 |
+| 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
 | 012 | 3VH3JSj7wNM | 28 | due 2026-12-19 | - | - | - | - | - | - |
 | 013 | xeDNdj7CXg8 | 7 | due 2026-11-29 | - | - | - | - | - | - |
 | 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
@@ -130,7 +130,7 @@ Subscribers: 19 (target 50 by 2026-12-10)
 | 011 | YxH6xwSmp-0 | 28 | due 2026-12-18 | - | - | - |
 | 011 | xZepBukwp_U | 7 | measured | 254 | 43% | 23 |
 | 011 | xZepBukwp_U | 28 | due 2026-12-19 | - | - | - |
-| 012 | ANkeXZwcpJE | 7 | measured | 1,070 | 61% | 21 |
+| 012 | ANkeXZwcpJE | 7 | measured | 1,072 | 61% | 21 |
 | 012 | ANkeXZwcpJE | 28 | due 2026-12-19 | - | - | - |
 | 012 | vOKBVCZ5scQ | 7 | measured | 298 | 62% | 22 |
 | 012 | vOKBVCZ5scQ | 28 | due 2026-12-19 | - | - | - |
