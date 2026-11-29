@@ -1,6 +1,6 @@
 {
-  "built": "2026-11-28",
-  "latest_snapshot": "2026-11-28",
+  "built": "2026-11-29",
+  "latest_snapshot": "2026-11-29",
   "subscribers": 21,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.041999999999999996,
-      "n": 8,
+      "median": 0.0417,
+      "n": 9,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 427,
-      "n": 23,
+      "median": 425.0,
+      "n": 26,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 63.470000000000006,
-      "n": 23,
+      "median": 62.775000000000006,
+      "n": 26,
       "met": false
     },
     "C1@28d": {
@@ -1435,8 +1435,15 @@
       "publish_at": "2026-11-22T00:00:00Z",
       "horizon": 7,
       "due": "2026-11-29",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-29",
+      "status": "measured",
+      "views": 1076,
+      "avp": 62.970000000000006,
+      "avd": 30,
+      "hold": 1.141,
+      "subs": 0,
+      "ctr": 0.0649,
+      "impressions": 262
     },
     {
       "episode": "012-nato-russia-first-24-hours",
@@ -1459,8 +1466,15 @@
       "publish_at": "2026-11-22T00:00:00Z",
       "horizon": 7,
       "due": "2026-11-29",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-29",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.02,
+      "impressions": 50
     },
     {
       "episode": "013-taiwan-goes-dark",
@@ -1483,8 +1497,15 @@
       "publish_at": "2026-11-22T14:00:00Z",
       "horizon": 7,
       "due": "2026-11-29",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-29",
+      "status": "measured",
+      "views": 423,
+      "avp": 56.64,
+      "avd": 23,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0345,
+      "impressions": 29
     },
     {
       "episode": "013-taiwan-goes-dark",
@@ -1507,8 +1528,15 @@
       "publish_at": "2026-11-22T19:00:00Z",
       "horizon": 7,
       "due": "2026-11-29",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-29",
+      "status": "measured",
+      "views": 39,
+      "avp": 57.68,
+      "avd": 28,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.069,
+      "impressions": 29
     },
     {
       "episode": "013-taiwan-goes-dark",

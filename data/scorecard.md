@@ -1,4 +1,4 @@
-# Scorecard (2026-11-28, latest snapshot 2026-11-28)
+# Scorecard (2026-11-29, latest snapshot 2026-11-29)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,12 +8,12 @@ Subscribers: 21 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.2% | 8 | no |
+| C1 Long CTR | 7d | 5.0% | 4.2% | 9 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 427 | 23 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 63% | 23 | no |
+| C5a Shorts views | 7d | 300 | 425.0 | 26 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 63% | 26 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -47,7 +47,7 @@ Subscribers: 21 (target 50 by 2026-12-10)
 | 011 | lBZsX8m3KO4 | 28 | due 2026-12-18 | - | - | - | - | - | - |
 | 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
 | 012 | 3VH3JSj7wNM | 28 | due 2026-12-19 | - | - | - | - | - | - |
-| 013 | xeDNdj7CXg8 | 7 | due 2026-11-29 | - | - | - | - | - | - |
+| 013 | xeDNdj7CXg8 | 7 | measured | - | 2.0% | 50 | - | - | - |
 | 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
 | 014 | MHcEaOzJxHk | 7 | due 2026-11-30 | - | - | - | - | - | - |
 | 014 | MHcEaOzJxHk | 28 | due 2026-12-21 | - | - | - | - | - | - |
@@ -134,11 +134,11 @@ Subscribers: 21 (target 50 by 2026-12-10)
 | 012 | ANkeXZwcpJE | 28 | due 2026-12-19 | - | - | - |
 | 012 | vOKBVCZ5scQ | 7 | measured | 298 | 62% | 22 |
 | 012 | vOKBVCZ5scQ | 28 | due 2026-12-19 | - | - | - |
-| 012 | 0eHBIhYckrQ | 7 | due 2026-11-29 | - | - | - |
+| 012 | 0eHBIhYckrQ | 7 | measured | 1,076 | 63% | 30 |
 | 012 | 0eHBIhYckrQ | 28 | due 2026-12-20 | - | - | - |
-| 013 | 4vpj9Se7Bgg | 7 | due 2026-11-29 | - | - | - |
+| 013 | 4vpj9Se7Bgg | 7 | measured | 423 | 57% | 23 |
 | 013 | 4vpj9Se7Bgg | 28 | due 2026-12-20 | - | - | - |
-| 013 | YveijTMP8OM | 7 | due 2026-11-29 | - | - | - |
+| 013 | YveijTMP8OM | 7 | measured | 39 | 58% | 28 |
 | 013 | YveijTMP8OM | 28 | due 2026-12-20 | - | - | - |
 | 013 | UzDKT-C3p4s | 7 | due 2026-11-30 | - | - | - |
 | 013 | UzDKT-C3p4s | 28 | due 2026-12-21 | - | - | - |
