@@ -88,6 +88,8 @@ from several segments (a cold-open hook line first); (3) base map v2 (shaded rel
 
 | Started | Change | Criterion | First episode | Result |
 |---|---|---|---|---|
-| 2026-11-09 | moving banner, history early, end on the day after, 10 s slate | C2, C3 | 004 | due 2026-11-18 (7 days) |
-| 2026-11-09 | photoreal Gemini thumbnails, brightness gate | C1 | 004 | due 2026-11-18 |
-| 2026-11-10 | this guide: payoff-first open, pace rule, pairing rule, Shorts by type, scored review | C1 to C5, C7 | 006 | due about 2026-11-20 |
+| 2026-11-09 | moving banner, history early, end on the day after, 10 s slate | C2, C3 | 004 | no result (2026-11-29): C2 has no long curve; C3 median 33% on 7 videos of 36 to 75 views, inside noise |
+| 2026-11-09 | photoreal Gemini thumbnails, brightness gate | C1 | 004 | no result (2026-11-29): C1 median 4.2% (baseline 2.5% and 4.6%), 12 of 17 longs at 4.2% to 6.1% |
+| 2026-11-10 | this guide: payoff-first open, pace rule, pairing rule, Shorts by type, scored review | C1 to C5, C7 | 006 | open: needs long retention curves (D1 below) |
+| 2026-11-29 | analytics pull covers every long video (ids from `episodes/*/metadata.json`) so a retention curve exists for each | C2 | n/a | due 2026-12-01: a curve on every long video older than 3 days |
+| 2026-11-29 | A-variant thumbnail line names a number tied to a physical thing plus a place or target noun; riddle lines go to B or C | C1 | 021 | due 2026-12-10: 3 of 4 episodes (021 to 024) at 4.8% or more on 150 impressions or more |
