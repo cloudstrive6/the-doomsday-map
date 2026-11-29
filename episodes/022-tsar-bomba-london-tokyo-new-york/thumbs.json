@@ -1,0 +1,38 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "scale",
+  "palette": "daylight",
+  "line1": "3000X",
+  "line2": "HIROSHIMA",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Bright daylight photo of the Manhattan skyline seen from the Hudson River on a clear blue-sky day, the towers small and low on the right side of the frame; behind them one gigantic white and orange nuclear mushroom cloud rises far higher than the Empire State Building, towering to the top of the frame, with a much smaller second mushroom cloud beside it for scale. No ring, no halo. The left half is empty blue sky and river.",
+  "image": "thumbs/022-b.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "ash",
+  "line1": "ONE DISC",
+  "line2": "DAY AFTER",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Bright overcast midday aerial photo from high above of a city grid in pale light: in the centre-right a perfectly round huge area of pale grey flattened rubble and white dust where the city used to be, intact light-coloured streets, green parks and a light river around its edge, thin white smoke. Light grey-white sky and haze fill the top and the left third, the whole picture bright and airy.",
+  "image": "thumbs/022-c.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "100X BOMB",
+  "line2": "5X BLAST",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Dawn side-on photo of a white-painted four-engined Soviet turboprop bomber flying low and level across a cold sea at sunrise, a gigantic fat cylindrical bomb the size of a school bus bolted under its belly and hanging far below the fuselage, clearly visible as a separate huge object, lit gold. The aircraft is small to medium in the frame and sits in the lower left; the upper right is empty golden sky.",
+  "image": "thumbs/022-a.jpg"
+ }
+]
