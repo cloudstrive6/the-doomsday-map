@@ -130,4 +130,4 @@ What we can say is where the damage stops. It stops a long way out, but the hear
 
 ## End slate
 
-Next on the map: the first fifteen minutes after a nuclear warning, and what a city does and does not have time to do. [ideas.md]
+Next on the map: the first fifteen minutes after a nuclear warning, and what a city does and does not have time to do. [C]
