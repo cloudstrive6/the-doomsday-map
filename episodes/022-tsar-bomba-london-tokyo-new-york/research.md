@@ -56,17 +56,38 @@ Compiled 2026-11-29 (UTC). Every claim the script uses is listed with its source
 
 ## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-11-29 by the scenario designer. All blast, burn and fallout numbers are from `scenario.computed.json` (`python -m studio scenario`), never typed by hand. Ring radii are the engine's; the 1961 observations (A6, A7) are history and are only compared, never mixed into the engine rows.
 
-Suggestions only (research desk, not decisions):
+**Escalation logic.** There is none, on purpose. This is a scale ladder, not a war: no country is named as attacker, there is no crisis and no timeline of alerts. The frame is "one hypothetical device, three cities": the Tsar Bomba as tested (50 Mt, A2) is placed over London, Tokyo and New York in turn, each an alternative case (all launch offsets are 0 and the three do not happen together). No 50 Mt weapon is in any arsenal (A15, A30), so delivery is simulated, release points are marked "(location simulated)", and the bomb is called "Tsar Bomba-class". Time is minute zero only; no calendar date is shown. The engine clock is set to 12:00 UTC on a June day purely for the sun position (sun over about 0.4 E, so daylight over London, evening over Tokyo, morning over New York); nothing on screen states that date. Yield and weapon rows: A2 (50 Mt), A13 (W88 about 475 kt, with the 455 kt caveat), A10 (cube-root scaling).
 
-- Hero strike: one 50 Mt air burst, the Tsar Bomba as tested (A2), on the same weapon shown on London, Tokyo and New York in turn. Reuse nothing from 010's single New York timeline. Set it in a fictional "hypothetical device" frame: no real country is the attacker, since a 50 Mt weapon is not in any arsenal (A15, A30). Use the three city centres as ground zero and let the engine pick the burst height for the largest blast radius, with the engine's number for the fireball (compare with the observed 1961 fireball of about 8 km, A6).
-- Ladder (weapon-class comparison, all on one map each): 15 kt (Hiroshima, A11), about 100 kt (W76, A13), about 475 kt (W88, A13), 1.2 Mt (B83, A14), 25 Mt (B41, A15), 50 Mt (Tsar Bomba as tested, A2). Optionally the 100 Mt design (A3) as a ghost ring only. Two of these are historical weapons, two are active, so label each with its tag-appropriate source rather than a simulation claim; the engine rings are SIMULATION.
-- Cross-city point: the same rings land very differently on London, Tokyo and New York, so choose which of the engine's rings to show (for example 5 psi and third-degree burn) and keep one ring set per shot. Keep the key comparison to the cube-root point (A10): 3,300 times the energy, about 15 times the radius.
-- No death toll. The Plan A figures (A24) are a different war and must not be attached to these strikes. If a casualty figure is wanted, only a published study for the same city and yield may supply it, and none has been found in this pass.
-- Sun: pick a daytime clock for a clean thermal and burn story, with no real date on screen.
-- Aftermath: the day after on the map (rings, fires, the stratospheric cloud over the 1961 test path in A6 as the only fallout comparison), ending on the simulation, not on history or statistics.
-- Honesty lines (once each): "simulation, it has not happened"; "no country has a bomb this size"; "one hypothetical weapon, three cities".
+**Strike groups (6 rows, 6 warheads, all alternative cases).**
+1. Hero rows: `london-50mt` (Charing Cross, 51.5074 N, 0.1278 W), `tokyo-50mt` (Tokyo Station, 35.6812 N, 139.7671 E), `new-york-50mt` (Times Square, 40.758 N, 73.9855 W, deliberately not Lower Manhattan, which episode 010 used). 50,000 kt, air burst, warheads 1, weapon class `bomber`. Release points: North Sea, Pacific east of Japan, North Atlantic (all simulated).
+2. Comparison rows: `london-475kt`, `tokyo-475kt`, `new-york-475kt`, the same ground zeros with a W88-class warhead (475 kt, A13), air burst, class `slbm`. Shown as rings on the same map, not as a second attack. (Engine supports it: one row per yield.)
+3. Do not quote `totals` (151.43 Mt, 6 warheads, 7 to 61.8 minutes): it adds alternative cases together and the 36 to 62 minute "flight times" are the engine's bomber speed over simulated release points. Quote no flight time for the 50 Mt rows. The 7 minute figure for the 475 kt rows is a simulated SLBM flight over a short, invented distance; do not use it either.
+
+**Engine numbers (identical for the three cities, since the engine ignores terrain and buildings).**
+
+| Ring | 50 Mt air burst | 475 kt air burst | Ratio |
+|---|---|---|---|
+| Fireball radius | 4.62 km (about 9.2 km across) | 0.72 km | about 6.4 |
+| 20 psi | 5.08 km | 1.08 km | about 4.7 |
+| 5 psi | 24.95 km (1,955 km2) | 5.28 km (87.7 km2) | about 4.7 (area about 22) |
+| 1 psi | 67.5 km | 14.3 km | about 4.7 |
+| Third-degree burns | 53.1 km | 7.88 km | about 6.7 |
+| Fallout | "little local fallout" (air burst) | "little local fallout" | |
+
+The cube-root point (A10) checks out in the engine: 50,000 / 475 is about 105 times the energy, about 4.7 times the blast radius. The engine fireball (diameter about 9.2 km) sits next to the 1961 observation of about 8 km (A6); say "the engine's fireball is a little larger than the one seen in 1961", not that they agree.
+
+**Hero target: New York, Times Square, 50 Mt.** Fireball 4.6 km radius reaches from Midtown past the Hudson and the East River; 20 psi to 5.1 km; 5 psi to 25 km (1,955 km2, roughly the whole of the five boroughs and beyond); 1 psi to 67.5 km; third-degree burns to 53 km, further than the blast rings reach for a 475 kt warhead by almost seven times. Sequence for the "one warhead, ring by ring" chapter: fireball, 20 psi, 5 psi, burns, 1 psi, then fallout. London (`video/public/city/london.json` exists) and New York (`new-york.json` exists) and Tokyo (no city file: the director must fetch it, `node scripts/fetch-city.mjs tokyo 139.7671 35.6812 <widthKm>`) follow as region-scale repeats. The ring comparison with the 475 kt ring on the same map carries the "how much does a city need" angle. Ring radii are the same in all three cities; what changes is what they contain (city sizes A21 to A23, only as resident counts, never as casualties).
+
+**Day after (what published data supports).**
+- Fallout: an air burst at the engine's height lifts the fireball clear of the ground, so the engine reports little local fallout. Say that and no more. If the map needs a plume, it is the simulation's wind choice: a westerly (blowing toward the east), the usual mid-latitude direction for all three cities, and it is labelled as an assumed wind, not a forecast. A ground burst would be different; it is not simulated. The only fallout comparison with data is the 1961 design choice (lead tamper, about 1.5 Mt of fission, A3) and Castle Bravo's 18,000 km2 (A17), as history.
+- Response and what stops working: in the area inside 5 psi the engine implies destroyed or heavily damaged buildings, so hospitals, power, water and transport inside about 25 km are not available; the surrounding ring out to 67.5 km (1 psi) has broken windows and minor damage in the engine's terms. Anything more specific (EMP effects, fires merging, survivor counts) is not computed here and the script must not state it. Use A7 (Severny buildings destroyed at 55 km in 1961, burns to about 100 km) as the real comparison for how far a 50 Mt blast reached when it burst over empty tundra.
+- Ending: on the simulation (the three ring sets side by side or the New York map at hour one), not on A25, A26 or the test-ban history.
+
+**What the script must not claim.** Any death or casualty figure for these strikes (none published for these yields and cities; A24 is a different war); that the three strikes happen together; that any state holds a 50 Mt weapon (A15, A30); that the engine rings are exact (they are scaling-law estimates for open ground; real cities, terrain and weather change them); fallout dose or contours; the 36 to 62 minute bomber times or the 7 minute SLBM times; "3,300 times the destruction" (D). Say instead: about 105 times the energy of a W88-class warhead, about 4.7 times the blast radius.
+
+**Honesty lines (once each).** "This is a simulation. It has not happened." "No country has a bomb this size." "One hypothetical weapon, three cities."
 
 ## D. Figures the script must NOT use
 
