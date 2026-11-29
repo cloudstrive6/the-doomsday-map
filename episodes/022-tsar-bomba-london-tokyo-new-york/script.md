@@ -62,7 +62,7 @@ The engine ignores buildings and terrain, so the rings are the same in all three
 
 This is the choice that matters most in the episode. The weapon is real history. The cities, the targets and the delivery are ours. [C]
 
-The weapon is the one tested in 1961, so the numbers come from that test and from published scaling, not from a design we invented. Everything else is a choice, and we mark it as one. [A2, C]
+The weapon is the one tested in nineteen sixty-one, so the numbers come from that test and from published scaling, not from a design we invented. Everything else is a choice, and we mark it as one. [A2, C]
 
 So what does the first ring look like? [C]
 
@@ -70,7 +70,7 @@ So what does the first ring look like? [C]
 
 London, noon. The release point is over the North Sea. The bomb bursts high above Charing Cross, in daylight. [C]
 
-The fireball is about nine kilometres across. Charing Cross sits at its centre, and the bomb has not yet touched the ground. [C]
+The fireball is about nine kilometres across. Charing Cross sits at its centre. [C]
 
 Tokyo, night. The release point is over the Pacific, east of Japan. The same fireball sits on Tokyo Station, and the flash lights a dark city. [C]
 
@@ -88,7 +88,7 @@ Take New York. The engine puts the fireball at four point six kilometres in radi
 
 Out to five kilometres, the blast reaches twenty pounds per square inch. Few structures survive that. [C]
 
-At twenty-five kilometres, the blast is still five pounds per square inch. That ring covers about nineteen hundred and fifty-five square kilometres, more than the five boroughs. [C]
+At twenty-five kilometres, the blast is still five pounds per square inch. That ring covers about nineteen hundred and fifty-five square kilometres. [C]
 
 Third-degree burns reach fifty-three kilometres, in the engine's model for open ground. Haze and buildings would change that. [C]
 
@@ -106,7 +106,7 @@ Hiroshima was about fifteen kilotons. Fifty megatons is more than three thousand
 
 Out at twenty-five kilometres, the fifty-megaton bomb is still pushing five pounds per square inch, while the smaller warhead's five-pound ring ends at five point three. That is the number to hold on to, and it is the whole difference between the two. [C, A10]
 
-The engine's fireball is a little larger than the one seen in 1961. We treat that as an estimate, not a match. [A6, C]
+The engine's fireball is a little larger than the one seen in nineteen sixty-one. We treat that as an estimate, not a match. [A6, C]
 
 ## Chapter 06: The day after [SIMULATION]
 
@@ -114,11 +114,11 @@ The question was how much of the bomb a city needs. On the map the morning after
 
 Inside the five-pound ring, about twenty-five kilometres from Times Square, the engine implies destroyed or heavily damaged buildings. Hospitals, power, water and transport in that zone are not available. On the map it is one dark disc, fifty kilometres across, with the city centre at its middle. [C]
 
-Damage in 1961 reached further than our five-pound ring: at Severny, about fifty-five kilometres away, wooden and brick buildings were destroyed. The engine is an estimate, and it may be low. [A7, C]
+Damage in nineteen sixty-one reached further than our five-pound ring: at Severny, about fifty-five kilometres away, wooden and brick buildings were destroyed. The engine is an estimate, and it may be low. [A7, C]
 
 The map shows no fallout cloud of any size. An air burst at this height keeps the fireball clear of the ground, and the engine reports little local fallout. We do not draw a plume. [C, A5]
 
-In 1961 the lead tamper cut the fission share to about one and a half megatons. Castle Bravo spread fallout over about eighteen thousand square kilometres. [A3, A17]
+In nineteen sixty-one the lead tamper cut the fission share to about one and a half megatons. Castle Bravo spread fallout over about eighteen thousand square kilometres. [A3, A17]
 
 Beyond the ring of broken windows, at sixty-seven kilometres, the engine shows only light damage. On the map that is the edge of the story: the last line, and past it, ordinary streets. [C]
 
