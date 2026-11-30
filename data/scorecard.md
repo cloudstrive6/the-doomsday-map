@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 25 (target 50 by 2026-12-10)
+Subscribers: 27 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -65,6 +65,10 @@ Subscribers: 25 (target 50 by 2026-12-10)
 | 020 | 5QuZrxLGi5c | 28 | due 2026-12-27 | - | - | - | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | due 2026-12-07 | - | - | - | - | - | - |
 | 021 | ExwBlJYHn0c | 28 | due 2026-12-28 | - | - | - | - | - | - |
+| 022 | 33u0uVb4k_M | 7 | due 2026-12-08 | - | - | - | - | - | - |
+| 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
+| 023 | HNq5al-_Ze8 | 7 | due 2026-12-09 | - | - | - | - | - | - |
+| 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -190,3 +194,15 @@ Subscribers: 25 (target 50 by 2026-12-10)
 | 021 | KG5LV5126Bw | 28 | due 2026-12-28 | - | - | - |
 | 021 | GAotXzyRdLM | 7 | due 2026-12-08 | - | - | - |
 | 021 | GAotXzyRdLM | 28 | due 2026-12-29 | - | - | - |
+| 022 | 19wqXkZy9X4 | 7 | due 2026-12-08 | - | - | - |
+| 022 | 19wqXkZy9X4 | 28 | due 2026-12-29 | - | - | - |
+| 022 | ttwKNhcLdUI | 7 | due 2026-12-08 | - | - | - |
+| 022 | ttwKNhcLdUI | 28 | due 2026-12-29 | - | - | - |
+| 022 | gpMo-yxGTIU | 7 | due 2026-12-09 | - | - | - |
+| 022 | gpMo-yxGTIU | 28 | due 2026-12-30 | - | - | - |
+| 023 | VcLQ3LjpboM | 7 | due 2026-12-09 | - | - | - |
+| 023 | VcLQ3LjpboM | 28 | due 2026-12-30 | - | - | - |
+| 023 | 6RpNieumRy4 | 7 | due 2026-12-09 | - | - | - |
+| 023 | 6RpNieumRy4 | 28 | due 2026-12-30 | - | - | - |
+| 023 | YoJLw7YgO5s | 7 | due 2026-12-10 | - | - | - |
+| 023 | YoJLw7YgO5s | 28 | due 2026-12-31 | - | - | - |
