@@ -1,0 +1,452 @@
+{
+ "subtitles": [
+  {
+   "start": 0.824,
+   "end": 1.92,
+   "text": "Take New York."
+  },
+  {
+   "start": 2.245,
+   "end": 3.83,
+   "text": "The engine puts the fireball at"
+  },
+  {
+   "start": 3.83,
+   "end": 6.18,
+   "text": "4.6 km in radius."
+  },
+  {
+   "start": 6.814,
+   "end": 8.72,
+   "text": "Everything inside it is gone."
+  },
+  {
+   "start": 9.953,
+   "end": 11.46,
+   "text": "Out to 5 km,"
+  },
+  {
+   "start": 11.671,
+   "end": 12.95,
+   "text": "the blast reaches 20"
+  },
+  {
+   "start": 12.95,
+   "end": 14.66,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 14.969,
+   "end": 16.78,
+   "text": "Few structures survive that."
+  },
+  {
+   "start": 17.552,
+   "end": 19.07,
+   "text": "At 25 km,"
+  },
+  {
+   "start": 19.07,
+   "end": 20.41,
+   "text": "the blast is still five"
+  },
+  {
+   "start": 20.41,
+   "end": 22.18,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 22.524,
+   "end": 23.79,
+   "text": "That ring covers about"
+  },
+  {
+   "start": 23.79,
+   "end": 27.193,
+   "text": "nineteen hundred and fifty-five square kilometres."
+  },
+  {
+   "start": 28.014,
+   "end": 30.94,
+   "text": "Third-degree burns reach 53 km,"
+  },
+  {
+   "start": 31.191,
+   "end": 32.09,
+   "text": "in the engine's model"
+  },
+  {
+   "start": 32.09,
+   "end": 33.5,
+   "text": "for open ground."
+  },
+  {
+   "start": 33.853,
+   "end": 36.2,
+   "text": "Haze and buildings would change that."
+  }
+ ],
+ "slug": "022-tsar-bomba-london-tokyo-new-york-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 36.51,
+ "shots": [
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 0.0,
+   "end": 9.504,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 12.8
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 2.9,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 5.8,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.6,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.03199,
+      40.77919
+     ],
+     "text": "THE FIREBALL, TO SCALE",
+     "color": "#FFFFFF",
+     "t": 0.05
+    },
+    {
+     "at": [
+      -73.93901,
+      40.73681
+     ],
+     "text": "EVERYTHING INSIDE IS GONE",
+     "color": "#FF3B3B",
+     "t": 2.96
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 9.504,
+   "end": 17.272,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 16.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 3.89,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 7.77,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 5.079,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.7,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.92573,
+      40.78524
+     ],
+     "text": "HEAVIEST BLAST DAMAGE",
+     "color": "#FF7A1A",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -74.06519,
+      40.72168
+     ],
+     "text": "FEW STRUCTURES SURVIVE",
+     "color": "#FF3B3B",
+     "t": 5.31
+    }
+   ]
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 17.272,
+   "end": 22.374,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 32.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 2.55,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 42.4
+    },
+    {
+     "t": 5.1,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 52.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 5.079,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.2,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.81283,
+      40.8367
+     ],
+     "text": "HEAVY DAMAGE, MOST BUILDINGS",
+     "color": "#FF3B3B",
+     "t": 1.4
+    }
+   ],
+   "clock": "",
+   "clockLabel": ""
+  },
+  {
+   "id": "c5-1955",
+   "type": "number",
+   "start": 22.374,
+   "end": 27.393,
+   "tag": "SIMULATION",
+   "value": "1,955 KM²",
+   "label": "inside the 5 PSI ring",
+   "sub": "about 1,955 square kilometres",
+   "color": "#FF3B3B"
+  },
+  {
+   "id": "c5-burn",
+   "type": "city",
+   "start": 27.393,
+   "end": 36.51,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 72.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 72.0
+    },
+    {
+     "t": 3.15,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 91.2
+    },
+    {
+     "t": 6.3,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 107.2
+    },
+    {
+     "t": 9.45,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 120.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 5.079,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 53.139,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.8,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.9855,
+      40.90935
+     ],
+     "text": "SEVERE BURNS",
+     "color": "#F2B01E",
+     "t": 1.0
+    },
+    {
+     "at": [
+      -73.9855,
+      40.51786
+     ],
+     "text": "HAZE AND BUILDINGS CHANGE THIS",
+     "color": "#FFD23F",
+     "t": 6.31
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 50 MT NUKE",
+  "ON NEW YORK"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

@@ -1,0 +1,657 @@
+{
+ "subtitles": [
+  {
+   "start": 7.126,
+   "end": 8.355,
+   "text": "The fireball is about"
+  },
+  {
+   "start": 8.355,
+   "end": 10.405,
+   "text": "9 km across."
+  },
+  {
+   "start": 10.829,
+   "end": 12.925,
+   "text": "Charing Cross sits at its centre."
+  },
+  {
+   "start": 13.498,
+   "end": 14.745,
+   "text": "Tokyo, night."
+  },
+  {
+   "start": 15.139,
+   "end": 16.095,
+   "text": "The release point is"
+  },
+  {
+   "start": 16.095,
+   "end": 17.095,
+   "text": "over the Pacific,"
+  },
+  {
+   "start": 17.095,
+   "end": 18.185,
+   "text": "east of Japan."
+  },
+  {
+   "start": 18.527,
+   "end": 19.835,
+   "text": "The same fireball sits"
+  },
+  {
+   "start": 19.835,
+   "end": 21.165,
+   "text": "on Tokyo Station,"
+  },
+  {
+   "start": 21.367,
+   "end": 22.335,
+   "text": "and the flash lights"
+  },
+  {
+   "start": 22.335,
+   "end": 23.445,
+   "text": "a dark city."
+  },
+  {
+   "start": 23.755,
+   "end": 24.555,
+   "text": "The engine does not"
+  },
+  {
+   "start": 24.555,
+   "end": 26.105,
+   "text": "care about the hour."
+  },
+  {
+   "start": 26.395,
+   "end": 27.435,
+   "text": "The rings are the same"
+  },
+  {
+   "start": 27.435,
+   "end": 29.075,
+   "text": "at noon in London and"
+  },
+  {
+   "start": 29.075,
+   "end": 30.825,
+   "text": "at night in Tokyo."
+  },
+  {
+   "start": 31.153,
+   "end": 33.145,
+   "text": "Only the number of people awake,"
+  },
+  {
+   "start": 33.399,
+   "end": 34.135,
+   "text": "and the light they"
+  },
+  {
+   "start": 34.135,
+   "end": 35.38,
+   "text": "see it by,"
+  },
+  {
+   "start": 35.38,
+   "end": 36.225,
+   "text": "changes."
+  }
+ ],
+ "slug": "022-tsar-bomba-london-tokyo-new-york-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 36.615,
+ "shots": [
+  {
+   "id": "c4-lon-sea",
+   "type": "region",
+   "start": 0.0,
+   "end": 1.925,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     0.5903,
+     54.3784
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      0.5903,
+      54.3784
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 1.92,
+     "center": [
+      0.1608,
+      52.5885
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "12:00",
+   "clockLabel": "LONDON TIME",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       3.0,
+       56.0
+      ],
+      [
+       -0.1278,
+       51.5074
+      ]
+     ],
+     "t0": 0,
+     "t1": 0.2,
+     "kind": "ally",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "RELEASE POINT: NORTH SEA",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.1278,
+      51.5074
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "LONDON",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-lon-flash",
+   "type": "city",
+   "start": 1.925,
+   "end": 13.461,
+   "tag": "SIMULATION",
+   "city": "london",
+   "view": {
+    "center": [
+     -0.1278,
+     51.5074
+    ],
+    "widthKm": 17.6
+   },
+   "gz": [
+    -0.1278,
+    51.5074
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 2.88,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 22.4
+    },
+    {
+     "t": 5.77,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 18.4
+    },
+    {
+     "t": 8.65,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 11.54,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.8,
+     "angle": 225
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE FLASH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -0.23287,
+      51.54675
+     ],
+     "text": "BURST OVER CHARING CROSS",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -0.20862,
+      51.53767
+     ],
+     "text": "FIREBALL: 9 KM ACROSS",
+     "color": "#FFFFFF",
+     "t": 6.28
+    },
+    {
+     "at": [
+      -0.04698,
+      51.47713
+     ],
+     "text": "CHARING CROSS AT ITS CENTRE",
+     "color": "#FFD23F",
+     "t": 8.75
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-tok-sea",
+   "type": "region",
+   "start": 13.461,
+   "end": 18.445,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     142.7493,
+     34.9009
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      142.7493,
+      34.9009
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 2.49,
+     "center": [
+      141.8112,
+      35.4262
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 4.98,
+     "center": [
+      140.873,
+      35.9515
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "clock": "21:00",
+   "clockLabel": "TOKYO TIME",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       146.0,
+       34.0
+      ],
+      [
+       139.7671,
+       35.6812
+      ]
+     ],
+     "t0": 0,
+     "t1": 0.2,
+     "kind": "ally",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "RELEASE POINT: PACIFIC",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.7671,
+      35.6812
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "TOKYO",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      144.91644,
+      35.08108
+     ],
+     "text": "PACIFIC OCEAN",
+     "color": "#FFFFFF",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c4-tok-flash",
+   "type": "city",
+   "start": 18.445,
+   "end": 23.693,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.7671,
+     35.6812
+    ],
+    "widthKm": 17.6
+   },
+   "gz": [
+    139.7671,
+    35.6812
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 2.62,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 5.25,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 14.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "angle": 225
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE FLASH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      139.69278,
+      35.71752
+     ],
+     "text": "TOKYO STATION: NIGHT",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      139.84142,
+      35.64488
+     ],
+     "text": "THE FLASH LIGHTS A DARK CITY",
+     "color": "#FFFFFF",
+     "t": 3.34
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-sun",
+   "type": "globe",
+   "start": 23.693,
+   "end": 26.325,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 23.44,
+    "lon": 0.39
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 40,
+     "lon": 70,
+     "scale": 490
+    },
+    {
+     "t": 2.63,
+     "lat": 40,
+     "lon": 70,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -0.1278,
+      51.5074
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "LONDON: NOON",
+     "t": 0.2
+    },
+    {
+     "at": [
+      139.7671,
+      35.6812
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "TOKYO: NIGHT",
+     "t": 1.0
+    }
+   ],
+   "caption": "The engine does not care about the hour."
+  },
+  {
+   "id": "c4-tok-rings",
+   "type": "city",
+   "start": 26.325,
+   "end": 31.003,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.7671,
+     35.6812
+    ],
+    "widthKm": 56.0
+   },
+   "gz": [
+    139.7671,
+    35.6812
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 56.0
+    },
+    {
+     "t": 2.34,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 60.0
+    },
+    {
+     "t": 4.68,
+     "center": [
+      139.7671,
+      35.6812
+     ],
+     "widthKm": 64.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.6,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      139.53486,
+      35.79471
+     ],
+     "text": "NIGHT: THE SAME RINGS",
+     "color": "#FFD23F",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4-lon-rings",
+   "type": "city",
+   "start": 31.003,
+   "end": 36.615,
+   "tag": "SIMULATION",
+   "city": "london",
+   "view": {
+    "center": [
+     -0.1278,
+     51.5074
+    ],
+    "widthKm": 56.0
+   },
+   "gz": [
+    -0.1278,
+    51.5074
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 56.0
+    },
+    {
+     "t": 2.86,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 60.0
+    },
+    {
+     "t": 5.72,
+     "center": [
+      -0.1278,
+      51.5074
+     ],
+     "widthKm": 64.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.618,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -0.43089,
+      51.62091
+     ],
+     "text": "NOON: THE SAME RINGS",
+     "color": "#FFD23F",
+     "t": 0.4
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "THE BIGGEST NUKE EVER",
+  "LONDON, THEN TOKYO"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

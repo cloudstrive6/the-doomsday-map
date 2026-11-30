@@ -1,0 +1,471 @@
+{
+ "subtitles": [
+  {
+   "start": 0.011,
+   "end": 1.143,
+   "text": "Now the comparison."
+  },
+  {
+   "start": 1.741,
+   "end": 4.873,
+   "text": "Put a W eighty-eight-class warhead of"
+  },
+  {
+   "start": 4.873,
+   "end": 6.973,
+   "text": "475 kilotons on"
+  },
+  {
+   "start": 6.973,
+   "end": 8.283,
+   "text": "the same ground zero."
+  },
+  {
+   "start": 8.7,
+   "end": 10.113,
+   "text": "This is a scale comparison,"
+  },
+  {
+   "start": 10.113,
+   "end": 11.423,
+   "text": "not a second attack."
+  },
+  {
+   "start": 12.094,
+   "end": 12.613,
+   "text": "It has about"
+  },
+  {
+   "start": 12.613,
+   "end": 13.733,
+   "text": "105 times"
+  },
+  {
+   "start": 13.733,
+   "end": 16.943,
+   "text": "less energy than the fifty-megaton bomb."
+  },
+  {
+   "start": 17.173,
+   "end": 19.113,
+   "text": "But its five-pound ring reaches"
+  },
+  {
+   "start": 19.113,
+   "end": 21.223,
+   "text": "5.3 km,"
+  },
+  {
+   "start": 21.494,
+   "end": 22.563,
+   "text": "not 25."
+  },
+  {
+   "start": 23.63,
+   "end": 24.993,
+   "text": "Its burn ring reaches"
+  },
+  {
+   "start": 24.993,
+   "end": 26.663,
+   "text": "about 8 km,"
+  },
+  {
+   "start": 26.891,
+   "end": 28.043,
+   "text": "not 53."
+  },
+  {
+   "start": 29.2,
+   "end": 30.073,
+   "text": "So the answer to our"
+  },
+  {
+   "start": 30.073,
+   "end": 31.823,
+   "text": "question is in the ratio."
+  },
+  {
+   "start": 32.387,
+   "end": 33.893,
+   "text": "100 times the energy"
+  },
+  {
+   "start": 33.893,
+   "end": 35.413,
+   "text": "gives you under 5 times"
+  },
+  {
+   "start": 35.413,
+   "end": 36.843,
+   "text": "the blast radius."
+  }
+ ],
+ "slug": "022-tsar-bomba-london-tokyo-new-york-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 36.993,
+ "shots": [
+  {
+   "id": "c5-compare0",
+   "type": "city",
+   "start": 0.0,
+   "end": 5.903,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 48.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 48.0
+    },
+    {
+     "t": 2.95,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 38.4
+    },
+    {
+     "t": 5.9,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 28.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.14489,
+      40.83065
+     ],
+     "text": "NOW A SMALLER WARHEAD",
+     "color": "#FFD23F",
+     "t": 1.0
+    },
+    {
+     "at": [
+      -73.82611,
+      40.68535
+     ],
+     "text": "TIMES SQUARE: SAME GROUND ZERO",
+     "color": "#FFFFFF",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c5-bars",
+   "type": "bars",
+   "start": 5.903,
+   "end": 8.55,
+   "tag": "SIMULATION",
+   "title": "SAME GROUND ZERO",
+   "sub": "Kilotons",
+   "source": "Scenario engine; CSIS, W88",
+   "bars": [
+    {
+     "label": "50 MT BOMB",
+     "value": 50000,
+     "display": "50,000 KT",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "W88-CLASS",
+     "value": 475,
+     "display": "475 KT",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "c5-notsecond",
+   "type": "city",
+   "start": 8.55,
+   "end": 11.745,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 12.8
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 3.19,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 9.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.717,
+     "label": "W88: FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.4,
+     "angle": 45
+    },
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 1.2,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.03199,
+      40.77919
+     ],
+     "text": "A SCALE COMPARISON",
+     "color": "#FFD23F",
+     "t": 0.6
+    },
+    {
+     "at": [
+      -73.93901,
+      40.73681
+     ],
+     "text": "NOT A SECOND ATTACK",
+     "color": "#FFFFFF",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "c5-105",
+   "type": "number",
+   "start": 11.745,
+   "end": 17.023,
+   "tag": "SIMULATION",
+   "value": "105X",
+   "label": "less energy",
+   "sub": "475 kt against 50 Mt",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "c5-5vs5",
+   "type": "city",
+   "start": 17.023,
+   "end": 23.48,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 48.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 48.0
+    },
+    {
+     "t": 3.23,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 6.46,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 44.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "angle": 225
+    },
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 1.2,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.13493,
+      40.82611
+     ],
+     "text": "THE 50 MT BOMB",
+     "color": "#FF3B3B",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c5-burnvs",
+   "type": "city",
+   "start": 23.48,
+   "end": 28.753,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 96.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 96.0
+    },
+    {
+     "t": 2.63,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 72.0
+    },
+    {
+     "t": 5.27,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 104.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 53.139,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.3,
+     "angle": 225
+    },
+    {
+     "km": 7.876,
+     "label": "W88: BURNS",
+     "color": "#FFD23F",
+     "t": 1.4,
+     "angle": 45
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.9855,
+      40.92953
+     ],
+     "text": "THE 50 MT BOMB",
+     "color": "#F2B01E",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c5-100x",
+   "type": "number",
+   "start": 28.753,
+   "end": 34.263,
+   "tag": "SIMULATION",
+   "value": "100X",
+   "label": "the energy",
+   "sub": "from the 475 kt warhead to the 50 Mt bomb",
+   "color": "#FF3B3B"
+  },
+  {
+   "id": "c5-5x",
+   "type": "number",
+   "start": 34.263,
+   "end": 36.993,
+   "tag": "SIMULATION",
+   "value": "UNDER 5X",
+   "label": "the blast radius",
+   "sub": "5 PSI: 5.3 km to 25 km",
+   "color": "#FFD23F"
+  }
+ ],
+ "shortTitle": [
+  "100X THE ENERGY",
+  "5X THE BLAST"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
