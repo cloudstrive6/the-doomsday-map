@@ -1,7 +1,7 @@
 {
-  "built": "2026-11-29",
-  "latest_snapshot": "2026-11-29",
-  "subscribers": 23,
+  "built": "2026-11-30",
+  "latest_snapshot": "2026-11-30",
+  "subscribers": 25,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0417,
-      "n": 9,
+      "median": 0.041999999999999996,
+      "n": 10,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 425.0,
-      "n": 26,
+      "median": 423,
+      "n": 29,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.775000000000006,
-      "n": 26,
+      "median": 62.43,
+      "n": 29,
       "met": false
     },
     "C1@28d": {
@@ -1559,8 +1559,15 @@
       "publish_at": "2026-11-23T00:00:00Z",
       "horizon": 7,
       "due": "2026-11-30",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-30",
+      "status": "measured",
+      "views": 243,
+      "avp": 45.29,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 35
     },
     {
       "episode": "013-taiwan-goes-dark",
@@ -1583,8 +1590,15 @@
       "publish_at": "2026-11-23T00:00:00Z",
       "horizon": 7,
       "due": "2026-11-30",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-30",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0423,
+      "impressions": 71
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -1607,8 +1621,15 @@
       "publish_at": "2026-11-23T14:00:00Z",
       "horizon": 7,
       "due": "2026-11-30",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-30",
+      "status": "measured",
+      "views": 634,
+      "avp": 48.49,
+      "avd": 15,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0208,
+      "impressions": 48
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -1631,8 +1652,15 @@
       "publish_at": "2026-11-23T19:00:00Z",
       "horizon": 7,
       "due": "2026-11-30",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-11-30",
+      "status": "measured",
+      "views": 311,
+      "avp": 57.13,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 89
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",

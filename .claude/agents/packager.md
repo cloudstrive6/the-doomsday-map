@@ -72,8 +72,11 @@ and the reference packages of episode 002: `metadata.json`, `thumbs.json`, `shor
    after a paragraph end), each a self-contained idea that ends on a payoff, not a cliffhanger. Pick by type (from the
    first six Shorts: the simulated carrier strike got 1,199 views at 88% viewed; history lists and explainers got 37
    and 82 and lost half their viewers early):
-   - at least two of three are SIMULATION strike windows with the nuclear flash or strike moment in their first 3 s
-     (start on or just before the flash shot, never just after it) and the target named;
+   - from episode 023 (test, 2026-11-30): at most ONE of three is a single-strike window (flash in its first 3 s, target
+     named, start on or just before the flash shot). The other two open a route (a named flight path with the arrival
+     time), a countdown to a named target, or a "can X stop it" question, named in the title and first sentence and
+     answered at the end. Add `"kind"`: `strike`, `route`, `clock` or `question` to each entry in shorts.json. Evidence:
+     route, question and clock Shorts held 87% to 103% viewed, single strikes 61% to 63%, with equal views (10 curves);
    - at most one REAL DATA Short built on one number; no REAL HISTORY list Shorts; no two Shorts show the same rings;
    - 30 to 45 s; up to 60 s only if a new ring or clock beat lands every 8 s or sooner;
    - the first sentence makes sense to a stranger and names the weapon, target or clock (no "Take that", "Here is",

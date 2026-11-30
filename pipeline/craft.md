@@ -66,7 +66,7 @@ Packaging
 18. Description line 1 is the search question in the viewer's words.
 
 Shorts
-19. Two of three Shorts are strike windows with the flash or strike moment in the first 3 s and the target named.
+19. From 023 (test): at most one Short is a single-strike window (flash in the first 3 s, target named); the other two open a route, countdown or "can X stop it" question. Each has a `kind` in shorts.json.
 20. No history-list Shorts; no two Shorts with the same rings; 30 to 45 s.
 21. Title band: the weapon or number, then the named target; the first sentence makes sense to a stranger.
 22. End on the biggest line, echoing the title, so it loops.
@@ -93,3 +93,4 @@ from several segments (a cold-open hook line first); (3) base map v2 (shaded rel
 | 2026-11-10 | this guide: payoff-first open, pace rule, pairing rule, Shorts by type, scored review | C1 to C5, C7 | 006 | open: needs long retention curves (D1 below) |
 | 2026-11-29 | analytics pull covers every long video (ids from `episodes/*/metadata.json`) so a retention curve exists for each | C2 | n/a | due 2026-12-01: a curve on every long video older than 3 days |
 | 2026-11-29 | A-variant thumbnail line names a number tied to a physical thing plus a place or target noun; riddle lines go to B or C | C1 | 021 | due 2026-12-10: 3 of 4 episodes (021 to 024) at 4.8% or more on 150 impressions or more |
+| 2026-11-30 | Shorts by type: at most one single-strike Short per episode, two route, clock or question Shorts (`kind` field) | C5b | 023 | due 2026-12-09: median average viewed on 023 to 025 Shorts at 70% or more (62% now), C5a at 300 or more |
