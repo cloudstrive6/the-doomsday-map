@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "fire-night",
+  "line1": "162 GUNS",
+  "line2": "AIMED SOUTH",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Bright, saturated photo at sunrise: a very large close low-angle view of one tracked self-propelled artillery gun with a long barrel, filling the left two thirds of the frame, firing with a gigantic blazing orange and yellow muzzle fireball and huge glowing smoke cloud bursting from the barrel, the whole scene lit brilliantly in fire orange and gold; deep blue sky above fading to bright orange at the horizon, green hills. A second gun firing behind it. The upper right is empty blue and orange sky. Bottom-right corner empty. No dark areas.",
+  "image": "thumbs/023-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "250 KM",
+  "line2": "ONE MISSILE",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     128.6,
+     38.0
+    ],
+    "widthKm": 1000
+   },
+   "highlight": [
+    {
+     "iso": "410",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.22)"
+    },
+    {
+     "iso": "408",
+     "color": "#FFB020",
+     "fill": "rgba(255,176,32,0.18)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      126.99,
+      37.532
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 18
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "km": 30,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "witness",
+  "palette": "fire-night",
+  "line1": "ZERO",
+  "line2": "WARNING",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Dusk photo from a high apartment rooftop terrace in a Korean city with mountains on the horizon: one small figure seen from behind, standing at the left of the frame, looking out over a city of lit towers and a wide river. Across the city a very large, very bright orange and white nuclear fireball and tall mushroom cloud fills the upper centre of the sky, glowing intensely, lighting the whole sky, every tower, the river and the rooftop in bright orange light. No ring, no halo. The right third is glowing orange cloud with empty space.",
+  "image": "thumbs/023-c.jpg"
+ }
+]
