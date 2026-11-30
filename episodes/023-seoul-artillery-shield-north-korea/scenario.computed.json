@@ -1,0 +1,52 @@
+{
+ "slug": "023-seoul-artillery-shield-north-korea",
+ "title": "North Korea fires one nuclear weapon at Seoul during an artillery crisis",
+ "t0_utc": "2027-05-11T17:10:00+00:00",
+ "sun": {
+  "lat": 17.9,
+  "lon": -78.43
+ },
+ "totals": {
+  "strikes": 1,
+  "warheads": 1,
+  "yield_mt": 0.01,
+  "first_impact_min": 3.5,
+  "last_impact_min": 3.5
+ },
+ "strikes": [
+  {
+   "id": "kn23-seoul",
+   "launch_name": "North Korean SRBM brigade, Sondok area, South Hamgyong (location simulated)",
+   "launch_lat": 39.76,
+   "launch_lon": 127.3,
+   "target_name": "Yongsan district, central Seoul",
+   "target_lat": 37.532,
+   "target_lon": 126.99,
+   "weapon": "KN-23 class SRBM with Hwasan-31 class warhead",
+   "weapon_class": "srbm",
+   "yield_kt": 10,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "SIMULATION choice. 10 kt is the South Korean military estimate for the Hwasan-31 (research A17; FAS gives 10 to 20 kt for older warheads, A16). KN-23 class delivery (A18). No outside confirmation that the warhead is mated to a missile (A17). Launch area after Sondok (A13). 02:10 Seoul time (KST).",
+   "distance_km": 249.2,
+   "bearing_deg": 186.3,
+   "flight_min": 3.5,
+   "launch_min": 0,
+   "impact_min": 3.5,
+   "effects": {
+    "yield_kt": 10,
+    "burst": "air",
+    "fireball_km": 0.153,
+    "psi20_km": 0.297,
+    "psi5_km": 1.459,
+    "psi1_km": 3.949,
+    "thermal3_km": 1.617,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 6.7
+  }
+ ],
+ "sources": [],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
