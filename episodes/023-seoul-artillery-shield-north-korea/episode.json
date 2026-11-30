@@ -239,14 +239,14 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.9,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 2.0,
-     "angle": 225
+     "angle": 160
     }
    ],
    "clock": "T+00:00",
@@ -755,21 +755,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.4,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.5,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 3.0,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "T+00:00",
@@ -9241,7 +9241,7 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.9,
-     "angle": 225
+     "angle": 60
     }
    ],
    "clock": "T+03:30",
@@ -9302,7 +9302,7 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     }
    ],
    "clock": "T+03:33",
@@ -9370,14 +9370,14 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 2.73,
-     "angle": 225
+     "angle": 110
     }
    ],
    "clock": "T+03:38",
@@ -9445,21 +9445,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 2.26,
-     "angle": 225
+     "angle": 160
     }
    ],
    "clock": "T+03:44",
@@ -9527,21 +9527,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     }
    ],
    "clock": "T+03:50",
@@ -9917,28 +9917,28 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.64,
-     "angle": 225
+     "angle": 205
     }
    ],
    "clock": "T+04:05",
@@ -10014,35 +10014,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 2.04,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "T+04:10",
@@ -10119,35 +10119,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "T+04:20",
@@ -10156,8 +10156,8 @@
    "labels": [
     {
      "at": [
-      126.9277,
-      37.57254
+      126.95602,
+      37.48515
      ],
      "text": "AIR BURST: LIFTS LITTLE EARTH",
      "color": "#FFFFFF",
@@ -10223,35 +10223,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "T+04:25",
@@ -10260,8 +10260,17 @@
    "labels": [
     {
      "at": [
-      126.88805,
-      37.58605
+      126.99,
+      37.57434
+     ],
+     "text": "SEOUL",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.99,
+      37.48786
      ],
      "text": "LITTLE LOCAL FALLOUT",
      "color": "#FFD23F",
@@ -10345,7 +10354,7 @@
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     }
    ],
    "clock": "DAY 03",
@@ -10721,35 +10730,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "DAY 03",
@@ -11629,35 +11638,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "DAY 03",
@@ -11734,35 +11743,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 225
+     "angle": 60
     },
     {
      "km": 0.297,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 225
+     "angle": 110
     },
     {
      "km": 1.459,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 225
+     "angle": 160
     },
     {
      "km": 1.617,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 225
+     "angle": 205
     },
     {
      "km": 3.949,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 225
+     "angle": 250
     }
    ],
    "clock": "DAY 03",

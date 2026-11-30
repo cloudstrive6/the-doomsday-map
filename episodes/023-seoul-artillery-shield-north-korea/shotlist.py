@@ -252,6 +252,7 @@ def rk(key, t, F=FX):
          "p1": {"km": F["psi1_km"], "label": "1 PSI", "color": TEAL}}[key]
     d = dict(d)
     d["t"] = t
+    d["angle"] = {"fire": 60, "p20": 110, "p5": 160, "b": 205, "p1": 250}[key]
     return d
 
 
@@ -620,10 +621,10 @@ CT("c5-1psi", a, b, "seoul", SEOUL, [(SEOUL, 9.0), (SEOUL, 14.0), (SEOUL, 11.0)]
    labels=[lb(offp(SEOUL, 3.5, 2.8), "1 PSI AT 4 KM", W("p42", "one"), TEAL), lb(offp(SEOUL, -4.0, -3.0), "WINDOWS BREAK, THE GLASS FLIES", W("p42", "Windows"), WHITE)])
 a, b = b, W("p43", "engine")
 CT("c5-air", a, b, "seoul", SEOUL, [(SEOUL, 12.0), (SEOUL, 20.0)], step=4.6, rings=ring_all(a - 1), clock="T+04:20", clockLabel="SINCE LAUNCH", clockRate=1,
-   labels=[lb(offp(SEOUL, -5.5, 4.5), "AIR BURST: LIFTS LITTLE EARTH", W("p43", "lifts"), WHITE)])
+   labels=[lb(offp(SEOUL, -3.0, -5.2), "AIR BURST: LIFTS LITTLE EARTH", W("p43", "lifts"), WHITE)])
 a, b = b, S("p44")
 CT("c5-nofall", a, b, "seoul", SEOUL, [(SEOUL, 24.0), (SEOUL, 40.0)], step=2.9, rings=ring_all(a - 1), clock="T+04:25", clockLabel="SINCE LAUNCH", clockRate=1,
-   labels=[lb(offp(SEOUL, -9, 6), "LITTLE LOCAL FALLOUT", W("p43", "little", 2), YELLOW), lb(offp(SEOUL, 9, -7), "WE GIVE NO DEATH TOLL", W("p43", "death"), WHITE)])
+   labels=[lb(offp(SEOUL, 0, 4.7), "SEOUL", a + 0.2, WHITE), lb(offp(SEOUL, 0, -4.9), "LITTLE LOCAL FALLOUT", W("p43", "little", 2), YELLOW), lb(offp(SEOUL, 9, -7), "WE GIVE NO DEATH TOLL", W("p43", "death"), WHITE)])
 
 # ================================================================== Chapter 06 [SIMULATION]
 a = chapter("c6-card", S("p44"), 3.7, "CHAPTER 06", "The day after", "SIMULATION")
