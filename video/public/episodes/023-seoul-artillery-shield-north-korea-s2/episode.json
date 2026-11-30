@@ -1,0 +1,836 @@
+{
+ "subtitles": [
+  {
+   "start": 0.443,
+   "end": 1.549,
+   "text": "The missile covers about"
+  },
+  {
+   "start": 1.549,
+   "end": 3.559,
+   "text": "250 km."
+  },
+  {
+   "start": 3.935,
+   "end": 5.469,
+   "text": "Our engine puts the flight at"
+  },
+  {
+   "start": 5.469,
+   "end": 7.119,
+   "text": "about three and a half minutes."
+  },
+  {
+   "start": 7.622,
+   "end": 9.149,
+   "text": "No published source gives a"
+  },
+  {
+   "start": 9.149,
+   "end": 10.899,
+   "text": "flight time for this missile."
+  },
+  {
+   "start": 11.92,
+   "end": 13.559,
+   "text": "Could anything shoot it down?"
+  },
+  {
+   "start": 14.021,
+   "end": 15.422,
+   "text": "Layers exist:"
+  },
+  {
+   "start": 15.422,
+   "end": 19.909,
+   "text": "a THAAD battery at Seongju, Patriots,"
+  },
+  {
+   "start": 19.909,
+   "end": 22.969,
+   "text": "and South Korea's own M-SAM-II."
+  },
+  {
+   "start": 22.969,
+   "end": 26.749,
+   "text": "But reports say six THAAD"
+  },
+  {
+   "start": 26.749,
+   "end": 29.118,
+   "text": "launchers were moved in March,"
+  },
+  {
+   "start": 29.118,
+   "end": 32.011,
+   "text": "and the KN-23 flies low,"
+  },
+  {
+   "start": 32.011,
+   "end": 33.799,
+   "text": "then pulls up near the end."
+  },
+  {
+   "start": 34.768,
+   "end": 35.769,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 35.769,
+   "end": 37.539,
+   "text": "the interception fails."
+  },
+  {
+   "start": 37.964,
+   "end": 39.469,
+   "text": "No source gives an intercept"
+  },
+  {
+   "start": 39.469,
+   "end": 40.961,
+   "text": "rate for this weapon,"
+  },
+  {
+   "start": 40.961,
+   "end": 41.869,
+   "text": "and we do not say"
+  },
+  {
+   "start": 41.869,
+   "end": 43.419,
+   "text": "it would fail in life."
+  }
+ ],
+ "slug": "023-seoul-artillery-shield-north-korea-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.789,
+ "shots": [
+  {
+   "id": "c4-flight",
+   "type": "region",
+   "start": 0.0,
+   "end": 7.472,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.6401
+    ],
+    "widthKm": 780.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.6401
+     ],
+     "widthKm": 780.0
+    },
+    {
+     "t": 2.49,
+     "center": [
+      127.15,
+      38.52
+     ],
+     "widthKm": 660.0
+    },
+    {
+     "t": 4.98,
+     "center": [
+      127.0967,
+      38.3308
+     ],
+     "widthKm": 540.0
+    },
+    {
+     "t": 7.47,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 28.1,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 7.17,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS, 10 KT",
+     "t": 0.22
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      126.99,
+      37.532
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.8,
+     "width": 2,
+     "label": "ABOUT 250 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      39.54099
+     ],
+     "text": "ENGINE: ABOUT 3.5 MINUTES",
+     "color": "#FFD23F",
+     "t": 4.76
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-noflight",
+   "type": "region",
+   "start": 7.472,
+   "end": 15.272,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.577
+    ],
+    "widthKm": 180.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.577
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 2.6,
+     "center": [
+      127.0655,
+      37.4269
+     ],
+     "widthKm": 273.3
+    },
+    {
+     "t": 5.2,
+     "center": [
+      127.0655,
+      37.3218
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 7.8,
+     "center": [
+      126.99,
+      37.2617
+     ],
+     "widthKm": 440.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YONGSAN",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.31033,
+      37.89236
+     ],
+     "text": "NO PUBLISHED FLIGHT TIME",
+     "color": "#FFFFFF",
+     "t": 0.19
+    },
+    {
+     "at": [
+      127.66967,
+      37.80227
+     ],
+     "text": "COULD ANYTHING SHOOT IT DOWN?",
+     "color": "#FFD23F",
+     "t": 4.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-layers",
+   "type": "region",
+   "start": 15.272,
+   "end": 22.819,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.0816
+    ],
+    "widthKm": 520.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.0816
+     ],
+     "widthKm": 520.0
+    },
+    {
+     "t": 2.52,
+     "center": [
+      127.141,
+      36.3608
+     ],
+     "widthKm": 640.0
+    },
+    {
+     "t": 5.03,
+     "center": [
+      127.2166,
+      35.7602
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 7.55,
+     "center": [
+      127.2166,
+      35.2797
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      128.17,
+      35.93
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "THAAD, SEONGJU",
+     "t": 0.09
+    },
+    {
+     "at": [
+      126.808,
+      37.3688
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "PATRIOTS (AREA)",
+     "t": 3.71
+    },
+    {
+     "at": [
+      127.182,
+      37.45889
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "M-SAM-II (AREA)",
+     "t": 6.31
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.08377,
+      37.26173
+     ],
+     "text": "LAYERS EXIST",
+     "color": "#FFFFFF",
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-thaad",
+   "type": "region",
+   "start": 22.819,
+   "end": 28.968,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.2552,
+     36.7296
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.2552,
+      36.7296
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.07,
+     "center": [
+      127.1989,
+      36.6395
+     ],
+     "widthKm": 630.0
+    },
+    {
+     "t": 6.15,
+     "center": [
+      127.1426,
+      36.5495
+     ],
+     "widthKm": 560.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      128.17,
+      35.93
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "THAAD, SEONGJU",
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.03,
+      37.09
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "OSAN",
+     "t": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      128.17,
+      35.93
+     ],
+     "to": [
+      127.03,
+      37.09
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 4.76,
+     "t1": 6.36,
+     "width": 4,
+     "label": "MOVED, MARCH"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.38137,
+      36.54946
+     ],
+     "text": "SIX THAAD LAUNCHERS MOVED",
+     "color": "#FFD23F",
+     "t": 1.46
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-lowfly",
+   "type": "region",
+   "start": 28.968,
+   "end": 37.814,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.2797
+    ],
+    "widthKm": 760.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.2797
+     ],
+     "widthKm": 760.0
+    },
+    {
+     "t": 2.95,
+     "center": [
+      127.0433,
+      38.0815
+     ],
+     "widthKm": 546.7
+    },
+    {
+     "t": 5.9,
+     "center": [
+      126.99,
+      37.8773
+     ],
+     "widthKm": 366.7
+    },
+    {
+     "t": 8.85,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 23.74,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 8.55,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS",
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      39.36081
+     ],
+     "text": "THE KN-23 FLIES LOW",
+     "color": "#F2B01E",
+     "t": 1.23
+    },
+    {
+     "at": [
+      128.29864,
+      38.91036
+     ],
+     "text": "THEN PULLS UP NEAR THE END",
+     "color": "#FF3B3B",
+     "t": 3.07
+    },
+    {
+     "at": [
+      127.66967,
+      37.26173
+     ],
+     "text": "INTERCEPTION FAILS: OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 6.93
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-norate",
+   "type": "region",
+   "start": 37.814,
+   "end": 43.789,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.577
+    ],
+    "widthKm": 160.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.577
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 3.13,
+     "center": [
+      126.99,
+      37.5545
+     ],
+     "widthKm": 210.0
+    },
+    {
+     "t": 6.27,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YONGSAN",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      37.89236
+     ],
+     "text": "NO INTERCEPT RATE PUBLISHED",
+     "color": "#FFFFFF",
+     "t": 1.08
+    },
+    {
+     "at": [
+      127.49975,
+      37.26173
+     ],
+     "text": "NOT A CLAIM ABOUT REAL LIFE",
+     "color": "#FFD23F",
+     "t": 3.75
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "250 KM IN 3.5 MIN",
+  "CAN ANYONE STOP IT?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

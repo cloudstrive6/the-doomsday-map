@@ -1,0 +1,1189 @@
+{
+ "subtitles": [
+  {
+   "start": 0.321,
+   "end": 2.538,
+   "text": "Minute 0 is 1:30."
+  },
+  {
+   "start": 2.725,
+   "end": 4.599,
+   "text": "The hardened shelters open,"
+  },
+  {
+   "start": 4.599,
+   "end": 6.568,
+   "text": "and the Koksan guns fire two"
+  },
+  {
+   "start": 6.568,
+   "end": 8.778,
+   "text": "rounds every 5 minutes each."
+  },
+  {
+   "start": 9.01,
+   "end": 11.148,
+   "text": "The rocket launchers fire salvos"
+  },
+  {
+   "start": 11.148,
+   "end": 13.118,
+   "text": "in 1 to 2 minutes."
+  },
+  {
+   "start": 13.595,
+   "end": 16.618,
+   "text": "Minute 10. In one published model,"
+  },
+  {
+   "start": 16.817,
+   "end": 17.948,
+   "text": "this is when allied"
+  },
+  {
+   "start": 17.948,
+   "end": 20.158,
+   "text": "counter-battery fire begins,"
+  },
+  {
+   "start": 20.422,
+   "end": 22.608,
+   "text": "with guided rockets disabling a shelter"
+  },
+  {
+   "start": 22.608,
+   "end": 24.445,
+   "text": "about 2 times in three."
+  },
+  {
+   "start": 24.445,
+   "end": 26.248,
+   "text": "The model also has radar finding"
+  },
+  {
+   "start": 26.248,
+   "end": 28.238,
+   "text": "mobile guns half the time."
+  },
+  {
+   "start": 28.79,
+   "end": 30.258,
+   "text": "Minute 20."
+  },
+  {
+   "start": 30.581,
+   "end": 32.818,
+   "text": "The shelters are still firing."
+  },
+  {
+   "start": 33.079,
+   "end": 33.988,
+   "text": "In the real record"
+  },
+  {
+   "start": 33.988,
+   "end": 35.158,
+   "text": "of 2010,"
+  },
+  {
+   "start": 35.505,
+   "end": 37.951,
+   "text": "the first return fire landed late"
+  },
+  {
+   "start": 37.951,
+   "end": 39.738,
+   "text": "and in the wrong place."
+  },
+  {
+   "start": 40.149,
+   "end": 41.458,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 41.798,
+   "end": 44.218,
+   "text": "the guns are silenced too slowly."
+  }
+ ],
+ "slug": "023-seoul-artillery-shield-north-korea-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 44.488,
+ "shots": [
+  {
+   "id": "c4-m0",
+   "type": "region",
+   "start": 0.0,
+   "end": 8.958,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9374
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.63,
+     "center": [
+      126.99,
+      37.9059
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 5.26,
+     "center": [
+      126.99,
+      37.8743
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 57.06,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.35
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.6,
+     "t1": 5.26,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.75,
+     "t1": 5.26,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.9,
+     "t1": 5.26,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.25272
+     ],
+     "text": "MINUTE 0: THE SHELTERS OPEN",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      127.32983,
+      38.25272
+     ],
+     "text": "KOKSAN GUNS: 2 ROUNDS / 5 MIN",
+     "color": "#FF3B3B",
+     "t": 1.06
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m0b",
+   "type": "region",
+   "start": 8.958,
+   "end": 13.593,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0725
+    ],
+    "widthKm": 450.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      127.2166,
+      37.8924
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 4.63,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 340.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+05:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 62.57,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ROCKET LAUNCHERS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.35,
+      38.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KOKSAN",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.35,
+      38.1
+     ],
+     "to": [
+      127.046,
+      37.60304
+     ],
+     "color": "#FF7A1A",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 4.63,
+     "width": 3,
+     "label": "SALVOS IN 1 TO 2 MIN"
+    },
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.8,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.95,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.1,
+     "t1": 4.63,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.25272
+     ],
+     "text": "ROCKET SALVOS EVERY 1 TO 2 MIN",
+     "color": "#FF7A1A",
+     "t": 0.4
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m10",
+   "type": "region",
+   "start": 13.593,
+   "end": 20.272,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.8023
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      126.99,
+      37.8623
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 4.45,
+     "center": [
+      126.99,
+      37.9224
+     ],
+     "widthKm": 226.7
+    },
+    {
+     "t": 6.68,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 280.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+10:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 14.97,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.978,
+      37.38682
+     ],
+     "kind": "base",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "ALLIED COUNTER-BATTERY",
+     "t": 3.66
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      126.55,
+      38.03
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.2,
+     "t1": 6.0,
+     "width": 3
+    },
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      126.85,
+      38.08
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.4,
+     "t1": 6.0,
+     "width": 3
+    },
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      127.15,
+      38.05
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.6,
+     "t1": 6.0,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      38.38786
+     ],
+     "text": "MINUTE 10",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.55639,
+      38.20768
+     ],
+     "text": "ONE MODEL: COUNTER-FIRE BEGINS",
+     "color": "#FFD23F",
+     "t": 2.16
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m10b",
+   "type": "region",
+   "start": 20.272,
+   "end": 28.753,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0275
+    ],
+    "widthKm": 220.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 4.24,
+     "center": [
+      127.1033,
+      38.0906
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 8.48,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+11:40",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 23.58,
+   "cities": [
+    {
+     "at": [
+      126.49298,
+      37.99396
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SHELTER DISABLED: ABOUT 2 IN 3",
+     "t": 2.51
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "t": 2.81
+    },
+    {
+     "at": [
+      127.20704,
+      38.08604
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "t": 3.11
+    },
+    {
+     "at": [
+      127.49223,
+      37.95991
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.4329
+     ],
+     "text": "GUIDED ROCKETS HIT SHELTERS",
+     "color": "#3ED6C8",
+     "t": 0.13
+    },
+    {
+     "at": [
+      127.55639,
+      38.34281
+     ],
+     "text": "RADAR FINDS HALF THE MOBILE GUNS",
+     "color": "#FFD23F",
+     "t": 5.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m20",
+   "type": "region",
+   "start": 28.753,
+   "end": 32.929,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.8924
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 4.18,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+20:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 14.37,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 4.18,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.45,
+     "t1": 4.18,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.6,
+     "t1": 4.18,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.65017,
+      38.16263
+     ],
+     "text": "MINUTE 20",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.32983,
+      38.16263
+     ],
+     "text": "THE SHELTERS STILL FIRE",
+     "color": "#FF3B3B",
+     "t": 2.61
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-2010",
+   "type": "region",
+   "start": 32.929,
+   "end": 40.118,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.2674,
+     37.7601
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.2674,
+      37.7601
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 3.6,
+     "center": [
+      126.0972,
+      37.7601
+     ],
+     "widthKm": 305.0
+    },
+    {
+     "t": 7.19,
+     "center": [
+      125.927,
+      37.7601
+     ],
+     "widthKm": 250.0
+    }
+   ],
+   "source": "Wikipedia and PBS NewsHour on the Yeonpyeong bombardment",
+   "cities": [
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YEONPYEONG, 2010",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.60791,
+      38.21054
+     ],
+     "text": "THE REAL RECORD OF 2010",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.7214,
+      37.21955
+     ],
+     "text": "FIRST RETURN FIRE LANDED LATE",
+     "color": "#FFD23F",
+     "t": 4.21
+    },
+    {
+     "at": [
+      125.24605,
+      37.12946
+     ],
+     "text": "AND IN THE WRONG PLACE",
+     "color": "#FF3B3B",
+     "t": 5.47
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-slow",
+   "type": "region",
+   "start": 40.118,
+   "end": 44.488,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9374
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      126.99,
+      37.9689
+     ],
+     "widthKm": 285.0
+    },
+    {
+     "t": 4.63,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 151.02,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.35,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.5,
+     "t1": 4.63,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.99,
+      38.29777
+     ],
+     "text": "IN OUR SIMULATION: SILENCED TOO SLOWLY",
+     "color": "#FFD23F",
+     "t": 2.1
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "40 MINUTES",
+  "OF SHELLS ON SEOUL"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

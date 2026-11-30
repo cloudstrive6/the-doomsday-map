@@ -1,0 +1,1112 @@
+{
+ "subtitles": [
+  {
+   "start": 0.048,
+   "end": 1.086,
+   "text": "The weapon bursts in"
+  },
+  {
+   "start": 1.086,
+   "end": 2.796,
+   "text": "the air above Yongsan."
+  },
+  {
+   "start": 3.101,
+   "end": 4.286,
+   "text": "The fireball is about"
+  },
+  {
+   "start": 4.286,
+   "end": 6.376,
+   "text": "150 m across."
+  },
+  {
+   "start": 7.026,
+   "end": 8.616,
+   "text": "At 300 m,"
+  },
+  {
+   "start": 8.901,
+   "end": 10.146,
+   "text": "the pressure reaches 20"
+  },
+  {
+   "start": 10.146,
+   "end": 11.876,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 12.736,
+   "end": 14.456,
+   "text": "At one and a half kilometres,"
+  },
+  {
+   "start": 14.865,
+   "end": 16.996,
+   "text": "five pounds per square inch."
+  },
+  {
+   "start": 17.446,
+   "end": 19.266,
+   "text": "Most ordinary buildings collapse"
+  },
+  {
+   "start": 19.266,
+   "end": 20.756,
+   "text": "or are gutted."
+  },
+  {
+   "start": 21.069,
+   "end": 23.066,
+   "text": "The area inside that ring is"
+  },
+  {
+   "start": 23.066,
+   "end": 25.596,
+   "text": "6.7 square kilometres."
+  },
+  {
+   "start": 26.369,
+   "end": 28.856,
+   "text": "Out to 1.6 km,"
+  },
+  {
+   "start": 29.127,
+   "end": 30.266,
+   "text": "the heat burns skin"
+  },
+  {
+   "start": 30.266,
+   "end": 31.796,
+   "text": "to the third degree."
+  },
+  {
+   "start": 33.154,
+   "end": 34.664,
+   "text": "At 4 km,"
+  },
+  {
+   "start": 34.664,
+   "end": 36.676,
+   "text": "one pound per square inch."
+  },
+  {
+   "start": 37.676,
+   "end": 39.537,
+   "text": "Windows break all the way out,"
+  },
+  {
+   "start": 39.537,
+   "end": 40.836,
+   "text": "and the glass flies."
+  },
+  {
+   "start": 42.506,
+   "end": 42.106,
+   "text": "Because the burst is"
+  },
+  {
+   "start": 43.486,
+   "end": 42.106,
+   "text": "in the air,"
+  },
+  {
+   "start": 44.306,
+   "end": 42.106,
+   "text": "it lifts little earth,"
+  },
+  {
+   "start": 46.337,
+   "end": 42.106,
+   "text": "and the engine finds"
+  },
+  {
+   "start": 47.306,
+   "end": 42.106,
+   "text": "little local fallout."
+  },
+  {
+   "start": 49.482,
+   "end": 42.106,
+   "text": "We give no death toll."
+  }
+ ],
+ "slug": "023-seoul-artillery-shield-north-korea-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 42.106,
+ "shots": [
+  {
+   "id": "c5-burst",
+   "type": "city",
+   "start": 0.0,
+   "end": 3.056,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 8.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 3.06,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 5.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "angle": 60
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.95602,
+      37.55002
+     ],
+     "text": "AIR BURST ABOVE YONGSAN",
+     "color": "#FFFFFF",
+     "t": 0.8
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 3.056,
+   "end": 6.929,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 2.56
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 2.56
+    },
+    {
+     "t": 3.87,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 1.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    }
+   ],
+   "clock": "T+03:33",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.9798,
+      37.53741
+     ],
+     "text": "FIREBALL: ABOUT 150 M ACROSS",
+     "color": "#FFFFFF",
+     "t": 1.14
+    }
+   ]
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 6.929,
+   "end": 12.457,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 2.88
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 2.88
+    },
+    {
+     "t": 2.77,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 5.53,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 1.92
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 2.73,
+     "angle": 110
+    }
+   ],
+   "clock": "T+03:38",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.0002,
+      37.53831
+     ],
+     "text": "20 PSI AT 300 M",
+     "color": "#FF7A1A",
+     "t": 0.31
+    }
+   ]
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 12.457,
+   "end": 17.296,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.42,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.08
+    },
+    {
+     "t": 4.84,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 3.36
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.26,
+     "angle": 160
+    }
+   ],
+   "clock": "T+03:44",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.96961,
+      37.54461
+     ],
+     "text": "5 PSI AT 1.5 KM",
+     "color": "#FF3B3B",
+     "t": 2.26
+    }
+   ]
+  },
+  {
+   "id": "c5-area",
+   "type": "city",
+   "start": 17.296,
+   "end": 26.273,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 3.68
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 3.68
+    },
+    {
+     "t": 4.49,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 5.2
+    },
+    {
+     "t": 8.98,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 160
+    }
+   ],
+   "clock": "T+03:50",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "zones": [
+    {
+     "points": [
+      [
+       127.00653,
+       37.532
+      ],
+      [
+       127.00646,
+       37.53315
+      ],
+      [
+       127.00628,
+       37.53428
+      ],
+      [
+       127.00596,
+       37.5354
+      ],
+      [
+       127.00553,
+       37.5365
+      ],
+      [
+       127.00498,
+       37.53755
+      ],
+      [
+       127.00431,
+       37.53857
+      ],
+      [
+       127.00354,
+       37.53954
+      ],
+      [
+       127.00266,
+       37.54045
+      ],
+      [
+       127.00169,
+       37.54129
+      ],
+      [
+       127.00062,
+       37.54207
+      ],
+      [
+       126.99948,
+       37.54277
+      ],
+      [
+       126.99826,
+       37.54338
+      ],
+      [
+       126.99698,
+       37.54391
+      ],
+      [
+       126.99565,
+       37.54435
+      ],
+      [
+       126.99428,
+       37.5447
+      ],
+      [
+       126.99287,
+       37.54494
+      ],
+      [
+       126.99144,
+       37.54509
+      ],
+      [
+       126.99,
+       37.54514
+      ],
+      [
+       126.98856,
+       37.54509
+      ],
+      [
+       126.98713,
+       37.54494
+      ],
+      [
+       126.98572,
+       37.5447
+      ],
+      [
+       126.98435,
+       37.54435
+      ],
+      [
+       126.98302,
+       37.54391
+      ],
+      [
+       126.98174,
+       37.54338
+      ],
+      [
+       126.98052,
+       37.54277
+      ],
+      [
+       126.97938,
+       37.54207
+      ],
+      [
+       126.97831,
+       37.54129
+      ],
+      [
+       126.97734,
+       37.54045
+      ],
+      [
+       126.97646,
+       37.53954
+      ],
+      [
+       126.97569,
+       37.53857
+      ],
+      [
+       126.97502,
+       37.53755
+      ],
+      [
+       126.97447,
+       37.5365
+      ],
+      [
+       126.97404,
+       37.5354
+      ],
+      [
+       126.97372,
+       37.53428
+      ],
+      [
+       126.97354,
+       37.53315
+      ],
+      [
+       126.97347,
+       37.532
+      ],
+      [
+       126.97354,
+       37.53085
+      ],
+      [
+       126.97372,
+       37.52972
+      ],
+      [
+       126.97404,
+       37.5286
+      ],
+      [
+       126.97447,
+       37.5275
+      ],
+      [
+       126.97502,
+       37.52645
+      ],
+      [
+       126.97569,
+       37.52543
+      ],
+      [
+       126.97646,
+       37.52446
+      ],
+      [
+       126.97734,
+       37.52355
+      ],
+      [
+       126.97831,
+       37.52271
+      ],
+      [
+       126.97938,
+       37.52193
+      ],
+      [
+       126.98052,
+       37.52123
+      ],
+      [
+       126.98174,
+       37.52062
+      ],
+      [
+       126.98302,
+       37.52009
+      ],
+      [
+       126.98435,
+       37.51965
+      ],
+      [
+       126.98572,
+       37.5193
+      ],
+      [
+       126.98713,
+       37.51906
+      ],
+      [
+       126.98856,
+       37.51891
+      ],
+      [
+       126.99,
+       37.51886
+      ],
+      [
+       126.99144,
+       37.51891
+      ],
+      [
+       126.99287,
+       37.51906
+      ],
+      [
+       126.99428,
+       37.5193
+      ],
+      [
+       126.99565,
+       37.51965
+      ],
+      [
+       126.99698,
+       37.52009
+      ],
+      [
+       126.99826,
+       37.52062
+      ],
+      [
+       126.99948,
+       37.52123
+      ],
+      [
+       127.00062,
+       37.52193
+      ],
+      [
+       127.00169,
+       37.52271
+      ],
+      [
+       127.00266,
+       37.52355
+      ],
+      [
+       127.00354,
+       37.52446
+      ],
+      [
+       127.00431,
+       37.52543
+      ],
+      [
+       127.00498,
+       37.52645
+      ],
+      [
+       127.00553,
+       37.5275
+      ],
+      [
+       127.00596,
+       37.5286
+      ],
+      [
+       127.00628,
+       37.52972
+      ],
+      [
+       127.00646,
+       37.53085
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 3.62,
+     "fillOpacity": 0.22,
+     "strokeWidth": 2.4,
+     "solid": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.96734,
+      37.54641
+     ],
+     "text": "BUILDINGS COLLAPSE OR ARE GUTTED",
+     "color": "#FFD23F",
+     "t": 1.38
+    },
+    {
+     "at": [
+      127.01039,
+      37.51759
+     ],
+     "text": "AREA INSIDE: 6.7 KM²",
+     "color": "#FF3B3B",
+     "t": 5.62
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 26.273,
+   "end": 32.474,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 5.6
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 5.6
+    },
+    {
+     "t": 3.1,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 6.2,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 160
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.64,
+     "angle": 205
+    }
+   ],
+   "clock": "T+04:05",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.01039,
+      37.54822
+     ],
+     "text": "THIRD-DEGREE BURNS: 1.6 KM",
+     "color": "#F2B01E",
+     "t": 2.84
+    }
+   ]
+  },
+  {
+   "id": "c5-1psi",
+   "type": "city",
+   "start": 32.474,
+   "end": 41.81,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 7.2
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 3.11,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 9.84
+    },
+    {
+     "t": 6.22,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 10.4
+    },
+    {
+     "t": 9.34,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 8.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 160
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 205
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 2.04,
+     "angle": 250
+    }
+   ],
+   "clock": "T+04:10",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.02965,
+      37.55723
+     ],
+     "text": "1 PSI AT 4 KM",
+     "color": "#3ED6C8",
+     "t": 2.04
+    },
+    {
+     "at": [
+      126.94469,
+      37.50497
+     ],
+     "text": "WINDOWS BREAK, THE GLASS FLIES",
+     "color": "#FFFFFF",
+     "t": 5.05
+    }
+   ]
+  },
+  {
+   "id": "c5-air",
+   "type": "city",
+   "start": 41.81,
+   "end": 42.106,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 2.31,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 4.61,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 160
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 205
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 250
+    }
+   ],
+   "clock": "T+04:20",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.95602,
+      37.48515
+     ],
+     "text": "AIR BURST: LIFTS LITTLE EARTH",
+     "color": "#FFFFFF",
+     "t": 2.57
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 10 KT NUKE",
+  "ON SEOUL"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

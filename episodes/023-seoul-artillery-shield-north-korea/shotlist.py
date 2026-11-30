@@ -501,17 +501,22 @@ SM("c3-choice", a, b, [(offp(SEOUL, 0, 35), 200), (offp(SEOUL, 0, 22), 150), (of
    cities=gunmk(a) + [mk(NSEOUL, "NORTHERN DISTRICTS", W("p24", "northern"), TEAL, "dot", 8)], lines=fire(a, b, a, b, GUNS, NSEOUL, RED, 3),
    labels=[lb(offp(SEOUL, -25, 50), "WE CHOOSE THAT. NO SOURCE SAYS IT WILL", W("p23", "choose"), YELLOW), lb(offp(SEOUL, 28, 12), "INSIDE THE RANGE", W("p24", "inside"), RED), lb(offp(SEOUL, 28, -3), "NO WARNING TIME AT ALL", W("p24", "warning"), WHITE)])
 a, b = b, S("p26")
-SM("c3-hour", a, b, [(offp(SEOUL, 0, 15), 220), (SEOUL, 160)], step=2.4, legend=LEG, clock="T-60:00", clockLabel="TO ANSWER", clockRate=round(3600 / (b - a), 0),
-   cities=[mk([126.978, 37.567], "SEOUL", a, TEAL, "target", 8)], zones=[zn(circ([126.978, 37.567], 15), a + 0.2, RED, "UNDER FIRE", 0.18, True, 2.4, True)],
+SM("c3-hour", a, b, [(offp(SEOUL, 0, 50), 420), (offp(SEOUL, 0, 25), 260), (SEOUL, 150)], step=1.7, legend=LEG, clock="T-60:00", clockLabel="TO ANSWER", clockRate=round(3600 / (b - a), 0),
+   cities=gunmk(a + 0.3, "GUNS (APPROX.)") + [mk([126.978, 37.567], "SEOUL", a, TEAL, "target", 8)], lines=fire(a, b, a + 0.5, b, GUNS, [126.978, 37.567], RED, 3), zones=[zn(circ([126.978, 37.567], 15), a + 0.2, RED, "UNDER FIRE", 0.18, True, 2.4, True)],
    labels=[lb(offp(SEOUL, 20, 10), "A QUESTION TO ANSWER WITHIN THE HOUR", W("p25", "question"), YELLOW)])
 
 # ================================================================== Chapter 04 [SIMULATION]
 CS = [126.978, 37.567]
 a = chapter("c4-card", S("p26"), 3.7, "CHAPTER 04", "Forty minutes", "SIMULATION")
-b = S("p27")
-SM("c4-m0", a, b, [(offp(SEOUL, 0, 45), 300), (offp(SEOUL, 0, 40), 210), (offp(SEOUL, 0, 50), 330)], step=3.2, legend=LEG, **TC(a, b, 0, 590),
-   cities=gunmk(a + 0.2), lines=fire(a, b, a + 0.6, b, GUNS, CS, RED, 3) + [ln([127.35, 38.1], offp(CS, 6, 4), W("p26", "rocket") + 0.2, b, ORANGE, "SALVOS IN 1 TO 2 MIN", False, 3)],
+b = W("p26", "rocket")
+SM("c4-m0", a, b, [(offp(SEOUL, 0, 45), 300), (offp(SEOUL, 0, 38), 220)], step=3.2, legend=LEG, **TC(a, b, 0, 300),
+   cities=gunmk(a + 0.2), lines=fire(a, b, a + 0.6, b, GUNS, CS, RED, 3),
    labels=[lb(offp(SEOUL, -40, 80), "MINUTE 0: THE SHELTERS OPEN", a + 0.3, WHITE), lb(offp(SEOUL, 30, 80), "KOKSAN GUNS: 2 ROUNDS / 5 MIN", W("p26", "Koksan"), RED)])
+a, b = b, S("p27")
+SM("c4-m0b", a, b, [(offp(SEOUL, 0, 60), 450), (offp(SEOUL, 20, 40), 300), (offp(SEOUL, 0, 52), 340)], step=3.0, legend=LEG, **TC(a, b, 300, 590),
+   cities=gunmk(a - 1, "ROCKET LAUNCHERS (APPROX.)") + [mk([127.35, 38.1], "KOKSAN", a + 0.2, AMBER, "base", 8)],
+   lines=[ln([127.35, 38.1], offp(CS, 6, 4), a + 0.3, b, ORANGE, "SALVOS IN 1 TO 2 MIN", False, 3)] + fire(a, b, a + 0.8, b, GUNS, CS, RED, 3),
+   labels=[lb(offp(SEOUL, -40, 80), "ROCKET SALVOS EVERY 1 TO 2 MIN", a + 0.4, ORANGE)])
 a, b = b, W("p27", "with")
 SM("c4-m10", a, b, [(offp(SEOUL, 0, 30), 260), (offp(SEOUL, 0, 40), 200), (offp(SEOUL, 0, 50), 280)], step=3.3, legend=LEG, **TC(a, b, 600, 700),
    cities=gunmk(a - 1) + [mk(offp(CS, 0, -20), "ALLIED COUNTER-BATTERY", W("p27", "allied"), TEAL, "base", 8)],

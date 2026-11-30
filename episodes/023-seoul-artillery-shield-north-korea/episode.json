@@ -5997,26 +5997,34 @@
    "view": {
     "center": [
      126.99,
-     37.6671
+     37.9825
     ],
-    "widthKm": 220.0
+    "widthKm": 420.0
    },
    "camera": [
     {
      "t": 0,
      "center": [
       126.99,
-      37.6671
+      37.9825
      ],
-     "widthKm": 220.0
+     "widthKm": 420.0
     },
     {
-     "t": 1.94,
+     "t": 1.3,
      "center": [
       126.99,
-      37.5996
+      37.8323
      ],
-     "widthKm": 190.0
+     "widthKm": 313.3
+    },
+    {
+     "t": 2.59,
+     "center": [
+      126.99,
+      37.6822
+     ],
+     "widthKm": 223.3
     },
     {
      "t": 3.89,
@@ -6024,7 +6032,7 @@
       126.99,
       37.532
      ],
-     "widthKm": 160.0
+     "widthKm": 150.0
     }
    ],
    "legend": [
@@ -6043,6 +6051,37 @@
    "cities": [
     {
      "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.3
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.45
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.6
+    },
+    {
+     "at": [
       126.978,
       37.567
      ],
@@ -6051,6 +6090,53 @@
      "size": 8,
      "label": "SEOUL",
      "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.5,
+     "t1": 3.89,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.65,
+     "t1": 3.89,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.8,
+     "t1": 3.89,
+     "width": 3
     }
    ],
    "zones": [
@@ -6391,7 +6477,7 @@
    "id": "c4-m0",
    "type": "region",
    "start": 318.212,
-   "end": 328.105,
+   "end": 323.47,
    "tag": "SIMULATION",
    "view": {
     "center": [
@@ -6410,36 +6496,20 @@
      "widthKm": 300.0
     },
     {
-     "t": 2.48,
+     "t": 2.63,
      "center": [
       126.99,
-      37.9149
+      37.9059
      ],
-     "widthKm": 255.0
+     "widthKm": 260.0
     },
     {
-     "t": 4.95,
+     "t": 5.26,
      "center": [
       126.99,
-      37.8924
+      37.8743
      ],
-     "widthKm": 210.0
-    },
-    {
-     "t": 7.42,
-     "center": [
-      126.99,
-      37.9374
-     ],
-     "widthKm": 270.0
-    },
-    {
-     "t": 9.89,
-     "center": [
-      126.99,
-      37.9825
-     ],
-     "widthKm": 330.0
+     "widthKm": 220.0
     }
    ],
    "legend": [
@@ -6454,7 +6524,7 @@
    ],
    "clock": "T+00:00",
    "clockLabel": "SINCE FIRST SHELL",
-   "clockRate": 59.64,
+   "clockRate": 57.06,
    "cities": [
     {
      "at": [
@@ -6501,7 +6571,7 @@
      "color": "#FF3B3B",
      "dashed": false,
      "t0": 0.6,
-     "t1": 9.89,
+     "t1": 5.26,
      "width": 3
     },
     {
@@ -6516,7 +6586,7 @@
      "color": "#FF3B3B",
      "dashed": false,
      "t0": 0.75,
-     "t1": 9.89,
+     "t1": 5.26,
      "width": 3
     },
     {
@@ -6531,24 +6601,8 @@
      "color": "#FF3B3B",
      "dashed": false,
      "t0": 0.9,
-     "t1": 9.89,
+     "t1": 5.26,
      "width": 3
-    },
-    {
-     "from": [
-      127.35,
-      38.1
-     ],
-     "to": [
-      127.046,
-      37.60304
-     ],
-     "color": "#FF7A1A",
-     "dashed": false,
-     "t0": 5.46,
-     "t1": 9.89,
-     "width": 3,
-     "label": "SALVOS IN 1 TO 2 MIN"
     }
    ],
    "labels": [
@@ -6569,6 +6623,189 @@
      "text": "KOKSAN GUNS: 2 ROUNDS / 5 MIN",
      "color": "#FF3B3B",
      "t": 1.06
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m0b",
+   "type": "region",
+   "start": 323.47,
+   "end": 328.105,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0725
+    ],
+    "widthKm": 450.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      127.2166,
+      37.8924
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 4.63,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 340.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+05:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 62.57,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ROCKET LAUNCHERS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.35,
+      38.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KOKSAN",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.35,
+      38.1
+     ],
+     "to": [
+      127.046,
+      37.60304
+     ],
+     "color": "#FF7A1A",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 4.63,
+     "width": 3,
+     "label": "SALVOS IN 1 TO 2 MIN"
+    },
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.8,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.95,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.1,
+     "t1": 4.63,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.25272
+     ],
+     "text": "ROCKET SALVOS EVERY 1 TO 2 MIN",
+     "color": "#FF7A1A",
+     "t": 0.4
     }
    ],
    "highlight": [
