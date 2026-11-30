@@ -47,3 +47,41 @@ Sends
 
 - To the packager/director: findings 1 and 2 (blocking), then 4 and 5 (label overlaps, blocking by rule: text over text). 
 - Nothing was changed in shorts.json.
+
+## Held-back fix re-check (2026-11-30)
+
+FAIL
+
+Scope: `build/validate.txt` reads `ok` (no `retention:` or `pace:` lines; banner at 4.98 to 7.98 s sits over the moving open-flash city shot, frame f00436 shows it clear of the SIMULATION tag and the T+ clock). Stills re-rendered from the current episode.json at f07410/f07530 (123.5 s, 125.5 s), f12990/f13050 (216.5 s, 217.5 s), f15720, f16260, f16560, f16650, f20460, f24330, f24690, f25050, f25170, f26040, f26190, f33420, f33600. `qc.json` is from before the director's fix (still lists the five stretches), so the near-still numbers have not been re-measured; only a re-render and QC will confirm them.
+
+By finding in review_final.md:
+
+1. c3-real tag: FIXED. f16260 (271 s) shows "THE WEAPON: REAL HISTORY" with the REAL HISTORY corner tag. It is still a text card of 5.8 s (269.1 to 274.9) with nothing moving; allowed after 90 s but it is the slowest frame in the chapter.
+2. c3-choice labels: FIXED. f16560 (276 s, globe) shows "NEW YORK RELEASE: ASSUMED" and "LONDON RELEASE: ASSUMED" on dots in the Atlantic and North Sea; f16650 (277.5 s) shows "LONDON RELEASE: ASSUMED" and "TOKYO RELEASE: ASSUMED" on dots. All inside the frame, clear of the tag. Only two of the three are on screen at once, which is fine.
+3. Near-still 216.1 (c3-50): FIXED. Now a globe with a camera sweep and a red target on Novaya Zemlya (f12990, f13050), subtitle clear of the label.
+4. Near-still 417.0 (c5-105): FIXED. f25050 shows labels "105X LESS ENERGY" and "475 KT AGAINST 50 MT" with the 5 psi ring, camera moving.
+5. Near-still 433.8 (c5-100x): FIXED. f26190 shows the 50 MT ring, the W88 ring, "100X THE ENERGY", "475 KT TO 50 MT", all inside the frame. Minor: the "NEW YORK" city label is under the W88 ring edge (x 885 to 1010, y 635) and "PATERSON" sits on the frame top edge at y 30; neither is the subject.
+6. Near-still 556.9 (c6-bravo): FIXED. f33420 and f33600 show the ring and "BIKINI" / "CASTLE BRAVO: 18,000 KM²" moving across the frame.
+7. Near-still 123.0 (c2-surprise): NOT FIXED, new finding. f07410 (123.5 s) is a near-black field: grid lines, REAL HISTORY tag, source caption and one faint brown glow at x 930, y 550; no marker, no label. f07530 (125.5 s) is the same dark field, the glow has drifted to the lower left (x 270, y 755) at about 5 percent strength, a tiny island at x 600, y 868, and "A SURPRISE TO ITS BUILDERS" floating at x 70 to 510 over empty space with nothing beneath it. This is the "dark field with one marker" case, for 4.9 s, and the label points at nothing. Fix (director, shotlist.py c2-surprise): remove the `burst` with `t: a - 6.0` (it has faded to nothing by the shot start) or start it at `a + 0.3` so the fireball is the subject; add `cities=[mk(BIKINI, "BIKINI", a, BLUE, "dot", 8)]` and `rings=[rg(BIKINI, 76, a + 0.6, AMBER, "CASTLE BRAVO: 18,000 KM²", False)]` as in c6-bravo; anchor the label to BIKINI (the `fl(BIKINI, -0.28, 0.3, ...)` offset form used elsewhere) instead of the fixed offset that now lands at the left edge; keep the camera at 600 km or narrower so the ring is large.
+8. "Same ground zero" card: FIXED. It is no longer a card; c5-bars (f24690, 411.5 s) is the New York map with the W88 5 psi ring, "TIMES SQUARE, BOTH" at x 1520 to 1820 (inside the frame, 100 px clear of the right edge) and the "Same ground zero." subtitle. Weak point: the shot is 2.7 s and only the W88 ring shows at 411.5 s; the 50 MT ring arrives at +1.2 s, so the comparison is on screen for about 1.5 s. Optional: lengthen by moving the `b` cut, or bring `rk("p5")` in at `a + 0.6`.
+9. Repeated NY maps: PARTLY ADDRESSED. c5 (361.4 to 490.7 s) is still one New York street map for about 130 s with only the ring set, labels and zoom changing (f24330 at 405.5 s, f24690, f25170, f26040 look alike: same roads, a red or yellow circle). The camera now moves in each shot, so no 4 s still is expected, but a viewer sees one image. Not a blocker alone. Optional: put one globe or a Hudson-valley region shot between c5-hiro and c5-hold1 (c5-hiro is already a different place), and cut c5-notsecond or c5-midtown to a different zoom level (for example 8 km on Midtown) so two neighbouring shots never share a ring set.
+10. Wrong place or wrong tag elsewhere: none found in the stills read. c3-1961, c6-1961, c6-tamper and c6-bravo carry REAL HISTORY. c5-hiro carries REAL HISTORY, the others in c5 SIMULATION.
+
+Not failed on runtime (10.5 min is a known script-level limit).
+
+Fixes to send to the director:
+1. c2-surprise (shotlist.py, `RG("c2-surprise", ...)`): give it a visible subject as in finding 7. Then re-run `python -m studio shotlist 022-tsar-bomba-london-tokyo-new-york` and re-render; QC must show no stretch over 4 s at 123.0.
+2. c5-bars: bring the 50 MT ring in earlier (finding 8). Optional.
+3. After the re-render, check `qc.json` `near_still.over_4s` lists only the end slate (615.8, 621.3).
+
+## Round 2 re-check (2026-11-30)
+
+PASS
+
+build/validate.txt reads "ok": no `retention:` lines, no `pace:` lines.
+
+1. Finding 7 (c2-surprise): FIXED. f07440 (124.0 s) shows the BIKINI dot and label, a glowing fireball with a shock ring and the amber 76 km disc, subtitle area clear, REAL HISTORY tag present. f07500 (125.0 s) shows the fireball inside the amber ring with "CASTLE BRAVO: 76 KM", "BIKINI" and "A SURPRISE TO ITS BUILDERS", all inside the frame, the camera moving between frames. f07620 (127.0 s) is the same view, zoomed out, with the ring still the subject. f07380 (123.0 s) is the previous shot (fishing boat 80 miles away, with the 1 of 23 CREW DIED label), so there is no near-black stretch at 123 s.
+2. Finding 8 (c5-bars, f24660, 411.0 s): New York map, red W88 ring edge at the right, "Same ground zero." subtitle, SIMULATION tag. Readable and inside the frame. The "TIMES SQUARE, BOTH" label is not yet showing at 411.0 s (earlier stills had it at 411.5 s), and the 50 MT ring arrives later, so the comparison still gets about 1.5 s on screen. Optional only: bring `rk("p5")` in at `a + 0.6`.
+3. Minor, not blocking: in f07500 the label "A SURPRISE TO ITS BUILDERS" sits about 250 px from the marker and above the "CASTLE BRAVO" label. It is readable and not overlapping anything, but anchoring it to BIKINI would tie it to the subject.
+
+The other items (1 to 6, 9, 10) stay as passed in round 1. After the re-render, still check `qc.json` `near_still.over_4s` lists only the end slate.

@@ -64,7 +64,27 @@
       "stage": "shotlisted",
       "note": "held back 1 of 2: the director fixes every finding in review_final.md and qc.json, then the visual screener re-checks https://github.com/cloudstrive6/the-doomsday-map/actions/runs/46321808895",
       "at": "2026-11-30T00:22:19+00:00"
+    },
+    {
+      "stage": "shotlisted",
+      "note": "130 shots, 629.7 s; held-back fixes (tags, labels, near-still cards)",
+      "at": "2026-11-30T05:10:24+00:00"
+    },
+    {
+      "stage": "shotlisted",
+      "note": "130 shots, 629.7 s; c2-surprise rebuilt",
+      "at": "2026-11-30T05:13:46+00:00"
+    },
+    {
+      "stage": "visual_approved",
+      "note": "visual screener PASS after hold fixes",
+      "at": "2026-11-30T05:16:34+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "re-packaged after hold fixes",
+      "at": "2026-11-30T05:16:45+00:00"
     }
   ],
-  "stage": "shotlisted"
+  "stage": "packaged"
 }

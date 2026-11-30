@@ -103,6 +103,11 @@
   },
   {
    "src": "boom.mp3",
+   "t": 123.43,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
    "t": 165.01,
    "gain_db": -4
   },
@@ -2018,10 +2023,10 @@
     {
      "t": 2.43,
      "center": [
-      165.5,
-      11.6
+      168.2511,
+      12.5009
      ],
-     "widthKm": 1050.0
+     "widthKm": 900.0
     },
     {
      "t": 4.86,
@@ -2038,15 +2043,41 @@
      165.5,
      11.6
     ],
-    "t": -6.0,
+    "t": 0.3,
     "km": 8,
     "fade": 9
    },
+   "cities": [
+    {
+     "at": [
+      165.5,
+      11.6
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "BIKINI",
+     "t": 0.1
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      165.5,
+      11.6
+     ],
+     "km": 76,
+     "color": "#F2B01E",
+     "t": 0.8,
+     "dashed": false,
+     "label": "CASTLE BRAVO: 76 KM"
+    }
+   ],
    "labels": [
     {
      "at": [
-      162.93228,
-      13.11351
+      167.42579,
+      12.65946
      ],
      "text": "A SURPRISE TO ITS BUILDERS",
      "color": "#FFD23F",
@@ -2860,14 +2891,48 @@
   },
   {
    "id": "c3-50",
-   "type": "number",
+   "type": "globe",
    "start": 215.801,
    "end": 220.27,
    "tag": "SIMULATION",
-   "value": "50 MT",
-   "label": "exploded in the air",
-   "sub": "an air burst, as in 1961",
-   "color": "#FF3B3B"
+   "sun": {
+    "lat": 23.44,
+    "lon": 0.39
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 50,
+     "lon": -20,
+     "scale": 525
+    },
+    {
+     "t": 2.2,
+     "lat": 45,
+     "lon": 20,
+     "scale": 578
+    },
+    {
+     "t": 4.47,
+     "lat": 40,
+     "lon": 60,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      54.5,
+      73.85
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "50 MT: AN AIR BURST, AS IN 1961",
+     "t": 0.3
+    }
+   ],
+   "caption": "50 MT, exploded in the air."
   },
   {
    "id": "c3-rel1",
@@ -3638,7 +3703,7 @@
    "type": "text",
    "start": 269.13,
    "end": 274.87,
-   "tag": "SIMULATION",
+   "tag": "REAL HISTORY",
    "lines": [
     "The weapon: real history",
     "Everything else: our choice, marked as one"
@@ -3646,61 +3711,66 @@
   },
   {
    "id": "c3-choice",
-   "type": "region",
+   "type": "globe",
    "start": 274.87,
    "end": 278.819,
    "tag": "SIMULATION",
-   "view": {
-    "center": [
-     -20.0,
-     50.0
-    ],
-    "widthKm": 8000.0
+   "sun": {
+    "lat": 23.44,
+    "lon": 0.39
    },
    "camera": [
     {
-     "t": 0,
-     "center": [
-      -20.0,
-      50.0
-     ],
-     "widthKm": 8000.0
+     "t": 0.0,
+     "lat": 45,
+     "lon": -40,
+     "scale": 525
+    },
+    {
+     "t": 2.0,
+     "lat": 40,
+     "lon": 70,
+     "scale": 508
     },
     {
      "t": 3.95,
-     "center": [
-      60.0,
-      45.0
-     ],
-     "widthKm": 11000.0
+     "lat": 38,
+     "lon": 150,
+     "scale": 508
     }
    ],
-   "labels": [
+   "markers": [
     {
      "at": [
-      -30.0,
-      58.0
+      3.0,
+      56.0
      ],
-     "text": "ASSUMPTION",
+     "kind": "dot",
      "color": "#FFD23F",
+     "size": 8,
+     "label": "LONDON RELEASE: ASSUMED",
      "t": 0.3
     },
     {
      "at": [
-      -60.0,
-      33.0
+      -63.0,
+      40.5
      ],
-     "text": "ASSUMPTION",
+     "kind": "dot",
      "color": "#FFD23F",
+     "size": 8,
+     "label": "NEW YORK RELEASE: ASSUMED",
      "t": 0.9
     },
     {
      "at": [
-      50.0,
-      40.0
+      146.0,
+      34.0
      ],
-     "text": "ASSUMPTION",
+     "kind": "dot",
      "color": "#FFD23F",
+     "size": 8,
+     "label": "TOKYO RELEASE: ASSUMED",
      "t": 1.6
     }
    ]
@@ -5358,27 +5428,85 @@
   },
   {
    "id": "c5-bars",
-   "type": "bars",
+   "type": "city",
    "start": 410.61,
    "end": 413.257,
    "tag": "SIMULATION",
-   "title": "SAME GROUND ZERO",
-   "sub": "Kilotons",
-   "source": "Scenario engine; CSIS, W88",
-   "bars": [
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9381,
+     40.776
+    ],
+    "widthKm": 22.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
     {
-     "label": "50 MT BOMB",
-     "value": 50000,
-     "display": "50,000 KT",
-     "color": "#FF3B3B"
+     "t": 0,
+     "center": [
+      -73.9381,
+      40.776
+     ],
+     "widthKm": 22.0
     },
     {
-     "label": "W88-CLASS",
-     "value": 475,
-     "display": "475 KT",
-     "color": "#FFD23F"
+     "t": 1.32,
+     "center": [
+      -74.0211,
+      40.749
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 2.65,
+     "center": [
+      -73.9855,
+      40.812
+     ],
+     "widthKm": 70.0
     }
-   ]
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "angle": 225
+    },
+    {
+     "km": 5.283,
+     "label": "W88-CLASS: 475 KT",
+     "color": "#FFD23F",
+     "t": 0.9,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.08512,
+      40.80341
+     ],
+     "text": "50 MT BOMB: 50,000 KT",
+     "color": "#FF3B3B",
+     "t": 1.0
+    },
+    {
+     "at": [
+      -73.88588,
+      40.71259
+     ],
+     "text": "TIMES SQUARE, BOTH",
+     "color": "#FFFFFF",
+     "t": 0.4
+    }
+   ],
+   "caption": "Same ground zero."
   },
   {
    "id": "c5-notsecond",
@@ -5455,14 +5583,85 @@
   },
   {
    "id": "c5-105",
-   "type": "number",
+   "type": "city",
    "start": 416.452,
    "end": 421.73,
    "tag": "SIMULATION",
-   "value": "105X",
-   "label": "less energy",
-   "sub": "475 kt against 50 Mt",
-   "color": "#FFD23F"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 30.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 1.76,
+     "center": [
+      -73.9618,
+      40.764
+     ],
+     "widthKm": 22.0
+    },
+    {
+     "t": 3.52,
+     "center": [
+      -73.9697,
+      40.761
+     ],
+     "widthKm": 25.3
+    },
+    {
+     "t": 5.28,
+     "center": [
+      -74.0092,
+      40.749
+     ],
+     "widthKm": 40.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 0.3,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.06519,
+      40.79432
+     ],
+     "text": "105X LESS ENERGY",
+     "color": "#FFD23F",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -73.90581,
+      40.72168
+     ],
+     "text": "475 KT AGAINST 50 MT",
+     "color": "#FFFFFF",
+     "t": 1.6
+    }
+   ]
   },
   {
    "id": "c5-5vs5",
@@ -5617,25 +5816,173 @@
   },
   {
    "id": "c5-100x",
-   "type": "number",
+   "type": "city",
    "start": 433.46,
    "end": 438.97,
    "tag": "SIMULATION",
-   "value": "100X",
-   "label": "the energy",
-   "sub": "from the 475 kt warhead to the 50 Mt bomb",
-   "color": "#FF3B3B"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9143,
+     40.794
+    ],
+    "widthKm": 90.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9143,
+      40.794
+     ],
+     "widthKm": 90.0
+    },
+    {
+     "t": 1.84,
+     "center": [
+      -73.9934,
+      40.752
+     ],
+     "widthKm": 70.0
+    },
+    {
+     "t": 3.67,
+     "center": [
+      -74.0171,
+      40.74
+     ],
+     "widthKm": 76.7
+    },
+    {
+     "t": 5.51,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 110.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "angle": 225
+    },
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 1.0,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.25115,
+      40.87908
+     ],
+     "text": "100X THE ENERGY",
+     "color": "#FF3B3B",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -73.71985,
+      40.63692
+     ],
+     "text": "475 KT TO 50 MT",
+     "color": "#FFFFFF",
+     "t": 1.6
+    }
+   ]
   },
   {
    "id": "c5-5x",
-   "type": "number",
+   "type": "city",
    "start": 438.97,
    "end": 442.068,
    "tag": "SIMULATION",
-   "value": "UNDER 5X",
-   "label": "the blast radius",
-   "sub": "5 PSI: 5.3 km to 25 km",
-   "color": "#FFD23F"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.0448,
+     40.785
+    ],
+    "widthKm": 50.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.0448,
+      40.785
+     ],
+     "widthKm": 50.0
+    },
+    {
+     "t": 1.55,
+     "center": [
+      -73.9499,
+      40.74
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 3.1,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 64.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 5.283,
+     "label": "W88: 5.3 KM",
+     "color": "#FFD23F",
+     "t": 0.05,
+     "angle": 45
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.6,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.83607,
+      40.82611
+     ],
+     "text": "UNDER 5X THE RADIUS",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -74.13493,
+      40.68989
+     ],
+     "text": "5 PSI: 5.3 KM TO 25 KM",
+     "color": "#FFFFFF",
+     "t": 1.5
+    }
+   ]
   },
   {
    "id": "c5-midtown",
@@ -8128,10 +8475,10 @@
     {
      "t": 2.8,
      "center": [
-      165.5,
-      11.6
+      166.0502,
+      11.7802
      ],
-     "widthKm": 600.0
+     "widthKm": 380.0
     },
     {
      "t": 5.6,
@@ -8139,7 +8486,7 @@
       165.5,
       11.6
      ],
-     "widthKm": 700.0
+     "widthKm": 800.0
     }
    ],
    "source": "US DOE; NNSA, Castle Bravo",

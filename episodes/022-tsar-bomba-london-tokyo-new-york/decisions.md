@@ -9,3 +9,14 @@
 - Risks: narration 10.4 min (just under the 10.5 target); 130 shots (over 55 to 70, validator clean); stray `[ideas.md]` tag in script was read aloud, replaced with `[C]` and re-narrated. Number cards 5 s each in Shorts. Tile seam in open-before. Approximate coordinates for Novaya Zemlya, Olenya, Bikini, Hiroshima.
 - pace: lines left: 0. Title: "Tsar Bomba Nuke on New York: How Far Does 50 Mt Reach?" (lint 98 to 100); runners-up 94, 94.
 - Hard craft rules: Shorts flash within 3 s (only s1 and s2 meet it), pacing with sparse maps.
+
+## 2026-11-30 director fix (held back 1 of 2)
+- c3-real tagged REAL HISTORY. c3-choice now a globe with three markers anchored on the London, New York and Tokyo release points ("ASSUMED").
+- Near-still: number cards c3-50, c5-105, c5-100x, c5-5x and the "Same ground zero" bars card (c5-bars) rebuilt as moving globe or New York ring shots with the number as label or caption, each with different camera paths; c2-surprise and c6-bravo got extra camera keys. The 615.8 and 621.3 s stretches are the end slate (allowed).
+- Runtime stays 629.7 s: narration is 10.4 min and the end slate is already at the 10 s limit after the last word; lengthening further would be artificial padding. Unfixable without script changes.
+- c4-lon-flash stays at 287 s: the script order sets the setup length; no change.
+- pace: lines left: 0.
+- Round 2: c2-surprise now has a BIKINI marker, 76 km ring, burst at a+0.3 and anchored label; c5-bars rings reordered so the 50 MT ring draws first (0.2 s).
+
+## 2026-11-30 hold fix
+Held back 1 of 2 (tag, floating labels, near-still). Director fixed; visual screener PASS round 2 after c2-surprise fix. Description paragraph 2 corrected to Times Square. Runtime 10.5 min is a script-level limit. pace: lines 0.

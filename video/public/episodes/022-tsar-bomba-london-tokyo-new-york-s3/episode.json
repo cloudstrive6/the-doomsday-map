@@ -183,27 +183,85 @@
   },
   {
    "id": "c5-bars",
-   "type": "bars",
+   "type": "city",
    "start": 5.903,
    "end": 8.55,
    "tag": "SIMULATION",
-   "title": "SAME GROUND ZERO",
-   "sub": "Kilotons",
-   "source": "Scenario engine; CSIS, W88",
-   "bars": [
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9381,
+     40.776
+    ],
+    "widthKm": 17.6
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
     {
-     "label": "50 MT BOMB",
-     "value": 50000,
-     "display": "50,000 KT",
-     "color": "#FF3B3B"
+     "t": 0,
+     "center": [
+      -73.9381,
+      40.776
+     ],
+     "widthKm": 17.6
     },
     {
-     "label": "W88-CLASS",
-     "value": 475,
-     "display": "475 KT",
-     "color": "#FFD23F"
+     "t": 1.32,
+     "center": [
+      -74.0211,
+      40.749
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 2.65,
+     "center": [
+      -73.9855,
+      40.812
+     ],
+     "widthKm": 56.0
     }
-   ]
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "angle": 225
+    },
+    {
+     "km": 5.283,
+     "label": "W88-CLASS: 475 KT",
+     "color": "#FFD23F",
+     "t": 0.9,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.08512,
+      40.80341
+     ],
+     "text": "50 MT BOMB: 50,000 KT",
+     "color": "#FF3B3B",
+     "t": 1.0
+    },
+    {
+     "at": [
+      -73.88588,
+      40.71259
+     ],
+     "text": "TIMES SQUARE, BOTH",
+     "color": "#FFFFFF",
+     "t": 0.4
+    }
+   ],
+   "caption": "Same ground zero."
   },
   {
    "id": "c5-notsecond",
@@ -280,14 +338,85 @@
   },
   {
    "id": "c5-105",
-   "type": "number",
+   "type": "city",
    "start": 11.745,
    "end": 17.023,
    "tag": "SIMULATION",
-   "value": "105X",
-   "label": "less energy",
-   "sub": "475 kt against 50 Mt",
-   "color": "#FFD23F"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9855,
+     40.758
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.76,
+     "center": [
+      -73.9618,
+      40.764
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 3.52,
+     "center": [
+      -73.9697,
+      40.761
+     ],
+     "widthKm": 20.24
+    },
+    {
+     "t": 5.28,
+     "center": [
+      -74.0092,
+      40.749
+     ],
+     "widthKm": 32.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 0.3,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.06519,
+      40.79432
+     ],
+     "text": "105X LESS ENERGY",
+     "color": "#FFD23F",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -73.90581,
+      40.72168
+     ],
+     "text": "475 KT AGAINST 50 MT",
+     "color": "#FFFFFF",
+     "t": 1.6
+    }
+   ]
   },
   {
    "id": "c5-5vs5",
@@ -442,25 +571,173 @@
   },
   {
    "id": "c5-100x",
-   "type": "number",
+   "type": "city",
    "start": 28.753,
    "end": 34.263,
    "tag": "SIMULATION",
-   "value": "100X",
-   "label": "the energy",
-   "sub": "from the 475 kt warhead to the 50 Mt bomb",
-   "color": "#FF3B3B"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -73.9143,
+     40.794
+    ],
+    "widthKm": 72.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -73.9143,
+      40.794
+     ],
+     "widthKm": 72.0
+    },
+    {
+     "t": 1.84,
+     "center": [
+      -73.9934,
+      40.752
+     ],
+     "widthKm": 56.0
+    },
+    {
+     "t": 3.67,
+     "center": [
+      -74.0171,
+      40.74
+     ],
+     "widthKm": 61.36
+    },
+    {
+     "t": 5.51,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 88.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "angle": 225
+    },
+    {
+     "km": 5.283,
+     "label": "W88: 5 PSI",
+     "color": "#FFD23F",
+     "t": 1.0,
+     "angle": 45
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.25115,
+      40.87908
+     ],
+     "text": "100X THE ENERGY",
+     "color": "#FF3B3B",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -73.71985,
+      40.63692
+     ],
+     "text": "475 KT TO 50 MT",
+     "color": "#FFFFFF",
+     "t": 1.6
+    }
+   ]
   },
   {
    "id": "c5-5x",
-   "type": "number",
+   "type": "city",
    "start": 34.263,
    "end": 36.993,
    "tag": "SIMULATION",
-   "value": "UNDER 5X",
-   "label": "the blast radius",
-   "sub": "5 PSI: 5.3 km to 25 km",
-   "color": "#FFD23F"
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.0448,
+     40.785
+    ],
+    "widthKm": 40.0
+   },
+   "gz": [
+    -73.9855,
+    40.758
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.0448,
+      40.785
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 1.55,
+     "center": [
+      -73.9499,
+      40.74
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 3.1,
+     "center": [
+      -73.9855,
+      40.758
+     ],
+     "widthKm": 51.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 5.283,
+     "label": "W88: 5.3 KM",
+     "color": "#FFD23F",
+     "t": 0.05,
+     "angle": 45
+    },
+    {
+     "km": 24.946,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.6,
+     "angle": 225
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.83607,
+      40.82611
+     ],
+     "text": "UNDER 5X THE RADIUS",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -74.13493,
+      40.68989
+     ],
+     "text": "5 PSI: 5.3 KM TO 25 KM",
+     "color": "#FFFFFF",
+     "t": 1.5
+    }
+   ]
   }
  ],
  "shortTitle": [
