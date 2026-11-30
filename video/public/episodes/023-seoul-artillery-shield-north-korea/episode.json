@@ -1,0 +1,12708 @@
+{
+ "slug": "023-seoul-artillery-shield-north-korea",
+ "fps": 60,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 634.26,
+ "banner": {
+  "start": 4.52,
+  "end": 7.52
+ },
+ "musicPlan": [
+  {
+   "src": "bed_tense.mp3",
+   "from": 0,
+   "to": 35.815,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  },
+  {
+   "src": "bed.mp3",
+   "from": 33.815,
+   "to": 275.897,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 273.897,
+   "to": 634.26,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  }
+ ],
+ "sfxPlan": [
+  {
+   "src": "impact.mp3",
+   "t": 34.964999999999996,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 162.83,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 275.04699999999997,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 314.662,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 532.1999999999999,
+   "gain_db": -9
+  },
+  {
+   "src": "boom.mp3",
+   "t": 5.02,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 479.99,
+   "gain_db": -4
+  }
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated.",
+ "shots": [
+  {
+   "id": "open-run",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.82,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.55
+    ],
+    "widthKm": 760.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 760.0
+    },
+    {
+     "t": 1.61,
+     "center": [
+      127.0967,
+      38.3458
+     ],
+     "widthKm": 616.7
+    },
+    {
+     "t": 3.21,
+     "center": [
+      127.0433,
+      38.1416
+     ],
+     "widthKm": 473.3
+    },
+    {
+     "t": 4.82,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "clock": "T-03:30",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 43.6,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.82,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS MISSILE",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YONGSAN, SEOUL",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.59886,
+      40.12036
+     ],
+     "text": "SONDOK, NORTH KOREA",
+     "color": "#F2B01E",
+     "t": 0.6
+    },
+    {
+     "at": [
+      125.9705,
+      37.21668
+     ],
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8",
+     "t": 1.6
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "open-flash",
+   "type": "city",
+   "start": 4.82,
+   "end": 8.89,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 12.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 4.07,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 22.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.0,
+     "angle": 225
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.93336,
+      37.56083
+     ],
+     "text": "10 KT AIR BURST (SIMULATED)",
+     "color": "#FFFFFF",
+     "t": 0.7
+    },
+    {
+     "at": [
+      127.01832,
+      37.50497
+     ],
+     "text": "YONGSAN, SEOUL",
+     "color": "#FFD23F",
+     "t": 1.7
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "open-notreal",
+   "type": "region",
+   "start": 8.89,
+   "end": 13.129,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 4.24,
+     "center": [
+      126.99,
+      38.3428
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "clock": "T+00:05",
+   "clockLabel": "THE BURST",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     126.99,
+     37.532
+    ],
+    "t": -6.0,
+    "km": 10,
+    "fade": 9
+   },
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.74512,
+      39.40227
+     ],
+     "text": "IT HAS NOT HAPPENED",
+     "color": "#FFD23F",
+     "t": 2.9
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "open-before",
+   "type": "region",
+   "start": 13.129,
+   "end": 15.85,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     39.2195
+    ],
+    "widthKm": 650.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.2195
+     ],
+     "widthKm": 650.0
+    },
+    {
+     "t": 2.72,
+     "center": [
+      127.3,
+      39.76
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "clock": "T-03:30",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 0,
+   "caption": "Three and a half minutes earlier.",
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK AREA (SIMULATED)",
+     "t": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.76743,
+      40.57081
+     ],
+     "text": "SOUTH HAMGYONG",
+     "color": "#F2B01E",
+     "t": 1.5
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "open-flight",
+   "type": "region",
+   "start": 15.85,
+   "end": 21.884,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.8834
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.8834
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 2.01,
+     "center": [
+      126.99,
+      38.523
+     ],
+     "widthKm": 580.0
+    },
+    {
+     "t": 4.02,
+     "center": [
+      126.99,
+      38.1626
+     ],
+     "widthKm": 446.7
+    },
+    {
+     "t": 6.03,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "clock": "T-03:30",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 34.8,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.73,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "ONE MISSILE",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      126.99,
+      37.532
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 1.0,
+     "width": 2,
+     "label": "ABOUT 250 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "open-guns",
+   "type": "region",
+   "start": 21.884,
+   "end": 28.457,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0275
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.19,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 233.3
+    },
+    {
+     "t": 4.39,
+     "center": [
+      126.99,
+      37.8383
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 6.57,
+     "center": [
+      126.99,
+      37.7302
+     ],
+     "widthKm": 140.0
+    }
+   ],
+   "clock": "T-43:30",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 2.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 2.2
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 2.35
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.95597,
+      37.64011
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.31,
+     "t1": 6.57,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.99,
+      37.66714
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.46,
+     "t1": 6.57,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.02403,
+      37.64011
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.61,
+     "t1": 6.57,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.65017,
+      37.89236
+     ],
+     "text": "01:30: GUNS OPEN FIRE",
+     "color": "#FF3B3B",
+     "t": 0.1
+    },
+    {
+     "at": [
+      127.32983,
+      37.44191
+     ],
+     "text": "NOBODY WAS WARNED",
+     "color": "#FFD23F",
+     "t": 4.55
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "open-stop",
+   "type": "city",
+   "start": 28.457,
+   "end": 34.815,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 34.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 34.0
+    },
+    {
+     "t": 3.18,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 20.0
+    },
+    {
+     "t": 6.36,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.4,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.5,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 3.0,
+     "angle": 225
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE BURST",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.89371,
+      37.57705
+     ],
+     "text": "A WAR OF SHELLS",
+     "color": "#FFFFFF",
+     "t": 1.31
+    },
+    {
+     "at": [
+      127.0523,
+      37.49146
+     ],
+     "text": "COULD ANYONE HAVE STOPPED IT?",
+     "color": "#FFD23F",
+     "t": 3.67
+    }
+   ]
+  },
+  {
+   "id": "c1-card",
+   "type": "chapter",
+   "start": 34.815,
+   "end": 38.515,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 01",
+   "title": "The city inside the range"
+  },
+  {
+   "id": "c1-launch",
+   "type": "region",
+   "start": 38.515,
+   "end": 44.81,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.3,
+     38.4987
+    ],
+    "widthKm": 800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      38.4987
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 3.14,
+     "center": [
+      127.3,
+      39.1294
+     ],
+     "widthKm": 630.0
+    },
+    {
+     "t": 6.3,
+     "center": [
+      127.3,
+      39.76
+     ],
+     "widthKm": 460.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "caption": "4 November 2026.",
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       131.15626,
+       39.12937
+      ]
+     ],
+     "t0": 1.0,
+     "t1": 5.5,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "SEVERAL MISSILES",
+     "t": 1.0
+    },
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       131.15626,
+       38.8591
+      ]
+     ],
+     "t0": 1.4,
+     "t1": 5.5,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "t": 1.4
+    },
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       131.15626,
+       38.58883
+      ]
+     ],
+     "t0": 1.8,
+     "t1": 5.5,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "t": 1.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.83257,
+      40.39063
+     ],
+     "text": "SONDOK",
+     "color": "#F2B01E",
+     "t": 2.13
+    },
+    {
+     "at": [
+      126.59886,
+      39.21946
+     ],
+     "text": "SOUTH HAMGYONG",
+     "color": "#F2B01E",
+     "t": 3.63
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-pyongyang",
+   "type": "region",
+   "start": 44.81,
+   "end": 48.03,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.3281,
+     39.5605
+    ],
+    "widthKm": 560.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.3281,
+      39.5605
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 3.22,
+     "center": [
+      126.5594,
+      39.6506
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      125.75,
+      39.02
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 1.0,
+     "width": 3,
+     "label": "ABOUT 170 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK",
+     "t": 0.05
+    },
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.92
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-jcs",
+   "type": "region",
+   "start": 48.03,
+   "end": 53.056,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.15,
+     38.8203
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.8203
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 2.51,
+     "center": [
+      127.15,
+      38.7752
+     ],
+     "widthKm": 770.0
+    },
+    {
+     "t": 5.03,
+     "center": [
+      127.15,
+      38.7302
+     ],
+     "widthKm": 640.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "clock": "09:52",
+   "clockLabel": "FIRST LAUNCH REPORTED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.98,
+      37.57
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SOUTH KOREA'S JOINT CHIEFS",
+     "t": 0.2
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       131.15626,
+       38.94919
+      ]
+     ],
+     "t0": 0.8,
+     "t1": 4.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 24,
+     "wake": true,
+     "label": "FIRST LAUNCH",
+     "t": 0.8
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-sondok",
+   "type": "region",
+   "start": 53.056,
+   "end": 53.69,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.3,
+     39.0393
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.0393
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 0.63,
+     "center": [
+      127.3,
+      39.76
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.94271,
+      40.12036
+     ],
+     "text": "OUR LAUNCH AREA FOR ONE MISSILE",
+     "color": "#FFD23F",
+     "t": 2.41
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-real",
+   "type": "region",
+   "start": 53.69,
+   "end": 61.216,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.3,
+     39.76
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.76
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 3.76,
+     "center": [
+      127.3,
+      39.6699
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 7.53,
+     "center": [
+      127.3,
+      39.5798
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.77415,
+      40.03027
+     ],
+     "text": "THE PLACE IS REAL",
+     "color": "#FFFFFF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      127.709,
+      39.5618
+     ],
+     "text": "THE SHOT IS NOT",
+     "color": "#FFD23F",
+     "t": 5.7
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-oct",
+   "type": "region",
+   "start": 61.216,
+   "end": 66.19,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.523,
+     39.17
+    ],
+    "widthKm": 800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.523,
+      39.17
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 2.48,
+     "center": [
+      126.9865,
+      39.17
+     ],
+     "widthKm": 660.0
+    },
+    {
+     "t": 4.97,
+     "center": [
+      127.45,
+      39.17
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "caption": "29 October 2026.",
+   "cities": [
+    {
+     "at": [
+      127.45,
+      39.17
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "WONSAN",
+     "t": 5.93
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.14522,
+      39.98081
+     ],
+     "text": "ABOUT 10 SHORT-RANGE MISSILES",
+     "color": "#FFD23F",
+     "t": 3.11
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-sea",
+   "type": "region",
+   "start": 66.19,
+   "end": 70.203,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     128.8404,
+     39.17
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      128.8404,
+      39.17
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 4.01,
+     "center": [
+      129.9991,
+      39.3502
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "ships": [
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       131.27371,
+       38.71955
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "label": "MISSILES",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       131.50545,
+       38.94477
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.2
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       131.73719,
+       39.17
+      ]
+     ],
+     "t0": 0.4,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.4
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       131.96893,
+       39.39523
+      ]
+     ],
+     "t0": 0.6,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.6
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       132.20067,
+       39.62045
+      ]
+     ],
+     "t0": 0.8,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.8
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       132.43241,
+       39.84568
+      ]
+     ],
+     "t0": 1.0,
+     "t1": 3.71,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      129.65153,
+      38.53937
+     ],
+     "text": "SEA OF JAPAN",
+     "color": "#FFFFFF",
+     "t": 2.18
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-four",
+   "type": "region",
+   "start": 70.203,
+   "end": 74.136,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     128.1452,
+     39.3502
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      128.1452,
+      39.3502
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 3.93,
+     "center": [
+      128.6087,
+      39.4403
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "source": "NK News, 2026-11-04; Arms Control Association, 2026-10",
+   "ships": [
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       130.9261,
+       39.17
+      ]
+     ],
+     "t0": 1.17,
+     "t1": 3.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 1.17
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       130.9261,
+       39.30514
+      ]
+     ],
+     "t0": 1.67,
+     "t1": 3.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 1.67
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       130.9261,
+       39.44027
+      ]
+     ],
+     "t0": 2.17,
+     "t1": 3.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 2.17
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       130.9261,
+       39.57541
+      ]
+     ],
+     "t0": 2.67,
+     "t1": 3.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 2.67
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.84044,
+      40.0709
+     ],
+     "text": "FOUR LAUNCH EVENTS",
+     "color": "#FFD23F",
+     "t": 1.17
+    },
+    {
+     "at": [
+      128.95631,
+      38.35919
+     ],
+     "text": "IN ONE WEEK (NK NEWS)",
+     "color": "#FFFFFF",
+     "t": 2.63
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-sep",
+   "type": "region",
+   "start": 74.136,
+   "end": 79.85,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.15,
+     38.9104
+    ],
+    "widthKm": 950.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.9104
+     ],
+     "widthKm": 950.0
+    },
+    {
+     "t": 2.85,
+     "center": [
+      127.15,
+      38.8203
+     ],
+     "widthKm": 825.0
+    },
+    {
+     "t": 5.71,
+     "center": [
+      127.15,
+      38.7302
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "source": "Herald Corp, 2026-09-24",
+   "caption": "22 September 2026.",
+   "labels": [
+    {
+     "at": [
+      128.06891,
+      39.90135
+     ],
+     "text": "NORTH KOREA TESTS A",
+     "color": "#F2B01E",
+     "t": 0.3
+    },
+    {
+     "at": [
+      128.06891,
+      39.54099
+     ],
+     "text": "240 MM GUIDED ROCKET",
+     "color": "#FFD23F",
+     "t": 3.75
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-range",
+   "type": "region",
+   "start": 79.85,
+   "end": 85.289,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     38.0725
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.72,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 370.0
+    },
+    {
+     "t": 5.44,
+     "center": [
+      126.99,
+      37.7122
+     ],
+     "widthKm": 440.0
+    }
+   ],
+   "source": "Herald Corp, 2026-09-24",
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.9,
+      38.2
+     ],
+     "to": [
+      126.9,
+      37.2
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 1.88,
+     "t1": 4.28,
+     "width": 4,
+     "label": "CLAIMED RANGE: 115 KM"
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-claim",
+   "type": "region",
+   "start": 85.289,
+   "end": 91.817,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     37.7122
+    ],
+    "widthKm": 440.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.7122
+     ],
+     "widthKm": 440.0
+    },
+    {
+     "t": 3.26,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 6.53,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 600.0
+    }
+   ],
+   "source": "Herald Corp, 2026-09-24",
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.9,
+      38.2
+     ],
+     "to": [
+      126.9,
+      37.2
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.21656,
+      37.30677
+     ],
+     "text": "IT WOULD REACH PAST SEOUL",
+     "color": "#FFD23F",
+     "t": 0.52
+    },
+    {
+     "at": [
+      126.53689,
+      38.16263
+     ],
+     "text": "NORTH KOREA'S CLAIM: NOT VERIFIED",
+     "color": "#FFFFFF",
+     "t": 3.46
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-250",
+   "type": "region",
+   "start": 91.817,
+   "end": 99.55,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.15,
+     38.55
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.86,
+     "center": [
+      127.15,
+      38.505
+     ],
+     "widthKm": 650.0
+    },
+    {
+     "t": 7.73,
+     "center": [
+      127.15,
+      38.4599
+     ],
+     "widthKm": 600.0
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0.4,
+     "t1": 7.33,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 24,
+     "wake": true,
+     "t": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      126.99,
+      37.532
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 1.3,
+     "width": 3,
+     "label": "ABOUT 250 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      38.27973
+     ],
+     "text": "A MISSILE NEEDS ABOUT 250 KM",
+     "color": "#FFD23F",
+     "t": 1.89
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-30km",
+   "type": "region",
+   "start": 99.55,
+   "end": 109.105,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     37.7572
+    ],
+    "widthKm": 200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.7572
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 3.18,
+     "center": [
+      126.99,
+      37.7873
+     ],
+     "widthKm": 173.3
+    },
+    {
+     "t": 6.37,
+     "center": [
+      126.99,
+      37.7843
+     ],
+     "widthKm": 170.0
+    },
+    {
+     "t": 9.56,
+     "center": [
+      126.99,
+      37.7482
+     ],
+     "widthKm": 190.0
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "lines": [
+    {
+     "from": [
+      127.03,
+      37.69
+     ],
+     "to": [
+      127.03,
+      37.96027
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 2.06,
+     "t1": 3.56,
+     "width": 4,
+     "label": "ABOUT 30 KM"
+    },
+    {
+     "from": [
+      126.99,
+      37.532
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 5.64,
+     "t1": 7.14,
+     "width": 4,
+     "label": "ABOUT 50 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.03,
+      37.69
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "NORTHERN SEOUL",
+     "t": 0.5
+    },
+    {
+     "at": [
+      126.68,
+      37.96
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PANMUNJOM",
+     "t": 7.74
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "CENTRAL SEOUL",
+     "t": 5.34
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-dmz",
+   "type": "region",
+   "start": 109.105,
+   "end": 114.195,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     127.3636,
+     38.3204
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3636,
+      38.3204
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.55,
+     "center": [
+      127.4775,
+      38.2753
+     ],
+     "widthKm": 330.0
+    },
+    {
+     "t": 5.09,
+     "center": [
+      127.5915,
+      38.2303
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "source": "Wikipedia, Korean DMZ; CRS IF13246",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 0.9,
+     "width": 5
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.65,
+     "t1": 1.25,
+     "width": 5,
+     "label": "THE DMZ"
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 1.0,
+     "t1": 1.6,
+     "width": 5
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 1.35,
+     "t1": 1.95,
+     "width": 5
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 1.7,
+     "t1": 2.3,
+     "width": 5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.47755,
+      37.59964
+     ],
+     "text": "BETWEEN THEM: 4 KM WIDE",
+     "color": "#FFFFFF",
+     "t": 3.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-armistice",
+   "type": "region",
+   "start": 114.195,
+   "end": 120.009,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     128.2751,
+     38.1402
+    ],
+    "widthKm": 450.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      128.2751,
+      38.1402
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 2.91,
+     "center": [
+      127.9903,
+      38.0951
+     ],
+     "widthKm": 390.0
+    },
+    {
+     "t": 5.81,
+     "center": [
+      127.7054,
+      38.0501
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "source": "Wikipedia, Korean DMZ; CRS IF13246",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 5
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 5
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 5
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 5
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.16116,
+      38.59063
+     ],
+     "text": "ARMISTICE, JULY 1953",
+     "color": "#FFFFFF",
+     "t": 0.84
+    },
+    {
+     "at": [
+      128.27509,
+      37.41946
+     ],
+     "text": "NO PEACE TREATY EVER FOLLOWED",
+     "color": "#FFD23F",
+     "t": 3.14
+    }
+   ]
+  },
+  {
+   "id": "c1-guns",
+   "type": "region",
+   "start": 120.009,
+   "end": 125.599,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     37.9825
+    ],
+    "widthKm": 230.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 230.0
+    },
+    {
+     "t": 2.79,
+     "center": [
+      126.99,
+      38.005
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 5.59,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 170.0
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 1.68
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 1.83
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 1.98
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.65017,
+      38.38786
+     ],
+     "text": "NORTH OF THE LINE: THE GUNS",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.44311,
+      38.34281
+     ],
+     "text": "ONE STUDY'S COUNT",
+     "color": "#FFFFFF",
+     "t": 3.08
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-count",
+   "type": "region",
+   "start": 125.599,
+   "end": 137.659,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     38.0275
+    ],
+    "widthKm": 170.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 170.0
+    },
+    {
+     "t": 4.02,
+     "center": [
+      127.0655,
+      38.0575
+     ],
+     "widthKm": 216.7
+    },
+    {
+     "t": 8.04,
+     "center": [
+      127.0655,
+      38.0425
+     ],
+     "widthKm": 226.7
+    },
+    {
+     "t": 12.06,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      38.2347
+     ],
+     "text": "162 GUNS, 170 MM",
+     "color": "#F2B01E",
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.49975,
+      38.16263
+     ],
+     "text": "162 ROCKET LAUNCHERS, 240 MM",
+     "color": "#F2B01E",
+     "t": 5.42
+    },
+    {
+     "at": [
+      126.99,
+      37.75723
+     ],
+     "text": "AVAILABLE AGAINST SEOUL",
+     "color": "#FFD23F",
+     "t": 10.47
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-shelters",
+   "type": "region",
+   "start": 137.659,
+   "end": 147.994,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     37.8924
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 3.44,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 213.3
+    },
+    {
+     "t": 6.89,
+     "center": [
+      126.99,
+      37.7873
+     ],
+     "widthKm": 243.3
+    },
+    {
+     "t": 10.34,
+     "center": [
+      126.99,
+      37.8473
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.65017,
+      37.89236
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "171 HARDENED SHELTERS",
+     "t": 2.49
+    },
+    {
+     "at": [
+      126.7861,
+      37.94641
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 2.61
+    },
+    {
+     "at": [
+      126.92203,
+      38.00047
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 2.73
+    },
+    {
+     "at": [
+      127.05797,
+      37.89236
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 2.85
+    },
+    {
+     "at": [
+      127.1939,
+      37.94641
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 2.97
+    },
+    {
+     "at": [
+      127.32983,
+      38.00047
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 3.09
+    },
+    {
+     "at": [
+      127.46577,
+      37.89236
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 3.21
+    },
+    {
+     "at": [
+      127.6017,
+      37.94641
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 3.33
+    },
+    {
+     "at": [
+      127.73764,
+      38.00047
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 3.45
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "km": 60,
+     "color": "#F2B01E",
+     "t": 3.63,
+     "dashed": true,
+     "label": "WITHIN 60 KM OF THE CITY"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.85,
+      37.71964
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 6.75,
+     "t1": 8.35,
+     "width": 4,
+     "label": "SHELL: UP TO ABOUT 40 KM"
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c1-people",
+   "type": "city",
+   "start": 147.994,
+   "end": 151.16,
+   "tag": "REAL DATA",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.577
+    ],
+    "widthKm": 50.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.577
+     ],
+     "widthKm": 50.0
+    },
+    {
+     "t": 3.17,
+     "center": [
+      126.99,
+      37.559
+     ],
+     "widthKm": 32.0
+    }
+   ],
+   "rings": [],
+   "source": "Wikipedia, Seoul; Seoul Metropolitan Government",
+   "labels": [
+    {
+     "at": [
+      126.85407,
+      37.64011
+     ],
+     "text": "ABOUT 9.5 MILLION PEOPLE",
+     "color": "#FFD23F",
+     "t": 0.52
+    }
+   ]
+  },
+  {
+   "id": "c1-density",
+   "type": "city",
+   "start": 151.16,
+   "end": 155.65,
+   "tag": "REAL DATA",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.922,
+     37.532
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.922,
+      37.532
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 4.49,
+     "center": [
+      127.0353,
+      37.505
+     ],
+     "widthKm": 18.0
+    }
+   ],
+   "rings": [],
+   "source": "Wikipedia, Seoul; Seoul Metropolitan Government",
+   "labels": [
+    {
+     "at": [
+      126.92203,
+      37.59506
+     ],
+     "text": "16,000 PEOPLE PER KM²",
+     "color": "#FFD23F",
+     "t": 0.71
+    },
+    {
+     "at": [
+      127.04664,
+      37.48695
+     ],
+     "text": "605 KM² OF CITY",
+     "color": "#FFFFFF",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c1-shield",
+   "type": "region",
+   "start": 155.65,
+   "end": 162.68,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.99,
+     38.1626
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.1626
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 2.34,
+     "center": [
+      126.99,
+      38.2227
+     ],
+     "widthKm": 513.3
+    },
+    {
+     "t": 4.69,
+     "center": [
+      126.99,
+      38.2828
+     ],
+     "widthKm": 640.0
+    },
+    {
+     "t": 7.03,
+     "center": [
+      126.99,
+      38.3428
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "source": "Anderson and Press, TNSR, 2025",
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.35
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.5
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "km": 60,
+     "color": "#F2B01E",
+     "t": 0.3,
+     "dashed": true,
+     "label": "THE SHIELD"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 3.24,
+     "t1": 6.73,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 3.26
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.89623,
+      38.88335
+     ],
+     "text": "IF THE SHIELD BEGAN TO FAIL...",
+     "color": "#FFFFFF",
+     "t": 4.14
+    },
+    {
+     "at": [
+      127.76743,
+      39.76
+     ],
+     "text": "WHAT WOULD NORTH KOREA REACH FOR?",
+     "color": "#FFD23F",
+     "t": 2.94
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-card",
+   "type": "chapter",
+   "start": 162.68,
+   "end": 166.38,
+   "tag": "REAL HISTORY",
+   "kicker": "CHAPTER 02",
+   "title": "How fast it has gone wrong before"
+  },
+  {
+   "id": "c2-yeon",
+   "type": "region",
+   "start": 166.38,
+   "end": 169.35,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.4944,
+     37.8502
+    ],
+    "widthKm": 330.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.4944,
+      37.8502
+     ],
+     "widthKm": 330.0
+    },
+    {
+     "t": 2.97,
+     "center": [
+      125.7,
+      37.67
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "source": "Wikipedia and PBS NewsHour on the Yeonpyeong bombardment",
+   "caption": "23 November 2010.",
+   "cities": [
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YEONPYEONG ISLAND",
+     "t": 0.21
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "km": 8,
+     "color": "#FF3B3B",
+     "t": 1.63,
+     "dashed": false,
+     "label": "WAVE ONE"
+    },
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "km": 16,
+     "color": "#FF3B3B",
+     "t": 2.33,
+     "dashed": false,
+     "label": "WAVE TWO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.90558,
+      38.03036
+     ],
+     "text": "NORTH KOREA SHELLS THE ISLAND",
+     "color": "#F2B01E",
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-return",
+   "type": "region",
+   "start": 169.35,
+   "end": 181.589,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.0405,
+     37.7601
+    ],
+    "widthKm": 230.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.0405,
+      37.7601
+     ],
+     "widthKm": 230.0
+    },
+    {
+     "t": 4.08,
+     "center": [
+      125.7378,
+      37.8201
+     ],
+     "widthKm": 276.7
+    },
+    {
+     "t": 8.16,
+     "center": [
+      125.5109,
+      37.8352
+     ],
+     "widthKm": 273.3
+    },
+    {
+     "t": 12.24,
+     "center": [
+      125.3595,
+      37.8051
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "source": "Wikipedia and PBS NewsHour on the Yeonpyeong bombardment",
+   "cities": [
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YEONPYEONG",
+     "t": 0.05
+    },
+    {
+     "at": [
+      125.42,
+      37.85
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "NORTH KOREAN COAST (APPROX.)",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      125.7,
+      37.67
+     ],
+     "to": [
+      125.42,
+      37.85
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 3.46,
+     "t1": 4.86,
+     "width": 3
+    },
+    {
+     "from": [
+      125.7,
+      37.67
+     ],
+     "to": [
+      125.5,
+      37.95
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 6.18,
+     "t1": 7.58,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.38093,
+      38.12045
+     ],
+     "text": "FIRST RETURN FIRE: GENERAL AREAS",
+     "color": "#FFD23F",
+     "t": 6.18
+    },
+    {
+     "at": [
+      126.32419,
+      37.35468
+     ],
+     "text": "ABOUT 13 MIN TO HIT THE LAUNCHER",
+     "color": "#FFFFFF",
+     "t": 9.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-died",
+   "type": "region",
+   "start": 181.589,
+   "end": 190.145,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     125.927,
+     37.8502
+    ],
+    "widthKm": 280.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      125.927,
+      37.8502
+     ],
+     "widthKm": 280.0
+    },
+    {
+     "t": 4.28,
+     "center": [
+      126.1753,
+      37.9614
+     ],
+     "widthKm": 350.0
+    },
+    {
+     "t": 8.56,
+     "center": [
+      126.4236,
+      38.0725
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "source": "Wikipedia and PBS NewsHour on the Yeonpyeong bombardment",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      125.01907,
+      37.39973
+     ],
+     "text": "FOUR PEOPLE DIED",
+     "color": "#FF3B3B",
+     "t": 0.1
+    },
+    {
+     "at": [
+      127.21656,
+      38.20768
+     ],
+     "text": "EXTRA FIRE: LITTLE HELP EARLY",
+     "color": "#FFD23F",
+     "t": 5.94
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 3.74
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 3.89
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 4.04
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-mines15",
+   "type": "region",
+   "start": 190.145,
+   "end": 198.713,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     127.1357,
+     37.96
+    ],
+    "widthKm": 280.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.1357,
+      37.96
+     ],
+     "widthKm": 280.0
+    },
+    {
+     "t": 4.28,
+     "center": [
+      127.0218,
+      37.96
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 8.57,
+     "center": [
+      127.1357,
+      38.0501
+     ],
+     "widthKm": 340.0
+    }
+   ],
+   "source": "CFR, 2015-08-24",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.96484,
+      37.91495
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "MINES, AUGUST 2015",
+     "t": 2.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.24968,
+      38.41045
+     ],
+     "text": "TWO SOUTH KOREAN SOLDIERS HURT",
+     "color": "#FFFFFF",
+     "t": 2.5
+    },
+    {
+     "at": [
+      127.36361,
+      37.64468
+     ],
+     "text": "WITHIN 3 WEEKS: FIRE TRADED",
+     "color": "#FFD23F",
+     "t": 4.91
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-ultimatum",
+   "type": "region",
+   "start": 198.713,
+   "end": 204.715,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.7939,
+     38.5005
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.7939,
+      38.5005
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.0,
+     "center": [
+      126.737,
+      38.3654
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 6.0,
+     "center": [
+      126.68,
+      38.2303
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "source": "CFR, 2015-08-24",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "17:00",
+   "clockLabel": "NORTH'S ULTIMATUM: OR ALL-OUT WAR",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      126.85,
+      38.17009
+     ],
+     "to": [
+      126.99,
+      37.64011
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 1.6,
+     "width": 3
+    },
+    {
+     "from": [
+      127.10328,
+      37.64011
+     ],
+     "to": [
+      126.96412,
+      38.08
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 0.8,
+     "t1": 2.1,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.70542,
+      38.77081
+     ],
+     "text": "ULTIMATUM: 17:00 OR ALL-OUT WAR",
+     "color": "#FF3B3B",
+     "t": 1.18
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-talks",
+   "type": "region",
+   "start": 204.715,
+   "end": 211.969,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.68,
+     38.005
+    ],
+    "widthKm": 200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.68,
+      38.005
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 3.62,
+     "center": [
+      126.7939,
+      37.96
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 7.25,
+     "center": [
+      126.5661,
+      37.96
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "source": "CFR, 2015-08-24",
+   "cities": [
+    {
+     "at": [
+      126.68,
+      37.96
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "PANMUNJOM",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.02181,
+      38.23027
+     ],
+     "text": "MARATHON TALKS",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      127.13574,
+      37.73477
+     ],
+     "text": "ENDED 25 AUGUST",
+     "color": "#FFFFFF",
+     "t": 3.17
+    },
+    {
+     "at": [
+      126.22426,
+      38.36541
+     ],
+     "text": "NORTH EXPRESSES REGRET",
+     "color": "#3ED6C8",
+     "t": 5.03
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-mines26",
+   "type": "region",
+   "start": 211.969,
+   "end": 221.806,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     127.1357,
+     37.96
+    ],
+    "widthKm": 320.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.1357,
+      37.96
+     ],
+     "widthKm": 320.0
+    },
+    {
+     "t": 3.28,
+     "center": [
+      127.2117,
+      38.0201
+     ],
+     "widthKm": 266.7
+    },
+    {
+     "t": 6.56,
+     "center": [
+      127.1737,
+      38.0351
+     ],
+     "widthKm": 286.7
+    },
+    {
+     "t": 9.84,
+     "center": [
+      127.0218,
+      38.005
+     ],
+     "widthKm": 380.0
+    }
+   ],
+   "source": "Al Jazeera, 2026-10-29; Korea Herald, 2026-10-23",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.96484,
+      37.91495
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "21 SEPTEMBER 2026",
+     "t": 3.48
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.36361,
+      38.36541
+     ],
+     "text": "THAT WAS A MINE BLAST",
+     "color": "#FFFFFF",
+     "t": 0.6
+    },
+    {
+     "at": [
+      127.47755,
+      37.59964
+     ],
+     "text": "THREE SOLDIERS INJURED",
+     "color": "#FFFFFF",
+     "t": 6.56
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-offer",
+   "type": "region",
+   "start": 221.806,
+   "end": 232.114,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     127.15,
+     38.1896
+    ],
+    "widthKm": 560.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.1896
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 3.43,
+     "center": [
+      127.15,
+      38.3098
+     ],
+     "widthKm": 493.3
+    },
+    {
+     "t": 6.87,
+     "center": [
+      127.2266,
+      38.4299
+     ],
+     "widthKm": 513.3
+    },
+    {
+     "t": 10.31,
+     "center": [
+      127.3797,
+      38.55
+     ],
+     "widthKm": 620.0
+    }
+   ],
+   "source": "Al Jazeera, 2026-10-29; Korea Herald, 2026-10-23",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.98,
+      37.57
+     ],
+     "to": [
+      125.75,
+      39.02
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 2.96,
+     "t1": 5.16,
+     "width": 4,
+     "label": "SEOUL'S OFFER: 23 OCT"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.98,
+      37.57
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    },
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 7.02
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.84843,
+      38.74973
+     ],
+     "text": "LAST TIME, THE TALKS HELD",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.90624,
+      39.38036
+     ],
+     "text": "NO ANSWER THE YEAR BEFORE",
+     "color": "#FFD23F",
+     "t": 6.46
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-1994",
+   "type": "region",
+   "start": 232.114,
+   "end": 239.67,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     127.1357,
+     37.96
+    ],
+    "widthKm": 280.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.1357,
+      37.96
+     ],
+     "widthKm": 280.0
+    },
+    {
+     "t": 3.78,
+     "center": [
+      127.0218,
+      37.96
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 7.56,
+     "center": [
+      126.9079,
+      37.96
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "source": "Wikipedia, 1994 North Korean nuclear crisis",
+   "cities": [
+    {
+     "at": [
+      126.68,
+      37.96
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "PANMUNJOM, 1994",
+     "t": 6.04
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.19271,
+      38.32036
+     ],
+     "text": "1994: A NORTH KOREAN NEGOTIATOR",
+     "color": "#F2B01E",
+     "t": 1.49
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-flames",
+   "type": "region",
+   "start": 239.67,
+   "end": 245.89,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.99,
+     37.7122
+    ],
+    "widthKm": 190.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.7122
+     ],
+     "widthKm": 190.0
+    },
+    {
+     "t": 3.11,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 6.22,
+     "center": [
+      126.99,
+      37.7122
+     ],
+     "widthKm": 210.0
+    }
+   ],
+   "source": "Wikipedia, 1994 North Korean nuclear crisis",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       127.114,
+       37.567
+      ],
+      [
+       127.11348,
+       37.57642
+      ],
+      [
+       127.11193,
+       37.58577
+      ],
+      [
+       127.10936,
+       37.59498
+      ],
+      [
+       127.1058,
+       37.60398
+      ],
+      [
+       127.10126,
+       37.61269
+      ],
+      [
+       127.09578,
+       37.62105
+      ],
+      [
+       127.0894,
+       37.62901
+      ],
+      [
+       127.08218,
+       37.63649
+      ],
+      [
+       127.07416,
+       37.64344
+      ],
+      [
+       127.06542,
+       37.64982
+      ],
+      [
+       127.05601,
+       37.65556
+      ],
+      [
+       127.046,
+       37.66062
+      ],
+      [
+       127.03548,
+       37.66498
+      ],
+      [
+       127.02451,
+       37.66859
+      ],
+      [
+       127.0132,
+       37.67142
+      ],
+      [
+       127.00162,
+       37.67347
+      ],
+      [
+       126.98985,
+       37.6747
+      ],
+      [
+       126.978,
+       37.67511
+      ],
+      [
+       126.96615,
+       37.6747
+      ],
+      [
+       126.95438,
+       37.67347
+      ],
+      [
+       126.9428,
+       37.67142
+      ],
+      [
+       126.93149,
+       37.66859
+      ],
+      [
+       126.92052,
+       37.66498
+      ],
+      [
+       126.91,
+       37.66062
+      ],
+      [
+       126.89999,
+       37.65556
+      ],
+      [
+       126.89058,
+       37.64982
+      ],
+      [
+       126.88184,
+       37.64344
+      ],
+      [
+       126.87382,
+       37.63649
+      ],
+      [
+       126.8666,
+       37.62901
+      ],
+      [
+       126.86022,
+       37.62105
+      ],
+      [
+       126.85474,
+       37.61269
+      ],
+      [
+       126.8502,
+       37.60398
+      ],
+      [
+       126.84664,
+       37.59498
+      ],
+      [
+       126.84407,
+       37.58577
+      ],
+      [
+       126.84252,
+       37.57642
+      ],
+      [
+       126.842,
+       37.567
+      ],
+      [
+       126.84252,
+       37.55758
+      ],
+      [
+       126.84407,
+       37.54823
+      ],
+      [
+       126.84664,
+       37.53902
+      ],
+      [
+       126.8502,
+       37.53002
+      ],
+      [
+       126.85474,
+       37.52131
+      ],
+      [
+       126.86022,
+       37.51295
+      ],
+      [
+       126.8666,
+       37.50499
+      ],
+      [
+       126.87382,
+       37.49751
+      ],
+      [
+       126.88184,
+       37.49056
+      ],
+      [
+       126.89058,
+       37.48418
+      ],
+      [
+       126.89999,
+       37.47844
+      ],
+      [
+       126.91,
+       37.47338
+      ],
+      [
+       126.92052,
+       37.46902
+      ],
+      [
+       126.93149,
+       37.46541
+      ],
+      [
+       126.9428,
+       37.46258
+      ],
+      [
+       126.95438,
+       37.46053
+      ],
+      [
+       126.96615,
+       37.4593
+      ],
+      [
+       126.978,
+       37.45889
+      ],
+      [
+       126.98985,
+       37.4593
+      ],
+      [
+       127.00162,
+       37.46053
+      ],
+      [
+       127.0132,
+       37.46258
+      ],
+      [
+       127.02451,
+       37.46541
+      ],
+      [
+       127.03548,
+       37.46902
+      ],
+      [
+       127.046,
+       37.47338
+      ],
+      [
+       127.05601,
+       37.47844
+      ],
+      [
+       127.06542,
+       37.48418
+      ],
+      [
+       127.07416,
+       37.49056
+      ],
+      [
+       127.08218,
+       37.49751
+      ],
+      [
+       127.0894,
+       37.50499
+      ],
+      [
+       127.09578,
+       37.51295
+      ],
+      [
+       127.10126,
+       37.52131
+      ],
+      [
+       127.1058,
+       37.53002
+      ],
+      [
+       127.10936,
+       37.53902
+      ],
+      [
+       127.11193,
+       37.54823
+      ],
+      [
+       127.11348,
+       37.55758
+      ]
+     ],
+     "color": "#FF7A1A",
+     "t": 1.18,
+     "fillOpacity": 0.28,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "label": "A SEA OF FLAMES",
+     "pulse": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.30718,
+      37.87434
+     ],
+     "text": "THE THREAT: SEOUL IN FLAMES",
+     "color": "#FF7A1A",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.65017,
+      37.30677
+     ],
+     "text": "US WEIGHED STRIKING YONGBYON",
+     "color": "#6EA8FF",
+     "t": 3.92
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-carter",
+   "type": "region",
+   "start": 245.89,
+   "end": 252.37,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.1008,
+     39.2595
+    ],
+    "widthKm": 520.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.1008,
+      39.2595
+     ],
+     "widthKm": 520.0
+    },
+    {
+     "t": 3.24,
+     "center": [
+      125.9813,
+      39.2002
+     ],
+     "widthKm": 330.0
+    },
+    {
+     "t": 6.48,
+     "center": [
+      125.75,
+      39.02
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "source": "Wikipedia, 1994 North Korean nuclear crisis",
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.8
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "YONGBYON",
+     "t": 0.2
+    },
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.22
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.67499,
+      39.38036
+     ],
+     "text": "CARTER'S VISIT HELPED CALL IT OFF",
+     "color": "#6EA8FF",
+     "t": 0.74
+    },
+    {
+     "at": [
+      125.05626,
+      38.56955
+     ],
+     "text": "TALKS HELD THEN TOO",
+     "color": "#3ED6C8",
+     "t": 4.18
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-law",
+   "type": "region",
+   "start": 252.37,
+   "end": 258.71,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.2125,
+     38.8398
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.2125,
+      38.8398
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 3.17,
+     "center": [
+      125.9812,
+      38.9299
+     ],
+     "widthKm": 510.0
+    },
+    {
+     "t": 6.34,
+     "center": [
+      125.75,
+      39.02
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "source": "Arms Control Association, 2022-10",
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.1
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.79061,
+      39.74072
+     ],
+     "text": "SEPTEMBER 2022: A NEW LAW",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.79061,
+      38.29928
+     ],
+     "text": "NUCLEAR USE ALLOWED",
+     "color": "#FF3B3B",
+     "t": 4.44
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-auto",
+   "type": "region",
+   "start": 258.71,
+   "end": 268.37,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     125.9813,
+     38.9299
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      125.9813,
+      38.9299
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 3.22,
+     "center": [
+      126.1354,
+      38.7497
+     ],
+     "widthKm": 466.7
+    },
+    {
+     "t": 6.44,
+     "center": [
+      126.2896,
+      38.5996
+     ],
+     "widthKm": 580.0
+    },
+    {
+     "t": 9.66,
+     "center": [
+      126.4437,
+      38.4795
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "source": "Arms Control Association, 2022-10",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "km": 15,
+     "color": "#FF3B3B",
+     "t": 6.06,
+     "dashed": false,
+     "label": "IF COMMAND IS ATTACKED"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "COMMAND",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.67499,
+      39.56054
+     ],
+     "text": "IF A FATAL ATTACK IS IMMINENT",
+     "color": "#FFD23F",
+     "t": 3.04
+    },
+    {
+     "at": [
+      126.90624,
+      38.38937
+     ],
+     "text": "A STRIKE IS AUTOMATIC",
+     "color": "#FF3B3B",
+     "t": 6.06
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c2-rule",
+   "type": "region",
+   "start": 268.37,
+   "end": 274.897,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.3281,
+     38.8398
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.3281,
+      38.8398
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.26,
+     "center": [
+      126.7391,
+      38.6949
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 6.53,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "source": "Arms Control Association, 2022-10",
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.90624,
+      39.83081
+     ],
+     "text": "THE RULE ALREADY EXISTS",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.90624,
+      39.38036
+     ],
+     "text": "WHAT WOULD PYONGYANG BELIEVE?",
+     "color": "#FFD23F",
+     "t": 2.12
+    },
+    {
+     "at": [
+      126.90624,
+      38.92991
+     ],
+     "text": "AND WHEN?",
+     "color": "#FF3B3B",
+     "t": 4.84
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.98,
+      37.57
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c3-card",
+   "type": "chapter",
+   "start": 274.897,
+   "end": 278.597,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 03",
+   "title": "The trigger"
+  },
+  {
+   "id": "c3-nohotline",
+   "type": "region",
+   "start": 278.597,
+   "end": 284.793,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.55
+    ],
+    "widthKm": 820.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 820.0
+    },
+    {
+     "t": 3.09,
+     "center": [
+      127.15,
+      38.4599
+     ],
+     "widthKm": 690.0
+    },
+    {
+     "t": 6.2,
+     "center": [
+      127.15,
+      38.3698
+     ],
+     "widthKm": 560.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 00",
+   "clockLabel": "SIMULATED CRISIS",
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.98,
+      37.57
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.98,
+      37.57
+     ],
+     "to": [
+      125.75,
+      39.02
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.4,
+     "width": 4,
+     "label": "NO HOTLINE ANSWERS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      38.09955
+     ],
+     "text": "THE MINE BLAST DOES NOT END LIKE 2015",
+     "color": "#FFD23F",
+     "t": 0.1
+    },
+    {
+     "at": [
+      128.29864,
+      39.27072
+     ],
+     "text": "NO TALKS BEGIN",
+     "color": "#FF3B3B",
+     "t": 4.19
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c3-days",
+   "type": "region",
+   "start": 284.793,
+   "end": 291.777,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.1357,
+     37.96
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.1357,
+      37.96
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 2.33,
+     "center": [
+      126.9838,
+      37.96
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 4.66,
+     "center": [
+      127.0598,
+      37.8999
+     ],
+     "widthKm": 373.3
+    },
+    {
+     "t": 6.98,
+     "center": [
+      127.3636,
+      37.7798
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 01",
+   "clockLabel": "SIMULATED CRISIS",
+   "lines": [
+    {
+     "from": [
+      126.45,
+      37.75
+     ],
+     "to": [
+      126.68,
+      37.96
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.68,
+      37.96
+     ],
+     "to": [
+      126.95,
+      38.15
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      126.95,
+      38.15
+     ],
+     "to": [
+      127.25,
+      38.32
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.25,
+      38.32
+     ],
+     "to": [
+      127.8,
+      38.35
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    },
+    {
+     "from": [
+      127.8,
+      38.35
+     ],
+     "to": [
+      128.37,
+      38.6
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       131.15626,
+       38.94919
+      ]
+     ],
+     "t0": 5.22,
+     "t1": 6.68,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "MORE MISSILES",
+     "t": 5.22
+    },
+    {
+     "path": [
+      [
+       127.45,
+       39.17
+      ],
+      [
+       131.27371,
+       38.80964
+      ]
+     ],
+     "t0": 5.42,
+     "t1": 6.68,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "t": 5.42
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.36361,
+      38.32036
+     ],
+     "text": "DAY ONE: A CLASH ALONG THE LINE",
+     "color": "#FF3B3B",
+     "t": 0.1
+    },
+    {
+     "at": [
+      127.59148,
+      37.64468
+     ],
+     "text": "DAY TWO: MORE FIRE",
+     "color": "#FF3B3B",
+     "t": 4.14
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c3-fire",
+   "type": "region",
+   "start": 291.777,
+   "end": 300.652,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0725
+    ],
+    "widthKm": 520.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 520.0
+    },
+    {
+     "t": 2.96,
+     "center": [
+      126.99,
+      38.0125
+     ],
+     "widthKm": 346.7
+    },
+    {
+     "t": 5.91,
+     "center": [
+      126.99,
+      37.9224
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 8.88,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 380.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "01:30",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 5.71
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 5.86
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 6.01
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.71,
+     "t1": 8.88,
+     "width": 3,
+     "label": "ARTILLERY ON THE CAPITAL"
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.86,
+     "t1": 8.88,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 6.01,
+     "t1": 8.88,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.31033,
+      38.25272
+     ],
+     "text": "DAY THREE, 01:30",
+     "color": "#FFFFFF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      127.78295,
+      37.75723
+     ],
+     "text": "NORTH KOREA OPENS FIRE",
+     "color": "#FF3B3B",
+     "t": 5.71
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c3-choice",
+   "type": "region",
+   "start": 300.652,
+   "end": 310.618,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.8473
+    ],
+    "widthKm": 200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8473
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 3.32,
+     "center": [
+      126.99,
+      37.7692
+     ],
+     "widthKm": 166.7
+    },
+    {
+     "t": 6.65,
+     "center": [
+      126.99,
+      37.7092
+     ],
+     "widthKm": 140.0
+    },
+    {
+     "t": 9.97,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 120.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "01:30",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.15
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.3
+    },
+    {
+     "at": [
+      127.03,
+      37.69
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "NORTHERN DISTRICTS",
+     "t": 3.06
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.99594,
+      37.69
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.05,
+     "t1": 9.97,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      127.03,
+      37.71703
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.15,
+     "t1": 9.97,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.06406,
+      37.69
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 9.97,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.7068,
+      37.98245
+     ],
+     "text": "WE CHOOSE THAT. NO SOURCE SAYS IT WILL",
+     "color": "#FFD23F",
+     "t": 0.08
+    },
+    {
+     "at": [
+      127.30718,
+      37.64011
+     ],
+     "text": "INSIDE THE RANGE",
+     "color": "#FF3B3B",
+     "t": 4.3
+    },
+    {
+     "at": [
+      127.30718,
+      37.50497
+     ],
+     "text": "NO WARNING TIME AT ALL",
+     "color": "#FFFFFF",
+     "t": 7.66
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c3-hour",
+   "type": "region",
+   "start": 310.618,
+   "end": 314.512,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.6671
+    ],
+    "widthKm": 220.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 1.94,
+     "center": [
+      126.99,
+      37.5996
+     ],
+     "widthKm": 190.0
+    },
+    {
+     "t": 3.89,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 160.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T-60:00",
+   "clockLabel": "TO ANSWER",
+   "clockRate": 924.0,
+   "cities": [
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       127.148,
+       37.567
+      ],
+      [
+       127.14735,
+       37.57878
+      ],
+      [
+       127.14541,
+       37.59047
+      ],
+      [
+       127.1422,
+       37.60198
+      ],
+      [
+       127.13775,
+       37.61322
+      ],
+      [
+       127.13207,
+       37.62411
+      ],
+      [
+       127.12522,
+       37.63457
+      ],
+      [
+       127.11725,
+       37.64451
+      ],
+      [
+       127.10823,
+       37.65386
+      ],
+      [
+       127.09821,
+       37.66255
+      ],
+      [
+       127.08727,
+       37.67052
+      ],
+      [
+       127.07551,
+       37.6777
+      ],
+      [
+       127.063,
+       37.68403
+      ],
+      [
+       127.04984,
+       37.68947
+      ],
+      [
+       127.03614,
+       37.69399
+      ],
+      [
+       127.022,
+       37.69753
+      ],
+      [
+       127.00752,
+       37.70008
+      ],
+      [
+       126.99282,
+       37.70162
+      ],
+      [
+       126.978,
+       37.70214
+      ],
+      [
+       126.96318,
+       37.70162
+      ],
+      [
+       126.94848,
+       37.70008
+      ],
+      [
+       126.934,
+       37.69753
+      ],
+      [
+       126.91986,
+       37.69399
+      ],
+      [
+       126.90616,
+       37.68947
+      ],
+      [
+       126.893,
+       37.68403
+      ],
+      [
+       126.88049,
+       37.6777
+      ],
+      [
+       126.86873,
+       37.67052
+      ],
+      [
+       126.85779,
+       37.66255
+      ],
+      [
+       126.84777,
+       37.65386
+      ],
+      [
+       126.83875,
+       37.64451
+      ],
+      [
+       126.83078,
+       37.63457
+      ],
+      [
+       126.82393,
+       37.62411
+      ],
+      [
+       126.81825,
+       37.61322
+      ],
+      [
+       126.8138,
+       37.60198
+      ],
+      [
+       126.81059,
+       37.59047
+      ],
+      [
+       126.80865,
+       37.57878
+      ],
+      [
+       126.808,
+       37.567
+      ],
+      [
+       126.80865,
+       37.55522
+      ],
+      [
+       126.81059,
+       37.54353
+      ],
+      [
+       126.8138,
+       37.53202
+      ],
+      [
+       126.81825,
+       37.52078
+      ],
+      [
+       126.82393,
+       37.50989
+      ],
+      [
+       126.83078,
+       37.49943
+      ],
+      [
+       126.83875,
+       37.48949
+      ],
+      [
+       126.84777,
+       37.48014
+      ],
+      [
+       126.85779,
+       37.47145
+      ],
+      [
+       126.86873,
+       37.46348
+      ],
+      [
+       126.88049,
+       37.4563
+      ],
+      [
+       126.893,
+       37.44997
+      ],
+      [
+       126.90616,
+       37.44453
+      ],
+      [
+       126.91986,
+       37.44001
+      ],
+      [
+       126.934,
+       37.43647
+      ],
+      [
+       126.94848,
+       37.43392
+      ],
+      [
+       126.96318,
+       37.43238
+      ],
+      [
+       126.978,
+       37.43186
+      ],
+      [
+       126.99282,
+       37.43238
+      ],
+      [
+       127.00752,
+       37.43392
+      ],
+      [
+       127.022,
+       37.43647
+      ],
+      [
+       127.03614,
+       37.44001
+      ],
+      [
+       127.04984,
+       37.44453
+      ],
+      [
+       127.063,
+       37.44997
+      ],
+      [
+       127.07551,
+       37.4563
+      ],
+      [
+       127.08727,
+       37.46348
+      ],
+      [
+       127.09821,
+       37.47145
+      ],
+      [
+       127.10823,
+       37.48014
+      ],
+      [
+       127.11725,
+       37.48949
+      ],
+      [
+       127.12522,
+       37.49943
+      ],
+      [
+       127.13207,
+       37.50989
+      ],
+      [
+       127.13775,
+       37.52078
+      ],
+      [
+       127.1422,
+       37.53202
+      ],
+      [
+       127.14541,
+       37.54353
+      ],
+      [
+       127.14735,
+       37.55522
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "fillOpacity": 0.18,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "label": "UNDER FIRE",
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.21656,
+      37.62209
+     ],
+     "text": "A QUESTION TO ANSWER WITHIN THE HOUR",
+     "color": "#FFD23F",
+     "t": 0.65
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-card",
+   "type": "chapter",
+   "start": 314.512,
+   "end": 318.212,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 04",
+   "title": "Forty minutes"
+  },
+  {
+   "id": "c4-m0",
+   "type": "region",
+   "start": 318.212,
+   "end": 328.105,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9374
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.48,
+     "center": [
+      126.99,
+      37.9149
+     ],
+     "widthKm": 255.0
+    },
+    {
+     "t": 4.95,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 210.0
+    },
+    {
+     "t": 7.42,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 270.0
+    },
+    {
+     "t": 9.89,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 59.64,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.35
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.6,
+     "t1": 9.89,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.75,
+     "t1": 9.89,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.9,
+     "t1": 9.89,
+     "width": 3
+    },
+    {
+     "from": [
+      127.35,
+      38.1
+     ],
+     "to": [
+      127.046,
+      37.60304
+     ],
+     "color": "#FF7A1A",
+     "dashed": false,
+     "t0": 5.46,
+     "t1": 9.89,
+     "width": 3,
+     "label": "SALVOS IN 1 TO 2 MIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.25272
+     ],
+     "text": "MINUTE 0: THE SHELTERS OPEN",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      127.32983,
+      38.25272
+     ],
+     "text": "KOKSAN GUNS: 2 ROUNDS / 5 MIN",
+     "color": "#FF3B3B",
+     "t": 1.06
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m10",
+   "type": "region",
+   "start": 328.105,
+   "end": 334.784,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.8023
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      126.99,
+      37.8623
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 4.45,
+     "center": [
+      126.99,
+      37.9224
+     ],
+     "widthKm": 226.7
+    },
+    {
+     "t": 6.68,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 280.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+10:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 14.97,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.978,
+      37.38682
+     ],
+     "kind": "base",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "ALLIED COUNTER-BATTERY",
+     "t": 3.66
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      126.55,
+      38.03
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.2,
+     "t1": 6.0,
+     "width": 3
+    },
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      126.85,
+      38.08
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.4,
+     "t1": 6.0,
+     "width": 3
+    },
+    {
+     "from": [
+      126.92133,
+      37.40484
+     ],
+     "to": [
+      127.15,
+      38.05
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.6,
+     "t1": 6.0,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      38.38786
+     ],
+     "text": "MINUTE 10",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.55639,
+      38.20768
+     ],
+     "text": "ONE MODEL: COUNTER-FIRE BEGINS",
+     "color": "#FFD23F",
+     "t": 2.16
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m10b",
+   "type": "region",
+   "start": 334.784,
+   "end": 343.265,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.0275
+    ],
+    "widthKm": 220.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 4.24,
+     "center": [
+      127.1033,
+      38.0906
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 8.48,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+11:40",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 23.58,
+   "cities": [
+    {
+     "at": [
+      126.49298,
+      37.99396
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SHELTER DISABLED: ABOUT 2 IN 3",
+     "t": 2.51
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "t": 2.81
+    },
+    {
+     "at": [
+      127.20704,
+      38.08604
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "t": 3.11
+    },
+    {
+     "at": [
+      127.49223,
+      37.95991
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.4329
+     ],
+     "text": "GUIDED ROCKETS HIT SHELTERS",
+     "color": "#3ED6C8",
+     "t": 0.13
+    },
+    {
+     "at": [
+      127.55639,
+      38.34281
+     ],
+     "text": "RADAR FINDS HALF THE MOBILE GUNS",
+     "color": "#FFD23F",
+     "t": 5.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m20",
+   "type": "region",
+   "start": 343.265,
+   "end": 347.441,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.8924
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 4.18,
+     "center": [
+      126.99,
+      37.8023
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+20:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 14.37,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 4.18,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.45,
+     "t1": 4.18,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.6,
+     "t1": 4.18,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.65017,
+      38.16263
+     ],
+     "text": "MINUTE 20",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.32983,
+      38.16263
+     ],
+     "text": "THE SHELTERS STILL FIRE",
+     "color": "#FF3B3B",
+     "t": 2.61
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-2010",
+   "type": "region",
+   "start": 347.441,
+   "end": 354.63,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     126.2674,
+     37.7601
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.2674,
+      37.7601
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 3.6,
+     "center": [
+      126.0972,
+      37.7601
+     ],
+     "widthKm": 305.0
+    },
+    {
+     "t": 7.19,
+     "center": [
+      125.927,
+      37.7601
+     ],
+     "widthKm": 250.0
+    }
+   ],
+   "source": "Wikipedia and PBS NewsHour on the Yeonpyeong bombardment",
+   "cities": [
+    {
+     "at": [
+      125.7,
+      37.67
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YEONPYEONG, 2010",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.60791,
+      38.21054
+     ],
+     "text": "THE REAL RECORD OF 2010",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      126.7214,
+      37.21955
+     ],
+     "text": "FIRST RETURN FIRE LANDED LATE",
+     "color": "#FFD23F",
+     "t": 4.21
+    },
+    {
+     "at": [
+      125.24605,
+      37.12946
+     ],
+     "text": "AND IN THE WRONG PLACE",
+     "color": "#FF3B3B",
+     "t": 5.47
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-slow",
+   "type": "region",
+   "start": 354.63,
+   "end": 359.265,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9374
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      126.99,
+      37.9689
+     ],
+     "widthKm": 285.0
+    },
+    {
+     "t": 4.63,
+     "center": [
+      126.99,
+      38.0005
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 151.02,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.35,
+     "t1": 4.63,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.5,
+     "t1": 4.63,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.99,
+      38.29777
+     ],
+     "text": "IN OUR SIMULATION: SILENCED TOO SLOWLY",
+     "color": "#FFD23F",
+     "t": 2.1
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-m40",
+   "type": "region",
+   "start": 359.265,
+   "end": 366.79,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9825
+    ],
+    "widthKm": 400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 2.5,
+     "center": [
+      127.0433,
+      38.1716
+     ],
+     "widthKm": 533.3
+    },
+    {
+     "t": 5.01,
+     "center": [
+      127.0967,
+      38.3608
+     ],
+     "widthKm": 666.7
+    },
+    {
+     "t": 7.53,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+40:00",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 3.99,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 6.56
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 7.53,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.35,
+     "t1": 7.53,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.5,
+     "t1": 7.53,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.99,
+      38.47795
+     ],
+     "text": "MINUTE 40: WE ASSUME THE ARTILLERY FAILS",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      128.29864,
+      39.27072
+     ],
+     "text": "ONE STUDY: IF IT COLLAPSES",
+     "color": "#FFD23F",
+     "t": 6.35
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-judge",
+   "type": "region",
+   "start": 366.79,
+   "end": 376.442,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.2125,
+     38.7497
+    ],
+    "widthKm": 520.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.2125,
+      38.7497
+     ],
+     "widthKm": 520.0
+    },
+    {
+     "t": 3.22,
+     "center": [
+      126.0583,
+      38.9299
+     ],
+     "widthKm": 393.3
+    },
+    {
+     "t": 6.43,
+     "center": [
+      125.9042,
+      39.02
+     ],
+     "widthKm": 370.0
+    },
+    {
+     "t": 9.65,
+     "center": [
+      125.75,
+      39.02
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+40:30",
+   "clockLabel": "SINCE FIRST SHELL",
+   "clockRate": 7.25,
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.05
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "km": 18,
+     "color": "#FF3B3B",
+     "t": 6.62,
+     "dashed": false,
+     "label": "COMMAND UNDER THREAT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.90624,
+      39.56054
+     ],
+     "text": "PRESSURE TO USE NUCLEAR WEAPONS",
+     "color": "#FF3B3B",
+     "t": 2.32
+    },
+    {
+     "at": [
+      126.90624,
+      38.47946
+     ],
+     "text": "IN OUR SIMULATION: THEY JUDGE THE THREAT",
+     "color": "#FFD23F",
+     "t": 6.62
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-launch",
+   "type": "region",
+   "start": 376.442,
+   "end": 384.92,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     39.2195
+    ],
+    "widthKm": 560.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.2195
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 2.83,
+     "center": [
+      127.3,
+      39.5798
+     ],
+     "widthKm": 406.7
+    },
+    {
+     "t": 5.65,
+     "center": [
+      127.3,
+      39.6399
+     ],
+     "widthKm": 380.0
+    },
+    {
+     "t": 8.48,
+     "center": [
+      127.3,
+      39.3996
+     ],
+     "widthKm": 480.0
+    }
+   ],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK AREA",
+     "t": 4.15
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "km": 18,
+     "color": "#FF3B3B",
+     "t": 3.53,
+     "dashed": false
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       127.45848,
+       38.94549
+      ]
+     ],
+     "t0": 3.53,
+     "t1": 8.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 3.55
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.24829,
+      40.48072
+     ],
+     "text": "02:10 IN THE MORNING",
+     "color": "#FFFFFF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      128.35171,
+      40.03027
+     ],
+     "text": "ONE MISSILE LEAVES",
+     "color": "#FF3B3B",
+     "t": 3.53
+    },
+    {
+     "at": [
+      128.35171,
+      39.35459
+     ],
+     "text": "ONE, NOT A SALVO",
+     "color": "#FFD23F",
+     "t": 7.55
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-kn23",
+   "type": "region",
+   "start": 384.92,
+   "end": 393.716,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     39.0393
+    ],
+    "widthKm": 560.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.0393
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 4.4,
+     "center": [
+      127.3,
+      38.724
+     ],
+     "widthKm": 680.0
+    },
+    {
+     "t": 8.8,
+     "center": [
+      127.3,
+      38.4087
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       127.28368,
+       39.64274
+      ],
+      [
+       127.14017,
+       38.61129
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.8,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS MISSILE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.46856,
+      40.03027
+     ],
+     "text": "KN-23 CLASS MISSILE",
+     "color": "#F2B01E",
+     "t": 0.35
+    },
+    {
+     "at": [
+      128.46856,
+      39.21946
+     ],
+     "text": "HWASAN-31 CLASS WARHEAD",
+     "color": "#FF3B3B",
+     "t": 4.63
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-10kt",
+   "type": "region",
+   "start": 393.716,
+   "end": 399.554,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     38.4087
+    ],
+    "widthKm": 800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      38.4087
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 2.91,
+     "center": [
+      127.225,
+      38.3892
+     ],
+     "widthKm": 850.0
+    },
+    {
+     "t": 5.84,
+     "center": [
+      127.15,
+      38.3698
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       127.23111,
+       39.26489
+      ],
+      [
+       127.13057,
+       38.54227
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.84,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      39.36081
+     ],
+     "text": "10 KILOTONS",
+     "color": "#FF3B3B",
+     "t": 0.05
+    },
+    {
+     "at": [
+      128.29864,
+      39.00045
+     ],
+     "text": "SOUTH KOREA'S MILITARY ESTIMATE",
+     "color": "#FFD23F",
+     "t": 2.01
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-unconf",
+   "type": "region",
+   "start": 399.554,
+   "end": 405.79,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     39.2195
+    ],
+    "widthKm": 460.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.2195
+     ],
+     "widthKm": 460.0
+    },
+    {
+     "t": 3.12,
+     "center": [
+      127.3,
+      39.3996
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 6.24,
+     "center": [
+      127.3,
+      39.5798
+     ],
+     "widthKm": 340.0
+    }
+   ],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK AREA",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.00114,
+      40.12036
+     ],
+     "text": "NO OUTSIDE CONFIRMATION",
+     "color": "#FFD23F",
+     "t": 0.05
+    },
+    {
+     "at": [
+      128.118,
+      39.48973
+     ],
+     "text": "WARHEAD ON A MISSILE: UNCONFIRMED",
+     "color": "#FFFFFF",
+     "t": 4.28
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-itis",
+   "type": "region",
+   "start": 405.79,
+   "end": 408.666,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.3,
+     39.5798
+    ],
+    "widthKm": 340.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.3,
+      39.5798
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 2.88,
+     "center": [
+      127.3,
+      39.2195
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SONDOK AREA",
+     "t": 0.05
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      127.3,
+      39.76
+     ],
+     "km": 12,
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.118,
+      40.03027
+     ],
+     "text": "IN OUR SIMULATION: IT HAS",
+     "color": "#FF3B3B",
+     "t": 0.2
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-yongsan",
+   "type": "city",
+   "start": 408.666,
+   "end": 413.931,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.5861
+    ],
+    "widthKm": 46.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.5861
+     ],
+     "widthKm": 46.0
+    },
+    {
+     "t": 2.63,
+     "center": [
+      126.99,
+      37.559
+     ],
+     "widthKm": 35.0
+    },
+    {
+     "t": 5.26,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.92203,
+      37.57705
+     ],
+     "text": "YONGSAN: THE TARGET",
+     "color": "#FF3B3B",
+     "t": 0.56
+    },
+    {
+     "at": [
+      127.04664,
+      37.49596
+     ],
+     "text": "HAN RIVER",
+     "color": "#6EA8FF",
+     "t": 4.02
+    }
+   ]
+  },
+  {
+   "id": "c4-chosen",
+   "type": "city",
+   "start": 413.931,
+   "end": 420.411,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 2.16,
+     "center": [
+      126.9673,
+      37.544
+     ],
+     "widthKm": 34.7
+    },
+    {
+     "t": 4.32,
+     "center": [
+      126.9673,
+      37.544
+     ],
+     "widthKm": 45.3
+    },
+    {
+     "t": 6.48,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 56.0
+    }
+   ],
+   "rings": [],
+   "clock": "02:10",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.89938,
+      37.58605
+     ],
+     "text": "CHOSEN: DENSE AND CENTRAL",
+     "color": "#FFD23F",
+     "t": 1.48
+    },
+    {
+     "at": [
+      127.08062,
+      37.46894
+     ],
+     "text": "NOT A PREDICTION",
+     "color": "#FFFFFF",
+     "t": 3.13
+    }
+   ]
+  },
+  {
+   "id": "c4-flight",
+   "type": "region",
+   "start": 420.411,
+   "end": 427.883,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.6401
+    ],
+    "widthKm": 780.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.6401
+     ],
+     "widthKm": 780.0
+    },
+    {
+     "t": 2.49,
+     "center": [
+      127.15,
+      38.52
+     ],
+     "widthKm": 660.0
+    },
+    {
+     "t": 4.98,
+     "center": [
+      127.0967,
+      38.3308
+     ],
+     "widthKm": 540.0
+    },
+    {
+     "t": 7.47,
+     "center": [
+      126.99,
+      38.0725
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 28.1,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 7.17,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS, 10 KT",
+     "t": 0.22
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.3,
+      39.76
+     ],
+     "to": [
+      126.99,
+      37.532
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.8,
+     "width": 2,
+     "label": "ABOUT 250 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      39.54099
+     ],
+     "text": "ENGINE: ABOUT 3.5 MINUTES",
+     "color": "#FFD23F",
+     "t": 4.76
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-noflight",
+   "type": "region",
+   "start": 427.883,
+   "end": 435.683,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.577
+    ],
+    "widthKm": 180.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.577
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 2.6,
+     "center": [
+      127.0655,
+      37.4269
+     ],
+     "widthKm": 273.3
+    },
+    {
+     "t": 5.2,
+     "center": [
+      127.0655,
+      37.3218
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 7.8,
+     "center": [
+      126.99,
+      37.2617
+     ],
+     "widthKm": 440.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YONGSAN",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.31033,
+      37.89236
+     ],
+     "text": "NO PUBLISHED FLIGHT TIME",
+     "color": "#FFFFFF",
+     "t": 0.19
+    },
+    {
+     "at": [
+      127.66967,
+      37.80227
+     ],
+     "text": "COULD ANYTHING SHOOT IT DOWN?",
+     "color": "#FFD23F",
+     "t": 4.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-layers",
+   "type": "region",
+   "start": 435.683,
+   "end": 443.23,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.0816
+    ],
+    "widthKm": 520.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.0816
+     ],
+     "widthKm": 520.0
+    },
+    {
+     "t": 2.52,
+     "center": [
+      127.141,
+      36.3608
+     ],
+     "widthKm": 640.0
+    },
+    {
+     "t": 5.03,
+     "center": [
+      127.2166,
+      35.7602
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 7.55,
+     "center": [
+      127.2166,
+      35.2797
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      128.17,
+      35.93
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "THAAD, SEONGJU",
+     "t": 0.09
+    },
+    {
+     "at": [
+      126.808,
+      37.3688
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "PATRIOTS (AREA)",
+     "t": 3.71
+    },
+    {
+     "at": [
+      127.182,
+      37.45889
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "M-SAM-II (AREA)",
+     "t": 6.31
+    },
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.08377,
+      37.26173
+     ],
+     "text": "LAYERS EXIST",
+     "color": "#FFFFFF",
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-thaad",
+   "type": "region",
+   "start": 443.23,
+   "end": 449.379,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.2552,
+     36.7296
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.2552,
+      36.7296
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.07,
+     "center": [
+      127.1989,
+      36.6395
+     ],
+     "widthKm": 630.0
+    },
+    {
+     "t": 6.15,
+     "center": [
+      127.1426,
+      36.5495
+     ],
+     "widthKm": 560.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      128.17,
+      35.93
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "THAAD, SEONGJU",
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.03,
+      37.09
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "OSAN",
+     "t": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      128.17,
+      35.93
+     ],
+     "to": [
+      127.03,
+      37.09
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 4.76,
+     "t1": 6.36,
+     "width": 4,
+     "label": "MOVED, MARCH"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.38137,
+      36.54946
+     ],
+     "text": "SIX THAAD LAUNCHERS MOVED",
+     "color": "#FFD23F",
+     "t": 1.46
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-lowfly",
+   "type": "region",
+   "start": 449.379,
+   "end": 458.225,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.2797
+    ],
+    "widthKm": 760.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.2797
+     ],
+     "widthKm": 760.0
+    },
+    {
+     "t": 2.95,
+     "center": [
+      127.0433,
+      38.0815
+     ],
+     "widthKm": 546.7
+    },
+    {
+     "t": 5.9,
+     "center": [
+      126.99,
+      37.8773
+     ],
+     "widthKm": 366.7
+    },
+    {
+     "t": 8.85,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 23.74,
+   "ships": [
+    {
+     "path": [
+      [
+       127.3,
+       39.76
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 8.55,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "KN-23 CLASS",
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.29864,
+      39.36081
+     ],
+     "text": "THE KN-23 FLIES LOW",
+     "color": "#F2B01E",
+     "t": 1.23
+    },
+    {
+     "at": [
+      128.29864,
+      38.91036
+     ],
+     "text": "THEN PULLS UP NEAR THE END",
+     "color": "#FF3B3B",
+     "t": 3.07
+    },
+    {
+     "at": [
+      127.66967,
+      37.26173
+     ],
+     "text": "INTERCEPTION FAILS: OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 6.93
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-norate",
+   "type": "region",
+   "start": 458.225,
+   "end": 464.492,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.577
+    ],
+    "widthKm": 160.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.577
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 3.13,
+     "center": [
+      126.99,
+      37.5545
+     ],
+     "widthKm": 210.0
+    },
+    {
+     "t": 6.27,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YONGSAN",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      37.89236
+     ],
+     "text": "NO INTERCEPT RATE PUBLISHED",
+     "color": "#FFFFFF",
+     "t": 1.08
+    },
+    {
+     "at": [
+      127.49975,
+      37.26173
+     ],
+     "text": "NOT A CLAIM ABOUT REAL LIFE",
+     "color": "#FFD23F",
+     "t": 3.75
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c4-washington",
+   "type": "globe",
+   "start": 464.492,
+   "end": 471.45,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 17.9,
+    "lon": -78.43
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 38,
+     "lon": 150,
+     "scale": 630
+    },
+    {
+     "t": 4.0,
+     "lat": 40,
+     "lon": 180,
+     "scale": 525
+    },
+    {
+     "t": 6.96,
+     "lat": 38,
+     "lon": -110,
+     "scale": 455
+    }
+   ],
+   "clock": "02:13",
+   "clockLabel": "DAY 03, SEOUL TIME",
+   "clockRate": 0,
+   "markers": [
+    {
+     "at": [
+      127.0,
+      37.5
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "SEOUL",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON",
+     "t": 1.1379999999999768
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      127.0,
+      37.5
+     ],
+     "t0": 4.9,
+     "t1": 6.76,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.3
+    }
+   ],
+   "caption": "A President has minutes."
+  },
+  {
+   "id": "c4-stops",
+   "type": "region",
+   "start": 471.45,
+   "end": 479.794,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     38.523
+    ],
+    "widthKm": 380.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      38.523
+     ],
+     "widthKm": 380.0
+    },
+    {
+     "t": 2.09,
+     "center": [
+      126.99,
+      38.2527
+     ],
+     "widthKm": 310.0
+    },
+    {
+     "t": 4.17,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 6.26,
+     "center": [
+      126.99,
+      37.8248
+     ],
+     "widthKm": 205.0
+    },
+    {
+     "t": 8.34,
+     "center": [
+      126.99,
+      37.6671
+     ],
+     "widthKm": 170.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+03:26",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       126.99,
+       38.61308
+      ],
+      [
+       126.99,
+       37.532
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.19,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.99,
+      37.532
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "YONGSAN",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.48025,
+      38.20768
+     ],
+     "text": "THE SIMULATION STOPS AT THE DECISION",
+     "color": "#FFD23F",
+     "t": 2.46
+    },
+    {
+     "at": [
+      127.49975,
+      37.75723
+     ],
+     "text": "02:13 AND 30 SECONDS",
+     "color": "#FF3B3B",
+     "t": 4.58
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c5-burst",
+   "type": "city",
+   "start": 479.794,
+   "end": 482.85,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 10.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 10.0
+    },
+    {
+     "t": 3.06,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "angle": 225
+    }
+   ],
+   "clock": "T+03:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.95602,
+      37.55002
+     ],
+     "text": "AIR BURST ABOVE YONGSAN",
+     "color": "#FFFFFF",
+     "t": 0.8
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 482.85,
+   "end": 486.723,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 3.2
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 3.2
+    },
+    {
+     "t": 3.87,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 2.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "T+03:33",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.9798,
+      37.53741
+     ],
+     "text": "FIREBALL: ABOUT 150 M ACROSS",
+     "color": "#FFFFFF",
+     "t": 1.14
+    }
+   ]
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 486.723,
+   "end": 492.251,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 3.6
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 2.77,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 3.0
+    },
+    {
+     "t": 5.53,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 2.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 2.73,
+     "angle": 225
+    }
+   ],
+   "clock": "T+03:38",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.0002,
+      37.53831
+     ],
+     "text": "20 PSI AT 300 M",
+     "color": "#FF7A1A",
+     "t": 0.31
+    }
+   ]
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 492.251,
+   "end": 497.09,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.42,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 5.1
+    },
+    {
+     "t": 4.84,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.26,
+     "angle": 225
+    }
+   ],
+   "clock": "T+03:44",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.96961,
+      37.54461
+     ],
+     "text": "5 PSI AT 1.5 KM",
+     "color": "#FF3B3B",
+     "t": 2.26
+    }
+   ]
+  },
+  {
+   "id": "c5-area",
+   "type": "city",
+   "start": 497.09,
+   "end": 506.067,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 4.6
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 4.6
+    },
+    {
+     "t": 4.49,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 6.5
+    },
+    {
+     "t": 8.98,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 7.5
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "T+03:50",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "zones": [
+    {
+     "points": [
+      [
+       127.00653,
+       37.532
+      ],
+      [
+       127.00646,
+       37.53315
+      ],
+      [
+       127.00628,
+       37.53428
+      ],
+      [
+       127.00596,
+       37.5354
+      ],
+      [
+       127.00553,
+       37.5365
+      ],
+      [
+       127.00498,
+       37.53755
+      ],
+      [
+       127.00431,
+       37.53857
+      ],
+      [
+       127.00354,
+       37.53954
+      ],
+      [
+       127.00266,
+       37.54045
+      ],
+      [
+       127.00169,
+       37.54129
+      ],
+      [
+       127.00062,
+       37.54207
+      ],
+      [
+       126.99948,
+       37.54277
+      ],
+      [
+       126.99826,
+       37.54338
+      ],
+      [
+       126.99698,
+       37.54391
+      ],
+      [
+       126.99565,
+       37.54435
+      ],
+      [
+       126.99428,
+       37.5447
+      ],
+      [
+       126.99287,
+       37.54494
+      ],
+      [
+       126.99144,
+       37.54509
+      ],
+      [
+       126.99,
+       37.54514
+      ],
+      [
+       126.98856,
+       37.54509
+      ],
+      [
+       126.98713,
+       37.54494
+      ],
+      [
+       126.98572,
+       37.5447
+      ],
+      [
+       126.98435,
+       37.54435
+      ],
+      [
+       126.98302,
+       37.54391
+      ],
+      [
+       126.98174,
+       37.54338
+      ],
+      [
+       126.98052,
+       37.54277
+      ],
+      [
+       126.97938,
+       37.54207
+      ],
+      [
+       126.97831,
+       37.54129
+      ],
+      [
+       126.97734,
+       37.54045
+      ],
+      [
+       126.97646,
+       37.53954
+      ],
+      [
+       126.97569,
+       37.53857
+      ],
+      [
+       126.97502,
+       37.53755
+      ],
+      [
+       126.97447,
+       37.5365
+      ],
+      [
+       126.97404,
+       37.5354
+      ],
+      [
+       126.97372,
+       37.53428
+      ],
+      [
+       126.97354,
+       37.53315
+      ],
+      [
+       126.97347,
+       37.532
+      ],
+      [
+       126.97354,
+       37.53085
+      ],
+      [
+       126.97372,
+       37.52972
+      ],
+      [
+       126.97404,
+       37.5286
+      ],
+      [
+       126.97447,
+       37.5275
+      ],
+      [
+       126.97502,
+       37.52645
+      ],
+      [
+       126.97569,
+       37.52543
+      ],
+      [
+       126.97646,
+       37.52446
+      ],
+      [
+       126.97734,
+       37.52355
+      ],
+      [
+       126.97831,
+       37.52271
+      ],
+      [
+       126.97938,
+       37.52193
+      ],
+      [
+       126.98052,
+       37.52123
+      ],
+      [
+       126.98174,
+       37.52062
+      ],
+      [
+       126.98302,
+       37.52009
+      ],
+      [
+       126.98435,
+       37.51965
+      ],
+      [
+       126.98572,
+       37.5193
+      ],
+      [
+       126.98713,
+       37.51906
+      ],
+      [
+       126.98856,
+       37.51891
+      ],
+      [
+       126.99,
+       37.51886
+      ],
+      [
+       126.99144,
+       37.51891
+      ],
+      [
+       126.99287,
+       37.51906
+      ],
+      [
+       126.99428,
+       37.5193
+      ],
+      [
+       126.99565,
+       37.51965
+      ],
+      [
+       126.99698,
+       37.52009
+      ],
+      [
+       126.99826,
+       37.52062
+      ],
+      [
+       126.99948,
+       37.52123
+      ],
+      [
+       127.00062,
+       37.52193
+      ],
+      [
+       127.00169,
+       37.52271
+      ],
+      [
+       127.00266,
+       37.52355
+      ],
+      [
+       127.00354,
+       37.52446
+      ],
+      [
+       127.00431,
+       37.52543
+      ],
+      [
+       127.00498,
+       37.52645
+      ],
+      [
+       127.00553,
+       37.5275
+      ],
+      [
+       127.00596,
+       37.5286
+      ],
+      [
+       127.00628,
+       37.52972
+      ],
+      [
+       127.00646,
+       37.53085
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 3.62,
+     "fillOpacity": 0.22,
+     "strokeWidth": 2.4,
+     "solid": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.96734,
+      37.54641
+     ],
+     "text": "BUILDINGS COLLAPSE OR ARE GUTTED",
+     "color": "#FFD23F",
+     "t": 1.38
+    },
+    {
+     "at": [
+      127.01039,
+      37.51759
+     ],
+     "text": "AREA INSIDE: 6.7 KM²",
+     "color": "#FF3B3B",
+     "t": 5.62
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 506.067,
+   "end": 512.268,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 7.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 7.0
+    },
+    {
+     "t": 3.1,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 6.2,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 5.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.64,
+     "angle": 225
+    }
+   ],
+   "clock": "T+04:05",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.01039,
+      37.54822
+     ],
+     "text": "THIRD-DEGREE BURNS: 1.6 KM",
+     "color": "#F2B01E",
+     "t": 2.84
+    }
+   ]
+  },
+  {
+   "id": "c5-1psi",
+   "type": "city",
+   "start": 512.268,
+   "end": 521.604,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 9.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 3.11,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 12.3
+    },
+    {
+     "t": 6.22,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 13.0
+    },
+    {
+     "t": 9.34,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 11.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 2.04,
+     "angle": 225
+    }
+   ],
+   "clock": "T+04:10",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      127.02965,
+      37.55723
+     ],
+     "text": "1 PSI AT 4 KM",
+     "color": "#3ED6C8",
+     "t": 2.04
+    },
+    {
+     "at": [
+      126.94469,
+      37.50497
+     ],
+     "text": "WINDOWS BREAK, THE GLASS FLIES",
+     "color": "#FFFFFF",
+     "t": 5.05
+    }
+   ]
+  },
+  {
+   "id": "c5-air",
+   "type": "city",
+   "start": 521.604,
+   "end": 526.21,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 12.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 2.31,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 4.61,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 20.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "T+04:20",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.9277,
+      37.57254
+     ],
+     "text": "AIR BURST: LIFTS LITTLE EARTH",
+     "color": "#FFFFFF",
+     "t": 2.57
+    }
+   ]
+  },
+  {
+   "id": "c5-nofall",
+   "type": "city",
+   "start": 526.21,
+   "end": 532.05,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.95,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 29.3
+    },
+    {
+     "t": 3.89,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 34.7
+    },
+    {
+     "t": 5.84,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 40.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "T+04:25",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      126.88805,
+      37.58605
+     ],
+     "text": "LITTLE LOCAL FALLOUT",
+     "color": "#FFD23F",
+     "t": 0.74
+    },
+    {
+     "at": [
+      127.09195,
+      37.46894
+     ],
+     "text": "WE GIVE NO DEATH TOLL",
+     "color": "#FFFFFF",
+     "t": 3.5
+    }
+   ]
+  },
+  {
+   "id": "c6-card",
+   "type": "chapter",
+   "start": 532.05,
+   "end": 535.75,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 06",
+   "title": "The day after"
+  },
+  {
+   "id": "c6-ring",
+   "type": "city",
+   "start": 535.75,
+   "end": 545.079,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 3.11,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 10.7
+    },
+    {
+     "t": 6.22,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 9.33,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "zones": [
+    {
+     "points": [
+      [
+       127.00653,
+       37.532
+      ],
+      [
+       127.00646,
+       37.53315
+      ],
+      [
+       127.00628,
+       37.53428
+      ],
+      [
+       127.00596,
+       37.5354
+      ],
+      [
+       127.00553,
+       37.5365
+      ],
+      [
+       127.00498,
+       37.53755
+      ],
+      [
+       127.00431,
+       37.53857
+      ],
+      [
+       127.00354,
+       37.53954
+      ],
+      [
+       127.00266,
+       37.54045
+      ],
+      [
+       127.00169,
+       37.54129
+      ],
+      [
+       127.00062,
+       37.54207
+      ],
+      [
+       126.99948,
+       37.54277
+      ],
+      [
+       126.99826,
+       37.54338
+      ],
+      [
+       126.99698,
+       37.54391
+      ],
+      [
+       126.99565,
+       37.54435
+      ],
+      [
+       126.99428,
+       37.5447
+      ],
+      [
+       126.99287,
+       37.54494
+      ],
+      [
+       126.99144,
+       37.54509
+      ],
+      [
+       126.99,
+       37.54514
+      ],
+      [
+       126.98856,
+       37.54509
+      ],
+      [
+       126.98713,
+       37.54494
+      ],
+      [
+       126.98572,
+       37.5447
+      ],
+      [
+       126.98435,
+       37.54435
+      ],
+      [
+       126.98302,
+       37.54391
+      ],
+      [
+       126.98174,
+       37.54338
+      ],
+      [
+       126.98052,
+       37.54277
+      ],
+      [
+       126.97938,
+       37.54207
+      ],
+      [
+       126.97831,
+       37.54129
+      ],
+      [
+       126.97734,
+       37.54045
+      ],
+      [
+       126.97646,
+       37.53954
+      ],
+      [
+       126.97569,
+       37.53857
+      ],
+      [
+       126.97502,
+       37.53755
+      ],
+      [
+       126.97447,
+       37.5365
+      ],
+      [
+       126.97404,
+       37.5354
+      ],
+      [
+       126.97372,
+       37.53428
+      ],
+      [
+       126.97354,
+       37.53315
+      ],
+      [
+       126.97347,
+       37.532
+      ],
+      [
+       126.97354,
+       37.53085
+      ],
+      [
+       126.97372,
+       37.52972
+      ],
+      [
+       126.97404,
+       37.5286
+      ],
+      [
+       126.97447,
+       37.5275
+      ],
+      [
+       126.97502,
+       37.52645
+      ],
+      [
+       126.97569,
+       37.52543
+      ],
+      [
+       126.97646,
+       37.52446
+      ],
+      [
+       126.97734,
+       37.52355
+      ],
+      [
+       126.97831,
+       37.52271
+      ],
+      [
+       126.97938,
+       37.52193
+      ],
+      [
+       126.98052,
+       37.52123
+      ],
+      [
+       126.98174,
+       37.52062
+      ],
+      [
+       126.98302,
+       37.52009
+      ],
+      [
+       126.98435,
+       37.51965
+      ],
+      [
+       126.98572,
+       37.5193
+      ],
+      [
+       126.98713,
+       37.51906
+      ],
+      [
+       126.98856,
+       37.51891
+      ],
+      [
+       126.99,
+       37.51886
+      ],
+      [
+       126.99144,
+       37.51891
+      ],
+      [
+       126.99287,
+       37.51906
+      ],
+      [
+       126.99428,
+       37.5193
+      ],
+      [
+       126.99565,
+       37.51965
+      ],
+      [
+       126.99698,
+       37.52009
+      ],
+      [
+       126.99826,
+       37.52062
+      ],
+      [
+       126.99948,
+       37.52123
+      ],
+      [
+       127.00062,
+       37.52193
+      ],
+      [
+       127.00169,
+       37.52271
+      ],
+      [
+       127.00266,
+       37.52355
+      ],
+      [
+       127.00354,
+       37.52446
+      ],
+      [
+       127.00431,
+       37.52543
+      ],
+      [
+       127.00498,
+       37.52645
+      ],
+      [
+       127.00553,
+       37.5275
+      ],
+      [
+       127.00596,
+       37.5286
+      ],
+      [
+       127.00628,
+       37.52972
+      ],
+      [
+       127.00646,
+       37.53085
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "fillOpacity": 0.3,
+     "strokeWidth": 3,
+     "solid": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.94469,
+      37.55903
+     ],
+     "text": "WHAT REMAINS IS A RING",
+     "color": "#FFFFFF",
+     "t": 1.4
+    },
+    {
+     "at": [
+      127.02965,
+      37.50497
+     ],
+     "text": "WRECKED AND BURNING: 6.7 KM²",
+     "color": "#FF3B3B",
+     "t": 4.4
+    }
+   ]
+  },
+  {
+   "id": "c6-name",
+   "type": "city",
+   "start": 545.079,
+   "end": 553.651,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 9.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 4.29,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 15.0
+    },
+    {
+     "t": 8.57,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 20.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.9277,
+      37.57254
+     ],
+     "text": "WE NAME THE RINGS, NOTHING MORE",
+     "color": "#FFFFFF",
+     "t": 0.13
+    },
+    {
+     "at": [
+      127.0523,
+      37.49146
+     ],
+     "text": "THE ENGINE MODELS BLAST AND HEAT",
+     "color": "#FFD23F",
+     "t": 3.73
+    },
+    {
+     "at": [
+      126.92203,
+      37.49146
+     ],
+     "text": "NOT WHAT FAILS INSIDE THEM",
+     "color": "#FFFFFF",
+     "t": 6.37
+    }
+   ]
+  },
+  {
+   "id": "c6-plume",
+   "type": "region",
+   "start": 553.651,
+   "end": 560.417,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.2166,
+     37.532
+    ],
+    "widthKm": 170.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.2166,
+      37.532
+     ],
+     "widthKm": 170.0
+    },
+    {
+     "t": 3.38,
+     "center": [
+      127.2449,
+      37.532
+     ],
+     "widthKm": 205.0
+    },
+    {
+     "t": 6.77,
+     "center": [
+      127.2732,
+      37.532
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "plume": {
+    "at": [
+     126.99,
+     37.532
+    ],
+    "bearing": 90,
+    "lengthKm": 30,
+    "widthKm": 6,
+    "t0": 1.16,
+    "t1": 11.77,
+    "color": "#FF7A1A",
+    "label": "THIN PLUME"
+   },
+   "zones": [
+    {
+     "points": [
+      [
+       127.00653,
+       37.532
+      ],
+      [
+       127.00646,
+       37.53315
+      ],
+      [
+       127.00628,
+       37.53428
+      ],
+      [
+       127.00596,
+       37.5354
+      ],
+      [
+       127.00553,
+       37.5365
+      ],
+      [
+       127.00498,
+       37.53755
+      ],
+      [
+       127.00431,
+       37.53857
+      ],
+      [
+       127.00354,
+       37.53954
+      ],
+      [
+       127.00266,
+       37.54045
+      ],
+      [
+       127.00169,
+       37.54129
+      ],
+      [
+       127.00062,
+       37.54207
+      ],
+      [
+       126.99948,
+       37.54277
+      ],
+      [
+       126.99826,
+       37.54338
+      ],
+      [
+       126.99698,
+       37.54391
+      ],
+      [
+       126.99565,
+       37.54435
+      ],
+      [
+       126.99428,
+       37.5447
+      ],
+      [
+       126.99287,
+       37.54494
+      ],
+      [
+       126.99144,
+       37.54509
+      ],
+      [
+       126.99,
+       37.54514
+      ],
+      [
+       126.98856,
+       37.54509
+      ],
+      [
+       126.98713,
+       37.54494
+      ],
+      [
+       126.98572,
+       37.5447
+      ],
+      [
+       126.98435,
+       37.54435
+      ],
+      [
+       126.98302,
+       37.54391
+      ],
+      [
+       126.98174,
+       37.54338
+      ],
+      [
+       126.98052,
+       37.54277
+      ],
+      [
+       126.97938,
+       37.54207
+      ],
+      [
+       126.97831,
+       37.54129
+      ],
+      [
+       126.97734,
+       37.54045
+      ],
+      [
+       126.97646,
+       37.53954
+      ],
+      [
+       126.97569,
+       37.53857
+      ],
+      [
+       126.97502,
+       37.53755
+      ],
+      [
+       126.97447,
+       37.5365
+      ],
+      [
+       126.97404,
+       37.5354
+      ],
+      [
+       126.97372,
+       37.53428
+      ],
+      [
+       126.97354,
+       37.53315
+      ],
+      [
+       126.97347,
+       37.532
+      ],
+      [
+       126.97354,
+       37.53085
+      ],
+      [
+       126.97372,
+       37.52972
+      ],
+      [
+       126.97404,
+       37.5286
+      ],
+      [
+       126.97447,
+       37.5275
+      ],
+      [
+       126.97502,
+       37.52645
+      ],
+      [
+       126.97569,
+       37.52543
+      ],
+      [
+       126.97646,
+       37.52446
+      ],
+      [
+       126.97734,
+       37.52355
+      ],
+      [
+       126.97831,
+       37.52271
+      ],
+      [
+       126.97938,
+       37.52193
+      ],
+      [
+       126.98052,
+       37.52123
+      ],
+      [
+       126.98174,
+       37.52062
+      ],
+      [
+       126.98302,
+       37.52009
+      ],
+      [
+       126.98435,
+       37.51965
+      ],
+      [
+       126.98572,
+       37.5193
+      ],
+      [
+       126.98713,
+       37.51906
+      ],
+      [
+       126.98856,
+       37.51891
+      ],
+      [
+       126.99,
+       37.51886
+      ],
+      [
+       126.99144,
+       37.51891
+      ],
+      [
+       126.99287,
+       37.51906
+      ],
+      [
+       126.99428,
+       37.5193
+      ],
+      [
+       126.99565,
+       37.51965
+      ],
+      [
+       126.99698,
+       37.52009
+      ],
+      [
+       126.99826,
+       37.52062
+      ],
+      [
+       126.99948,
+       37.52123
+      ],
+      [
+       127.00062,
+       37.52193
+      ],
+      [
+       127.00169,
+       37.52271
+      ],
+      [
+       127.00266,
+       37.52355
+      ],
+      [
+       127.00354,
+       37.52446
+      ],
+      [
+       127.00431,
+       37.52543
+      ],
+      [
+       127.00498,
+       37.52645
+      ],
+      [
+       127.00553,
+       37.5275
+      ],
+      [
+       127.00596,
+       37.5286
+      ],
+      [
+       127.00628,
+       37.52972
+      ],
+      [
+       127.00646,
+       37.53085
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "fillOpacity": 0.3,
+     "strokeWidth": 3,
+     "solid": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.65017,
+      37.71218
+     ],
+     "text": "A LIGHT WESTERLY: OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 3.18
+    },
+    {
+     "at": [
+      126.65017,
+      37.44191
+     ],
+     "text": "NOT A FORECAST",
+     "color": "#FFFFFF",
+     "t": 5.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-lean",
+   "type": "region",
+   "start": 560.417,
+   "end": 564.779,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.2732,
+     37.532
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.2732,
+      37.532
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 2.18,
+     "center": [
+      127.3015,
+      37.532
+     ],
+     "widthKm": 205.0
+    },
+    {
+     "t": 4.36,
+     "center": [
+      127.3298,
+      37.532
+     ],
+     "widthKm": 170.0
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "plume": {
+    "at": [
+     126.99,
+     37.532
+    ],
+    "bearing": 90,
+    "lengthKm": 30,
+    "widthKm": 6,
+    "t0": -560.42,
+    "t1": 0.0,
+    "color": "#FF7A1A",
+    "label": "THIN PLUME"
+   },
+   "cities": [
+    {
+     "at": [
+      127.03,
+      37.5
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "GANGNAM",
+     "t": 2.17
+    },
+    {
+     "at": [
+      127.35,
+      37.45
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "GYEONGGI",
+     "t": 3.03
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.2732,
+      37.75723
+     ],
+     "text": "LEANS EAST",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-guns",
+   "type": "region",
+   "start": 564.779,
+   "end": 568.31,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9825
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 1.76,
+     "center": [
+      126.99,
+      38.005
+     ],
+     "widthKm": 210.0
+    },
+    {
+     "t": 3.53,
+     "center": [
+      126.99,
+      38.0275
+     ],
+     "widthKm": 180.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.4
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.55
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.7
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.53689,
+      38.38786
+     ],
+     "text": "THE GUNS HAVE NOT MOVED",
+     "color": "#FF3B3B",
+     "t": 1.53
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-shelters",
+   "type": "region",
+   "start": 568.31,
+   "end": 574.339,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.9825
+    ],
+    "widthKm": 180.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 2.01,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 233.3
+    },
+    {
+     "t": 4.02,
+     "center": [
+      126.99,
+      37.8623
+     ],
+     "widthKm": 246.7
+    },
+    {
+     "t": 6.03,
+     "center": [
+      126.99,
+      37.8924
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.02,
+     "t1": 6.03,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.17,
+     "t1": 6.03,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.32,
+     "t1": 6.03,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.59353,
+      38.25272
+     ],
+     "text": "THE SAME SHELTERS STILL POINT AT SEOUL",
+     "color": "#FF3B3B",
+     "t": 0.24
+    },
+    {
+     "at": [
+      127.44311,
+      37.89236
+     ],
+     "text": "30 TO 50 KM FROM THE LINE",
+     "color": "#FFD23F",
+     "t": 3.02
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-people",
+   "type": "city",
+   "start": 574.339,
+   "end": 579.11,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.568
+    ],
+    "widthKm": 50.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.568
+     ],
+     "widthKm": 50.0
+    },
+    {
+     "t": 2.38,
+     "center": [
+      126.99,
+      37.559
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 4.77,
+     "center": [
+      126.99,
+      37.55
+     ],
+     "widthKm": 30.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.87672,
+      37.64011
+     ],
+     "text": "ABOUT 9.5 MILLION LIVE IN SEOUL",
+     "color": "#FFFFFF",
+     "t": 0.15
+    },
+    {
+     "at": [
+      127.08062,
+      37.45993
+     ],
+     "text": "PANIC: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 4.19
+    }
+   ]
+  },
+  {
+   "id": "c6-roads",
+   "type": "city",
+   "start": 579.11,
+   "end": 584.46,
+   "tag": "SIMULATION",
+   "city": "seoul",
+   "view": {
+    "center": [
+     126.99,
+     37.55
+    ],
+    "widthKm": 30.0
+   },
+   "gz": [
+    126.99,
+    37.532
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.55
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 2.68,
+     "center": [
+      126.99,
+      37.541
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 5.35,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 50.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 225
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 225
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      126.89938,
+      37.61308
+     ],
+     "text": "TRAFFIC ON THE ROADS: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.08062,
+      37.45993
+     ],
+     "text": "WE DO NOT SAY HOW MANY LEAVE",
+     "color": "#FFFFFF",
+     "t": 2.3
+    }
+   ]
+  },
+  {
+   "id": "c6-choice",
+   "type": "region",
+   "start": 584.46,
+   "end": 592.57,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.3698
+    ],
+    "widthKm": 760.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.3698
+     ],
+     "widthKm": 760.0
+    },
+    {
+     "t": 2.7,
+     "center": [
+      127.0433,
+      38.0515
+     ],
+     "widthKm": 473.3
+    },
+    {
+     "t": 5.41,
+     "center": [
+      126.99,
+      37.9074
+     ],
+     "widthKm": 306.7
+    },
+    {
+     "t": 8.11,
+     "center": [
+      126.99,
+      37.9374
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 4.71
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 4.86
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 5.01
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.05
+    },
+    {
+     "at": [
+      126.978,
+      36.48592
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ALLIANCE",
+     "t": 0.67
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.944,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.71,
+     "t1": 8.11,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.59403
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.86,
+     "t1": 8.11,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.012,
+      37.567
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 6.01,
+     "t1": 8.11,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.31033,
+      38.34281
+     ],
+     "text": "A CHOICE WITH NO CLEAN ANSWER",
+     "color": "#FFFFFF",
+     "t": 1.85
+    },
+    {
+     "at": [
+      127.66967,
+      38.07254
+     ],
+     "text": "REPLY WHILE THE SHELLS STILL FALL?",
+     "color": "#FFD23F",
+     "t": 4.18
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-pressure",
+   "type": "region",
+   "start": 592.57,
+   "end": 600.292,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.3281,
+     38.7497
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.3281,
+      38.7497
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 3.86,
+     "center": [
+      126.0969,
+      39.02
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 7.72,
+     "center": [
+      125.9813,
+      39.02
+     ],
+     "widthKm": 470.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "PYONGYANG",
+     "t": 0.05
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      125.75,
+      39.02
+     ],
+     "km": 20,
+     "color": "#FF3B3B",
+     "t": 4.8,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.02186,
+      39.65063
+     ],
+     "text": "ONE STUDY: IF THE GUNS FAIL",
+     "color": "#FFD23F",
+     "t": 1.36
+    },
+    {
+     "at": [
+      127.02186,
+      38.38937
+     ],
+     "text": "PRESSURE TO USE NUCLEAR WEAPONS",
+     "color": "#FF3B3B",
+     "t": 4.8
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6-notmodelled",
+   "type": "region",
+   "start": 600.292,
+   "end": 609.46,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.15,
+     38.3698
+    ],
+    "widthKm": 1900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      127.15,
+      38.3698
+     ],
+     "widthKm": 1900.0
+    },
+    {
+     "t": 4.59,
+     "center": [
+      128.2986,
+      39.4509
+     ],
+     "widthKm": 2500.0
+    },
+    {
+     "t": 9.17,
+     "center": [
+      127.15,
+      38.55
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "156",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.05)"
+    },
+    {
+     "iso": "643",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.05)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.05)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.15,
+      38.64009
+     ],
+     "text": "EMP: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 1.52
+    },
+    {
+     "at": [
+      116.0,
+      41.0
+     ],
+     "text": "CHINA?",
+     "color": "#FFFFFF",
+     "t": 3.58
+    },
+    {
+     "at": [
+      134.0,
+      47.0
+     ],
+     "text": "RUSSIA?",
+     "color": "#FFFFFF",
+     "t": 4.14
+    },
+    {
+     "at": [
+      137.5,
+      36.0
+     ],
+     "text": "JAPAN?",
+     "color": "#FFFFFF",
+     "t": 4.68
+    },
+    {
+     "at": [
+      127.15,
+      36.29775
+     ],
+     "text": "NOT IN OUR NUMBERS",
+     "color": "#FF3B3B",
+     "t": 6.32
+    }
+   ]
+  },
+  {
+   "id": "c6-still",
+   "type": "region",
+   "start": 609.46,
+   "end": 617.331,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     126.99,
+     37.532
+    ],
+    "widthKm": 120.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      126.99,
+      37.532
+     ],
+     "widthKm": 120.0
+    },
+    {
+     "t": 2.62,
+     "center": [
+      126.99,
+      37.7722
+     ],
+     "widthKm": 193.3
+    },
+    {
+     "t": 5.25,
+     "center": [
+      126.99,
+      37.9825
+     ],
+     "widthKm": 263.3
+    },
+    {
+     "t": 7.87,
+     "center": [
+      126.99,
+      38.1626
+     ],
+     "widthKm": 330.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "SOUTH KOREA",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "DAY 03",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "zones": [
+    {
+     "points": [
+      [
+       127.00653,
+       37.532
+      ],
+      [
+       127.00646,
+       37.53315
+      ],
+      [
+       127.00628,
+       37.53428
+      ],
+      [
+       127.00596,
+       37.5354
+      ],
+      [
+       127.00553,
+       37.5365
+      ],
+      [
+       127.00498,
+       37.53755
+      ],
+      [
+       127.00431,
+       37.53857
+      ],
+      [
+       127.00354,
+       37.53954
+      ],
+      [
+       127.00266,
+       37.54045
+      ],
+      [
+       127.00169,
+       37.54129
+      ],
+      [
+       127.00062,
+       37.54207
+      ],
+      [
+       126.99948,
+       37.54277
+      ],
+      [
+       126.99826,
+       37.54338
+      ],
+      [
+       126.99698,
+       37.54391
+      ],
+      [
+       126.99565,
+       37.54435
+      ],
+      [
+       126.99428,
+       37.5447
+      ],
+      [
+       126.99287,
+       37.54494
+      ],
+      [
+       126.99144,
+       37.54509
+      ],
+      [
+       126.99,
+       37.54514
+      ],
+      [
+       126.98856,
+       37.54509
+      ],
+      [
+       126.98713,
+       37.54494
+      ],
+      [
+       126.98572,
+       37.5447
+      ],
+      [
+       126.98435,
+       37.54435
+      ],
+      [
+       126.98302,
+       37.54391
+      ],
+      [
+       126.98174,
+       37.54338
+      ],
+      [
+       126.98052,
+       37.54277
+      ],
+      [
+       126.97938,
+       37.54207
+      ],
+      [
+       126.97831,
+       37.54129
+      ],
+      [
+       126.97734,
+       37.54045
+      ],
+      [
+       126.97646,
+       37.53954
+      ],
+      [
+       126.97569,
+       37.53857
+      ],
+      [
+       126.97502,
+       37.53755
+      ],
+      [
+       126.97447,
+       37.5365
+      ],
+      [
+       126.97404,
+       37.5354
+      ],
+      [
+       126.97372,
+       37.53428
+      ],
+      [
+       126.97354,
+       37.53315
+      ],
+      [
+       126.97347,
+       37.532
+      ],
+      [
+       126.97354,
+       37.53085
+      ],
+      [
+       126.97372,
+       37.52972
+      ],
+      [
+       126.97404,
+       37.5286
+      ],
+      [
+       126.97447,
+       37.5275
+      ],
+      [
+       126.97502,
+       37.52645
+      ],
+      [
+       126.97569,
+       37.52543
+      ],
+      [
+       126.97646,
+       37.52446
+      ],
+      [
+       126.97734,
+       37.52355
+      ],
+      [
+       126.97831,
+       37.52271
+      ],
+      [
+       126.97938,
+       37.52193
+      ],
+      [
+       126.98052,
+       37.52123
+      ],
+      [
+       126.98174,
+       37.52062
+      ],
+      [
+       126.98302,
+       37.52009
+      ],
+      [
+       126.98435,
+       37.51965
+      ],
+      [
+       126.98572,
+       37.5193
+      ],
+      [
+       126.98713,
+       37.51906
+      ],
+      [
+       126.98856,
+       37.51891
+      ],
+      [
+       126.99,
+       37.51886
+      ],
+      [
+       126.99144,
+       37.51891
+      ],
+      [
+       126.99287,
+       37.51906
+      ],
+      [
+       126.99428,
+       37.5193
+      ],
+      [
+       126.99565,
+       37.51965
+      ],
+      [
+       126.99698,
+       37.52009
+      ],
+      [
+       126.99826,
+       37.52062
+      ],
+      [
+       126.99948,
+       37.52123
+      ],
+      [
+       127.00062,
+       37.52193
+      ],
+      [
+       127.00169,
+       37.52271
+      ],
+      [
+       127.00266,
+       37.52355
+      ],
+      [
+       127.00354,
+       37.52446
+      ],
+      [
+       127.00431,
+       37.52543
+      ],
+      [
+       127.00498,
+       37.52645
+      ],
+      [
+       127.00553,
+       37.5275
+      ],
+      [
+       127.00596,
+       37.5286
+      ],
+      [
+       127.00628,
+       37.52972
+      ],
+      [
+       127.00646,
+       37.53085
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "fillOpacity": 0.3,
+     "strokeWidth": 3,
+     "solid": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      126.55,
+      38.03
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "GUNS (APPROX.)",
+     "t": 2.9
+    },
+    {
+     "at": [
+      126.85,
+      38.08
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 3.05
+    },
+    {
+     "at": [
+      127.15,
+      38.05
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 3.2
+    },
+    {
+     "at": [
+      126.978,
+      37.567
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "SEOUL",
+     "t": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      126.55,
+      38.03
+     ],
+     "to": [
+      126.94397,
+      37.63907
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.37,
+     "t1": 7.87,
+     "width": 3
+    },
+    {
+     "from": [
+      126.85,
+      38.08
+     ],
+     "to": [
+      126.978,
+      37.6661
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.52,
+     "t1": 7.87,
+     "width": 3
+    },
+    {
+     "from": [
+      127.15,
+      38.05
+     ],
+     "to": [
+      127.01203,
+      37.63907
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 5.67,
+     "t1": 7.87,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      126.7068,
+      37.66714
+     ],
+     "text": "BEYOND THE RINGS, SEOUL IS STILL THERE",
+     "color": "#3ED6C8",
+     "t": 1.01
+    },
+    {
+     "at": [
+      127.21656,
+      38.4329
+     ],
+     "text": "FURTHER NORTH: THE GUNS ARE STILL LOADED",
+     "color": "#FF3B3B",
+     "t": 2.9
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "410",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "endslate",
+   "start": 617.331,
+   "end": 634.26,
+   "tag": "",
+   "title": "Next scenario",
+   "line": "The first fifteen minutes after a nuclear warning: what a city does and does not have time to do."
+  }
+ ],
+ "narration": "episodes/023-seoul-artillery-shield-north-korea/narration.wav"
+}
