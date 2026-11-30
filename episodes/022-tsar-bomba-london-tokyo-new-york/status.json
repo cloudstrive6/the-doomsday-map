@@ -54,7 +54,17 @@
       "stage": "packaged",
       "note": "packaged",
       "at": "2026-11-30T00:02:10+00:00"
+    },
+    {
+      "stage": "rendered",
+      "note": "https://github.com/cloudstrive6/the-doomsday-map/actions/runs/46321808895",
+      "at": "2026-11-30T00:21:42+00:00"
+    },
+    {
+      "stage": "shotlisted",
+      "note": "held back 1 of 2: the director fixes every finding in review_final.md and qc.json, then the visual screener re-checks https://github.com/cloudstrive6/the-doomsday-map/actions/runs/46321808895",
+      "at": "2026-11-30T00:22:19+00:00"
     }
   ],
-  "stage": "packaged"
+  "stage": "shotlisted"
 }
