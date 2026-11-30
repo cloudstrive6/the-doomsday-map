@@ -94,7 +94,7 @@ At three hundred metres, the pressure reaches twenty pounds per square inch. [C4
 
 At one and a half kilometres, five pounds per square inch. Most ordinary buildings collapse or are gutted. The area inside that ring is six point seven square kilometres. [C4]
 
-Out to one point six kilometres, the heat burns skin to the third degree, in seconds. [C4]
+Out to one point six kilometres, the heat burns skin to the third degree. [C4]
 
 At four kilometres, one pound per square inch. Windows break all the way out, and the glass flies. [C4]
 
