@@ -1,7 +1,7 @@
 {
   "built": "2026-12-01",
   "latest_snapshot": "2026-12-01",
-  "subscribers": 28,
+  "subscribers": 29,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0423,
-      "n": 11,
+      "median": 0.041999999999999996,
+      "n": 10,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 422.0,
-      "n": 32,
+      "median": 423,
+      "n": 31,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.505,
-      "n": 32,
+      "median": 62.580000000000005,
+      "n": 31,
       "met": false
     },
     "C1@28d": {
@@ -1690,8 +1690,8 @@
       "avd": 41,
       "hold": 1.541,
       "subs": 0,
-      "ctr": 0.0,
-      "impressions": 45
+      "ctr": null,
+      "impressions": null
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -1715,14 +1715,7 @@
       "horizon": 7,
       "due": "2026-12-01",
       "snapshot": "2026-12-01",
-      "status": "measured",
-      "views": null,
-      "avp": null,
-      "avd": null,
-      "hold": null,
-      "subs": null,
-      "ctr": 0.0424,
-      "impressions": 118
+      "status": "missing"
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -1752,8 +1745,8 @@
       "avd": 19,
       "hold": null,
       "subs": 2,
-      "ctr": 0.0,
-      "impressions": 53
+      "ctr": null,
+      "impressions": null
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -1777,14 +1770,7 @@
       "horizon": 7,
       "due": "2026-12-01",
       "snapshot": "2026-12-01",
-      "status": "measured",
-      "views": 44,
-      "avp": 47.62,
-      "avd": 20,
-      "hold": null,
-      "subs": 0,
-      "ctr": 0.0067,
-      "impressions": 150
+      "status": "missing"
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",

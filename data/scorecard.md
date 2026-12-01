@@ -2,18 +2,18 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 28 (target 50 by 2026-12-10)
+Subscribers: 29 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.2% | 11 | no |
+| C1 Long CTR | 7d | 5.0% | 4.2% | 10 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 422.0 | 32 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 63% | 32 | no |
+| C5a Shorts views | 7d | 300 | 423 | 31 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 63% | 31 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -51,7 +51,7 @@ Subscribers: 28 (target 50 by 2026-12-10)
 | 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
 | 014 | MHcEaOzJxHk | 7 | measured | - | 4.2% | 71 | - | - | - |
 | 014 | MHcEaOzJxHk | 28 | due 2026-12-21 | - | - | - | - | - | - |
-| 015 | ZMWCRJiL-iU | 7 | measured | - | 4.2% | 118 | - | - | - |
+| 015 | ZMWCRJiL-iU | 7 | missing | - | - | - | - | - | - |
 | 015 | ZMWCRJiL-iU | 28 | due 2026-12-22 | - | - | - | - | - | - |
 | 016 | JtzdHxpsX6M | 7 | due 2026-12-02 | - | - | - | - | - | - |
 | 016 | JtzdHxpsX6M | 28 | due 2026-12-23 | - | - | - | - | - | - |
@@ -156,7 +156,7 @@ Subscribers: 28 (target 50 by 2026-12-10)
 | 014 | fz72MisdI4s | 28 | due 2026-12-22 | - | - | - |
 | 015 | _1B_du-kjmc | 7 | measured | 209 | 64% | 19 |
 | 015 | _1B_du-kjmc | 28 | due 2026-12-22 | - | - | - |
-| 015 | 3FE2cKJi9eA | 7 | measured | 44 | 48% | 20 |
+| 015 | 3FE2cKJi9eA | 7 | missing | - | - | - |
 | 015 | 3FE2cKJi9eA | 28 | due 2026-12-22 | - | - | - |
 | 015 | m8LckkDhJdc | 7 | due 2026-12-02 | - | - | - |
 | 015 | m8LckkDhJdc | 28 | due 2026-12-23 | - | - | - |
