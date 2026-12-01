@@ -349,8 +349,9 @@ a, b = b, S("p03")
 Rg("open-notreal", a, b, [(offp(SEA, 0, 0), 240), (offp(SEA, 0, 60), 800)], clock="T+00:05", clockLabel="THE BURST", clockRate=1, burst={"at": SEA, "t": a - 6.0, "km": 10, "fade": 9},
    highlight=US_HL, cities=[mk(SEA, "SEATTLE", a + 0.3, BLUE, "dot", 8)], labels=[fl(offp(SEA, 0, 60), -0.28, 0.3, 700, "IT HAS NOT HAPPENED", W("p02", "not"), YELLOW)])
 a, b = S("p03"), W("p03", "fires")
-Rg("open-sub", a, b, [(offp(LAUNCH, 200, 0), 3600), (LAUNCH, 2000)], step=2.4, **STAT("T-13:18", "BEFORE THE BURST"), caption="Thirteen minutes earlier.",
-   cities=[mk(LAUNCH, "SUBMARINE (POSITION SIMULATED)", a + 0.3, WHITE, "sub", 9)], labels=[lb(offp(LAUNCH, -300, 380), "NORTH PACIFIC", a + 0.1, WHITE), lb(offp(LAUNCH, 300, -260), "07:30 PACIFIC TIME", W("p03", "North"), YELLOW)])
+Rg("open-sub", a, b, [(PC, 5400), (offp(PC, -500, 0), 3800)], step=2.4, **STAT("T-13:18", "BEFORE THE BURST"), caption="Thirteen minutes earlier.", highlight=US_HL,
+   lines=[ln(LAUNCH, SEA, a + 0.4, a + 2.0, YELLOW, None, True, 2)],
+   cities=[mk(LAUNCH, "SUBMARINE (POSITION SIMULATED)", a + 0.3, WHITE, "sub", 9), mk(SEA, "SEATTLE", a + 0.2, BLUE, "target", 8)], labels=[lb(offp(PC, 0, -800), "NORTH PACIFIC", a + 0.1, WHITE), lb(offp(PC, 300, 800), "07:30 PACIFIC TIME", W("p03", "North"), YELLOW)])
 a, b = b, W("p03", "Infrared")
 Rg("open-launch", a, b, [(LAUNCH, 1600), (offp(LAUNCH, 300, -40), 2400)], step=2.0, **TCK(a, b, 0, 90),
    ships=[flyS(a, b, 0, 90, "ONE MISSILE", 28)], rings=[rg(LAUNCH, 120, a + 0.1, RED, None, False)], cities=[mk(LAUNCH, None, a, WHITE, "sub", 8)], labels=[lb(offp(LAUNCH, 250, 420), "SUBMARINE FIRES", a + 0.2, RED)])
@@ -465,15 +466,16 @@ num("c2-cfr", a, b, "A FEW MOMENTS", "Council on Foreign Relations: only", None,
 a, b = S("p16"), W("p16", "On")
 stamp("c2-near", a, b, "THE NEAR MISSES", "1979 · 1980 · 1983 · 1995", AMBER, "REAL HISTORY")
 a, b = b, W("p16", "test")
-RHt("c2-1979", a, b, [(COLO, 900), (COLO, 520)], step=3.7, source="Wikipedia, 1979 NORAD false alarm", caption="9 November 1979.", cities=[mk(COLO, "NORAD, COLORADO", a + 0.3, BLUE, "base", 8)])
+RHt("c2-1979", a, b, [(COLO, 900), (COLO, 520)], step=3.7, source="Wikipedia, 1979 NORAD false alarm", caption="9 November 1979.", cities=[mk(COLO, "NORAD, CHEYENNE MOUNTAIN", a + 0.3, BLUE, "base", 8)])
 a, b = b, W("p16", "NORAD")
-RHt("c2-1979b", a, b, [(COLO, 520), (COLO, 380)], step=2.9, source="Wikipedia, 1979 NORAD false alarm", cities=[mk(COLO, "NORAD, COLORADO", a, BLUE, "base", 8)],
+RHt("c2-1979b", a, b, [(COLO, 520), (COLO, 380)], step=2.9, source="Wikipedia, 1979 NORAD false alarm", cities=[mk(COLO, "NORAD, CHEYENNE MOUNTAIN", a, BLUE, "base", 8)],
     labels=[lb(offp(COLO, 60, 55), "TEST SOFTWARE: A SOVIET ATTACK", W("p16", "simulating"), RED), lb(offp(COLO, 60, 25), "SHOWN ON REAL WARNING DISPLAYS", W("p16", "real"), YELLOW)])
 a, b = b, W("p16", "and")
 RHt("c2-intercept", a, b, [(COLO, 800), (COLO, 1100)], step=3.6, source="Wikipedia, 1979 NORAD false alarm",
     cities=[mk(COLO, "NORAD", a, BLUE, "base", 8)] + [mk(offp(COLO, -120 + 60 * i, 100 - 40 * (i % 2)), "10 INTERCEPTORS" if i == 0 else None, a + 0.2 + 0.12 * i, BLUE, "dot", 6) for i in range(5)])
 a, b = b, S("p17")
 RHt("c2-airborne", a, b, [(offp(COLO, 100, 50), 1200), (offp(WASH, -400, 0), 3400)], step=4.6, source="Wikipedia, 1979 NORAD false alarm", highlight=US_HL,
+    ships=[ship([COLO, offp(COLO, 450, 120)], W("p16", "airborne"), b - 0.3, "us", WHITE, None, 26)],
     cities=[mk(WASH, "WASHINGTON", a, BLUE, "dot", 8)], labels=[lb(offp(COLO, 100, 160), "AIRBORNE COMMAND POST TAKES OFF", W("p16", "airborne"), YELLOW), lb(offp(COLO, 100, 80), "THE PRESIDENT NOT ABOARD", W("p16", "without"), WHITE)])
 a, b = S("p17"), W("p17", "was")
 RHt("c2-bz", a, b, [(WASH, 1000), (WASH, 700)], step=4.2, source="National Security Archive; Wikipedia, 1979 NORAD false alarm", highlight=US_HL, cities=[mk(WASH, "WASHINGTON", a, BLUE, "dot", 8)],
@@ -483,8 +485,10 @@ num("c2-250", a, b, "250", "missiles reported at first (about)", None, RED, "REA
 a, b = b, W("p17", "He")
 num("c2-2200", a, b, "2,200", "then about this many", None, RED, "REAL HISTORY", countTo=2200, prefix="ABOUT ", source="National Security Archive")
 a, b = b, W("p17", "He", 2)
-RHt("c2-minute", a, b, [(WASH, 900), (WASH, 650), (WASH, 800)], step=2.2, source="National Security Archive", highlight=US_HL, **STAT("T-01:00", "FROM CALLING THE PRESIDENT", 1), cities=[mk(WASH, "WASHINGTON", a, BLUE, "dot", 8)],
-    labels=[lb(offp(WASH, -120, 130), "A MINUTE FROM CALLING THE PRESIDENT", W("p17", "minute"), YELLOW), lb(offp(WASH, 120, -110), "THEN A THIRD CALL: NOTHING", W("p17", "third"), TEAL)])
+PENT, WHSE = [-77.056, 38.871], [-77.0365, 38.8977]
+RHt("c2-minute", a, b, [(WASH, 520), (WASH, 380), (WASH, 460)], step=2.2, source="National Security Archive", highlight=US_HL, **STAT("T-01:00", "FROM CALLING THE PRESIDENT", 1),
+    cities=[mk(WHSE, "WHITE HOUSE", a, BLUE, "target", 8), mk(PENT, "PENTAGON", a + 0.2, BLUE, "base", 8)], lines=[ln(PENT, WHSE, W("p17", "minute"), W("p17", "minute") + 1.2, YELLOW, None, True, 3)],
+    labels=[lb(offp(WASH, -90, 90), "A MINUTE FROM CALLING THE PRESIDENT", W("p17", "minute"), YELLOW), lb(offp(WASH, 60, -90), "THEN A THIRD CALL: NOTHING", W("p17", "third"), TEAL)])
 a, b = b, W("p17", "Our")
 add(id="c2-bars1", type="bars", start=round(a, 3), end=round(b, 3), tag="REAL HISTORY", title="The window he understood", sub="minutes to decide, 1979", source="National Security Archive; research A26",
     bars=[{"label": "Brzezinski: 3 to 7 min", "value": 7, "display": "3 TO 7 MIN", "color": AMBER}, {"label": "Others: near 10 min", "value": 10, "display": "NEAR 10 MIN", "color": AMBER}])
@@ -501,8 +505,10 @@ a, b = b, W("p18", "Lieutenant")
 RHt("c2-1983b", a, b, [(SERP, 1500), (SERP, 800), (SERP, 500)], step=2.9, source="Wikipedia, 1983 Soviet nuclear false alarm", highlight=[hl("643", AMBER, 0.08)],
     cities=[mk(SERP, "EARLY-WARNING CENTRE (AREA)", a + 0.2, AMBER, "base", 8)], labels=[lb(offp(SERP, 120, 80), "ONE AMERICAN MISSILE REPORTED", W("p18", "one"), RED), lb(offp(SERP, 120, 40), "THEN FOUR MORE", W("p18", "four"), RED)])
 a, b = b, W("p18", "cause")
-RHt("c2-petrov", a, b, [(SERP, 1000), (SERP, 800)], step=4.1, source="Wikipedia, 1983 Soviet nuclear false alarm",
-    labels=[lb(offp(SERP, -120, 110), "LT COL STANISLAV PETROV", W("p18", "Petrov"), WHITE), lb(offp(SERP, 120, -100), "JUDGED: A COMPUTER ERROR", W("p18", "judged"), YELLOW)], highlight=[hl("643", AMBER, 0.08)], cities=[mk(MOSC, "MOSCOW", a + 0.4, AMBER, "dot", 8), mk(SERP, "SERPUKHOV AREA", a, AMBER, "base", 8)])
+RHt("c2-petrov", a, b, [(offp(SERP, -300, 100), 2600), (offp(SERP, -60, 30), 1200)], step=2.1, source="Wikipedia, 1983 Soviet nuclear false alarm",
+    labels=[lb(offp(SERP, 200, -150), "JUDGED: A COMPUTER ERROR", W("p18", "judged"), YELLOW), lb(offp(SERP, -450, 300), "REPORTED US LAUNCH", a + 0.3, RED)], highlight=[hl("643", AMBER, 0.10)],
+    lines=[ln(offp(SERP, -1100, 450), SERP, a + 0.3, a + 2.6, RED, None, True, 3)],
+    cities=[mk(MOSC, "MOSCOW", a + 0.4, AMBER, "dot", 8), mk(SERP, "LT COL STANISLAV PETROV", W("p18", "Petrov"), WHITE, "base", 8)])
 a, b = b, W("p18", "In")
 RHt("c2-clouds", a, b, [(SERP, 900), (offp(SERP, 300, 0), 2200)], step=4.9, source="Wikipedia, 1983 Soviet nuclear false alarm", cities=[mk(SERP, "SERPUKHOV AREA", a, AMBER, "base", 8)],
     labels=[lb(offp(SERP, 0, 280), "THE CAUSE: SUNLIGHT ON HIGH CLOUDS", W("p18", "sunlight"), YELLOW), lb(offp(SERP, 0, -260), "NOTHING WAS COMING", W("p18", "Nothing"), TEAL)])
@@ -520,8 +526,9 @@ a, b = b, W("p19", "and")
 RHt("c2-briefcase", a, b, [(MOSC, 1200), (MOSC, 900)], step=3.7, source="Wikipedia, Norwegian rocket incident", highlight=[hl("643", AMBER, 0.08)],
     cities=[mk(MOSC, "MOSCOW", a, AMBER, "dot", 8)], labels=[lb(offp(MOSC, 150, 120), "THE NUCLEAR BRIEFCASE", W("p19", "briefcase"), YELLOW), lb(offp(MOSC, 150, -110), "BROUGHT TO PRESIDENT YELTSIN", W("p19", "President"), WHITE)])
 a, b = b, S("p20")
-RHt("c2-ten", a, b, [(MOSC, 1000), (MOSC, 1400)], step=2.7, source="Wikipedia, Norwegian rocket incident", highlight=[hl("643", AMBER, 0.08)], **STAT("T-10:00", "ALLOTTED TO DECIDE", 1),
-    cities=[mk(MOSC, "MOSCOW", a, AMBER, "dot", 8)], labels=[lb(offp(MOSC, -170, 170), "ONE ACCOUNT:", W("p19", "one"), WHITE), lb(offp(MOSC, -170, 110), "TRACKING USED MOST OF THE 10 MINUTES", W("p19", "tracking"), YELLOW)])
+RHt("c2-ten", a, b, [([26, 62.3], 3600), ([27, 62.0], 3100)], step=2.7, source="Wikipedia, Norwegian rocket incident", highlight=[hl("643", AMBER, 0.08)], **STAT("T-10:00", "ALLOTTED TO DECIDE", 1),
+    cities=[mk(MOSC, "MOSCOW", a, AMBER, "dot", 8), mk(ANDOYA, "ANDOYA, NORWAY", a + 0.2, BLUE, "base", 8)], lines=[ln(ANDOYA, MOSC, a + 0.4, a + 3.0, WHITE, None, True, 3)],
+    labels=[lb(offp(MOSC, 250, 350), "ONE ACCOUNT:", W("p19", "one"), WHITE), lb(offp(MOSC, 250, 250), "TRACKING USED MOST OF THE 10 MINUTES", W("p19", "tracking"), YELLOW)])
 a, b = S("p20"), W("p20", "What")
 G2("c2-false", a, b, [(a, 55, -30, 300), (b, 55, 10, 330)], tag="REAL HISTORY",
    markers=[mk(COLO, "1979: FALSE ALARM", 0.3, AMBER, "ring", 7), mk(SERP, "1983: FALSE ALARM", 1.1, AMBER, "ring", 7), mk(ANDOYA, "1995: FALSE ALARM", 1.9, AMBER, "ring", 7)], caption="Every one ended in a false alarm.")
@@ -539,7 +546,8 @@ Rg("c3-nocrisis", a, b, [(PC, 5200), (offp(PC, 100, 0), 4600)], step=3.8, highli
 a, b = b, S("p22")
 Rg("c3-clock", a, b, [(offp(SEA, -300, 0), 2400), (offp(SEA, -200, 0), 1400)], step=3.3, **STAT("T-13:18", "THE SUBJECT IS THE CLOCK", 1), cities=[mk(SEA, "SEATTLE", a, BLUE, "target", 8)], labels=[lb(offp(SEA, -500, 330), "THE CLOCK, NOT THE WAR", W("p21", "clock"), YELLOW)])
 a, b = S("p22"), W("p22", "fires")
-Rg("c3-sub", a, b, [(offp(LAUNCH, 300, 0), 3600), (LAUNCH, 2000)], step=2.4, cities=[mk(LAUNCH, "SUBMARINE (POSITION SIMULATED)", W("p22", "position"), WHITE, "sub", 9)], labels=[lb(offp(LAUNCH, -300, 380), "NORTH PACIFIC", W("p22", "North"), WHITE)])
+Rg("c3-sub", a, b, [(offp(PC, -300, 0), 4200), (offp(LAUNCH, 300, 0), 2600)], step=2.4, highlight=US_HL, lines=[ln(LAUNCH, SEA, a + 0.4, a + 2.0, YELLOW, None, True, 2)],
+   cities=[mk(LAUNCH, "SUBMARINE (POSITION SIMULATED)", W("p22", "position"), WHITE, "sub", 9), mk(SEA, "SEATTLE", a + 0.2, BLUE, "target", 8)], labels=[lb(offp(LAUNCH, -300, 380), "NORTH PACIFIC", W("p22", "North"), WHITE)])
 a, b = b, W("p22", "We")
 Rg("c3-bulava", a, b, [(LAUNCH, 1800), (offp(LAUNCH, 200, -30), 2600)], step=2.5, **TCK(a, b, 0, 80), ships=[flyS(a, b, 0, 80, "BULAVA-CLASS, ONE WARHEAD", 26)], rings=[rg(LAUNCH, 100, a + 0.1, RED, None, False)], cities=[mk(LAUNCH, None, a, WHITE, "sub", 8)],
    labels=[lb(offp(LAUNCH, 200, 380), "ONE MISSILE", a + 0.3, RED), lb(offp(LAUNCH, -200, -380), "MODELLED ON THE BULAVA CLASS", W("p22", "Bulava"), YELLOW)])
@@ -561,7 +569,8 @@ Rg("c3-place", a, b, [(PC, 4800), (offp(PC, 200, 0), 4000)], step=3.5, ships=[fl
 a, b = S("p24"), W("p24", "We")
 SEAL("c3-target", a, b, 40.0, 18.0, step=2.8, labels=[lbl(SEA, 40, -0.3, 0.3, "DOWNTOWN SEATTLE", W("p24", "downtown"), RED), lbl(SEA, 25, 0.25, -0.3, "A REAL COASTAL CITY", W("p24", "coastal"), WHITE)])
 a, b = b, W("p24", "if")
-Rg("c3-geo", a, b, [(offp(SEA, -200, 0), 900), (offp(SEA, -300, 0), 1500)], step=2.2, highlight=US_HL, cities=[mk(SEA, "SEATTLE", a, BLUE, "target", 8)], labels=[lb(offp(SEA, -330, 120), "THE PACIFIC APPROACH", W("p24", "Pacific"), WHITE), lb(offp(SEA, -330, -100), "CHOSEN FOR ITS GEOGRAPHY", W("p24", "geography"), YELLOW)])
+Rg("c3-geo", a, b, [(offp(PC, 500, 0), 3200), (offp(PC, 200, 0), 5000)], step=2.2, highlight=US_HL, lines=[ln(LAUNCH, SEA, a + 0.2, a + 1.8, YELLOW, None, True, 2)],
+   cities=[mk(SEA, "SEATTLE", a, BLUE, "target", 8), mk(LAUNCH, "SUBMARINE", a + 0.2, WHITE, "sub", 8)], labels=[lb(offp(PC, 0, -800), "THE PACIFIC APPROACH", W("p24", "Pacific"), WHITE), lb(offp(PC, 0, -950), "CHOSEN FOR ITS GEOGRAPHY", W("p24", "geography"), YELLOW)])
 a, b = b, S("p25")
 SEAL("c3-noclaim", a, b, 18.0, 30.0, step=3.0, labels=[lbl(SEA, 24, -0.3, 0.3, "NO CLAIM ABOUT SEATTLE'S WARNING", W("p24", "claim"), YELLOW)])
 a, b = S("p25"), W("p25", "and")
@@ -592,11 +601,12 @@ stamp("c4-1980", a, b, "1980", "A failed computer chip", AMBER, "REAL HISTORY", 
 a, b = b, W("p28", "and", 2)
 num("c4-200", a, b, "200", "submarine missiles reported, after two", None, RED, "REAL HISTORY", countTo=200, source="Wikipedia, 1980 NORAD false alarm")
 a, b = b, S("p29")
-RHt("c4-judged", a, b, [(COLO, 900), (COLO, 520)], step=4.0, source="Wikipedia, 1980 NORAD false alarm", highlight=US_HL, cities=[mk(COLO, "US WARNING CENTRES", a + 0.2, BLUE, "base", 8)],
-    labels=[lb(offp(COLO, 80, 80), "JUDGED FALSE WITHIN A FEW MINUTES", W("p28", "judged"), TEAL)])
+RHt("c4-judged", a, b, [([-91, 39.3], 3200), ([-93, 39.2], 2900)], step=4.0, source="Wikipedia, 1980 NORAD false alarm", highlight=US_HL, cities=[mk(COLO, "NORAD, CHEYENNE MOUNTAIN", a + 0.2, BLUE, "base", 8), mk(WASH, "WASHINGTON", a + 0.2, BLUE, "dot", 8)], lines=[ln(COLO, WASH, a + 0.5, a + 2.5, YELLOW, None, True, 2)],
+    labels=[lb(offp(COLO, 100, 300), "JUDGED FALSE WITHIN A FEW MINUTES", W("p28", "judged"), TEAL)])
 a, b = S("p29"), W("p29", "before")
-RHt("c4-airborne80", a, b, [(offp(COLO, 100, 100), 1500), (offp(COLO, 200, 100), 2200)], step=4.0, source="Wikipedia, 1980 NORAD false alarm", highlight=US_HL, cities=[mk(COLO, "COLORADO", a, BLUE, "base", 8)],
-    labels=[lb(offp(COLO, 100, 300), "THAT NIGHT, 1980:", a + 0.2, WHITE), lb(offp(COLO, 100, 250), "ONE AIRBORNE COMMAND POST TAKES OFF", W("p29", "airborne"), YELLOW)])
+RHt("c4-airborne80", a, b, [(offp(COLO, 250, 50), 1500), (offp(COLO, 450, 100), 2200)], step=2.6, source="Wikipedia, 1980 NORAD false alarm", highlight=US_HL, cities=[mk(COLO, "NORAD, CHEYENNE MOUNTAIN", a, BLUE, "base", 8)],
+    ships=[ship([COLO, offp(COLO, 450, 120)], W("p29", "airborne"), b - 0.3, "us", WHITE, None, 26)],
+    labels=[lb(offp(COLO, 100, 330), "THAT NIGHT, 1980:", a + 0.2, WHITE), lb(offp(COLO, 100, 270), "ONE AIRBORNE COMMAND POST TAKES OFF", W("p29", "airborne"), YELLOW)])
 a, b = b, S("p30")
 Rg("c4-chain", a, b, [(offp(WASH, -1200, 0), 3400), (offp(WASH, -1100, 0), 4000), (offp(WASH, -1300, 100), 3600)], step=3.6, highlight=US_HL,
    cities=[mk(COLO, "ANALYSTS", W("p29", "chain") - 0.3, BLUE, "dot", 8), mk(WASH, "LEADERS", W("p29", "people"), BLUE, "dot", 8), mk(SEA, "THE CITY", W("p29", "deciding"), BLUE, "target", 8)],

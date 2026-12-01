@@ -170,7 +170,11 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
         return <SafeLabel key={i} x={edge[0]} y={edge[1]} text={`${r.label} · ${r.km} KM`} color={col} size={22} caption={!!shot.caption}
           align={leftSide ? 'right' : 'left'} dx={18} dy={dy} a={t < r.t + 0.6 ? 0 : ease(clamp01((t - r.t - 0.6) / 0.4))} />;
       })}
-      {(data?.places ?? []).filter((p) => !(shot.labels ?? []).some((l) => l.text.toLowerCase().includes(p.name.toLowerCase())))
+      {(data?.places ?? []).filter((p) => {
+        // keep basemap place names clear of ground zero, where the ring plates and shot labels sit
+        const dx = (p.at[0] - shot.gz[0]) * 111.32 * Math.cos(shot.gz[1] * D2R), dy = (p.at[1] - shot.gz[1]) * 111;
+        return Math.hypot(dx, dy) > Math.max(3, view.widthKm * 0.12);
+      }).filter((p) => !(shot.labels ?? []).some((l) => l.text.toLowerCase().includes(p.name.toLowerCase())))
         .filter((p) => p.cls === 'city' || p.cls === 'town' || view.widthKm < 25).slice(0, view.widthKm < 25 ? 40 : 12).map((p, i) => {
         const q = proj(p.at) as [number, number] | null;
         if (!q || q[0] < 0 || q[0] > W || q[1] < 0 || q[1] > H) return null;
