@@ -111,3 +111,17 @@ Remaining blockers (text over text; the cull only handles the frame edge, not ot
 Fix (CityMap.tsx, one change): after the edge test, also drop a basemap name when its box (with about 12 px padding) overlaps the title band rectangle, the clock plate, the SIMULATION tag, the caption box, or any director label plate or pill drawn in the same frame; if the plates are not known to CityMap, cull names in the whole band y 340 to 520 plus the caption zone (y 1260 to 1380 portrait) and names whose box intersects any plate rect passed in. Also drop one of two names whose boxes overlap each other (keep the larger area, GEORGETOWN or DELRIDGE). Re-render s1 f02310, s2 f01200 and s3 f01800, f02064 and check.
 
 Opening frames (optional, not blocking): s1 f00006 shows a Seattle city map with the title band and clock but no SEATTLE label; s2 f00006 is a dim globe with the OVER THE POLE label and SEATTLE at about 20 percent opacity and no route; s3 f00006 shows the coast with the Seattle marker but no label. Two of three name or show the target by 2 s, so the two-of-three rule is met only weakly.
+
+
+## Shorts round 4 (screener), 2026-12-01
+
+PASS
+
+Frames re-rendered from the s1, s2, s3 episode.json with the portrait CityMap (no basemap names drawn):
+- s1 f02310: BELLTOWN fragment is gone. Plates "ABOUT 31 KM2 INSIDE", "FIREBALL", "20 PSI", "5 PSI" are on clean map, the FULL SIMULATION pill is clear of the title band and clock, caption "31 square kilometres." is clear. No text over text.
+- s2 f01200: BALLARD, GEORGETOWN, DELRIDGE, NORTHGATE, WALLINGFORD, FREMONT are all gone. "DOWNTOWN SEATTLE" plate, "A REAL COASTAL CITY" plate and the caption are separate and unclipped. SIMULATION tag clear of the title band.
+- s3 f01800: no FREMONT or LAURELHU. Only the director label "AIR BURST OVER DOWNTOWN" is mid fade-in, visible as a 5 percent ghost ("R D" at about y 665) before it settles at y 717 (confirmed in f02064). It is the entrance animation of a director label, not a basemap name; not blocking.
+- s3 f02064: LAURELHURST, MADRONA and WALLINGFORD are gone. Clock "SINCE LAUNCH T+13:23" is clean, the FULL SIMULATION pill, "AIR BURST OVER DOWNTOWN", "FIREBALL · 0.384 KM" and "07:43" do not overlap each other, the title band, the corner tag or the clock. FIREBALL plate ends at x 1030, inside the frame.
+
+No clipped names, ghost basemap names or text-over-text remain. Items 1 to 3 of round 3 are closed. Opening-frame weakness (round 3 item "Opening frames") stays optional.
+Optional nit for the director: s2 f01200 is sparse (one marker, two plates, no route); the payoff number appears later in the Short, so not blocking.

@@ -13,3 +13,11 @@
 - Shorts: s1 strike, s2 route, s3 clock (rule 19). No REAL DATA Short.
 ## 2026-12-01 thumbnail-reviewer
 - Round 1: thumbcheck OK on all three; title lint found C "ONE FLASH" duplicating "One" in the title. Changed C line2 to "THE FLASH", reran package and thumbcheck: PASS. A (launch) is top at 17/20, kept as id a, image thumbs/024-a.jpg verified. B (control room) is weak (12/20, no fire subject); kept as a test variant. Images not regenerated.
+
+## Showrunner summary 2026-12-01
+- Rounds: script 3 (fact-screener), visual 2 on the long video, Shorts 4, thumbnail review 1 fix round (A 17/20, B 12, C 13).
+- `pace:` lines left: 0. `retention:` lines: 0.
+- Titles: "What If One Nuke Hit Seattle After a Real Warning?" (lint 84), runners-up at 80.
+- Engine changes: `studio/package.py` strips `[X]` script refs from Short and long-video captions; `video/src/components/CityMap.tsx` hides basemap names within 3 km of ground zero, drops edge-clipped names, and draws none in portrait Shorts.
+- Risks: the 13 min thumbnail number and the "8 minutes to act" B variant rest on our assumed alert at minute five. Shorts openers are weaker than the long video (labels fade in after frame 0). Sources: about ten research rows were single-source and were softened or cut.
+- Hard craft rules: 4 s arrival rule gave 156 shots; rule 19 Shorts mix needed three re-windows.

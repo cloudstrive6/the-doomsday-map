@@ -54,7 +54,12 @@
       "stage": "visual_approved",
       "note": "visual round 2 PASS: ring plates clear, sub/Petrov/NORAD frames fixed, cold open banner and end slate verified, validate.txt ok; nits a to e in visual_review.md",
       "at": "2026-12-01T05:44:12+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "packaged; thumbs PASS, shorts PASS round 4",
+      "at": "2026-12-01T05:56:11+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }
