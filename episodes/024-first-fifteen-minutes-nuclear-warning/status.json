@@ -59,7 +59,22 @@
       "stage": "packaged",
       "note": "packaged; thumbs PASS, shorts PASS round 4",
       "at": "2026-12-01T05:56:11+00:00"
+    },
+    {
+      "stage": "rendered",
+      "note": "https://github.com/cloudstrive6/the-doomsday-map/actions/runs/46579932474",
+      "at": "2026-12-01T06:18:51+00:00"
+    },
+    {
+      "stage": "qc_passed",
+      "note": "",
+      "at": "2026-12-01T06:19:29+00:00"
+    },
+    {
+      "stage": "uploaded",
+      "note": "https://youtu.be/NBUbRvJJmoc at 2026-12-03T00:00:00Z",
+      "at": "2026-12-01T06:20:40+00:00"
     }
   ],
-  "stage": "packaged"
+  "stage": "uploaded"
 }
