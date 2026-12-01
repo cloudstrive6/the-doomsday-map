@@ -1,19 +1,19 @@
-# Scorecard (2026-11-30, latest snapshot 2026-11-30)
+# Scorecard (2026-12-01, latest snapshot 2026-12-01)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 27 (target 50 by 2026-12-10)
+Subscribers: 28 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.2% | 10 | no |
+| C1 Long CTR | 7d | 5.0% | 4.2% | 11 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 423 | 29 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 62% | 29 | no |
+| C5a Shorts views | 7d | 300 | 422.0 | 32 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 63% | 32 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -51,7 +51,7 @@ Subscribers: 27 (target 50 by 2026-12-10)
 | 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
 | 014 | MHcEaOzJxHk | 7 | measured | - | 4.2% | 71 | - | - | - |
 | 014 | MHcEaOzJxHk | 28 | due 2026-12-21 | - | - | - | - | - | - |
-| 015 | ZMWCRJiL-iU | 7 | due 2026-12-01 | - | - | - | - | - | - |
+| 015 | ZMWCRJiL-iU | 7 | measured | - | 4.2% | 118 | - | - | - |
 | 015 | ZMWCRJiL-iU | 28 | due 2026-12-22 | - | - | - | - | - | - |
 | 016 | JtzdHxpsX6M | 7 | due 2026-12-02 | - | - | - | - | - | - |
 | 016 | JtzdHxpsX6M | 28 | due 2026-12-23 | - | - | - | - | - | - |
@@ -69,6 +69,8 @@ Subscribers: 27 (target 50 by 2026-12-10)
 | 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 7 | due 2026-12-09 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
+| 024 | NBUbRvJJmoc | 7 | due 2026-12-10 | - | - | - | - | - | - |
+| 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -150,11 +152,11 @@ Subscribers: 27 (target 50 by 2026-12-10)
 | 014 | znzdvIrrRp4 | 28 | due 2026-12-21 | - | - | - |
 | 014 | lnLiWO1YJz8 | 7 | measured | 311 | 57% | 21 |
 | 014 | lnLiWO1YJz8 | 28 | due 2026-12-21 | - | - | - |
-| 014 | fz72MisdI4s | 7 | due 2026-12-01 | - | - | - |
+| 014 | fz72MisdI4s | 7 | measured | 1,071 | 103% | 41 |
 | 014 | fz72MisdI4s | 28 | due 2026-12-22 | - | - | - |
-| 015 | _1B_du-kjmc | 7 | due 2026-12-01 | - | - | - |
+| 015 | _1B_du-kjmc | 7 | measured | 209 | 64% | 19 |
 | 015 | _1B_du-kjmc | 28 | due 2026-12-22 | - | - | - |
-| 015 | 3FE2cKJi9eA | 7 | due 2026-12-01 | - | - | - |
+| 015 | 3FE2cKJi9eA | 7 | measured | 44 | 48% | 20 |
 | 015 | 3FE2cKJi9eA | 28 | due 2026-12-22 | - | - | - |
 | 015 | m8LckkDhJdc | 7 | due 2026-12-02 | - | - | - |
 | 015 | m8LckkDhJdc | 28 | due 2026-12-23 | - | - | - |
@@ -206,3 +208,9 @@ Subscribers: 27 (target 50 by 2026-12-10)
 | 023 | 6RpNieumRy4 | 28 | due 2026-12-30 | - | - | - |
 | 023 | YoJLw7YgO5s | 7 | due 2026-12-10 | - | - | - |
 | 023 | YoJLw7YgO5s | 28 | due 2026-12-31 | - | - | - |
+| 024 | ZaN9cA2RaUM | 7 | due 2026-12-10 | - | - | - |
+| 024 | ZaN9cA2RaUM | 28 | due 2026-12-31 | - | - | - |
+| 024 | SFcVOoVj48s | 7 | due 2026-12-10 | - | - | - |
+| 024 | SFcVOoVj48s | 28 | due 2026-12-31 | - | - | - |
+| 024 | MgmNgFHroSQ | 7 | due 2026-12-11 | - | - | - |
+| 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
