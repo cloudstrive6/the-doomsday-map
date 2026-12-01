@@ -85,6 +85,14 @@ def _phrases(text: str, max_words: int) -> list[str]:
     return out
 
 
+_REF = re.compile(r"\s*\[[^\]]*\]")
+
+
+def _strip_refs(text: str) -> str:
+    """Script source refs like [A1, C] are not read aloud and must not be printed."""
+    return _REF.sub("", text).strip()
+
+
 def cues(timing: dict, max_words: int = 11) -> list[tuple[float, float, str]]:
     """Narration units cut into phrases, timed in proportion to their character length."""
     out = []
@@ -94,10 +102,11 @@ def cues(timing: dict, max_words: int = 11) -> list[tuple[float, float, str]]:
         t = u["start"]
         for c in chunks:
             d = (u["end"] - u["start"]) * len(c) / total
-            out.append((t, t + d, c))
+            if _strip_refs(c):
+                out.append((t, t + d, c))
             t += d
     from .numbers import display
-    return [(a, b, display(c)) for a, b, c in out]
+    return [(a, b, display(_strip_refs(c))) for a, b, c in out]
 
 
 def captions(timing: dict, max_words: int = 11, words: list[dict] | None = None) -> str:
@@ -134,7 +143,7 @@ def word_cues(timing: dict, words: list[dict], max_words: int = 11, hold: float 
             n = len(ph.split())
             chunk = ws[i:i + n]
             i += n
-            if chunk:
+            if chunk and _strip_refs(ph):
                 raw.append([chunk[0]["start"], chunk[-1]["end"], ph])
     for k in range(len(raw)):
         nxt = raw[k + 1][0] if k + 1 < len(raw) else None
@@ -143,4 +152,4 @@ def word_cues(timing: dict, words: list[dict], max_words: int = 11, hold: float 
             end = nxt if nxt - raw[k][1] < bridge else min(end, nxt)
         raw[k][1] = end
     from .numbers import display
-    return [(a, b, display(t)) for a, b, t in raw]   # timed on the spoken words, shown with digits
+    return [(a, b, display(_strip_refs(t))) for a, b, t in raw]   # timed on the spoken words, shown with digits

@@ -1,0 +1,1017 @@
+{
+ "subtitles": [
+  {
+   "start": 1.469,
+   "end": 4.649,
+   "text": "One warhead, 100 kilotons,"
+  },
+  {
+   "start": 4.649,
+   "end": 6.922,
+   "text": "an air burst over downtown."
+  },
+  {
+   "start": 7.266,
+   "end": 8.772,
+   "text": "Every number here comes"
+  },
+  {
+   "start": 8.772,
+   "end": 9.982,
+   "text": "from the engine."
+  },
+  {
+   "start": 11.345,
+   "end": 13.052,
+   "text": "The fireball reaches about four"
+  },
+  {
+   "start": 13.052,
+   "end": 14.502,
+   "text": "tenths of a kilometre."
+  },
+  {
+   "start": 14.878,
+   "end": 17.715,
+   "text": "Nothing built survives inside it."
+  },
+  {
+   "start": 18.613,
+   "end": 19.492,
+   "text": "Out to about six"
+  },
+  {
+   "start": 19.492,
+   "end": 20.975,
+   "text": "tenths of a kilometre,"
+  },
+  {
+   "start": 20.975,
+   "end": 22.092,
+   "text": "the blast is 20"
+  },
+  {
+   "start": 22.092,
+   "end": 23.902,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 24.392,
+   "end": 27.668,
+   "text": "Heavily built concrete buildings fail."
+  },
+  {
+   "start": 28.319,
+   "end": 30.222,
+   "text": "Out to about 3 km,"
+  },
+  {
+   "start": 30.54,
+   "end": 31.472,
+   "text": "it is five pounds"
+  },
+  {
+   "start": 31.472,
+   "end": 32.822,
+   "text": "per square inch,"
+  },
+  {
+   "start": 32.993,
+   "end": 34.982,
+   "text": "enough to collapse most houses."
+  },
+  {
+   "start": 35.322,
+   "end": 36.412,
+   "text": "That ring covers about"
+  },
+  {
+   "start": 36.412,
+   "end": 38.752,
+   "text": "31 square kilometres."
+  }
+ ],
+ "slug": "024-first-fifteen-minutes-nuclear-warning-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 38.752,
+ "shots": [
+  {
+   "id": "c5-open",
+   "type": "city",
+   "start": 0.0,
+   "end": 4.499,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 6.4
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 2.25,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 5.2
+    },
+    {
+     "t": 4.5,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    }
+   ],
+   "clock": "T+13:20",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.35608,
+      47.61881
+     ],
+     "text": "ONE WARHEAD, 100 KILOTONS",
+     "color": "#FFFFFF",
+     "t": 1.56
+    }
+   ]
+  },
+  {
+   "id": "c5-air",
+   "type": "city",
+   "start": 4.499,
+   "end": 11.043,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 4.0
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 2.18,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.56
+    },
+    {
+     "t": 4.36,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 5.04
+    },
+    {
+     "t": 6.54,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 5.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    }
+   ],
+   "clock": "T+13:25",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.30812,
+      47.61701
+     ],
+     "text": "AIR BURST OVER DOWNTOWN",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -122.35608,
+      47.59359
+     ],
+     "text": "EVERY NUMBER: FROM THE ENGINE",
+     "color": "#FFD23F",
+     "t": 2.94
+    }
+   ]
+  },
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 11.043,
+   "end": 14.728,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 2.56
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.56
+    },
+    {
+     "t": 1.84,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.08
+    },
+    {
+     "t": 3.69,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 1.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.32,
+     "angle": 60
+    }
+   ],
+   "clock": "T+13:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.34409,
+      47.61161
+     ],
+     "text": "FIREBALL: ABOUT 0.4 KM",
+     "color": "#FFFFFF",
+     "t": 0.82
+    }
+   ]
+  },
+  {
+   "id": "c5-fire2",
+   "type": "city",
+   "start": 14.728,
+   "end": 17.915,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 1.6
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 1.6
+    },
+    {
+     "t": 3.19,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    }
+   ],
+   "clock": "T+13:34",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.32144,
+      47.61161
+     ],
+     "text": "NOTHING BUILT SURVIVES INSIDE",
+     "color": "#FF3B3B",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c5-20",
+   "type": "city",
+   "start": 17.915,
+   "end": 24.242,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 2.88
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.88
+    },
+    {
+     "t": 3.17,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 6.33,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 1.92
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.64,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 3.65,
+     "angle": 110
+    }
+   ],
+   "clock": "T+13:36",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.32011,
+      47.61251
+     ],
+     "text": "20 PSI OUT TO ABOUT 0.6 KM",
+     "color": "#FF7A1A",
+     "t": 1.09
+    }
+   ]
+  },
+  {
+   "id": "c5-20b",
+   "type": "city",
+   "start": 24.242,
+   "end": 27.868,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 1.92
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 1.92
+    },
+    {
+     "t": 1.81,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.32
+    },
+    {
+     "t": 3.63,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 2.72
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.64,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    }
+   ],
+   "clock": "T+13:42",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.34409,
+      47.61251
+     ],
+     "text": "HEAVY CONCRETE BUILDINGS FAIL",
+     "color": "#FFD23F",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c5-5",
+   "type": "city",
+   "start": 27.868,
+   "end": 35.172,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.43,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 3.84
+    },
+    {
+     "t": 4.87,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 3.68
+    },
+    {
+     "t": 7.3,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.64,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 3.143,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.71,
+     "angle": 160
+    }
+   ],
+   "clock": "T+13:46",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.35608,
+      47.61881
+     ],
+     "text": "5 PSI OUT TO ABOUT 3 KM",
+     "color": "#FF3B3B",
+     "t": 0.95
+    },
+    {
+     "at": [
+      -122.31078,
+      47.59359
+     ],
+     "text": "COLLAPSES MOST HOUSES",
+     "color": "#FFD23F",
+     "t": 5.37
+    }
+   ]
+  },
+  {
+   "id": "c5-area",
+   "type": "city",
+   "start": 35.172,
+   "end": 38.752,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 4.4
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 4.4
+    },
+    {
+     "t": 2.05,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 5.44
+    },
+    {
+     "t": 4.1,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 60
+    },
+    {
+     "km": 0.64,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 110
+    },
+    {
+     "km": 3.143,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 160
+    }
+   ],
+   "clock": "T+13:55",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "zones": [
+    {
+     "points": [
+      [
+       -122.29022,
+       47.6062
+      ],
+      [
+       -122.29038,
+       47.60867
+      ],
+      [
+       -122.29086,
+       47.61112
+      ],
+      [
+       -122.29165,
+       47.61353
+      ],
+      [
+       -122.29275,
+       47.61588
+      ],
+      [
+       -122.29415,
+       47.61817
+      ],
+      [
+       -122.29583,
+       47.62036
+      ],
+      [
+       -122.2978,
+       47.62244
+      ],
+      [
+       -122.30002,
+       47.6244
+      ],
+      [
+       -122.30249,
+       47.62622
+      ],
+      [
+       -122.30518,
+       47.62789
+      ],
+      [
+       -122.30808,
+       47.62939
+      ],
+      [
+       -122.31116,
+       47.63072
+      ],
+      [
+       -122.3144,
+       47.63186
+      ],
+      [
+       -122.31778,
+       47.63281
+      ],
+      [
+       -122.32126,
+       47.63355
+      ],
+      [
+       -122.32483,
+       47.63409
+      ],
+      [
+       -122.32845,
+       47.63441
+      ],
+      [
+       -122.3321,
+       47.63452
+      ],
+      [
+       -122.33575,
+       47.63441
+      ],
+      [
+       -122.33937,
+       47.63409
+      ],
+      [
+       -122.34294,
+       47.63355
+      ],
+      [
+       -122.34642,
+       47.63281
+      ],
+      [
+       -122.3498,
+       47.63186
+      ],
+      [
+       -122.35304,
+       47.63072
+      ],
+      [
+       -122.35612,
+       47.62939
+      ],
+      [
+       -122.35902,
+       47.62789
+      ],
+      [
+       -122.36171,
+       47.62622
+      ],
+      [
+       -122.36418,
+       47.6244
+      ],
+      [
+       -122.3664,
+       47.62244
+      ],
+      [
+       -122.36837,
+       47.62036
+      ],
+      [
+       -122.37005,
+       47.61817
+      ],
+      [
+       -122.37145,
+       47.61588
+      ],
+      [
+       -122.37255,
+       47.61353
+      ],
+      [
+       -122.37334,
+       47.61112
+      ],
+      [
+       -122.37382,
+       47.60867
+      ],
+      [
+       -122.37398,
+       47.6062
+      ],
+      [
+       -122.37382,
+       47.60373
+      ],
+      [
+       -122.37334,
+       47.60128
+      ],
+      [
+       -122.37255,
+       47.59887
+      ],
+      [
+       -122.37145,
+       47.59652
+      ],
+      [
+       -122.37005,
+       47.59423
+      ],
+      [
+       -122.36837,
+       47.59204
+      ],
+      [
+       -122.3664,
+       47.58996
+      ],
+      [
+       -122.36418,
+       47.588
+      ],
+      [
+       -122.36171,
+       47.58618
+      ],
+      [
+       -122.35902,
+       47.58451
+      ],
+      [
+       -122.35612,
+       47.58301
+      ],
+      [
+       -122.35304,
+       47.58168
+      ],
+      [
+       -122.3498,
+       47.58054
+      ],
+      [
+       -122.34642,
+       47.57959
+      ],
+      [
+       -122.34294,
+       47.57885
+      ],
+      [
+       -122.33937,
+       47.57831
+      ],
+      [
+       -122.33575,
+       47.57799
+      ],
+      [
+       -122.3321,
+       47.57788
+      ],
+      [
+       -122.32845,
+       47.57799
+      ],
+      [
+       -122.32483,
+       47.57831
+      ],
+      [
+       -122.32126,
+       47.57885
+      ],
+      [
+       -122.31778,
+       47.57959
+      ],
+      [
+       -122.3144,
+       47.58054
+      ],
+      [
+       -122.31116,
+       47.58168
+      ],
+      [
+       -122.30808,
+       47.58301
+      ],
+      [
+       -122.30518,
+       47.58451
+      ],
+      [
+       -122.30249,
+       47.58618
+      ],
+      [
+       -122.30002,
+       47.588
+      ],
+      [
+       -122.2978,
+       47.58996
+      ],
+      [
+       -122.29583,
+       47.59204
+      ],
+      [
+       -122.29415,
+       47.59423
+      ],
+      [
+       -122.29275,
+       47.59652
+      ],
+      [
+       -122.29165,
+       47.59887
+      ],
+      [
+       -122.29086,
+       47.60128
+      ],
+      [
+       -122.29038,
+       47.60373
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.43,
+     "fillOpacity": 0.22,
+     "strokeWidth": 2.4,
+     "solid": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -122.30812,
+      47.58998
+     ],
+     "text": "ABOUT 31 KM² INSIDE",
+     "color": "#FF3B3B",
+     "t": 1.09
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 100 KT NUKE",
+  "ON SEATTLE"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

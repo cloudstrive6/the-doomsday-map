@@ -1,0 +1,629 @@
+{
+ "subtitles": [
+  {
+   "start": 0.218,
+   "end": 3.043,
+   "text": "Minute 10. 3 minutes remain."
+  },
+  {
+   "start": 3.437,
+   "end": 5.867,
+   "text": "The engine does not model traffic,"
+  },
+  {
+   "start": 5.867,
+   "end": 7.663,
+   "text": "phone networks or crowds,"
+  },
+  {
+   "start": 7.825,
+   "end": 8.453,
+   "text": "so we do not"
+  },
+  {
+   "start": 8.453,
+   "end": 9.963,
+   "text": "count who reaches what."
+  },
+  {
+   "start": 10.646,
+   "end": 12.203,
+   "text": "Minutes 11 and 12."
+  },
+  {
+   "start": 12.533,
+   "end": 14.402,
+   "text": "For anyone who has not moved,"
+  },
+  {
+   "start": 14.402,
+   "end": 15.153,
+   "text": "the choice is now"
+  },
+  {
+   "start": 15.153,
+   "end": 16.643,
+   "text": "simply where to stand."
+  },
+  {
+   "start": 17.103,
+   "end": 18.113,
+   "text": "The official line is a"
+  },
+  {
+   "start": 18.113,
+   "end": 19.553,
+   "text": "basement or the middle of"
+  },
+  {
+   "start": 19.553,
+   "end": 20.663,
+   "text": "a large building,"
+  },
+  {
+   "start": 20.897,
+   "end": 22.103,
+   "text": "and to stay inside."
+  },
+  {
+   "start": 22.535,
+   "end": 24.423,
+   "text": "That is the official line,"
+  },
+  {
+   "start": 24.603,
+   "end": 25.543,
+   "text": "not ours."
+  },
+  {
+   "start": 26.676,
+   "end": 27.823,
+   "text": "Minute 13."
+  },
+  {
+   "start": 28.725,
+   "end": 30.373,
+   "text": "The warhead bursts in"
+  },
+  {
+   "start": 30.373,
+   "end": 32.143,
+   "text": "the air over downtown."
+  },
+  {
+   "start": 32.793,
+   "end": 33.903,
+   "text": "7:43."
+  }
+ ],
+ "slug": "024-first-fifteen-minutes-nuclear-warning-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.573,
+ "shots": [
+  {
+   "id": "c4-m10",
+   "type": "region",
+   "start": 0.0,
+   "end": 3.287,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -128.9939,
+     47.6062
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -124.9,
+      47.6
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 1.6,
+     "center": [
+      -124.0,
+      47.6
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 3.29,
+     "center": [
+      -123.4,
+      47.6
+     ],
+     "widthKm": 380
+    }
+   ],
+   "clock": "T-03:18",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 12.17,
+   "ships": [
+    {
+     "path": [
+      [
+       -134.65571,
+       48.20015
+      ],
+      [
+       -132.1661,
+       48.08016
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.29,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -128.99393,
+      50.3089
+     ],
+     "text": "MINUTE 10: THREE MINUTES REMAIN",
+     "color": "#FF3B3B",
+     "t": 1.58
+    }
+   ]
+  },
+  {
+   "id": "c4-notmod",
+   "type": "city",
+   "start": 3.287,
+   "end": 10.401,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 28.8
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 28.8
+    },
+    {
+     "t": 3.56,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 23.2
+    },
+    {
+     "t": 7.11,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 17.6
+    }
+   ],
+   "rings": [],
+   "clock": "T-03:00",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.476,
+      47.66432
+     ],
+     "text": "TRAFFIC: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 1.48
+    },
+    {
+     "at": [
+      -122.1978,
+      47.63344
+     ],
+     "text": "PHONE NETWORKS: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 2.43
+    },
+    {
+     "at": [
+      -122.476,
+      47.56079
+     ],
+     "text": "CROWDS: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 3.4
+    },
+    {
+     "at": [
+      -122.25216,
+      47.55625
+     ],
+     "text": "WE DO NOT COUNT WHO REACHES WHAT",
+     "color": "#FFFFFF",
+     "t": 5.02
+    }
+   ]
+  },
+  {
+   "id": "c4-m11",
+   "type": "city",
+   "start": 10.401,
+   "end": 17.043,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 14.4
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 2.21,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 12.24
+    },
+    {
+     "t": 4.43,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 10.16
+    },
+    {
+     "t": 6.64,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [],
+   "clock": "T-02:00",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.40405,
+      47.63526
+     ],
+     "text": "MINUTES 11 AND 12",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -122.28547,
+      47.58501
+     ],
+     "text": "WHERE TO STAND",
+     "color": "#FFD23F",
+     "t": 5.02
+    }
+   ]
+  },
+  {
+   "id": "c4-official",
+   "type": "city",
+   "start": 17.043,
+   "end": 26.065,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 3.01,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 8.56
+    },
+    {
+     "t": 6.01,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 7.44
+    },
+    {
+     "t": 9.02,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [],
+   "clock": "T-01:00",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.38007,
+      47.62436
+     ],
+     "text": "A BASEMENT OR THE MIDDLE OF A LARGE BUILDING",
+     "color": "#3ED6C8",
+     "t": 0.92
+    },
+    {
+     "at": [
+      -122.29879,
+      47.59106
+     ],
+     "text": "STAY INSIDE",
+     "color": "#3ED6C8",
+     "t": 3.94
+    },
+    {
+     "at": [
+      -122.37207,
+      47.59106
+     ],
+     "text": "THE OFFICIAL LINE, NOT OURS",
+     "color": "#FFFFFF",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c4-m13",
+   "type": "region",
+   "start": 26.065,
+   "end": 29.113,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -126.3292,
+     47.6062
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -126.3292,
+      47.6062
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 1.53,
+     "center": [
+      -123.6645,
+      47.6062
+     ],
+     "widthKm": 500.0
+    },
+    {
+     "t": 3.05,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 260.0
+    }
+   ],
+   "clock": "T-00:18",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 5.91,
+   "ships": [
+    {
+     "path": [
+      [
+       -123.45243,
+       47.6602
+      ],
+      [
+       -122.3321,
+       47.6062
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.05,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -126.3292,
+      48.95755
+     ],
+     "text": "MINUTE 13",
+     "color": "#FF3B3B",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-burst",
+   "type": "city",
+   "start": 29.113,
+   "end": 34.573,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 3.0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 6.01,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.384,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "angle": 60
+    }
+   ],
+   "clock": "T+13:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.37873,
+      47.62782
+     ],
+     "text": "AIR BURST OVER DOWNTOWN",
+     "color": "#FFFFFF",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -122.29479,
+      47.58278
+     ],
+     "text": "07:43",
+     "color": "#FFD23F",
+     "t": 3.53
+    }
+   ],
+   "flashT": 0.1
+  }
+ ],
+ "shortTitle": [
+  "13 MINUTES TO",
+  "A NUKE ON SEATTLE"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

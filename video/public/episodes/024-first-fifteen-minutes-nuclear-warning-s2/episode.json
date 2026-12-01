@@ -1,0 +1,794 @@
+{
+ "subtitles": [
+  {
+   "start": 0.012,
+   "end": 1.353,
+   "text": "Why a submarine?"
+  },
+  {
+   "start": 1.55,
+   "end": 3.163,
+   "text": "A missile flown over the pole,"
+  },
+  {
+   "start": 3.163,
+   "end": 4.653,
+   "text": "an ICBM,"
+  },
+  {
+   "start": 4.916,
+   "end": 6.833,
+   "text": "would take about 30 minutes."
+  },
+  {
+   "start": 7.133,
+   "end": 8.143,
+   "text": "Fired from the sea,"
+  },
+  {
+   "start": 8.143,
+   "end": 9.693,
+   "text": "it arrives sooner."
+  },
+  {
+   "start": 10.133,
+   "end": 11.944,
+   "text": "We place the launch point"
+  },
+  {
+   "start": 11.944,
+   "end": 13.743,
+   "text": "so the flight lands inside"
+  },
+  {
+   "start": 13.743,
+   "end": 16.353,
+   "text": "the published 10 to 15."
+  },
+  {
+   "start": 17.122,
+   "end": 19.133,
+   "text": "The target is downtown Seattle,"
+  },
+  {
+   "start": 19.291,
+   "end": 20.523,
+   "text": "a real coastal city"
+  },
+  {
+   "start": 20.523,
+   "end": 22.013,
+   "text": "on the Pacific approach."
+  },
+  {
+   "start": 22.696,
+   "end": 24.373,
+   "text": "We pick it for its geography."
+  },
+  {
+   "start": 24.858,
+   "end": 25.743,
+   "text": "We make no claim"
+  },
+  {
+   "start": 25.743,
+   "end": 26.963,
+   "text": "about what warning,"
+  },
+  {
+   "start": 26.963,
+   "end": 27.917,
+   "text": "if any,"
+  },
+  {
+   "start": 27.917,
+   "end": 29.653,
+   "text": "Seattle has for an attack."
+  },
+  {
+   "start": 30.275,
+   "end": 32.317,
+   "text": "The engine puts the distance at"
+  },
+  {
+   "start": 32.317,
+   "end": 34.933,
+   "text": "3,580 km"
+  },
+  {
+   "start": 35.196,
+   "end": 36.543,
+   "text": "and the flight at"
+  },
+  {
+   "start": 36.543,
+   "end": 38.473,
+   "text": "13.3 minutes."
+  }
+ ],
+ "slug": "024-first-fifteen-minutes-nuclear-warning-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 38.683,
+ "shots": [
+  {
+   "id": "c3-pole",
+   "type": "globe",
+   "start": 0.0,
+   "end": 6.983,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -21.36,
+    "lon": -50.19
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 70,
+     "lon": -80,
+     "scale": 525
+    },
+    {
+     "t": 3.5,
+     "lat": 75,
+     "lon": -110,
+     "scale": 595
+    },
+    {
+     "t": 6.98,
+     "lat": 62,
+     "lon": -120,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      60,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "OVER THE POLE: ICBM",
+     "t": 0.0
+    },
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "SEATTLE",
+     "t": 0.0
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      60,
+      70
+     ],
+     "to": [
+      -122.3321,
+      47.6062
+     ],
+     "t0": 0.0,
+     "t1": 6.78,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "caption": "An ICBM over the pole: about thirty minutes."
+  },
+  {
+   "id": "c3-sea",
+   "type": "region",
+   "start": 6.983,
+   "end": 9.983,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -132.991,
+     47.6062
+    ],
+    "widthKm": 2800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -132.991,
+      47.6062
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 3.0,
+     "center": [
+      -130.3263,
+      47.6062
+     ],
+     "widthKm": 1800.0
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -142.31759,
+       48.5071
+      ],
+      [
+       -122.3321,
+       47.6062
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 2.8,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "FROM THE SEA: SOONER",
+     "t": 0.2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c3-place",
+   "type": "region",
+   "start": 9.983,
+   "end": 17.121,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -147.0,
+     48.0
+    ],
+    "widthKm": 4800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -147.0,
+      48.0
+     ],
+     "widthKm": 4800.0
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -146.105,
+      48.0
+     ],
+     "widthKm": 4533.3
+    },
+    {
+     "t": 4.76,
+     "center": [
+      -145.21,
+      48.0
+     ],
+     "widthKm": 4266.7
+    },
+    {
+     "t": 7.14,
+     "center": [
+      -144.315,
+      48.0
+     ],
+     "widthKm": 4000.0
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -172.0,
+       50.0
+      ],
+      [
+       -122.3321,
+       47.6062
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.14,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -172.0,
+      50.0
+     ],
+     "to": [
+      -122.3321,
+      47.6062
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.5,
+     "width": 2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -172.0,
+      50.0
+     ],
+     "kind": "sub",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "LAUNCH POINT: OUR CHOICE",
+     "t": 0.63
+    },
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -147.0,
+      40.79279
+     ],
+     "text": "LANDS INSIDE THE PUBLISHED 10 TO 15 MINUTES",
+     "color": "#FFD23F",
+     "t": 2.97
+    }
+   ]
+  },
+  {
+   "id": "c3-target",
+   "type": "city",
+   "start": 17.121,
+   "end": 22.546,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 32.0
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 2.71,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 23.2
+    },
+    {
+     "t": 5.42,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 14.4
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      -122.49198,
+      47.66674
+     ],
+     "text": "DOWNTOWN SEATTLE",
+     "color": "#FF3B3B",
+     "t": 0.53
+    },
+    {
+     "at": [
+      -122.24883,
+      47.56836
+     ],
+     "text": "A REAL COASTAL CITY",
+     "color": "#FFFFFF",
+     "t": 2.39
+    }
+   ]
+  },
+  {
+   "id": "c3-geo",
+   "type": "region",
+   "start": 22.546,
+   "end": 26.813,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -140.2875,
+     48.0
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -140.2875,
+      48.0
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 2.14,
+     "center": [
+      -142.3012,
+      48.0
+     ],
+     "widthKm": 4100.0
+    },
+    {
+     "t": 4.27,
+     "center": [
+      -144.315,
+      48.0
+     ],
+     "widthKm": 5000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -172.0,
+      50.0
+     ],
+     "to": [
+      -122.3321,
+      47.6062
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.8,
+     "width": 2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    },
+    {
+     "at": [
+      -172.0,
+      50.0
+     ],
+     "kind": "sub",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "SUBMARINE",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -147.0,
+      40.79279
+     ],
+     "text": "THE PACIFIC APPROACH",
+     "color": "#FFFFFF",
+     "t": 0.05
+    },
+    {
+     "at": [
+      -147.0,
+      39.44144
+     ],
+     "text": "CHOSEN FOR ITS GEOGRAPHY",
+     "color": "#FFD23F",
+     "t": 0.83
+    }
+   ]
+  },
+  {
+   "id": "c3-noclaim",
+   "type": "city",
+   "start": 26.813,
+   "end": 29.929,
+   "tag": "SIMULATION",
+   "city": "seattle",
+   "view": {
+    "center": [
+     -122.3321,
+     47.6062
+    ],
+    "widthKm": 14.4
+   },
+   "gz": [
+    -122.3321,
+    47.6062
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 1.56,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 19.2
+    },
+    {
+     "t": 3.12,
+     "center": [
+      -122.3321,
+      47.6062
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      -122.42803,
+      47.64252
+     ],
+     "text": "NO CLAIM ABOUT SEATTLE'S WARNING",
+     "color": "#FFD23F",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c3-km",
+   "type": "region",
+   "start": 29.929,
+   "end": 35.046,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -147.0,
+     48.0
+    ],
+    "widthKm": 4800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -147.0,
+      48.0
+     ],
+     "widthKm": 4800.0
+    },
+    {
+     "t": 2.55,
+     "center": [
+      -146.3288,
+      48.0
+     ],
+     "widthKm": 4500.0
+    },
+    {
+     "t": 5.12,
+     "center": [
+      -145.6575,
+      48.0
+     ],
+     "widthKm": 4200.0
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -172.0,
+      50.0
+     ],
+     "to": [
+      -122.3321,
+      47.6062
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 1.8,
+     "width": 3,
+     "label": "3,580 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -172.0,
+      50.0
+     ],
+     "kind": "sub",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -147.0,
+      40.79279
+     ],
+     "text": "DISTANCE: ABOUT 3,580 KM",
+     "color": "#FFD23F",
+     "t": 1.26
+    }
+   ]
+  },
+  {
+   "id": "c3-flight",
+   "type": "region",
+   "start": 35.046,
+   "end": 38.683,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -147.0,
+     48.0
+    ],
+    "widthKm": 4800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -147.0,
+      48.0
+     ],
+     "widthKm": 4800.0
+    },
+    {
+     "t": 2.11,
+     "center": [
+      -144.9862,
+      48.0
+     ],
+     "widthKm": 4400.0
+    },
+    {
+     "t": 4.22,
+     "center": [
+      -142.9725,
+      48.0
+     ],
+     "widthKm": 4000.0
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 189.14,
+   "ships": [
+    {
+     "path": [
+      [
+       -172.0,
+       50.0
+      ],
+      [
+       -122.3321,
+       47.6062
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 3.92,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "ONE MISSILE",
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.3321,
+      47.6062
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SEATTLE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -147.0,
+      55.20721
+     ],
+     "text": "FLIGHT: 13.3 MINUTES",
+     "color": "#FF3B3B",
+     "t": 1.35
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "3,580 KM IN 13 MIN",
+  "SUB TO SEATTLE"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

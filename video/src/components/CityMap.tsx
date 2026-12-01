@@ -170,14 +170,14 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
         return <SafeLabel key={i} x={edge[0]} y={edge[1]} text={`${r.label} · ${r.km} KM`} color={col} size={22} caption={!!shot.caption}
           align={leftSide ? 'right' : 'left'} dx={18} dy={dy} a={t < r.t + 0.6 ? 0 : ease(clamp01((t - r.t - 0.6) / 0.4))} />;
       })}
-      {(data?.places ?? []).filter((p) => {
+      {(H > W ? [] : (data?.places ?? [])).filter((p) => {
         // keep basemap place names clear of ground zero, where the ring plates and shot labels sit
         const dx = (p.at[0] - shot.gz[0]) * 111.32 * Math.cos(shot.gz[1] * D2R), dy = (p.at[1] - shot.gz[1]) * 111;
         return Math.hypot(dx, dy) > Math.min(3, view.widthKm * 0.12);
       }).filter((p) => !(shot.labels ?? []).some((l) => l.text.toLowerCase().includes(p.name.toLowerCase())))
         .filter((p) => p.cls === 'city' || p.cls === 'town' || view.widthKm < 25).slice(0, view.widthKm < 25 ? 40 : 12).map((p, i) => {
         const q = proj(p.at) as [number, number] | null;
-        if (!q || q[0] < 0 || q[0] > W || q[1] < 0 || q[1] > H) return null;
+        if (!q || q[0] < W * 0.14 || q[0] > W * 0.86 || q[1] < (H > W ? 340 : 0) || q[1] > (H > W ? H - 520 : H)) return null;
         return <div key={i} style={{position: 'absolute', left: q[0] - 60, width: 120, top: q[1] - 9, textAlign: 'center', fontFamily: MONO, fontSize: (p.cls === 'city' ? 24 : 19) * (H > W ? 1.4 : 1), letterSpacing: 1.5, color: 'rgba(236,239,242,0.62)', textShadow: '0 0 6px rgba(0,0,0,0.95)', textTransform: 'uppercase', whiteSpace: 'nowrap'}}>{p.name}</div>;
       })}
       {(shot.labels ?? []).map((l, i) => {

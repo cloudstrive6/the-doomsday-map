@@ -558,8 +558,8 @@ add(id="c3-range", type="bars", start=round(a, 3), end=round(b, 3), tag="SIMULAT
     bars=[{"label": "Low end (our choice)", "value": 100, "display": "100 KT", "color": RED}, {"label": "High end", "value": 150, "display": "150 KT", "color": AMBER}])
 a, b = S("p23"), W("p23", "Fired")
 G2("c3-pole", a, b, [(a, 70, -80, 300), (a + 3.5, 75, -110, 340), (b, 62, -120, 300)], tag="SIMULATION",
-   markers=[mk([60, 70], "OVER THE POLE: ICBM", 0.3, WHITE, "ring", 7), mk(SEA, "SEATTLE", 0.5, BLUE, "target", 7)],
-   arcs=[{"from": [60, 70], "to": SEA, "t0": round(W("p23", "would") - a - 0.4, 2), "t1": round(b - a - 0.2, 2), "color": RED, "width": 3, "loft": 0.5}], caption="An ICBM over the pole: about thirty minutes.")
+   markers=[mk([60, 70], "OVER THE POLE: ICBM", 0.0, WHITE, "ring", 7), mk(SEA, "SEATTLE", 0.0, BLUE, "target", 7)],
+   arcs=[{"from": [60, 70], "to": SEA, "t0": 0.0, "t1": round(b - a - 0.2, 2), "color": RED, "width": 3, "loft": 0.5}], caption="An ICBM over the pole: about thirty minutes.")
 a, b = b, W("p23", "We")
 Rg("c3-sea", a, b, [(offp(SEA, -800, 0), 2800), (offp(SEA, -600, 0), 1800)], step=3.0, ships=[ship([offp(SEA, -1500, 100), SEA], a + 0.2, b - 0.2, "pla", RED, "FROM THE SEA: SOONER", 26)], cities=[mk(SEA, "SEATTLE", a, BLUE, "target", 8)])
 a, b = b, S("p24")
@@ -655,7 +655,8 @@ a, b = b, S("p35")
 SEAL("c4-basement", a, b, 12.0, 8.0, step=2.9, **TCK(a, b, 380, 390), labels=[lbl(SEA, 12, -0.3, 0.3, "READY.GOV: A BASEMENT", W("p34", "basement"), TEAL), lbl(SEA, 10, 0.25, -0.3, "OR THE MIDDLE OF A LARGE BUILDING", W("p34", "middle"), TEAL)])
 a, b = S("p35"), W("p35", "The")
 Rg("c4-m10", a, b, [(offp(SEA, -500, 0), 1800), (offp(SEA, -250, 0), 1100)], step=3.2, **TCD(a, b, 600, 640, "UNTIL THE BURST"), ships=[flyS(a, b, 600, 640, None, 26)], highlight=US_HL, cities=[mk(SEA, "SEATTLE", a, BLUE, "target", 8)],
-   labels=[lb(offp(SEA, -500, 300), "MINUTE 10: THREE MINUTES REMAIN", W("p35", "Three"), RED)])
+   labels=[lb(offp(SEA, -500, 300), "MINUTE 10: THREE MINUTES REMAIN", W("p35", "Three"), RED)],
+   short={"camera": [{"t": 0, "center": [-124.9, 47.6], "widthKm": 700}, {"t": 1.6, "center": [-124.0, 47.6], "widthKm": 520}, {"t": 3.29, "center": [-123.4, 47.6], "widthKm": 380}]})
 a, b = b, S("p36")
 SEAL("c4-notmod", a, b, 36.0, 22.0, step=3.7, **STAT("T-03:00", "UNTIL THE BURST", 1), labels=[lbl(SEA, 36, -0.3, 0.32, "TRAFFIC: NOT MODELLED", W("p35", "traffic"), YELLOW), lbl(SEA, 36, 0.28, 0.15, "PHONE NETWORKS: NOT MODELLED", W("p35", "phone"), YELLOW),
    lbl(SEA, 36, -0.3, -0.25, "CROWDS: NOT MODELLED", W("p35", "crowds"), YELLOW), lbl(SEA, 30, 0.2, -0.33, "WE DO NOT COUNT WHO REACHES WHAT", W("p35", "count"), WHITE)])
