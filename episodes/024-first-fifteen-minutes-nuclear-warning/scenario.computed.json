@@ -1,0 +1,52 @@
+{
+ "slug": "024-first-fifteen-minutes-nuclear-warning",
+ "title": "The first fifteen minutes after a nuclear warning, minute by minute (simulation)",
+ "t0_utc": "2027-01-14T15:30:00+00:00",
+ "sun": {
+  "lat": -21.36,
+  "lon": -50.19
+ },
+ "totals": {
+  "strikes": 1,
+  "warheads": 1,
+  "yield_mt": 0.1,
+  "first_impact_min": 13.3,
+  "last_impact_min": 13.3
+ },
+ "strikes": [
+  {
+   "id": "slbm-seattle",
+   "launch_name": "North Pacific, submarine on patrol (location simulated)",
+   "launch_lat": 50.0,
+   "launch_lon": -172.0,
+   "target_name": "Seattle, downtown",
+   "target_lat": 47.6062,
+   "target_lon": -122.3321,
+   "weapon": "R-30 Bulava class SLBM (assumed, one warhead, attacker unnamed)",
+   "weapon_class": "slbm",
+   "yield_kt": 100,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "Hero strike and the only strike. Yield is the low end of the 100 to 150 kt published range for Bulava (episode 001 research A3, Barents Observer and a second listed source); the choice of 100 kt is the simulation's. Air burst chosen as the city-destruction mode. Launch point several thousand km out is a simulation choice so the clock sits near a quarter of an hour; research A8 gives 10 to 15 minutes for submarine launches near a coast.",
+   "distance_km": 3580.0,
+   "bearing_deg": 74.7,
+   "flight_min": 13.3,
+   "launch_min": 0,
+   "impact_min": 13.3,
+   "effects": {
+    "yield_kt": 100,
+    "burst": "air",
+    "fireball_km": 0.384,
+    "psi20_km": 0.64,
+    "psi5_km": 3.143,
+    "psi1_km": 8.507,
+    "thermal3_km": 4.158,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 31.0
+  }
+ ],
+ "sources": [],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
