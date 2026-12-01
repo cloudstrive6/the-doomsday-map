@@ -11,3 +11,5 @@
 - Search queries: "what would one nuclear bomb do to seattle"; "nuclear warning how much time"; "hawaii false missile alert".
 - Thumbs: previous A were weapon/fire-night (023) and scale/daylight (022). A = launch/dawn-gold (experiment: number tied to a thing plus a place noun, "13 MIN MISSILE / PACIFIC"), B control-room/radar-green, C witness/daylight. Thumbnail 13 is the engine's 13.3 min; title carries the name only.
 - Shorts: s1 strike, s2 route, s3 clock (rule 19). No REAL DATA Short.
+## 2026-12-01 thumbnail-reviewer
+- Round 1: thumbcheck OK on all three; title lint found C "ONE FLASH" duplicating "One" in the title. Changed C line2 to "THE FLASH", reran package and thumbcheck: PASS. A (launch) is top at 17/20, kept as id a, image thumbs/024-a.jpg verified. B (control room) is weak (12/20, no fire subject); kept as a test variant. Images not regenerated.
