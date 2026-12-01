@@ -49,7 +49,12 @@
       "stage": "shotlisted",
       "note": "156 shots, 745.7 s; visual review round 1 fixes (labels near GZ hidden, anchored sub/Petrov/NORAD/Moscow frames); 0 retention, 0 pace",
       "at": "2026-12-01T05:42:49+00:00"
+    },
+    {
+      "stage": "visual_approved",
+      "note": "visual round 2 PASS: ring plates clear, sub/Petrov/NORAD frames fixed, cold open banner and end slate verified, validate.txt ok; nits a to e in visual_review.md",
+      "at": "2026-12-01T05:44:12+00:00"
     }
   ],
-  "stage": "shotlisted"
+  "stage": "visual_approved"
 }

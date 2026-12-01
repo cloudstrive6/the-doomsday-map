@@ -1,19 +1,34 @@
-FAIL
+PASS
 
-validate.txt: contains only "ok". No `retention:` lines, no `pace:` lines, no end-slate or music findings. Not a failure by itself.
+Round 2. Reviewed the new build/stills (25 PNGs plus contact.png) and build/validate.txt. validate.txt contains only "ok": no `retention:` lines, no `pace:` lines, and the end-slate and music checks are clean (episode.json durationSeconds 745.72, banner 2.54 to 5.54 s).
 
-Findings (frames in build/stills/):
+Round 1 items re-checked:
 
-1. f37080.png (T+15:32, Seattle city shot): the "SEATTLE" city label is printed under the "20 PSI · 0.64 KM" plate and clipped to "SEATTL" and "E" ("SEATTLE" runs into the plate edge). Text over text is a FAIL. Fix: drop the city-name label on this shot, or move the 20 PSI plate to the right with a longer leader.
-2. f36720.png (T+15:21): "FIREBALL · 0.384 KM" plate sits on top of the map's "FIRST HILL" label ("FIREBALL" overprints "HILL"), and "SEATTLE" is struck through by the 20 PSI plate's leader. The same collision is in f36240 and f35400 on the contact sheet. Fix: in the Seattle city shot, move the FIREBALL and 20 PSI label anchors off the first-hill/downtown neighbourhood text (offset to the east, or put them in the stack at the right edge). Hide the basemap neighbourhood labels inside the 1 km radius.
-3. f34500.png (T+14:25): the "SEATTLE" and "FIRST HILL" basemap labels overprint the fireball and blast-ring markers and are garbled ("FIRST HILL" under the orange ring). Fix: same as 2, suppress basemap labels near ground zero.
-4. f00840.png (14 s, "Thirteen minutes earlier."): near-empty frame. A dark field with one white square ("SUBMARINE (POSITION SIMULATED)") and the Aleutians in the corner. No subject beyond that marker. The submarine is a labelled dot over empty ocean, and "NORTH PACIFIC" floats with no anchor. Fix: widen to show the Pacific coast and Seattle with a dashed or arced line from the sub to Seattle, or cut to a city shot. Also the clock reads "BEFORE THE BURST T-13:18", which is clear, good.
-5. f15000.png (about 250 s, Petrov / Serpukhov): near-empty frame. A flat brown field with three labels and two dots. "LT COL STANISLAV PETROV" has no marker, so it floats mid-air. The Russian outline is a sliver in the bottom-left. Fix: anchor the Petrov label to the SERPUKHOV AREA marker and widen the view (widthKm to about 600) so the Moscow oblast and the US-side launch claim show who is against whom. Add the US launch site (Malmstrom area) if that is what the narration says.
-6. f15960.png (T-09:57, Moscow): near-empty frame. A brown field with MOSCOW and two text plates, and nothing else. "ONE ACCOUNT:" and "TRACKING USED MOST OF THE 10 MINUTES" sit as floating plates over empty ground. Fix: the same widening as 5, or a radar or line shot from the Norwegian rocket launch (Andoya) to Moscow so the plate has a subject.
-7. f24000.png (1980 NORAD): near-empty frame. A flat blue field with one square marker labelled COLORADO and two plates. The narration subject (an airborne command post taking off, 1980) is not shown, and the marker is a state name where it should be the site (NORAD, Cheyenne Mountain). Fix: label "NORAD, CHEYENNE MOUNTAIN" and add an animated line or ship-style chevron for the aircraft, or zoom in.
-8. f13200.png (Washington, T-00:56): the label "A MINUTE FROM CALLING THE PRESIDENT" and the Chesapeake outline are decorative; the right half is a dark void; "THEN A THIRD CALL: NOTHING" sits on the bay, not on any subject. The Washington marker is a small dot. Acceptable but weak. Fix: pull the view in so Washington is centred, and add the Pentagon, or the line of the calls.
-9. f20760.png (Seattle approach, SIMULATION tag): the frame says "THE PACIFIC APPROACH" and "CHOSEN FOR ITS GEOGRAPHY" in open dark ocean, and no sub, line or missile track shows it. The Seattle marker is tiny. Fix: add the sub's position and a line to Seattle, matching shot 1.
-10. Coverage gap: no stills of the cold open (first 8 s), the banner ("SIMULATION · NOT REAL EVENTS"), the first flash, the chapter cards, the aftermath, or the end slate. The earliest still is 14 s, so I cannot confirm that the opening lands on the payoff by 8 s, that the banner sits over moving footage clear of the tag and clock, or that the slate runs 10 s past the last word. Fix: rerun `python -m studio stills 024-first-fifteen-minutes-nuclear-warning 0.5s 3s 6s 9s <aftermath> <last word + 5s>` and resubmit.
-11. Corner tags: correct throughout (SIMULATION on the Seattle and submarine frames, REAL HISTORY on the 1980, 1983 and Norwegian frames). Clock in the top-right is readable and clear of the tag. Source credits bottom-left do not collide with scale bars.
+1. Text over text on the Seattle city shot (was f37080): FIXED. In the ring-by-ring frames f33120 (T+13:51), f34200 (T+14:13) and f36000 (T+15:05) the FIREBALL, 20 PSI, 5 PSI, BURNS and 1 PSI plates are stacked clear of each other and none is clipped. Basemap names (SEATTLE, FIRST HILL) no longer print under the plates. MADRONA, LESCHI, FREMONT and MAGNOLIA remain, away from ground zero, and none touches a plate (LESCHI sits about 13 px under the 20 PSI plate in f36000 but does not overlap).
+2. FIREBALL plate over FIRST HILL (was f36720): FIXED. f32400 (T+13:39) and f33120 show a clean map under the plates.
+3. Basemap labels garbled under the rings (was f34500): FIXED, same evidence.
+4. Submarine frame near-empty (was f00840): FIXED. f00540 (9 s, "Thirteen minutes earlier.") now shows the Aleutians and the BC coast outlined, the SUBMARINE (POSITION SIMULATED) marker, a dashed track to a labelled SEATTLE, clock T-13:18. Subject visible, who is against whom clear.
+5. Petrov frame near-empty (was f15000): FIXED. f14880 now shows the Baltic states and Belarus in blue against Russia in amber, a red dashed "REPORTED US LAUNCH" line, MOSCOW, and a Petrov marker with a plate. Subject and sides are clear.
+6. Moscow frame near-empty (was f15960): FIXED. f16500 (T-09:57) shows Scandinavia, the Andoya to Moscow line and both end markers. Plates sit on the line.
+7. NORAD frame near-empty (was f24000): FIXED. f23700 shows the NORAD, CHEYENNE MOUNTAIN marker, a dashed line to WASHINGTON and the plate "JUDGED FALSE WITHIN A FEW MINUTES". f24030 shows an aircraft chevron leaving the site with "THAT NIGHT, 1980: ONE AIRBORNE COMMAND POST TAKES OFF". Correct place and subject.
+8. Washington frame weak (was f13200): ACCEPTABLE. WHITE HOUSE and PENTAGON markers are now present and centred; the Chesapeake still fills the right half but the subject is on screen.
+9. Seattle approach (was f20760): FIXED. f20700 shows the sub, the dashed line to SEATTLE, and the plates "THE PACIFIC APPROACH / CHOSEN FOR ITS GEOGRAPHY".
+10. Coverage gap: CLOSED. Cold open, banner, flash, aftermath and slate are now all present.
+    - f00030 (0.5 s): SIMULATION tag, clock T-10:57, a red missile chevron labelled ONE MISSILE heading for a labelled SEATTLE. Subject visible, not near-black.
+    - f00174 (2.9 s) and f00192: "SIMULATION · NOT REAL EVENTS" banner top-centre over a moving Seattle city shot, with the white-out flash starting. The banner is clear of the SIMULATION tag (left) and the clock (right). The flash lands inside 8 s.
+    - f00252 (4.2 s): fireball, 100 KT AIR BURST (SIMULATED) plate, banner still present and clear.
+    - f37560 (Day 01) and f44100: aftermath frames, tag SIMULATION, clock replaced by "THE DAY AFTER / DAY 01", plates inside the frame.
+    - f42000 and f44640: end slate has the half-empty layout (NEXT SCENARIO box right, free space bottom-left). Title and line name the next scenario with no date promise. Not defects.
+11. Corner tags: correct throughout (SIMULATION on the Seattle, sub and aftermath frames; REAL HISTORY on the 1980, 1983 and Norwegian frames). The source credit bottom-left collides with nothing.
 
-Send 1 to 3 and 10 to the director first (text over text and missing frames), then 4 to 7.
+CityMap.tsx label-hiding change (video/src/components/CityMap.tsx): it drops basemap place names within max(3 km, 12 percent of widthKm) of ground zero. On the 024 frames this does what it should. For older episodes it causes no obvious breakage, since labels only disappear and no text collides, and published videos are not re-rendered. Two things to be aware of, not blockers. (a) At widthKm of 6 or less (episodes 003, 004, 006, 009, 019, 021 and others) almost every basemap name inside the frame is now hidden. (b) At widthKm of 40 to 90 (001, 013, 022) the radius is 5 to 11 km, so a basemap "city" name at ground zero is hidden unless the shot supplies its own label. Suggested hardening if the change is kept for future episodes: only apply it when the shot has ring plates, or cap the radius at about 3 km.
+
+Remaining nits for the director (none blocks):
+
+a. f00360 (6 s, T+00:05, 20 KM): the Puget Sound outline with a faint orange glow, and no label at all. It is the only frame in the opening 90 s without a plate. Fix: add a label on this shot ("SEATTLE" or "100 KT"), or tighten widthKm so the city is recognisable.
+b. f30660 (T+13:31) and f31860 (T+13:39): two plates say the same thing at once ("FIREBALL: ABOUT 0.4 KM" and "FIREBALL · 0.384 KM"). They do not overlap, but the shot-level label is redundant. Fix: remove the shot label, or delay the ring plate until the narration says it.
+c. f14880 (1983): the red dashed launch line crosses the REAL HISTORY tag at top-left. The tag text stays readable. Fix: start the line off-frame lower, or clip it at the frame margin.
+d. f00030: an unlabelled white square at the left edge (the sub). Fix: label it or drop it from this shot.
+e. f34200: the 1 PSI plate at bottom-left is faint while it fades in, and sits next to the BURNS plate. It is clear once the fade finishes (f36000).
+
+Shorts frames were not supplied this round, so the Shorts opening-frame rule is not assessed here. The packager's Shorts check stands separately.

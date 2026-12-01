@@ -5,3 +5,9 @@
 - Payoff first: flash on "nuclear" at 2.8 s over downtown Seattle (city shot), banner 2.54 to 5.54 s over moving city and region shots; end slate runs to last word + 10 s (validator), names the Baltic scenario from ideas.md.
 - Positions of the sub launch point (50N, 172W), Serpukhov, Moscow, Olenegorsk radar and Andoya are approximate and labelled "area" or "position simulated". 1980 and 1983 shots avoid inventing sites.
 - Some labels over 30 characters auto-shrink. Stills checked at 45 times; the ring maps keep the 1 psi ring inside the frame from about 20 km wide.
+
+## 2026-12-01 packager
+- Title top three (title.py): "What If One Nuke Hit Seattle After a Real Warning?" 84 (shipped); "What If One Nuke Hit Seattle? Every Minute Simulated" 80; "What One Nuke Would Do to Seattle, Minute by Minute" 80. Others scored 80 (no-number flag).
+- Search queries: "what would one nuclear bomb do to seattle"; "nuclear warning how much time"; "hawaii false missile alert".
+- Thumbs: previous A were weapon/fire-night (023) and scale/daylight (022). A = launch/dawn-gold (experiment: number tied to a thing plus a place noun, "13 MIN MISSILE / PACIFIC"), B control-room/radar-green, C witness/daylight. Thumbnail 13 is the engine's 13.3 min; title carries the name only.
+- Shorts: s1 strike, s2 route, s3 clock (rule 19). No REAL DATA Short.
