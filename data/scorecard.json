@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-01",
-  "latest_snapshot": "2026-12-01",
-  "subscribers": 29,
+  "built": "2026-12-02",
+  "latest_snapshot": "2026-12-02",
+  "subscribers": 31,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.041999999999999996,
-      "n": 10,
+      "median": 0.0423,
+      "n": 11,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 423,
-      "n": 31,
+      "median": 422.0,
+      "n": 32,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.580000000000005,
-      "n": 31,
+      "median": 62.505,
+      "n": 32,
       "met": false
     },
     "C1@28d": {
@@ -1793,8 +1793,15 @@
       "publish_at": "2026-11-25T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-02",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0225,
+      "impressions": 89
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -1817,8 +1824,15 @@
       "publish_at": "2026-11-25T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-02",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0509,
+      "impressions": 334
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -1841,8 +1855,15 @@
       "publish_at": "2026-11-25T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-02",
+      "status": "measured",
+      "views": 46,
+      "avp": 56.74,
+      "avd": 19,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0111,
+      "impressions": 90
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -1865,8 +1886,15 @@
       "publish_at": "2026-11-25T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-02",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0294,
+      "impressions": 34
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
