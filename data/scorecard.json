@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 422.0,
-      "n": 32,
+      "median": 423,
+      "n": 31,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.505,
-      "n": 32,
+      "median": 62.580000000000005,
+      "n": 31,
       "met": false
     },
     "C1@28d": {
@@ -1857,11 +1857,11 @@
       "due": "2026-12-02",
       "snapshot": "2026-12-02",
       "status": "measured",
-      "views": 46,
-      "avp": 56.74,
-      "avd": 19,
+      "views": null,
+      "avp": null,
+      "avd": null,
       "hold": null,
-      "subs": 0,
+      "subs": null,
       "ctr": 0.0111,
       "impressions": 90
     },

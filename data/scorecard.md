@@ -12,8 +12,8 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 422.0 | 32 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 63% | 32 | no |
+| C5a Shorts views | 7d | 300 | 423 | 31 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 63% | 31 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -160,7 +160,7 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | 015 | 3FE2cKJi9eA | 28 | due 2026-12-22 | - | - | - |
 | 015 | m8LckkDhJdc | 7 | measured | - | - | - |
 | 015 | m8LckkDhJdc | 28 | due 2026-12-23 | - | - | - |
-| 016 | vFA1xrw4EN4 | 7 | measured | 46 | 57% | 19 |
+| 016 | vFA1xrw4EN4 | 7 | measured | - | - | - |
 | 016 | vFA1xrw4EN4 | 28 | due 2026-12-23 | - | - | - |
 | 016 | uwrXqsBlPVI | 7 | measured | - | - | - |
 | 016 | uwrXqsBlPVI | 28 | due 2026-12-23 | - | - | - |
