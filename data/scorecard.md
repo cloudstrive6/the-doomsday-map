@@ -1,19 +1,19 @@
-# Scorecard (2026-12-02, latest snapshot 2026-12-02)
+# Scorecard (2026-12-03, latest snapshot 2026-12-03)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 31 (target 50 by 2026-12-10)
+Subscribers: 34 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.2% | 11 | no |
+| C1 Long CTR | 7d | 5.0% | 4.2% | 12 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 423 | 31 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 63% | 31 | no |
+| C5a Shorts views | 7d | 300 | 425.0 | 32 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 63% | 32 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -26,7 +26,7 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | Episode | Video | Days | Status | views | ctr | impressions | hold | avp | avd |
 |---|---|---|---|---|---|---|---|---|---|
 | 001 | fWvrsNHlIak | 7 | measured | 49 | 2.5% | 1,422 | 45.5% | 27% | 200 |
-| 001 | fWvrsNHlIak | 28 | due 2026-12-03 | - | - | - | - | - | - |
+| 001 | fWvrsNHlIak | 28 | measured | - | 2.4% | 1,559 | - | - | - |
 | 002 | asHo8qWpZDg | 7 | measured | 47 | 5.5% | 489 | - | 40% | 271 |
 | 002 | asHo8qWpZDg | 28 | due 2026-12-04 | - | - | - | - | - | - |
 | 003 | up8u4934iUM | 7 | measured | 9 | 6.7% | 45 | - | 20% | 147 |
@@ -55,7 +55,7 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | 015 | ZMWCRJiL-iU | 28 | due 2026-12-22 | - | - | - | - | - | - |
 | 016 | JtzdHxpsX6M | 7 | measured | - | 5.1% | 334 | - | - | - |
 | 016 | JtzdHxpsX6M | 28 | due 2026-12-23 | - | - | - | - | - | - |
-| 017 | 93qjGcMzvsw | 7 | due 2026-12-03 | - | - | - | - | - | - |
+| 017 | 93qjGcMzvsw | 7 | measured | - | 0.5% | 182 | - | - | - |
 | 017 | 93qjGcMzvsw | 28 | due 2026-12-24 | - | - | - | - | - | - |
 | 018 | ADelaz-Rb-A | 7 | due 2026-12-04 | - | - | - | - | - | - |
 | 018 | ADelaz-Rb-A | 28 | due 2026-12-25 | - | - | - | - | - | - |
@@ -77,9 +77,9 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | Episode | Video | Days | Status | views | avp | avd |
 |---|---|---|---|---|---|---|
 | 001 | l8W1p2lfHCw | 7 | measured | 101 | 293% | 158 |
-| 001 | l8W1p2lfHCw | 28 | due 2026-12-03 | - | - | - |
+| 001 | l8W1p2lfHCw | 28 | measured | 116 | 263% | 141 |
 | 001 | QK55Sko_aw4 | 7 | measured | 127 | 82% | 45 |
-| 001 | QK55Sko_aw4 | 28 | due 2026-12-03 | - | - | - |
+| 001 | QK55Sko_aw4 | 28 | measured | 136 | 82% | 46 |
 | 001 | ZjCRJ3VsOu0 | 7 | measured | 37 | 51% | 28 |
 | 001 | ZjCRJ3VsOu0 | 28 | due 2026-12-04 | - | - | - |
 | 002 | Bw7RPbexCTA | 7 | measured | 267 | 90% | 32 |
@@ -164,11 +164,11 @@ Subscribers: 31 (target 50 by 2026-12-10)
 | 016 | vFA1xrw4EN4 | 28 | due 2026-12-23 | - | - | - |
 | 016 | uwrXqsBlPVI | 7 | measured | - | - | - |
 | 016 | uwrXqsBlPVI | 28 | due 2026-12-23 | - | - | - |
-| 016 | us9V1XiOxZo | 7 | due 2026-12-03 | - | - | - |
+| 016 | us9V1XiOxZo | 7 | measured | 481 | 54% | 17 |
 | 016 | us9V1XiOxZo | 28 | due 2026-12-24 | - | - | - |
-| 017 | -i_nMhoozwc | 7 | due 2026-12-03 | - | - | - |
+| 017 | -i_nMhoozwc | 7 | measured | - | - | - |
 | 017 | -i_nMhoozwc | 28 | due 2026-12-24 | - | - | - |
-| 017 | TxzguiJqUTE | 7 | due 2026-12-03 | - | - | - |
+| 017 | TxzguiJqUTE | 7 | measured | - | - | - |
 | 017 | TxzguiJqUTE | 28 | due 2026-12-24 | - | - | - |
 | 017 | B7FkP-nIr5E | 7 | due 2026-12-04 | - | - | - |
 | 017 | B7FkP-nIr5E | 28 | due 2026-12-25 | - | - | - |

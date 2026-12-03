@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-02",
-  "latest_snapshot": "2026-12-02",
-  "subscribers": 31,
+  "built": "2026-12-03",
+  "latest_snapshot": "2026-12-03",
+  "subscribers": 34,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0423,
-      "n": 11,
+      "median": 0.041999999999999996,
+      "n": 12,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 423,
-      "n": 31,
+      "median": 425.0,
+      "n": 32,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.580000000000005,
-      "n": 31,
+      "median": 62.505,
+      "n": 32,
       "met": false
     },
     "C1@28d": {
@@ -121,8 +121,15 @@
       "publish_at": "2026-11-05T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0237,
+      "impressions": 1559
     },
     {
       "episode": "001-russia-first-strike-america",
@@ -152,8 +159,15 @@
       "publish_at": "2026-11-05T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": 116,
+      "avp": 262.75,
+      "avd": 141,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0667,
+      "impressions": 45
     },
     {
       "episode": "001-russia-first-strike-america",
@@ -183,8 +197,15 @@
       "publish_at": "2026-11-05T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": 136,
+      "avp": 82.24,
+      "avd": 46,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0426,
+      "impressions": 94
     },
     {
       "episode": "001-russia-first-strike-america",
@@ -1917,8 +1938,15 @@
       "publish_at": "2026-11-26T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": 481,
+      "avp": 53.510000000000005,
+      "avd": 17,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0,
+      "impressions": 94
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -1941,8 +1969,15 @@
       "publish_at": "2026-11-26T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0055,
+      "impressions": 182
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -1965,8 +2000,15 @@
       "publish_at": "2026-11-26T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 69
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -1989,8 +2031,15 @@
       "publish_at": "2026-11-26T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-03",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-03",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 62
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
