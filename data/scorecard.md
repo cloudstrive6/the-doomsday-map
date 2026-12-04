@@ -28,7 +28,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 001 | fWvrsNHlIak | 7 | measured | 49 | 2.5% | 1,422 | 45.5% | 27% | 200 |
 | 001 | fWvrsNHlIak | 28 | measured | - | 2.4% | 1,559 | - | - | - |
 | 002 | asHo8qWpZDg | 7 | measured | 47 | 5.5% | 489 | - | 40% | 271 |
-| 002 | asHo8qWpZDg | 28 | measured | 71 | 5.3% | 662 | - | 42% | 283 |
+| 002 | asHo8qWpZDg | 28 | measured | 71 | 5.3% | 662 | - | 41% | 279 |
 | 003 | up8u4934iUM | 7 | measured | 9 | 6.7% | 45 | - | 20% | 147 |
 | 003 | up8u4934iUM | 28 | due 2026-12-08 | - | - | - | - | - | - |
 | 004 | lufMFIv5AeY | 7 | measured | 60 | 6.3% | 190 | - | 47% | 316 |
@@ -172,7 +172,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 017 | TxzguiJqUTE | 28 | due 2026-12-24 | - | - | - |
 | 017 | B7FkP-nIr5E | 7 | measured | 70 | 49% | 18 |
 | 017 | B7FkP-nIr5E | 28 | due 2026-12-25 | - | - | - |
-| 018 | M2x0eufdl34 | 7 | measured | 228 | 60% | 34 |
+| 018 | M2x0eufdl34 | 7 | measured | 229 | 60% | 34 |
 | 018 | M2x0eufdl34 | 28 | due 2026-12-25 | - | - | - |
 | 018 | zRbDmTEkbjA | 7 | measured | - | - | - |
 | 018 | zRbDmTEkbjA | 28 | due 2026-12-25 | - | - | - |
