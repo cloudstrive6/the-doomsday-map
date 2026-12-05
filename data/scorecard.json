@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-04",
-  "latest_snapshot": "2026-12-04",
+  "built": "2026-12-05",
+  "latest_snapshot": "2026-12-05",
   "subscribers": 34,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0417,
-      "n": 13,
+      "median": 0.041,
+      "n": 14,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 422.0,
-      "n": 34,
+      "median": 421,
+      "n": 35,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.044999999999995,
-      "n": 34,
+      "median": 61.65999999999999,
+      "n": 35,
       "met": false
     },
     "C1@28d": {
@@ -387,8 +387,15 @@
       "publish_at": "2026-11-07T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-05",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-05",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.037,
+      "impressions": 54
     },
     {
       "episode": "003-north-korea-strikes-west-coast",
@@ -2214,8 +2221,15 @@
       "publish_at": "2026-11-28T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-05",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-05",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0323,
+      "impressions": 31
     },
     {
       "episode": "018-kaliningrad-suwalki-gap",
@@ -2238,8 +2252,15 @@
       "publish_at": "2026-11-28T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-05",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-05",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0185,
+      "impressions": 271
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2262,8 +2283,15 @@
       "publish_at": "2026-11-28T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-05",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-05",
+      "status": "measured",
+      "views": 140,
+      "avp": 52.410000000000004,
+      "avd": 18,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.007,
+      "impressions": 143
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2286,8 +2314,15 @@
       "publish_at": "2026-11-28T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-05",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-05",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 66
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",

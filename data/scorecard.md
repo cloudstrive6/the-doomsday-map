@@ -1,4 +1,4 @@
-# Scorecard (2026-12-04, latest snapshot 2026-12-04)
+# Scorecard (2026-12-05, latest snapshot 2026-12-05)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,12 +8,12 @@ Subscribers: 34 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.2% | 13 | no |
+| C1 Long CTR | 7d | 5.0% | 4.1% | 14 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 7 | no |
 | C4 Long views | 7d | 150 | 25 | 7 | no |
-| C5a Shorts views | 7d | 300 | 422.0 | 34 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 62% | 34 | no |
+| C5a Shorts views | 7d | 300 | 421 | 35 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 62% | 35 | no |
 | C1 Long CTR | 28d | 5.0% | - | 0 | - |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | - | 0 | - |
@@ -59,7 +59,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 017 | 93qjGcMzvsw | 28 | due 2026-12-24 | - | - | - | - | - | - |
 | 018 | ADelaz-Rb-A | 7 | measured | - | 2.6% | 886 | - | - | - |
 | 018 | ADelaz-Rb-A | 28 | due 2026-12-25 | - | - | - | - | - | - |
-| 019 | uwIjDv0KoOo | 7 | due 2026-12-05 | - | - | - | - | - | - |
+| 019 | uwIjDv0KoOo | 7 | measured | - | 1.8% | 271 | - | - | - |
 | 019 | uwIjDv0KoOo | 28 | due 2026-12-26 | - | - | - | - | - | - |
 | 020 | 5QuZrxLGi5c | 7 | due 2026-12-06 | - | - | - | - | - | - |
 | 020 | 5QuZrxLGi5c | 28 | due 2026-12-27 | - | - | - | - | - | - |
@@ -87,7 +87,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 002 | hK24hiHogvs | 7 | measured | 1,204 | 88% | 53 |
 | 002 | hK24hiHogvs | 28 | measured | 1,212 | 88% | 53 |
 | 002 | 9JvUOVsxthA | 7 | measured | 84 | 43% | 18 |
-| 002 | 9JvUOVsxthA | 28 | due 2026-12-05 | - | - | - |
+| 002 | 9JvUOVsxthA | 28 | measured | - | - | - |
 | 003 | LT_46ntdORs | 7 | measured | 954 | 70% | 41 |
 | 003 | LT_46ntdORs | 28 | due 2026-12-08 | - | - | - |
 | 003 | XUJI3lSDD0M | 7 | measured | 582 | 89% | 45 |
@@ -176,11 +176,11 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 018 | M2x0eufdl34 | 28 | due 2026-12-25 | - | - | - |
 | 018 | zRbDmTEkbjA | 7 | measured | - | - | - |
 | 018 | zRbDmTEkbjA | 28 | due 2026-12-25 | - | - | - |
-| 018 | rYpHiMrRbrM | 7 | due 2026-12-05 | - | - | - |
+| 018 | rYpHiMrRbrM | 7 | measured | - | - | - |
 | 018 | rYpHiMrRbrM | 28 | due 2026-12-26 | - | - | - |
-| 019 | cn0rJ6feuMM | 7 | due 2026-12-05 | - | - | - |
+| 019 | cn0rJ6feuMM | 7 | measured | 140 | 52% | 18 |
 | 019 | cn0rJ6feuMM | 28 | due 2026-12-26 | - | - | - |
-| 019 | 7POaomaKvYM | 7 | due 2026-12-05 | - | - | - |
+| 019 | 7POaomaKvYM | 7 | measured | - | - | - |
 | 019 | 7POaomaKvYM | 28 | due 2026-12-26 | - | - | - |
 | 019 | MTDeukcwKHc | 7 | due 2026-12-06 | - | - | - |
 | 019 | MTDeukcwKHc | 28 | due 2026-12-27 | - | - | - |
