@@ -10,7 +10,7 @@
     {"id": "df26-warning", "launch_name": "PLA Rocket Force DF-26 brigade, southern China (location simulated)", "launch_lat": 25.0, "launch_lon": 114.5,
      "target_name": "Open Pacific, east of Taiwan, no ships inside the rings (location simulated)", "target_lat": 23.0, "target_lon": 124.8, "weapon": "DF-26 (nuclear, low-yield)", "weapon_class": "irbm",
      "yield_kt": 8, "burst": "air", "warheads": 1, "launch_offset_min": 0,
-     "notes": "H+0 warning shot. A9 (DF-26 nuclear or conventional, swappable payload), A8 (Pentagon: low-yield warheads below 10 kt, so 8 kt, not the ceiling). Pacific point about 330 km east of Hualien and about 190 km south-east of Yonaguni, in open water (A16 for Japan distances, own estimate). A 'warning shot' is a simulation assumption, not Chinese doctrine (A12: declared no first use)."},
+     "notes": "H+0 warning shot. A9 (DF-26 nuclear or conventional, swappable payload), A8 (Pentagon: low-yield warheads below 10 kt, so 8 kt, not the ceiling). Pacific point about 343 km east of Hualien, in open water (great-circle check 2026-12-06; the earlier Yonaguni figure of 190 km was wrong, about 246 km north-west of the point). A 'warning shot' is a simulation assumption, not Chinese doctrine (A12: declared no first use)."},
     {"id": "jassm-fujian", "launch_name": "US bomber over the Philippine Sea, standoff launch point (location simulated)", "launch_lat": 25.0, "launch_lon": 125.5,
      "target_name": "PLA missile brigade, Fujian (location simulated)", "target_lat": 25.1, "target_lon": 117.0, "weapon": "JASSM-ER (conventional)", "weapon_class": "cruise",
      "yield_kt": 0, "burst": "conventional", "warheads": 1, "launch_offset_min": 540,
