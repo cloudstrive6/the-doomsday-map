@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-05",
-  "latest_snapshot": "2026-12-05",
+  "built": "2026-12-06",
+  "latest_snapshot": "2026-12-06",
   "subscribers": 34,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.041,
-      "n": 14,
+      "median": 0.0403,
+      "n": 15,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 421,
-      "n": 35,
+      "median": 304.5,
+      "n": 38,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 61.65999999999999,
-      "n": 35,
+      "median": 60.485,
+      "n": 38,
       "met": false
     },
     "C1@28d": {
@@ -2345,8 +2345,15 @@
       "publish_at": "2026-11-29T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-06",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-06",
+      "status": "measured",
+      "views": 106,
+      "avp": 45.98,
+      "avd": 15,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 82
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2369,8 +2376,15 @@
       "publish_at": "2026-11-29T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-06",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-06",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0112,
+      "impressions": 985
     },
     {
       "episode": "020-russia-japan-kuril-hokkaido",
@@ -2393,8 +2407,15 @@
       "publish_at": "2026-11-29T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-06",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-06",
+      "status": "measured",
+      "views": 267,
+      "avp": 48.46,
+      "avd": 15,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 31
     },
     {
       "episode": "020-russia-japan-kuril-hokkaido",
@@ -2417,8 +2438,15 @@
       "publish_at": "2026-11-29T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-06",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-06",
+      "status": "measured",
+      "views": 58,
+      "avp": 51.56,
+      "avd": 18,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 47
     },
     {
       "episode": "020-russia-japan-kuril-hokkaido",
