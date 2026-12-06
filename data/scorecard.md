@@ -184,7 +184,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 019 | 7POaomaKvYM | 28 | due 2026-12-26 | - | - | - |
 | 019 | MTDeukcwKHc | 7 | measured | 106 | 46% | 15 |
 | 019 | MTDeukcwKHc | 28 | due 2026-12-27 | - | - | - |
-| 020 | Tm89j4f6KfA | 7 | measured | 267 | 48% | 15 |
+| 020 | Tm89j4f6KfA | 7 | measured | 268 | 48% | 15 |
 | 020 | Tm89j4f6KfA | 28 | due 2026-12-27 | - | - | - |
 | 020 | N7VXzq-uIjs | 7 | measured | 58 | 52% | 18 |
 | 020 | N7VXzq-uIjs | 28 | due 2026-12-27 | - | - | - |
