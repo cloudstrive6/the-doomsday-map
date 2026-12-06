@@ -253,7 +253,7 @@ def rk(key, t, F=FX):
          "p1": {"km": F["psi1_km"], "label": "1 PSI", "color": TEAL}}[key]
     d = dict(d)
     d["t"] = t
-    d["angle"] = {"fire": 60, "p20": 110, "p5": 160, "b": 205, "p1": 250}[key]
+    d["angle"] = {"fire": 300, "p20": 20, "p5": 80, "b": 150, "p1": 200}[key]
     return d
 
 
@@ -483,7 +483,8 @@ RHt("c2-eez", a, b, [(offp(YONA, 100, 0), 1300), (offp(YONA, 150, -50), 1800)], 
     cities=[mk(YONA, "YONAGUNI", a + 0.3, WHITE, "dot", 8)], labels=[lb(offp(YONA, 100, -230), "FIVE FELL INSIDE", W("p14", "fell") - 0.2, RED), lb(offp(YONA, 100, -290), "JAPAN'S ECONOMIC ZONE", W("p14", "Japan's"), WHITE)])
 a, b = b, S("p15")
 RG("c2-japan", a, b, [(offp(YONA, 120, 0), 1000), (offp(GZ, -90, 30), 1300), (offp(GZ, -90, 30), 1700)], step=2.6, tag="SIMULATION", highlight=HLCT + HLJ,
-   cities=[mk(YONA, "YONAGUNI, JAPAN", a + 0.3, WHITE, "dot", 8), mk(GZ, "SIMULATED BURST POINT", W("p14", "close"), RED, "target", 8)], labels=[lb(offp(YONA, -10, -180), "JAPAN CLOSE TO THE FIRE", W("p14", "same"), YELLOW)])
+   cities=[mk(YONA, None, a + 0.3, WHITE, "dot", 8), mk(GZ, "SIMULATED BURST POINT", W("p14", "close"), RED, "target", 8)], labels=[lb(offp(YONA, -20, 45), "YONAGUNI, JAPAN", a + 0.3, WHITE), lb(offp(YONA, -10, -180), "JAPAN CLOSE TO THE FIRE", W("p14", "same"), YELLOW)],
+   countryLabels=[cl("156", "CHINA", AMBER), cl("158", "TAIWAN", TEAL), cl("392", "JAPAN", WHITE)])
 a, b = S("p15"), W("p15", "On")
 RDt("c2-steady", a, b, [(TW, 1100), (offp(TW, 0, 60), 1400)], step=2.6, source="Taiwan Ministry of National Defense, 1 December 2026", highlight=HLCT,
     cities=[mk(TPE, "TAIPEI", a + 0.2, TEAL, "dot", 8)], labels=[lb([123.8, 25.9], "TODAY: STEADY, NOT EXTREME", W("p15", "steady"), WHITE)])
@@ -588,7 +589,7 @@ RG("c4-over", a, b, [(offp(TW, 100, 0), 1500), (offp(TW, 400, 0), 1700)], step=2
    ships=[fly(a, b, BRG26, GZ, M0, M1, "DF-26", 26)], labels=[lb([121.0, 26.0], "OVER TAIWAN ITSELF", a + 0.3, TEAL), lb([125.5, 21.8], "THEN OPEN WATER", W("p24", "falls"), RED)])
 a, b = b, S("p25")
 RG("c4-path", a, b, [(offp(TW, 200, 0), 1900), (offp(TW, 0, 0), 2500)], step=2.8, tag="SIMULATION", highlight=HLCT, lines=[ln(BRG26, GZ, a + 0.2, a + 1.6, RED, None, True, 2.6)], cities=[mk(GZ, None, a, RED, "target", 8)],
-   labels=[lb([121.0, 27.0], "OUR CHOICE OF PATH", W("p24", "choice"), YELLOW), lb([121.0, 26.2], "NOT A KNOWN CHINESE PLAN", W("p24", "known"), WHITE)])
+   labels=[lb([123.4, 27.0], "OUR CHOICE OF PATH", W("p24", "choice"), YELLOW), lb([123.4, 26.2], "NOT A KNOWN CHINESE PLAN", W("p24", "known"), WHITE)])
 a, b = S("p25"), W("p25", "China's")
 RG("c4-choice", a, b, [(offp(GZ, -100, 0), 1300), (offp(GZ, -200, 0), 1800)], step=2.6, tag="SIMULATION", highlight=HLCT, cities=[mk(GZ, None, a, RED, "target", 8)],
    labels=[lb(offp(GZ, -100, 280), "A WARNING SHOT: OUR CHOICE", a + 0.3, YELLOW), lb(offp(GZ, -100, 220), "NOT CHINESE DOCTRINE", W("p25", "not"), WHITE)])
@@ -662,7 +663,8 @@ a, b = b, S("p30")
 RG("c4-land", a, b, [(FUJ, 1200), (FUJ, 700)], step=2.4, tag="SIMULATION", **STAT("H+10:00", "HOUR TEN"), highlight=HLC, rings=[rg(FUJ, 25, a + 0.3, RED, None, False)], cities=[mk(FUJ, "MISSILE BRIGADE (SIMULATED)", a + 0.3, AMBER, "base", 8)],
    labels=[lb(offp(FUJ, 0, 140), "LANDS AT HOUR TEN", W("p29", "lands"), RED)])
 a, b = S("p30"), W("p30", "CSIS")
-RG("c4-whynot", a, b, [(offp(STR, 300, 0), 2800), (offp(STR, 100, 0), 2200)], step=2.4, tag="SIMULATION", highlight=HLALL, labels=[lb([121.0, 27.0], "WHY NOT NUCLEAR?", a + 0.2, YELLOW)])
+RG("c4-whynot", a, b, [(offp(STR, 300, 0), 2800), (offp(STR, 100, 0), 2200)], step=2.4, tag="SIMULATION", highlight=HLALL, countryLabels=[cl("156", "CHINA", AMBER), cl("158", "TAIWAN", TEAL), cl("392", "JAPAN", WHITE)],
+   cities=[mk(TPE, "TAIPEI", a + 0.2, TEAL, "dot", 8), mk(GZ, "SIMULATED BURST POINT", a + 0.5, RED, "target", 8)], lines=[ln(BRG26, GZ, a + 0.6, a + 2.0, RED, None, True, 2.6)], labels=[lb([123.4, 27.6], "WHY NOT NUCLEAR?", a + 0.2, YELLOW)])
 a, b = b, W("p30", "extra")
 RG("c4-csis", a, b, [([-76.0, 39.5], 2600), ([-74.5, 40.0], 3300)], step=2.6, tag="REAL DATA", source="CSIS and MIT, Confronting Armageddon (reported December 2024)", highlight=HLU,
    cities=[mk(WASH, "CSIS AND MIT WARGAME", a + 0.2, BLUE, "dot", 8)], labels=[lb([-76.0, 36.5], "THE AUTHORS JUDGED:", a + 0.4, WHITE)])
@@ -710,9 +712,9 @@ OPEN("c5-whole", a, b, 16.0, 13.0, step=2.6, rings=ring_all(a - 1), clock="T+06:
      labels=[lb(offp(GZ, 3.8, -2.6), "ENGINE NUMBERS: 8 KT BURST", W("p34", "engine's"), WHITE), lb(offp(GZ, -3.5, 3.0), "THE WHOLE PHYSICAL FOOTPRINT", W("p34", "whole"), YELLOW)])
 a, b = b, S("p35")
 OPEN("c5-beyond", a, b, 13.0, 26.0, step=2.8, rings=ring_all(a - 1), clock="T+06:55", clockLabel="SINCE LAUNCH", clockRate=1,
-     labels=[lb(offp(GZ, 0, 7.5), "BEYOND 3.7 KM: NO BLAST EFFECT", a + 0.4, RED)])
+     labels=[lb(offp(GZ, 0, 4.4), "BEYOND 3.7 KM: NO BLAST EFFECT", a + 0.4, RED)])
 a, b = S("p35"), W("p35", "Nagasaki")
-CT("c5-hiro", a, b, "hiroshima", [132.4536, 34.3955], [(HIROC := [132.4536, 34.3955], 24.0), (HIROC, 14.0)], step=3.0, tag="REAL HISTORY", source=SRC_FAS, labels=[fl(HIROC, -0.3, 0.3, 24, "HIROSHIMA: ABOUT 15,000 TONS", W("p35", "Hiroshima"), AMBER)])
+CT("c5-hiro", a, b, "hiroshima", [132.4536, 34.3955], [(HIROC := [132.4536, 34.3955], 24.0), (HIROC, 14.0)], step=3.0, tag="REAL HISTORY", source="FAS 2026; Pentagon 2025", labels=[fl(HIROC, -0.3, 0.3, 24, "HIROSHIMA: ABOUT 15,000 TONS", W("p35", "Hiroshima"), AMBER)])
 a, b = b, W("p35", "Eight")
 add(id="c5-bars", type="bars", start=round(a, 3), end=round(b, 3), tag="REAL HISTORY", title="HIROSHIMA, NAGASAKI AND OUR BURST", sub="Kilotons of TNT", source=SRC_FAS,
     bars=[{"label": "OUR BURST", "value": 8, "display": "8 KT", "color": RED}, {"label": "HIROSHIMA", "value": 15, "display": "15 KT", "color": AMBER}, {"label": "NAGASAKI", "value": 21, "display": "21 KT", "color": AMBER}])
@@ -786,8 +788,9 @@ G2("c6-plan", a, b, [(a, 30, 140, 220), (a + 3.0, 35, 90, 160), (b, 30, 60, 150)
    markers=[mk(BEIJ, "BEIJING", 0.0, AMBER, "dot", 7), mk(TOK, "TOKYO", 0.0, WHITE, "dot", 7), mk(WASH, "WASHINGTON", 0.2, BLUE, "dot", 7), mk(MOSC, "MOSCOW", 0.4, AMBER, "dot", 7)],
    caption="Every government plans as if someone can.")
 a, b = b, S("p43")
-RG("c6-end", a, b, [(GZ, 2600), (GZ, 1500), (GZ, 900)], step=2.8, tag="SIMULATION", **DA, highlight=HLCT, rings=[rg(GZ, 30, a + 0.2, RED, None, False)], cities=[mk(GZ, "HOUR ZERO", a + 0.2, RED, "target", 8)],
-   labels=[lb(offp(GZ, 0, 260), "THE LINE, CROSSED ONCE", a + 0.3, RED)])
+RG("c6-end", a, b, [(offp(GZ, -150, 0), 1500), (offp(GZ, -250, 0), 1100), (offp(TW, 100, 0), 1500)], step=2.8, tag="SIMULATION", **DA, highlight=HLALL, countryLabels=[cl("156", "CHINA", AMBER), cl("158", "TAIWAN", TEAL)],
+   rings=[rg(GZ, 30, a + 0.2, RED, None, False)], cities=[mk(GZ, "HOUR ZERO", a + 0.2, RED, "target", 8), mk(TPE, "TAIPEI", a + 1.5, TEAL, "dot", 8)],
+   labels=[lb(offp(GZ, 60, -230), "THE LINE, CROSSED ONCE", a + 0.3, RED)])
 
 # ------------------------------------------------------------------ End slate
 add(id="end", type="endslate", start=round(S("p43"), 3), end=END, tag="", title="Next scenario", line="Poland: one Iskander on the Rzeszow logistics hub, and NATO's first sixty minutes.")

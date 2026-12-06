@@ -3380,7 +3380,6 @@
      "kind": "dot",
      "color": "#FFFFFF",
      "size": 8,
-     "label": "YONAGUNI, JAPAN",
      "t": 0.3
     },
     {
@@ -3398,12 +3397,38 @@
    "labels": [
     {
      "at": [
+      122.80264,
+      24.85541
+     ],
+     "text": "YONAGUNI, JAPAN",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
       122.90132,
       22.82838
      ],
      "text": "JAPAN CLOSE TO THE FIRE",
      "color": "#FFD23F",
      "t": 1.95
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "158",
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "392",
+     "text": "JAPAN",
+     "color": "#FFFFFF"
     }
    ]
   },
@@ -6302,7 +6327,7 @@
    "labels": [
     {
      "at": [
-      121.0,
+      123.4,
       27.0
      ],
      "text": "OUR CHOICE OF PATH",
@@ -6311,7 +6336,7 @@
     },
     {
      "at": [
-      121.0,
+      123.4,
       26.2
      ],
      "text": "NOT A KNOWN CHINESE PLAN",
@@ -8412,11 +8437,69 @@
      "fill": "rgba(255,255,255,0.06)"
     }
    ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "158",
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "392",
+     "text": "JAPAN",
+     "color": "#FFFFFF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.56,
+      25.04
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TAIPEI",
+     "t": 0.2
+    },
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIMULATED BURST POINT",
+     "t": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      114.5,
+      25.0
+     ],
+     "to": [
+      124.8,
+      23.0
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.6,
+     "t1": 2.0,
+     "width": 2.6
+    }
+   ],
    "labels": [
     {
      "at": [
-      121.0,
-      27.0
+      123.4,
+      27.6
      ],
      "text": "WHY NOT NUCLEAR?",
      "color": "#FFD23F",
@@ -9030,7 +9113,7 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     }
    ],
    "clock": "T+06:12",
@@ -9114,14 +9197,14 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 4.52,
-     "angle": 110
+     "angle": 20
     }
    ],
    "clock": "T+06:20",
@@ -9197,21 +9280,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.27,
-     "angle": 160
+     "angle": 80
     }
    ],
    "clock": "T+06:25",
@@ -9279,21 +9362,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     }
    ],
    "clock": "T+06:30",
@@ -9369,21 +9452,21 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     }
    ],
    "clock": "T+06:35",
@@ -9750,28 +9833,28 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 1.05,
-     "angle": 205
+     "angle": 150
     }
    ],
    "clock": "T+06:40",
@@ -9847,35 +9930,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 1.44,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+06:45",
@@ -9951,35 +10034,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+06:50",
@@ -10064,35 +10147,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+06:55",
@@ -10102,7 +10185,7 @@
     {
      "at": [
       124.8,
-      23.06757
+      23.03964
      ],
      "text": "BEYOND 3.7 KM: NO BLAST EFFECT",
      "color": "#FF3B3B",
@@ -10155,7 +10238,7 @@
     }
    ],
    "rings": [],
-   "source": "FAS Status of World Nuclear Forces 2026; Pentagon China Military Power Report 2025",
+   "source": "FAS 2026; Pentagon 2025",
    "labels": [
     {
      "at": [
@@ -10248,35 +10331,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+07:00",
@@ -10344,35 +10427,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+07:10",
@@ -10448,35 +10531,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+07:20",
@@ -10561,35 +10644,35 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
-     "angle": 60
+     "angle": 300
     },
     {
      "km": 0.276,
      "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
-     "angle": 110
+     "angle": 20
     },
     {
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
-     "angle": 160
+     "angle": 80
     },
     {
      "km": 1.476,
      "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
-     "angle": 205
+     "angle": 150
     },
     {
      "km": 3.666,
      "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
-     "angle": 250
+     "angle": 200
     }
    ],
    "clock": "T+07:30",
@@ -12233,43 +12316,43 @@
    "tag": "SIMULATION",
    "view": {
     "center": [
-     124.8,
+     123.3362,
      23.0
     ],
-    "widthKm": 2600.0
+    "widthKm": 1500.0
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      124.8,
+      123.3362,
       23.0
      ],
-     "widthKm": 2600.0
+     "widthKm": 1500.0
     },
     {
      "t": 2.47,
      "center": [
-      124.8,
+      122.6856,
       23.0
      ],
-     "widthKm": 1866.7
+     "widthKm": 1233.3
     },
     {
      "t": 4.95,
      "center": [
-      124.8,
-      23.0
+      122.2341,
+      23.2667
      ],
-     "widthKm": 1300.0
+     "widthKm": 1233.3
     },
     {
      "t": 7.42,
      "center": [
-      124.8,
-      23.0
+      121.9818,
+      23.8
      ],
-     "widthKm": 900.0
+     "widthKm": 1500.0
     }
    ],
    "clock": "DAY 01",
@@ -12285,6 +12368,23 @@
      "iso": "158",
      "color": "#3ED6C8",
      "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "158",
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
     }
    ],
    "rings": [
@@ -12310,13 +12410,24 @@
      "size": 8,
      "label": "HOUR ZERO",
      "t": 0.2
+    },
+    {
+     "at": [
+      121.56,
+      25.04
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TAIPEI",
+     "t": 1.5
     }
    ],
    "labels": [
     {
      "at": [
-      124.8,
-      25.34234
+      125.38553,
+      20.92793
      ],
      "text": "THE LINE, CROSSED ONCE",
      "color": "#FF3B3B",
