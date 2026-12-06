@@ -1,81 +1,38 @@
 [
-  {
-    "id": "a",
-    "variant": "map",
-    "concept": "map",
-    "palette": "map",
-    "line1": "8 KILOTONS",
-    "line2": "NO TARGET",
-    "tag": "LINE CROSSED",
-    "align": "left",
-    "region": {
-      "theme": "bright",
-      "t": 30,
-      "view": {
-        "center": [
-          121.3,
-          25.2
-        ],
-        "widthKm": 1500
-      },
-      "highlight": [
-        {
-          "iso": "158",
-          "color": "#6EA8FF",
-          "fill": "rgba(110,168,255,0.25)"
-        }
-      ],
-      "lines": [
-        {
-          "from": [
-            114.5,
-            25.0
-          ],
-          "to": [
-            124.8,
-            23.0
-          ],
-          "color": "#E01E1E",
-          "t0": 0,
-          "t1": 1,
-          "width": 18
-        }
-      ],
-      "rings": [
-        {
-          "at": [
-            124.8,
-            23.0
-          ],
-          "km": 45,
-          "color": "#FF3A00",
-          "t": 0
-        }
-      ]
-    }
-  },
-  {
-    "id": "b",
-    "variant": "image",
-    "concept": "weapon",
-    "palette": "daylight",
-    "line1": "ONE MISSILE",
-    "line2": "TWO ANSWERS",
-    "tag": "",
-    "align": "right",
-    "image_prompt": "Bright midday photo of one large grey Chinese road-mobile ballistic missile on its transporter-erector launcher, the missile raised at a steep angle on a wide empty concrete launch pad with green hills and clear blue sky behind, white exhaust steam and dust beginning to billow around the base, sharp sunlight. The missile and launcher fill the left two thirds of the frame at a low dramatic angle; the right third is empty bright blue sky. Exactly one missile. No people, no ring, no halo.",
-    "image": "thumbs/025-b.jpg"
-  },
-  {
-    "id": "c",
-    "variant": "image",
-    "concept": "aftermath",
-    "palette": "ash",
-    "line1": "62% OF CHIPS",
-    "line2": "SHIPS TURN BACK",
-    "tag": "",
-    "align": "left",
-    "image_prompt": "Aerial daytime photo of a huge empty container port in bright pale haze: rows of tall idle gantry cranes, colourful stacked shipping containers, not one ship at the berths, and a long line of cargo ships turning away on a calm pale blue sea toward the horizon, soft pale grey-white sky, everything evenly and brightly lit. The port sits in the right half of the frame; the left half is open pale sea and sky. No people, no text.",
-    "image": "thumbs/025-c.jpg"
-  }
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "daylight-flash",
+  "palette": "fire-night",
+  "line1": "8 KILOTONS",
+  "line2": "NO TARGET",
+  "tag": "LINE CROSSED",
+  "align": "left",
+  "image_prompt": "Photoreal dusk aerial photo over the open sea off Taiwan's east coast: one huge bright orange and yellow fireball with a rising mushroom cloud above calm deep blue water, its glow lighting the waves, the dark green mountainous coast of Taiwan small on the horizon at the left. The fireball fills the right two thirds of the frame and is the brightest thing; deep blue night sky fills the top left and top right, empty for text. Bottom-right corner is dark water. No ships, no people, no text.",
+  "image": "thumbs/025-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "daylight",
+  "line1": "ONE MISSILE",
+  "line2": "TWO ANSWERS",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Bright midday photo of one large grey Chinese road-mobile ballistic missile on its transporter-erector launcher, missile raised steeply, on a wide concrete launch pad with hills and clear blue sky, white exhaust steam billowing at the base. The missile and launcher sit at the far left of the frame, occupying only the left 40 percent; the right 60 percent and the entire top are empty bright blue sky. Exactly one missile. No people, no ring, no text.",
+  "image": "thumbs/025-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "ash",
+  "line1": "62% OF CHIPS",
+  "line2": "",
+  "tag": "SHIPS TURN BACK",
+  "align": "left",
+  "image_prompt": "Aerial daytime photo of a huge empty container port in bright pale haze: rows of tall idle gantry cranes, colourful stacked shipping containers, not one ship at the berths, and a long line of cargo ships turning away on a calm pale blue sea toward the horizon, soft pale grey-white sky, everything evenly and brightly lit. The port sits in the right half of the frame; the left half is open pale sea and sky. No people, no text.",
+  "image": "thumbs/025-c.jpg"
+ }
 ]
