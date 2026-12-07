@@ -1,0 +1,11 @@
+{
+  "slug": "026-poland-rzeszow-first-sixty-minutes",
+  "title": "One Iskander on Rzeszow: NATO's first sixty minutes (simulation)",
+  "t0_utc": "2027-02-16T02:12:00Z",
+  "strikes": [
+    {"id": "iskander-rzeszow", "launch_name": "Iskander-M launcher, south-west Belarus, east of Brest (location simulated)", "launch_lat": 52.2, "launch_lon": 24.6,
+     "target_name": "Rzeszow-Jasionka airport, Poland", "target_lat": 50.110, "target_lon": 22.019, "weapon": "Iskander-M (9M723, nuclear option)", "weapon_class": "srbm",
+     "yield_kt": 10, "burst": "air", "warheads": 1, "launch_offset_min": 0,
+     "notes": "Iskander-M is dual-capable, open-source yield estimate 5 to 50 kt (A12); 10 kt is a simulation choice at the low end, and the launch site is inside the 400 to 500 km range (A9, A15). Belarus launch, Iskanders there since 2022 (A16). Local time about 03:12 (UTC+1, winter)."}
+  ]
+}

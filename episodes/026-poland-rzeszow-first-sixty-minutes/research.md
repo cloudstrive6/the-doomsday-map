@@ -55,17 +55,60 @@ Compiled 2026-12-07. Every claim the script uses is listed with its sources. Two
 
 ## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-12-07 by the scenario designer, from the research desk's suggestions. Every blast, burn and flight number below is copied from `scenario.computed.json` (studio/scenario.py); the script may not type any other.
 
-Suggestions from the research desk (suggestions only, not decisions):
+**Escalation logic and why**
 
-- No calendar date on screen: clock times only (for example 03:12 local, Poland is UTC+1 in winter, UTC+2 in summer). It must not sit on 2026-12-01 (Swedish start), 2027-01-01 (French start) or any real NATO date.
-- Launch site: Belarus, near Brest (about 250 km, A15) or Grodno (about 415 km), is inside a standard Iskander-M range; Kaliningrad (about 500 to 520 km) is at or past the 500 km figure and would need the longer estimates (A9). Launch sites are simulated and must be labelled so. Choose one and say it once.
-- Flight time and effects come only from the engine (`python -m studio scenario`). Do not type a flight time into the script from memory.
-- Defender: do not name which nation's Patriots hold the hub as a fact; use "the hub's Patriot battery" and a simulated rate. Real intercept experience (A14) ranges from about 6 percent to 37 percent depending on month and coverage, so the simulation should state the assumed outcome as its own choice.
-- Hero strike: conventional Iskander-M with a 480 to 700 kg warhead (A9) is the most defensible reading of a "first sixty minutes" crisis, with the nuclear option shown as the Russian threat, or a low-yield airburst inside the 5 to 50 kt estimate (A12), a designer's choice. If nuclear, state that the yield is an open-source estimate. No death toll unless a published study gives one.
-- Decision chain beats in minutes (simulated): detection and air-raid alert; hub closed; Polish government request for Article 4 (real precedent: same day, A28); North Atlantic Council meets (real precedent: within hours, B2); the Article 5 question (real precedent: three weeks, B6, A20); Eastern Sentry reinforcement (real precedent: two days, B2). The 60-minute window will end before most real NATO decisions land, which is the episode's honest point.
-- End on the simulation's aftermath: what the world looks like after minute sixty (hub status, aid flow, alert levels), not on history or statistics.
+- One weapon, one target, no earlier phases. The episode is a clock, not a war: the whole simulation is the first sixty minutes after one launch. The crisis behind it is left unstated beyond what is real (Russian missiles and a drone fell 70 to 80 km from the hub on 2026-11-20 and Warsaw chose Eastern Sentry over Article 4, A2, A3, B4; Oreshnik at Lviv on 2026-01-09, A26). The script may say "a crisis that has been building", never invent a cause.
+- Why the hub: it is the gateway for most Western aid (80 to 95 percent depending on who counts, A5), a civilian airport that is also a military target set (A4, A6), and about 75 km from Ukraine (A4). Why an Iskander: the weapon Russia has already moved to Belarus (A16) and rehearsed with nuclear drills from unplanned sites (A22).
+- Why nuclear and not conventional: a conventional Iskander on the hub (480 to 700 kg payload, A9) would still be an attack on NATO territory but could be judged as short of a nuclear threshold; the channel's question is the harder one, the decision chain when the weapon may be nuclear. This is a simulation choice, and the script says so. The Iskander-M is dual-capable (A12) and Russia's 2024 doctrine lowers the stated bar (A19; analysts disagree on how credible that is). The script does not claim Russia would do this.
+- Warhead stored where: the script does not say. Whether warheads are in Belarus is unproven (A18); the simulation only needs the warhead to be mated and issued, which it states as an assumption.
+
+**Strike group (one strike)**
+
+- Launch, T+0: Iskander-M road-mobile launcher in south-west Belarus east of Brest at 52.2 N, 24.6 E, labelled "(location simulated)". Chosen because it is inside the 400 to 500 km range band (A9) while Kaliningrad (about 500 to 520 km, A15) would sit at or past it. Say once: "launched from Belarus, a simulation choice, because the range works".
+- Target: Rzeszow-Jasionka airport at 50.110 N, 22.019 E (A4). Engine: distance 293.9 km, flight 3.8 minutes (about four minutes). Real-data caveat: the engine's flight time is fitted, not measured; the script says "about four minutes".
+- Weapon: Iskander-M, class srbm, one warhead, quasi-ballistic, low path with terminal manoeuvring (A10). Not hypersonic (D).
+- Yield: 10 kt airburst. The open-source estimate for the Iskander-M is 5 to 50 kt and Russia publishes none (A12); 10 kt is the simulation's choice at the low end, and is about half of Nagasaki's 21 kt (use the engine's own comparison only if the script gets it from another row). Burst height: air.
+- Defence outcome (simulation choice): the hub's Patriot battery fails to stop it. Real intercept rates against Iskanders and Kinzhals ran from 6 to 37 percent depending on month and coverage, 24 percent overall to 2025-10-24 (A14); the script says "often a minority" and that this is the simulation's assumption, not a prediction, and does not name which nation's battery is there (A7, A8: the hub's air defence is a rotating NATO job and changes hands on real dates).
+- Time: t0 is 03:12 local in winter (UTC+1), 02:12 UTC, a February night chosen for the lighting; shown on screen as a clock only, with no calendar date (the date in scenario.json is a placeholder in the engine and must never be spoken or shown). It avoids 2026-12-01 and 2027-01-01 (A8). Engine `sun` is the sub-solar point at lat -13.0, lon 150.63: it is night over Poland, so city and region shots are night shots.
+
+**Decision chain, minutes after launch (all simulated; real precedents in brackets, which the script contrasts)**
+
+- T-0 to T+3.8: launch detected by early warning and Polish air-defence radar, air-raid alert in the Podkarpackie region (A2: Poland's Operational Command already tracks such threats in real time). Inside four minutes nothing a human can decide happens before impact; the missile is flying a lower path than a classic ballistic missile (A10).
+- T+3.8: detonation over the hub. Hub destroyed as an airport; ring numbers below.
+- T+4 to T+15: Poland's government and the NATO alliance learn what happened and that it was a nuclear burst (detection by seismic and radiation sensors is not sourced here; the script says "the first reports are confused" as the simulation's assumption). Poland requests Article 4 consultations (real: the same day, A28, B2). Warsaw would have to decide between Article 4 and moving to Article 5, which in 2001 took three weeks to confirm (B6).
+- T+15 to T+40: the North Atlantic Council is called (real: within hours, B2, A28). Eastern Sentry aircraft and the hub's neighbours go to the highest alert the script can name without sourcing more (flagged as simulated).
+- T+60: the window closes with no Article 5 decision. That is the realistic finding the simulation presents: the first hour is faster than any real NATO decision on record (hours for Article 4, B2; two days for Eastern Sentry, B2; three weeks for Article 5, B6), and Article 5 itself sets no clock and does not require a military response ("such action as it deems necessary", A20, D). The script must not decide what NATO does after minute sixty; it states what the real record says about the speed.
+
+**Hero strike and engine numbers: Rzeszow-Jasionka, one 10 kt airburst (city file `video/public/city/rzeszow-jasionka.json`, fetched 16 km wide, 8 MB; the 1 psi ring of 3.95 km radius needs the full width)**
+
+| Ring | Engine radius |
+|---|---|
+| Fireball | 0.153 km (about 300 m across) |
+| 20 psi | 0.297 km |
+| 5 psi (most buildings badly damaged or flattened) | 1.459 km, area 6.7 km2 |
+| Third-degree burns | 1.617 km |
+| 1 psi (windows shatter) | 3.949 km |
+| Fallout | "little local fallout" (airburst) |
+
+- Land-use framing for the close-up: the 5 psi ring covers the airfield (3,200 m runway, A4), the terminal and apron; the 1 psi ring reaches the northern edge of the city of Rzeszow, about 8 km south (A4). Whether it reaches residential districts is for the director to read off the city file; the script says "the hub, the runway and the villages nearest it" and gives no count of people.
+- The script says what each ring does to people and buildings only from the engine and standard descriptions (A12 gives no effects; the engine rings are the source). No death toll; there is no published study of a nuclear strike on this airport.
+
+**The day after (aftermath, the close)**
+
+- Fallout: a 10 kt airburst makes little local fallout; the script says so and does not draw a plume. Wind (simulation choice): a February westerly, 20 to 30 km/h at altitude, would carry the small cloud and any light fallout east, over south-east Poland and into western Ukraine. The engine does not model plume dimensions here and the script gives no fallout dose or area; if shown, a thin arrow only, labelled "wind direction assumed".
+- Hub: out of service as an airport and as an aid gateway. The alternative is road and rail from other Polish and Slovak crossings, and the script may say the aid pipeline "reroutes through slower paths" as a simulation consequence, with no numbers (A6 supplies only the pre-strike throughput, 18,000 tonnes a month, SINGLE-SOURCE: say "about", or cut).
+- Alliance: Polish airspace closed (real precedent, A29: Rzeszow, Warsaw and Lublin airspace was closed on 2025-09-10), air traffic and civil aviation across eastern Europe disrupted, Eastern Sentry and Poland's armed forces (A24) at high readiness, the Article 4 meeting under way. The script ends on the unanswered question: Article 5 decision in the hours and days after the first hour is the open item, and the simulation stops there.
+
+**What the script must not claim**
+
+- That Russia would do this, that any of the above is a forecast, or that the strike is imminent (D: no attack has happened, A1).
+- Any death toll or casualty count; any number of people in the rings.
+- Which nation's Patriots hold the hub, or that the hub was destroyed by anything but the simulation (A7, A8).
+- That Article 5 is automatic, that NATO would respond nuclear, or what the president or Polish prime minister decide.
+- A flight time other than "about four minutes" (3.8 in the engine), or a yield other than 10 kt as the simulation's choice inside the 5 to 50 kt open-source estimate.
+- Any real calendar date for the strike (D, A8).
 
 ## D. Figures the script must NOT use
 
