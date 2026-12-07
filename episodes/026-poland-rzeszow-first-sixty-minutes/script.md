@@ -96,4 +96,4 @@ And the open item is the one the sixty minutes could not answer. The Council has
 
 ## End slate
 
-Next on the map: Poseidon, the nuclear torpedo, and what its wave does to a US port. [ideas 2]
+Next on the map: Poseidon, the nuclear torpedo, and what its wave does to a US port.

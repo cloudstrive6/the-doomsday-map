@@ -293,10 +293,10 @@ HLEU = HLALL + HLR
 LEG = [{"text": "POLAND AND NATO", "color": BLUE}, {"text": "UKRAINE", "color": TEAL}, {"text": "RUSSIA AND BELARUS", "color": AMBER}]
 CPL = [cl("616", "POLAND", BLUE)]
 CALL = [cl("616", "POLAND", BLUE), cl("804", "UKRAINE", TEAL), cl("112", "BELARUS", AMBER)]
-SRC_A2 = "Polish defence ministry; Al Jazeera, 21 November 2026 (research.md A2, A3)"
-SRC_A4 = "Defense One, 2023; Defense News, 2025 (research.md A4 to A7)"
-SRC_A14 = "RUSI, 18 November 2025; FT via Moscow Times, 2025 (research.md A14)"
-SRC_NATO = "NATO Article 4 timeline; North Atlantic Treaty text (research.md A20, A21, B2)"
+SRC_A2 = "Polish defence ministry; Al Jazeera, 21 November 2026"
+SRC_A4 = "Defense One, 2023; Defense News, 2025"
+SRC_A14 = "RUSI, 18 November 2025; FT via Moscow Times, 2025"
+SRC_NATO = "NATO Article 4 timeline; North Atlantic Treaty text"
 
 
 def MC(t0, t1, s0, s1):
@@ -392,11 +392,11 @@ a, b = b, W("p06", "ninety")
 RG("c1-share", a, b, [(offp(GZ, 100, 40), 700), (offp(GZ, 50, 20), 520)], step=2.6, tag="REAL DATA", source=SRC_A4, highlight=HLPU,
    labels=[lb(offp(GZ, -20, 100), "POLAND'S DEFENCE MINISTRY DATA", a + 0.2, WHITE)], cities=[mk(GZ, None, a, BLUE, "base", 8)])
 a, b = b, min(W("p06", "ninety") + 3.8, W("p06", "Other") - 0.3)
-num("c1-90", a, b, "90 TO 95%", "of Western equipment for Ukraine", "Polish defence ministry data", BLUE, "REAL DATA", source="Defense News, January 2025 (research.md A5)")
+num("c1-90", a, b, "90 TO 95%", "of Western equipment for Ukraine", "Polish defence ministry data", BLUE, "REAL DATA", source="Defense News, January 2025")
 a, b = b, W("p06", "eighty") + 0.4
 RG("c1-other", a, b, [(offp(GZ, 40, 0), 800), (offp(GZ, 100, 0), 1200)], step=2.0, tag="REAL DATA", source=SRC_A4, highlight=HLPU, labels=[lb(offp(GZ, 150, 140), "OTHER REPORTS", W("p06", "Other"), WHITE)])
 a, b = b, S("p07")
-num("c1-80", a, b, "80%+", "of all aid crosses Poland", "other reports, 2026", BLUE, "REAL DATA", source="Euronews, 6 October 2026 (research.md A5)")
+num("c1-80", a, b, "80%+", "of all aid crosses Poland", "other reports, 2026", BLUE, "REAL DATA", source="Euronews, 6 October 2026")
 a, b = S("p07"), W("p07", "Patriot")
 CTt("c1-guarded", a, b, [(GZ, 14), (GZ, 10)], step=2.4, tag="REAL DATA", source=SRC_A4, labels=[fl(GZ, 0.0, 0.25, 12, "THE HUB IS GUARDED", a + 0.4, BLUE)])
 a, b = b, W("p07", "crewed")
@@ -445,7 +445,7 @@ RHt("c2-drones", a, b, [(offp(GZ, 0, 100), 600), (offp(GZ, 20, 140), 900)], sour
     ships=[ship([offp(WAR, 220, 80 + 20 * i), offp(WAR, 60, 60 + 20 * i)], W("p12", "Russian"), b, "pla", AMBER, "DRONES CROSS THE BORDER" if i == 0 else None, 18, t=W("p12", "Russian")) for i in range(3)],
     labels=[lb(offp(WAR, -120, -60), "HOURS", W("p12", "Hours"), RED)])
 a, b = b, S("p13")
-RHt("c2-sentry", a, b, [(offp(GZ, 0, 150), 1200), (offp(GZ, 60, 100), 1800)], source="NATO; research.md A23, B2", highlight=HLPU,
+RHt("c2-sentry", a, b, [(offp(GZ, 0, 150), 1200), (offp(GZ, 60, 100), 1800)], source="NATO Eastern Sentry", highlight=HLPU,
     ships=[ship([offp(GZ, -400, 180), offp(GZ, 20, 120)], a + 0.3, b, "ally", BLUE, "EASTERN SENTRY", 22), ship([offp(GZ, -450, 120), offp(GZ, 80, 60)], a + 0.8, b, "ally", BLUE, None, 22)],
     labels=[lb(offp(GZ, -200, 300), "TWO DAYS LATER", W("p12", "followed"), YELLOW)])
 a, b = S("p13"), W("p13", "attacks")
@@ -483,25 +483,24 @@ RG("c3-choice", a, b, [(offp(LAU, -50, -60), 640), (offp(LAU, -100, -100), 900)]
    labels=[lb(offp(LAU, 40, 100), "A SIMULATION CHOICE", W("p15", "simulation", 2), YELLOW)])
 # p16 real data
 a, b = S("p16"), W("p16", "moved")
-RG("c3-putin", a, b, [([30.0, 54.5], 2000), ([26.0, 53.5], 1500)], step=2.6, tag="REAL DATA", source="Putin, March 2023; Bulletin of the Atomic Scientists (research.md A16)", highlight=HLB + HLR,
+RG("c3-putin", a, b, [([30.0, 54.5], 2000), ([26.0, 53.5], 1500)], step=2.6, tag="REAL DATA", source="Putin, March 2023; Bulletin of the Atomic Scientists", highlight=HLB + HLR,
    cities=[mk(MOSC, "MOSCOW", a + 0.2, AMBER, "dot", 8), mk(MINSK, "MINSK", a + 0.7, AMBER, "dot", 8)], labels=[lb([32.0, 51.0], "PUTIN, 2023", W("p16", "Putin"), WHITE)])
 a, b = b, W("p16", "The")
-RG("c3-moved", a, b, [(MINSK, 1000), (offp(LAU, 120, 20), 700)], step=2.6, tag="REAL DATA", source="Putin, March 2023; Bulletin of the Atomic Scientists (research.md A16)", highlight=HLB,
+RG("c3-moved", a, b, [(MINSK, 1000), (offp(LAU, 120, 20), 700)], step=2.6, tag="REAL DATA", source="Putin, March 2023; Bulletin of the Atomic Scientists", highlight=HLB,
    ships=[ship([MOSC, offp(LAU, 60, 20)], a, b, "pla", AMBER, "ISKANDER LAUNCHERS", 22)], cities=[mk(LAU, None, a, AMBER, "base", 8)], labels=[lb([27.5, 51.0], "MOVED TO BELARUS", W("p16", "Belarus"), AMBER)])
 a, b = b, S("p17")
-RG("c3-tel", a, b, [(LAU, 260), (offp(LAU, 10, 0), 190)], step=2.6, tag="REAL DATA", source="CSIS Missile Threat; research.md A10", highlight=HLB, cities=[mk(LAU, "ROAD-MOBILE LAUNCHER", a + 0.2, AMBER, "base", 8)],
+RG("c3-tel", a, b, [(LAU, 260), (offp(LAU, 10, 0), 190)], step=2.6, tag="REAL DATA", source="CSIS Missile Threat", highlight=HLB, cities=[mk(LAU, "ROAD-MOBILE LAUNCHER", a + 0.2, AMBER, "base", 8)],
    labels=[lb(offp(LAU, 30, 30), "EIGHT WHEELS, TWO MISSILES", W("p16", "carries"), AMBER)])
 a, b = S("p17"), S("p18")
-CT("c3-aim", a, b, "rzeszow-jasionka", GZ, [(GZ, 0.2), (GZ, 0.14), (GZ, 0.1)], step=4.0, tag="REAL DATA", source="CSIS Missile Threat; Wikipedia, 9K720 Iskander (research.md A11)", caption="Illustrative circles, not to scale.",
-   zones=[zn(circ(GZ, 0.03, 36), W("p17", "tens"), YELLOW, None, 0.12, False, 2.4, False), zn(circ(GZ, 0.006, 36), W("p17", "metres"), RED, None, 0.35, False, 2.4, True)],
-   labels=[fl(GZ, 0.0, 0.3, 0.14, "AIM IS GOOD", a + 0.3, WHITE), fl(GZ, 0.0, -0.1, 0.14, "A FEW METRES", W("p17", "metres"), RED), fl(GZ, 0.0, -0.3, 0.14, "A FEW TENS OF METRES", W("p17", "tens"), YELLOW)])
+CT("c3-aim", a, b, "rzeszow-jasionka", GZ, [(GZ, 1.4), (GZ, 1.2), (GZ, 1.0)], step=4.0, tag="REAL DATA", source="CSIS Missile Threat; Wikipedia, 9K720 Iskander",
+   labels=[fl(GZ, 0.0, 0.38, 1.0, "AIM IS GOOD", a + 0.3, WHITE)])
 # p18 flight and interception
 a, b = S("p18"), W("p18", "and", 2)
 T0 = a + 0.3
-RG("c3-low", a, b, [(offp(GZ, 100, 150), 700), (offp(GZ, 80, 120), 560)], step=2.4, tag="REAL DATA", source="CSIS Missile Threat; research.md A10", highlight=HLALL, **MC(a, b, 0, 100)(a, b),
+RG("c3-low", a, b, [(offp(GZ, 100, 150), 700), (offp(GZ, 80, 120), 560)], step=2.4, tag="REAL DATA", source="CSIS Missile Threat", highlight=HLALL, **MC(a, b, 0, 100)(a, b),
    ships=[FLY(a, b, T0, b + 6, "LOW AND FLAT", 26)], cities=[mk(GZ, None, a, RED, "target", 8)])
 a, b = b, W("p18", "Ukraine's")
-RG("c3-steer", a, b, [(offp(GZ, 20, 30), 420), (offp(GZ, 0, 0), 280)], step=2.4, tag="REAL DATA", source="CSIS Missile Threat; research.md A10", highlight=HLALL, **MC(a, b, 130, 200)(a, b),
+RG("c3-steer", a, b, [(offp(GZ, 20, 30), 420), (offp(GZ, 0, 0), 280)], step=2.4, tag="REAL DATA", source="CSIS Missile Threat", highlight=HLALL, **MC(a, b, 130, 200)(a, b),
    ships=[FLY(a, b, T0, S("p18") + 7.5, "STEERS NEAR THE END", 26)], cities=[mk(GZ, None, a, RED, "target", 8)], labels=[lb(offp(GZ, -60, -50), "HARD TO STOP", W("p18", "hard"), YELLOW)])
 a, b = b, W("p18", "six")
 RG("c3-ukr", a, b, [([31.0, 49.0], 1700), ([31.0, 49.0], 1400)], step=2.4, tag="REAL DATA", source=SRC_A14, highlight=HLU, countryLabels=[cl("804", "UKRAINE", TEAL)], labels=[lb([31.0, 52.0], "UKRAINE'S AIR DEFENCES", a + 0.3, TEAL)])
@@ -520,14 +519,14 @@ RG("c3-dual", a, b, [(offp(LAU, -40, -80), 900), (offp(GZ, 80, 130), 800)], step
 a, b = b, W("p19", "One")
 RG("c3-noyield", a, b, [(offp(GZ, 80, 130), 800), (offp(GZ, 80, 130), 620)], step=2.0, tag="SIMULATION", highlight=HLALL, labels=[lb(offp(GZ, 80, 200), "RUSSIA PUBLISHES NO YIELD", a + 0.2, YELLOW)])
 a, b = b, W("p19", "at", 2)
-add(id="c3-bars", type="bars", start=round(a, 3), end=round(b, 3), tag="SIMULATION", title="Yield: an estimate and our choice", sub="Kilotons; Iskander-M nuclear warhead", source="Open-source estimate 5 to 50 kt (research.md A12); our choice is a simulation choice",
+add(id="c3-bars", type="bars", start=round(a, 3), end=round(b, 3), tag="SIMULATION", title="Yield: an estimate and our choice", sub="Kilotons; Iskander-M nuclear warhead", source="Open-source estimate 5 to 50 kt; our choice is a simulation choice",
     bars=[{"label": "LOW ESTIMATE", "value": 5, "display": "5 KT", "color": AMBER}, {"label": "OUR CHOICE", "value": 10, "display": "10 KT", "color": RED}, {"label": "HIGH ESTIMATE", "value": 50, "display": "50 KT", "color": AMBER}])
 a, b = b, W("p19", "That")
 RG("c3-mated", a, b, [(offp(LAU, 0, 0), 500), (offp(LAU, -20, -30), 360)], step=2.2, tag="SIMULATION", highlight=HLALL, cities=[mk(LAU, "WARHEAD MATED AND ISSUED", a + 0.2, RED, "base", 8)], labels=[lb(offp(LAU, 70, 60), "OUR ASSUMPTION", W("p19", "assume"), YELLOW)])
 a, b = b, S("p20")
 RG("c3-ours", a, b, [(offp(LAU, -20, -30), 360), (offp(LAU, 60, -60), 800)], step=2.0, tag="SIMULATION", highlight=HLALL, labels=[lb(offp(LAU, 120, 100), "OUR CHOICE", a + 0.2, YELLOW), lb(offp(LAU, 120, 60), "NOT A CLAIM ABOUT RUSSIA", W("p19", "claim"), WHITE)])
 # p20 drills and doctrine (real data)
-SRC_DR = "Moscow Times, 18 May 2026; Defence24 (research.md A22, A19)"
+SRC_DR = "Moscow Times, 18 May 2026; Defence24"
 a, b = S("p20"), W("p20", "including")
 RG("c3-drill", a, b, [([27.0, 53.5], 1700), ([26.0, 53.0], 1200)], step=2.6, tag="REAL DATA", source=SRC_DR, highlight=HLB + HLR, countryLabels=[cl("112", "BELARUS", AMBER), cl("643", "RUSSIA", AMBER)],
    cities=[mk(MINSK, "MINSK", a + 0.4, AMBER, "dot", 8)], labels=[lb([22.0, 56.5], "ISKANDER DRILLS, MAY 2026", W("p20", "drills"), WHITE)])
@@ -587,13 +586,13 @@ a, b = b, W("p24", "In", 2)
 RG("c4-unsure", a, b, [(offp(GZ, 20, 40), 400), (offp(GZ, 20, 20), 280)], step=2.8, tag="SIMULATION", **ck24(a, b, "MINUTES 4 TO 15"), highlight=HLALL, cities=[mk(GZ, None, a, RED, "target", 8)],
    labels=[lb(offp(GZ, 60, 70), "NOBODY IS SURE YET", W("p24", "nobody"), YELLOW), lb(offp(GZ, 60, 40), "WHAT KIND OF WEAPON", W("p24", "kind"), WHITE)])
 a, b = b, W("p24", "Within")
-RG("c4-przew", a, b, [(PRZ, 450), (offp(PRZ, -60, 0), 320)], step=2.4, tag="REAL HISTORY", source="Al Jazeera, 16 November 2022; Ukrainska Pravda, 28 September 2023 (research.md B1)", highlight=HLPU, caption="November 2022.",
+RG("c4-przew", a, b, [(PRZ, 450), (offp(PRZ, -60, 0), 320)], step=2.4, tag="REAL HISTORY", source="Al Jazeera, 16 November 2022; Ukrainska Pravda, 28 September 2023", highlight=HLPU, caption="November 2022.",
    cities=[mk(PRZ, "PRZEWODOW", a + 0.2, WHITE, "target", 8)], countryLabels=[cl("804", "UKRAINE", TEAL)], labels=[lb(offp(PRZ, -90, 70), "A MISSILE KILLED TWO MEN", W("p24", "killed"), RED)]  )
 a, b = b, W("p24", "but")
-RG("c4-przew2", a, b, [(offp(PRZ, -40, 0), 320), (offp(PRZ, 20, 10), 460)], step=2.6, tag="REAL HISTORY", source="Al Jazeera, 16 November 2022 (research.md B1)", highlight=HLPU, cities=[mk(PRZ, "PRZEWODOW", a, WHITE, "target", 8)], countryLabels=[cl("804", "UKRAINE", TEAL)],
+RG("c4-przew2", a, b, [(offp(PRZ, -40, 0), 320), (offp(PRZ, 20, 10), 460)], step=2.6, tag="REAL HISTORY", source="Al Jazeera, 16 November 2022", highlight=HLPU, cities=[mk(PRZ, "PRZEWODOW", a, WHITE, "target", 8)], countryLabels=[cl("804", "UKRAINE", TEAL)],
    labels=[lb(offp(PRZ, -90, 70), "WITHIN A DAY: WARSAW AND NATO", a + 0.2, WHITE), lb(offp(PRZ, -90, 40), "MOST LIKELY UKRAINIAN", W("p24", "likely"), YELLOW)])
 a, b = b, W("p24", "Here")
-num("c4-ten", a, b, "10 MONTHS", "for the final finding", "Przewodow, 2022 to 2023", WHITE, "REAL HISTORY", source="Ukrainska Pravda, 28 September 2023 (research.md B1)")
+num("c4-ten", a, b, "10 MONTHS", "for the final finding", "Przewodow, 2022 to 2023", WHITE, "REAL HISTORY", source="Ukrainska Pravda, 28 September 2023")
 a, b = b, S("p25")
 RG("c4-art4", a, b, [(offp(WAR, -500, -50), 2400), (offp(BRU, 900, 0), 2600)], step=2.8, tag="SIMULATION", **ck24(a, b, "MINUTE 15"), highlight=HLEU, cities=[mk(WAR, "WARSAW", a, BLUE, "dot", 8), mk(BRU, "NATO, BRUSSELS", a + 0.6, BLUE, "dot", 8)],
    lines=[ln(WAR, BRU, a + 0.6, a + 3.4, BLUE, "ARTICLE 4 REQUEST", False, 3)])
@@ -713,7 +712,7 @@ a, b = S("p36"), W("p36", "In")
 RG("c6-sky0", a, b, [(offp(GZ, -50, 150), 1300), (offp(GZ, -50, 150), 1000)], step=2.4, tag="SIMULATION", **DA, highlight=HLPU, cities=[mk(GZ, None, a, RED, "target", 8)],
    labels=[lb(offp(GZ, -130, 330), "THE SECOND CHANGE: THE SKY", a + 0.3, YELLOW)])
 a, b = b, W("p36", "In", 2)
-RG("c6-sky", a, b, [(offp(GZ, -50, 150), 1000), (offp(GZ, -40, 100), 700), (offp(GZ, -50, 150), 900)], step=3.0, tag="REAL HISTORY", source="Wikipedia, 2025 Russian drone incursion into Poland (research.md A29)", highlight=HLPU, caption="September 2025: airspace closed.",
+RG("c6-sky", a, b, [(offp(GZ, -50, 150), 1000), (offp(GZ, -40, 100), 700), (offp(GZ, -50, 150), 900)], step=3.0, tag="REAL HISTORY", source="Wikipedia, 2025 Russian drone incursion into Poland", highlight=HLPU, caption="September 2025: airspace closed.",
    cities=[mk(GZ, "RZESZOW", W("p36", "Rzeszow"), BLUE, "dot", 8), mk(WAR, "WARSAW", W("p36", "Warsaw"), BLUE, "dot", 8), mk(LUB, "LUBLIN", W("p36", "Lublin"), BLUE, "dot", 8)],
    zones=[zn(circ(GZ, 40), W("p36", "Rzeszow"), AMBER, None, 0.14), zn(circ(WAR, 40), W("p36", "Warsaw"), AMBER, None, 0.14), zn(circ(LUB, 40), W("p36", "Lublin"), AMBER, None, 0.14)],
    )
@@ -738,10 +737,10 @@ a, b = S("p38"), W("p38", "It")
 RG("c6-ready", a, b, [(offp(GZ, -50, 120), 1100), (offp(GZ, -100, 150), 1500)], step=3.0, tag="SIMULATION", **DA, highlight=HLPU, countryLabels=CPL,
    labels=[lb(offp(GZ, -80, 330), "FOURTH CHANGE: READINESS", a + 0.2, YELLOW), lb(offp(GZ, -80, 290), "NOT A NUCLEAR-SHARING HOST", W("p38", "nuclear-sharing"), WHITE)])
 a, b = b, W("p38", "about")
-RG("c6-spends", a, b, [(offp(GZ, -200, 200), 1500), (offp(GZ, -800, 100), 3200)], step=3.0, tag="REAL DATA", source="NATO defence expenditure report, 2025 (research.md A24)", highlight=HLEU, countryLabels=CPL,
+RG("c6-spends", a, b, [(offp(GZ, -200, 200), 1500), (offp(GZ, -800, 100), 3200)], step=3.0, tag="REAL DATA", source="NATO defence expenditure report, 2025", highlight=HLEU, countryLabels=CPL,
    labels=[lb(offp(GZ, -300, 450), "MOST OF ANY ALLY ON DEFENCE", W("p38", "spends"), WHITE)])
 a, b = b, W("p38", "Its", 2)
-num("c6-43", a, b, "4.3%", "of GDP on defence, 2025", "highest in NATO", BLUE, "REAL DATA", countTo=4.3, decimals=1, suffix="%", source="NATO defence expenditure report, 2025 (research.md A24)")
+num("c6-43", a, b, "4.3%", "of GDP on defence, 2025", "highest in NATO", BLUE, "REAL DATA", countTo=4.3, decimals=1, suffix="%", source="NATO defence expenditure report, 2025")
 a, b = b, S("p39")
 RG("c6-alert", a, b, [(offp(GZ, -100, 150), 1300), (offp(GZ, 0, 150), 900), (offp(GZ, 60, 100), 1100)], step=2.6, tag="SIMULATION", **DA, highlight=HLPU,
    ships=[ship([offp(GZ, -450, 250), offp(GZ, 40, 150)], a + 0.3, b, "ally", BLUE, "EASTERN SENTRY AIRCRAFT", 22), ship([offp(GZ, -480, 180), offp(GZ, 80, 90)], a + 0.8, b, "ally", BLUE, None, 22)],
@@ -772,7 +771,7 @@ def inside(c, key):
 
 
 for s in shots:
-    if s["type"] != "region" or s["tag"] == "REAL HISTORY" and s["id"].startswith("c4-przew"):
+    if s["type"] != "region" or s["id"] in ("c1-watched", "c1-nov", "open-flash", "open-notreal") or s["tag"] == "REAL HISTORY" and s["id"].startswith("c4-przew"):
         continue
     ks = s.get("camera") or []
     if not ks or max(k["widthKm"] for k in ks) > 1500:
