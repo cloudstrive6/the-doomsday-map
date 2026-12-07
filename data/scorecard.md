@@ -73,6 +73,8 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
 | 025 | RoMXXUnjbTI | 7 | due 2026-12-15 | - | - | - | - | - | - |
 | 025 | RoMXXUnjbTI | 28 | due 2027-01-05 | - | - | - | - | - | - |
+| 026 | 2xkdBDEjLw0 | 7 | due 2026-12-16 | - | - | - | - | - | - |
+| 026 | 2xkdBDEjLw0 | 28 | due 2027-01-06 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -222,3 +224,9 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 025 | iAjqj2lHVr0 | 28 | due 2027-01-05 | - | - | - |
 | 025 | PeyyfxEVgaw | 7 | due 2026-12-16 | - | - | - |
 | 025 | PeyyfxEVgaw | 28 | due 2027-01-06 | - | - | - |
+| 026 | gijI8JtnlgY | 7 | due 2026-12-16 | - | - | - |
+| 026 | gijI8JtnlgY | 28 | due 2027-01-06 | - | - | - |
+| 026 | BucGsSqS320 | 7 | due 2026-12-16 | - | - | - |
+| 026 | BucGsSqS320 | 28 | due 2027-01-06 | - | - | - |
+| 026 | Qsa8Sa04-xk | 7 | due 2026-12-17 | - | - | - |
+| 026 | Qsa8Sa04-xk | 28 | due 2027-01-07 | - | - | - |
