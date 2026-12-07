@@ -15,27 +15,14 @@ Cold open (f00120 at 2 s, f00300 at 5 s, f00480 at 8 s): at 2 s a moving map wit
 
 ## Shorts
 
-FAIL
+PASS
 
-Round 2. Shot lists re-staged from the current episode.json (windows unchanged: s1 250.288 to 281.3, s2 331.552 to 377.4, s3 390.753 to 424.6) and 30 frames rendered (0.3 s plus every 3 to 6 s). Opening rule: s1 and s2 now open on the named target, so two of three pass and the set is no longer blocked on openings. Remaining fails are two label defects in s3 and one reading-order defect in s1.
+Round 3. Shot lists re-staged and the frames re-rendered (s1 f01842 at 30.7 s; s3 f00018 at 0.3 s, f00948 at 15.8 s, f02016 at 33.6 s). Windows unchanged. All three Round 2 label defects are fixed; s1 and s2 open on the named target, s3 opens on the US marker with the line toward Taiwan (two of three on the strike or target, rule met).
 
-Round 1 items re-checked
-1. s1 opening (0.3 s): fixed. The Chinese coast, Taiwan, the DF-17 brigade marker with its dashed line, and a KADENA AIR BASE marker on Okinawa are all in frame under the "1,087 KM IN 7 MIN" band, clear of the SIMULATION tag and T-18:00 clock. Nit: labels are still ghosted at 0.3 s, and the red dashed line runs through the "DF-17 BRIGADE" text.
-2. s1 c3-kadena (about 20 s): fixed. The red dashed line from the Chinese side arrives at the KADENA AIR BASE marker, Taiwan and Okinawa are both in frame; not near-empty.
-3. s1 ending (c3-pm, 30.8 s): quote ending judged acceptable as a payoff only with a fix. The frame shows the REAL DATA tag, the "FULL SIMULATION ON THE CHANNEL" pill and the caption "Japanese Diet, 7 November 2025" (research.md reference gone, readable). The beat before it, "Hitting it also drags Japan in", is the consequence and the quote lands it. But the two labels read in the wrong order (see item 1 below).
-4. s2 opening (0.3 s): fixed. Taiwan whole, "SIMULATED BURST POINT" with the red marker east of it, band with 8 KT. Opens on the named target.
-5. s2 c4-nfu (about 6 s): fixed. "China's declared policy stays" now sits on a plate and the source line "China defence white paper, 23 July 2019" is legible; CHINA labelled, Taiwan small but in frame.
-6. s2 Taiwan framing (c4-62 at 23.5 s, c4-half at 38.5 s, c4-doubt0 at 43 s): fixed. Taiwan is whole in every frame, with the burst marker and DF-26 chevron to its east; Chinese coast on the left shows who is against whom.
-7. s3 opening (0.3 s): partly fixed, see item 2 below.
-8. s3 legend: fixed. No legend at the bottom of any frame; the lower 20% holds only the caption and scale bar.
-9. s3 last frame (c4-land, 33.7 s): partly fixed, see item 3 below.
+Round 2 items re-checked
+1. s1 last frame (f01842): fixed. "BLOCKADE OF TAIWAN:" now sits above "SURVIVAL-THREATENING" in open sea east of Taiwan, no islet outline through either, caption "could be a survival-threatening situation." and the "Japanese Diet, 7 November 2025" source line below, REAL DATA tag and FULL SIMULATION pill clear of them.
+2. s3 first frame (f00018, c4-h9): fixed. "US FORCES (SIMULATED)" is in open sea south-east of the blue US marker, no overlap with the marker or the Fujian coast; China, Fujian ring, Taiwan, Japan and the red dashed line are in frame under the "60 MIN TO FUJIAN" band. Nit: the US label is dim (still fading in at 0.3 s) and the "Hour 9:" caption is small; neither blocks.
+3. s3 last frame (f02016, c4-land): fixed. Impact ring and marker are fully visible on the Fujian coast, "IMPACT" is on the left with room to spare, "MISSILE BRIGADE (SIMULATED)" sits below the ring, inside the frame (about 20 px from the left edge, 370 px from the right). Nit: the brigade label's right end touches the coast outline.
+4. s3 c4-diplo (f00948): fixed. Taiwan is whole at left of centre with China's coast against it, Okinawa chain and Japan in frame, "3: DIPLOMACY" label clear, caption legible. Nit: the H+09:00 clock sits on the Japan outline.
 
-New or remaining findings
-1. s1, c3-pm (last frames, f01848): "SURVIVAL-THREATENING" is stacked above "BLOCKADE OF TAIWAN:", so it reads backwards, and a white islet outline runs through the first label. Fix: on c3-pm swap the two label y offsets (or their `at` times) in the `short` override so "BLOCKADE OF TAIWAN:" sits on top, and move both about 150 km into open sea east of Taiwan.
-2. s3, opening frame (f00018, c4-h9): "US FORCES (SIMULATED)" has the US ring marker printed on top of the letters "US" and "FORCES", and the label also lies across the Fujian coast and the dashed line, so it is hard to read on a phone. A ghosted "HOUR NINE: THREE ANSWERS" caption sits behind the clock column. Fix: on c4-h9 `short` override offset the label about 250 km south-east of its marker (open sea, `offp(US, 250, -200)` style) and drop the ghosted line or start it earlier. The frame otherwise shows China, Taiwan, Japan and the US marker with a red line, which is enough to count as a subject.
-3. s3, last frame (f02022, c4-land): the three stacked labels no longer collide with each other, but "MISSILE BRIGADE (SIMULATED)" is printed directly over the brigade marker and the impact ring, so the payoff point is hidden, and "CONVENTIONAL IMPACT" ends about 60 px from the right edge. No flash or ring change is visible at the landing. Fix: on c4-land move the brigade label to the left or below the marker (`offp(marker, -200, -120)`), shorten "CONVENTIONAL IMPACT" to "IMPACT" or shift it left, and add a visible impact ring or small `burst` at the marker as c4-burst does in s2.
-4. s3, c4-diplo (f01080 area): frame is acceptable but the Taiwan outline is at the extreme left edge; if touching c4-diplo, shift its `short` camera about 100 km west so Taiwan is whole. Nit, not blocking on its own.
-
-Verdict: FAIL on items 1 to 3 (label order and overlap, a label printed over a marker, the payoff marker hidden). All three are single `short` label overrides in shotlist.py; no window change needed, so shorts.json stays. Re-check s1 f01848, s3 f00018 and s3 f02022 after the fix.
-
-Housekeeping: shot lists staged again into video/public/episodes/025-...-s1/s2/s3 (untracked build output); shorts.json and stage not changed.
+Verdict: PASS. No blocking defects remain in the three Shorts.
