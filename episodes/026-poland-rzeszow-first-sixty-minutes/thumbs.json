@@ -1,0 +1,38 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-fire",
+  "line1": "A TRUCK",
+  "line2": "NO TIME",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal sunrise scene, very close low camera, telephoto framing: one eight-wheeled green Iskander road-mobile missile launcher truck on the right side, exactly one slim missile launching steeply upward, an enormous blazing orange and yellow fire and white smoke cloud billowing from its base and filling the lower right half of the frame, vivid saturated cobalt blue sky with orange glow at the horizon, the fire is the brightest and largest thing, whole frame bright. The truck, missile and fire fill at least half the frame height; the top-left is open blue sky. Keep the bottom-right corner plain. No people, no text, no ring.",
+  "image": "thumbs/026-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "ash",
+  "line1": "RUNWAY",
+  "line2": "GONE",
+  "tag": "AID STOPS",
+  "align": "right",
+  "image_prompt": "Aerial daytime photo of a long empty airport runway and apron in pale haze, a few wide-body cargo jets parked far apart on the apron, a pale grey smoke column rising from the far end of the field, flat green farmland around, soft pale grey-white sky, everything evenly and brightly lit. The runway and apron sit in the left half of the frame; the right half is open pale sky and fields. No people, no text.",
+  "image": "thumbs/026-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "witness",
+  "palette": "daylight",
+  "line1": "ARTICLE 5",
+  "line2": "NOT YET",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "One small person seen from behind (no face) standing on a grassy hill in bright early-morning daylight, looking across flat green Polish farmland toward a distant airfield and small town with church spires, a huge white-hot flash and a rising white mushroom cloud above the airfield on the horizon, clear blue sky. The figure, the town and the cloud sit in the right half; the left half is empty clear blue sky and fields. Cloud rises straight up, no ring, no halo.",
+  "image": "thumbs/026-c.jpg"
+ }
+]
