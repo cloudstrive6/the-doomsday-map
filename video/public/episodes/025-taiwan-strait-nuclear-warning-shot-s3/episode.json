@@ -142,7 +142,6 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "US FORCES (SIMULATED)",
      "t": 0.1
     },
     {
@@ -153,19 +152,27 @@
      "kind": "target",
      "color": "#F2B01E",
      "size": 8,
-     "label": "FUJIAN",
      "t": 0.1
     }
    ],
    "labels": [
     {
      "at": [
-      128.0,
-      30.5
+      127.97794,
+      23.1982
      ],
-     "text": "HOUR NINE: THREE ANSWERS",
-     "color": "#FFFFFF",
-     "t": 0.2
+     "text": "US FORCES (SIMULATED)",
+     "color": "#6EA8FF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      117.0,
+      26.63153
+     ],
+     "text": "FUJIAN",
+     "color": "#F2B01E",
+     "t": 0.1
     }
    ],
    "lines": [
@@ -372,18 +379,18 @@
     {
      "t": 0,
      "center": [
-      128.0,
+      127.03114,
       24.7027
      ],
-     "widthKm": 2400.0
+     "widthKm": 2400
     },
     {
-     "t": 1.69,
+     "t": 6,
      "center": [
-      129.9377,
+      128.96886,
       24.7027
      ],
-     "widthKm": 3200.0
+     "widthKm": 3200
     }
    ],
    "clock": "H+09:00",
@@ -784,18 +791,17 @@
       117.0,
       25.1
      ],
-     "km": 12,
+     "km": 35,
      "color": "#FF3B3B",
      "t": 0.2,
-     "dashed": false,
-     "label": "CONVENTIONAL IMPACT"
+     "dashed": false
     },
     {
      "at": [
       117.0,
       25.1
      ],
-     "km": 25,
+     "km": 70,
      "color": "#FF3B3B",
      "t": 0.6,
      "dashed": false
@@ -810,19 +816,27 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "label": "MISSILE BRIGADE (SIMULATED)",
      "t": 0.3
     }
    ],
    "labels": [
     {
      "at": [
-      117.0,
+      114.71843,
+      23.74865
+     ],
+     "text": "MISSILE BRIGADE (SIMULATED)",
+     "color": "#F2B01E",
+     "t": 0.3
+    },
+    {
+     "at": [
+      115.51202,
       26.36126
      ],
-     "text": "LANDS AT HOUR TEN",
+     "text": "IMPACT",
      "color": "#FF3B3B",
-     "t": 0.11
+     "t": 0.5
     }
    ],
    "burst": {

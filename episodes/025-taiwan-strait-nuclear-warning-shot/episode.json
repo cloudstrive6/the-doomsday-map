@@ -5588,8 +5588,8 @@
     "labels": [
      {
       "at": [
-       124.6,
-       23.6
+       126.0,
+       25.9
       ],
       "text": "BLOCKADE OF TAIWAN:",
       "color": "#FFFFFF",
@@ -5597,8 +5597,8 @@
      },
      {
       "at": [
-       124.6,
-       23.0
+       126.0,
+       23.6
       ],
       "text": "SURVIVAL-THREATENING",
       "color": "#FF3B3B",
@@ -8146,6 +8146,26 @@
       "widthKm": 2200
      }
     ],
+    "labels": [
+     {
+      "at": [
+       127.97794,
+       23.1982
+      ],
+      "text": "US FORCES (SIMULATED)",
+      "color": "#6EA8FF",
+      "t": 0.1
+     },
+     {
+      "at": [
+       117.0,
+       26.63153
+      ],
+      "text": "FUJIAN",
+      "color": "#F2B01E",
+      "t": 0.1
+     }
+    ],
     "cities": [
      {
       "at": [
@@ -8155,7 +8175,6 @@
       "kind": "base",
       "color": "#6EA8FF",
       "size": 8,
-      "label": "US FORCES (SIMULATED)",
       "t": 0.1
      },
      {
@@ -8166,7 +8185,6 @@
       "kind": "target",
       "color": "#F2B01E",
       "size": 8,
-      "label": "FUJIAN",
       "t": 0.1
      }
     ],
@@ -8463,7 +8481,25 @@
     }
    ],
    "short": {
-    "legend": null
+    "legend": null,
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       127.03114,
+       24.7027
+      ],
+      "widthKm": 2400
+     },
+     {
+      "t": 6,
+      "center": [
+       128.96886,
+       24.7027
+      ],
+      "widthKm": 3200
+     }
+    ]
    },
    "labels": [
     {
@@ -8909,18 +8945,17 @@
        117.0,
        25.1
       ],
-      "km": 12,
+      "km": 35,
       "color": "#FF3B3B",
       "t": 0.2,
-      "dashed": false,
-      "label": "CONVENTIONAL IMPACT"
+      "dashed": false
      },
      {
       "at": [
        117.0,
        25.1
       ],
-      "km": 25,
+      "km": 70,
       "color": "#FF3B3B",
       "t": 0.6,
       "dashed": false
@@ -8934,7 +8969,39 @@
      "t": 0.15,
      "km": 8,
      "fade": 2
-    }
+    },
+    "cities": [
+     {
+      "at": [
+       117.0,
+       25.1
+      ],
+      "kind": "base",
+      "color": "#F2B01E",
+      "size": 8,
+      "t": 0.3
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       114.71843,
+       23.74865
+      ],
+      "text": "MISSILE BRIGADE (SIMULATED)",
+      "color": "#F2B01E",
+      "t": 0.3
+     },
+     {
+      "at": [
+       115.51202,
+       26.36126
+      ],
+      "text": "IMPACT",
+      "color": "#FF3B3B",
+      "t": 0.5
+     }
+    ]
    }
   },
   {

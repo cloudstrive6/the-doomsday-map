@@ -567,7 +567,7 @@ a, b = b, S("p21")
 RG("c3-pm", a, b, [(offp(YONA, 400, 400), 3000), (offp(YONA, 100, 100), 2300), (STR, 1800)], step=3.0, tag="REAL DATA", source="Japanese Diet, 7 November 2025", highlight=HLCT + HLJ,
    caption="A Japanese prime minister: a blockade could be survival-threatening.", labels=[lb([121.0, 26.5], "BLOCKADE OF TAIWAN:", W("p20", "blockade"), WHITE), lb([121.0, 25.8], "SURVIVAL-THREATENING", W("p20", "survival-threatening"), RED)],
    short={"camera": [{"t": 0, "center": [124.0, 25.5], "widthKm": 1700}, {"t": 4, "center": [124.0, 25.5], "widthKm": 1500}], "legend": None,
-          "labels": [lb([124.6, 23.6], "BLOCKADE OF TAIWAN:", round(W("p20", "blockade") - a, 2), WHITE), lb([124.6, 23.0], "SURVIVAL-THREATENING", round(W("p20", "survival-threatening") - a, 2), RED)]})
+          "labels": [lb([126.0, 25.9], "BLOCKADE OF TAIWAN:", round(W("p20", "blockade") - a, 2), WHITE), lb([126.0, 23.6], "SURVIVAL-THREATENING", round(W("p20", "survival-threatening") - a, 2), RED)]})
 a, b = S("p21"), W("p21", "But")
 RG("c3-quiet", a, b, [(STR, 1500), (offp(STR, 300, 0), 2400)], step=2.6, tag="SIMULATION", **STAT("T+06:00:00", "SINCE KADENA STRIKE", 600), highlight=HLALL, labels=[lb([121.0, 26.5], "18 HOURS: NOTHING NUCLEAR", a + 0.3, WHITE)])
 a, b = b, W("p21", "What")
@@ -661,7 +661,8 @@ a, b = S("p28"), W("p28", "nuclear")
 RG("c4-h9", a, b, [(offp(PHIL, 300, 300), 3000), (offp(PHIL, 100, 300), 2300)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU,
    cities=[mk(BOMB, "US FORCES (SIMULATED)", a + 0.3, BLUE, "base", 8)], labels=[lb([128.0, 30.5], "HOUR NINE: THREE ANSWERS", a + 0.2, WHITE)],
    short={"legend": None, "camera": [{"t": 0, "center": offp(FUJ, 700, -100), "widthKm": 2000}, {"t": 6, "center": offp(FUJ, 800, -100), "widthKm": 2200}],
-          "cities": [mk(BOMB, "US FORCES (SIMULATED)", 0.1, BLUE, "base", 8), mk(FUJ, "FUJIAN", 0.1, AMBER, "target", 8)], "lines": [ln(BOMB, FUJ, 0.1, 1.5, RED, None, True, 2.5)]})
+          "labels": [lb(offp(BOMB, 250, -200), "US FORCES (SIMULATED)", 0.1, BLUE), lb(offp(FUJ, 0, 170), "FUJIAN", 0.1, AMBER)],
+          "cities": [mk(BOMB, None, 0.1, BLUE, "base", 8), mk(FUJ, None, 0.1, AMBER, "target", 8)], "lines": [ln(BOMB, FUJ, 0.1, 1.5, RED, None, True, 2.5)]})
 a, b = b, W("p28", "conventional")
 RG("c4-nuc-reply", a, b, [(offp(PHIL, 100, 300), 2300), (offp(PHIL, 300, 300), 1700)], step=2.6, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
    labels=[lb([128.0, 28.5], "1: NUCLEAR REPLY", W("p28", "nuclear"), RED), lb([128.0, 27.6], "LOW-YIELD TRIDENT, ABOUT 5 KT", W("p28", "Trident"), YELLOW)])
@@ -669,7 +670,7 @@ a, b = b, W("p28", "diplomacy")
 RG("c4-conv", a, b, [(offp(PHIL, 300, 300), 1700), (offp(PHIL, 0, 300), 2400)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
    labels=[lb([128.0, 28.5], "2: A CONVENTIONAL REPLY", a + 0.2, WHITE)])
 a, b = b, S("p29")
-RG("c4-diplo", a, b, [(offp(PHIL, 0, 300), 2400), (offp(PHIL, 200, 300), 3200)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
+RG("c4-diplo", a, b, [(offp(PHIL, 0, 300), 2400), (offp(PHIL, 200, 300), 3200)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None, "camera": [{"t": 0, "center": offp(PHIL, -100, 300), "widthKm": 2400}, {"t": 6, "center": offp(PHIL, 100, 300), "widthKm": 3200}]},
    labels=[lb([128.0, 28.5], "3: DIPLOMACY", a + 0.2, TEAL)])
 a, b = S("p29"), W("p29", "launches")
 RG("c4-middle", a, b, [(offp(BOMB, -300, 0), 2400), (BOMB, 1500)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL, short={"legend": None},
@@ -685,7 +686,9 @@ RG("c4-jassm-fly", a, b, [(offp(STR, 400, 0), 3200), (offp(STR, 300, 0), 2600), 
 a, b = b, S("p30")
 RG("c4-land", a, b, [(FUJ, 1200), (FUJ, 700)], step=2.4, tag="SIMULATION", **STAT("H+10:00", "HOUR TEN"), highlight=HLC, rings=[rg(FUJ, 25, a + 0.3, RED, None, False)], cities=[mk(FUJ, "MISSILE BRIGADE (SIMULATED)", a + 0.3, AMBER, "base", 8)],
    labels=[lb(offp(FUJ, 0, 140), "LANDS AT HOUR TEN", W("p29", "lands"), RED)],
-   short={"rings": [rg(FUJ, 12, 0.2, RED, "CONVENTIONAL IMPACT", False), rg(FUJ, 25, 0.6, RED, None, False)], "burst": {"at": FUJ, "t": 0.15, "km": 8, "fade": 2}})
+   short={"rings": [rg(FUJ, 35, 0.2, RED, None, False), rg(FUJ, 70, 0.6, RED, None, False)], "burst": {"at": FUJ, "t": 0.15, "km": 8, "fade": 2},
+          "cities": [mk(FUJ, None, 0.3, AMBER, "base", 8)],
+          "labels": [lb(offp(FUJ, -230, -150), "MISSILE BRIGADE (SIMULATED)", 0.3, AMBER), lb(offp(FUJ, -150, 140), "IMPACT", 0.5, RED)]})
 a, b = S("p30"), W("p30", "CSIS")
 RG("c4-whynot", a, b, [(offp(STR, 300, 0), 2800), (offp(STR, 100, 0), 2200)], step=2.4, tag="SIMULATION", highlight=HLALL, countryLabels=[cl("156", "CHINA", AMBER), cl("158", "TAIWAN", TEAL), cl("392", "JAPAN", WHITE)],
    cities=[mk(TPE, "TAIPEI", a + 0.2, TEAL, "dot", 8), mk(GZ, "SIMULATED BURST POINT", a + 0.5, RED, "target", 8)], lines=[ln(BRG26, GZ, a + 0.6, a + 2.0, RED, None, True, 2.6)], labels=[lb([123.4, 27.6], "WHY NOT NUCLEAR?", a + 0.2, YELLOW)])
