@@ -1,0 +1,1047 @@
+{
+ "subtitles": [
+  {
+   "start": 0.025,
+   "end": 1.642,
+   "text": "It is a warning shot,"
+  },
+  {
+   "start": 1.642,
+   "end": 3.085,
+   "text": "which is our choice"
+  },
+  {
+   "start": 3.085,
+   "end": 4.968,
+   "text": "and not Chinese doctrine."
+  },
+  {
+   "start": 4.968,
+   "end": 6.848,
+   "text": "China's declared policy stays"
+  },
+  {
+   "start": 6.848,
+   "end": 8.278,
+   "text": "no first use;"
+  },
+  {
+   "start": 8.603,
+   "end": 10.168,
+   "text": "a warning shot is the"
+  },
+  {
+   "start": 10.168,
+   "end": 12.228,
+   "text": "simulation's assumption about what a"
+  },
+  {
+   "start": 12.228,
+   "end": 14.098,
+   "text": "losing government might try."
+  },
+  {
+   "start": 14.407,
+   "end": 15.708,
+   "text": "The point is to show that"
+  },
+  {
+   "start": 15.708,
+   "end": 17.428,
+   "text": "China will cross the line the"
+  },
+  {
+   "start": 17.428,
+   "end": 19.758,
+   "text": "world has held since 1945,"
+  },
+  {
+   "start": 20.359,
+   "end": 21.778,
+   "text": "without killing anyone."
+  },
+  {
+   "start": 22.628,
+   "end": 24.608,
+   "text": "6.2 minutes later"
+  },
+  {
+   "start": 24.608,
+   "end": 25.948,
+   "text": "the warhead bursts in the"
+  },
+  {
+   "start": 25.948,
+   "end": 27.418,
+   "text": "air above the sea."
+  },
+  {
+   "start": 28.205,
+   "end": 29.698,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 30.059,
+   "end": 31.908,
+   "text": "for those 6 minutes no observer"
+  },
+  {
+   "start": 31.908,
+   "end": 33.788,
+   "text": "can say whether the missile carries"
+  },
+  {
+   "start": 33.788,
+   "end": 36.798,
+   "text": "a nuclear or a conventional warhead."
+  },
+  {
+   "start": 37.475,
+   "end": 38.228,
+   "text": "That is the second"
+  },
+  {
+   "start": 38.228,
+   "end": 39.558,
+   "text": "half of the answer:"
+  },
+  {
+   "start": 39.789,
+   "end": 41.818,
+   "text": "a shot built to be seen,"
+  },
+  {
+   "start": 41.818,
+   "end": 43.068,
+   "text": "from a missile that keeps the"
+  },
+  {
+   "start": 43.068,
+   "end": 45.618,
+   "text": "doubt alive until the last moment."
+  }
+ ],
+ "slug": "025-taiwan-strait-nuclear-warning-shot-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 45.848,
+ "shots": [
+  {
+   "id": "c4-choice",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.818,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     123.8241,
+     23.0
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      123.33617,
+      23.0
+     ],
+     "widthKm": 1000
+    },
+    {
+     "t": 6,
+     "center": [
+      122.36028,
+      23.0
+     ],
+     "widthKm": 1300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIMULATED BURST POINT",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.82411,
+      25.52252
+     ],
+     "text": "A WARNING SHOT: OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      123.82411,
+      24.98198
+     ],
+     "text": "NOT CHINESE DOCTRINE",
+     "color": "#FFFFFF",
+     "t": 3.06
+    }
+   ]
+  },
+  {
+   "id": "c4-nfu",
+   "type": "region",
+   "start": 4.818,
+   "end": 8.558,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     116.4823,
+     28.6036
+    ],
+    "widthKm": 2500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      116.4823,
+      28.6036
+     ],
+     "widthKm": 2500.0
+    },
+    {
+     "t": 1.87,
+     "center": [
+      117.4735,
+      28.6036
+     ],
+     "widthKm": 2750.0
+    },
+    {
+     "t": 3.74,
+     "center": [
+      118.4647,
+      28.6036
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "source": "China defence white paper, 23 July 2019",
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.0,
+      31.0
+     ],
+     "text": "DECLARED: NO FIRST USE",
+     "color": "#F2B01E",
+     "t": 1.88
+    }
+   ]
+  },
+  {
+   "id": "c4-assume",
+   "type": "region",
+   "start": 8.558,
+   "end": 14.257,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.8723,
+     23.0
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      121.8723,
+      23.0
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 1.9,
+     "center": [
+      122.1976,
+      23.0
+     ],
+     "widthKm": 1966.7
+    },
+    {
+     "t": 3.8,
+     "center": [
+      122.5229,
+      23.0
+     ],
+     "widthKm": 1733.3
+    },
+    {
+     "t": 5.7,
+     "center": [
+      122.8482,
+      23.0
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.84822,
+      25.7027
+     ],
+     "text": "OUR ASSUMPTION ABOUT",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      122.84822,
+      25.16216
+     ],
+     "text": "A LOSING GOVERNMENT",
+     "color": "#FFFFFF",
+     "t": 3.52
+    }
+   ]
+  },
+  {
+   "id": "c4-1945",
+   "type": "region",
+   "start": 14.257,
+   "end": 20.209,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.8,
+     23.0
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      124.8,
+      23.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 2.98,
+     "center": [
+      124.0681,
+      23.0
+     ],
+     "widthKm": 2050.0
+    },
+    {
+     "t": 5.95,
+     "center": [
+      123.3362,
+      23.0
+     ],
+     "widthKm": 1700.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.33617,
+      25.97297
+     ],
+     "text": "THE LINE HELD SINCE 1945",
+     "color": "#FFFFFF",
+     "t": 2.4
+    }
+   ]
+  },
+  {
+   "id": "c4-noone",
+   "type": "region",
+   "start": 20.209,
+   "end": 22.272,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.8,
+     23.0
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.84822,
+      23.0
+     ],
+     "widthKm": 950
+    },
+    {
+     "t": 4,
+     "center": [
+      123.0434,
+      23.0
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "km": 30,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.8,
+      24.44144
+     ],
+     "text": "WITHOUT KILLING ANYONE",
+     "color": "#3ED6C8",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-62",
+   "type": "region",
+   "start": 22.272,
+   "end": 24.938,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.8,
+     23.0
+    ],
+    "widthKm": 1100.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.36028,
+      23.0
+     ],
+     "widthKm": 1000
+    },
+    {
+     "t": 6,
+     "center": [
+      122.84822,
+      23.0
+     ],
+     "widthKm": 800
+    }
+   ],
+   "clock": "T-06:12",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 135.35,
+   "ships": [
+    {
+     "path": [
+      [
+       122.225,
+       23.5
+      ],
+      [
+       124.697,
+       23.02
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.67,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "DF-26",
+     "t": 0.05
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.8,
+      24.71171
+     ],
+     "text": "6.2 MINUTES LATER",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-burst",
+   "type": "region",
+   "start": 24.938,
+   "end": 28.438,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.8,
+     23.0
+    ],
+    "widthKm": 650.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      123.14099,
+      23.0
+     ],
+     "widthKm": 850
+    },
+    {
+     "t": 4,
+     "center": [
+      123.33617,
+      23.0
+     ],
+     "widthKm": 700
+    }
+   ],
+   "clock": "T+06:12",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "burst": {
+    "at": [
+     124.8,
+     23.0
+    ],
+    "t": 0.12,
+    "km": 25,
+    "fade": 6
+   },
+   "rings": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "km": 25,
+     "color": "#FFFFFF",
+     "t": 0.9,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.8,
+      23.99099
+     ],
+     "text": "AIR BURST OVER THE SEA",
+     "color": "#FFFFFF",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c4-doubt0",
+   "type": "region",
+   "start": 28.438,
+   "end": 33.838,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     122.8482,
+     23.0
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.8482,
+      23.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.7,
+     "center": [
+      122.1163,
+      23.0
+     ],
+     "widthKm": 1750.0
+    },
+    {
+     "t": 5.4,
+     "center": [
+      121.3844,
+      23.0
+     ],
+     "widthKm": 2000.0
+    }
+   ],
+   "clock": "T-06:12",
+   "clockLabel": "WHAT OBSERVERS KNEW",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       114.5,
+       25.0
+      ],
+      [
+       124.491,
+       23.06
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.4,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.5,
+      26.3
+     ],
+     "text": "SIX MINUTES IN THE AIR",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      121.5,
+      25.4
+     ],
+     "text": "NO OBSERVER COULD SAY",
+     "color": "#FFD23F",
+     "t": 2.86
+    }
+   ]
+  },
+  {
+   "id": "c4-doubt",
+   "type": "region",
+   "start": 33.838,
+   "end": 37.325,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.3844,
+     23.0
+    ],
+    "widthKm": 2000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      121.3844,
+      23.0
+     ],
+     "widthKm": 2000.0
+    },
+    {
+     "t": 1.74,
+     "center": [
+      122.3603,
+      23.0
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 3.49,
+     "center": [
+      122.3603,
+      23.0
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "clock": "T-06:12",
+   "clockLabel": "WHAT OBSERVERS KNEW",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       114.5,
+       25.0
+      ],
+      [
+       124.491,
+       23.06
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.5,
+      26.3
+     ],
+     "text": "A NUCLEAR WARHEAD?",
+     "color": "#FF3B3B",
+     "t": 0.05
+    },
+    {
+     "at": [
+      121.5,
+      25.4
+     ],
+     "text": "OR A CONVENTIONAL ONE?",
+     "color": "#FFD23F",
+     "t": 1.34
+    }
+   ]
+  },
+  {
+   "id": "c4-half",
+   "type": "region",
+   "start": 37.325,
+   "end": 40.078,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.8,
+     23.0
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.36028,
+      23.0
+     ],
+     "widthKm": 1100
+    },
+    {
+     "t": 6,
+     "center": [
+      122.65304,
+      23.0
+     ],
+     "widthKm": 1200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.8,
+      25.07207
+     ],
+     "text": "THE SECOND HALF OF THE ANSWER",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-seen",
+   "type": "region",
+   "start": 40.078,
+   "end": 45.848,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     125.2879,
+     23.0
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      125.2879,
+      23.0
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 2.01,
+     "center": [
+      124.8,
+      23.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 4.02,
+     "center": [
+      124.3121,
+      23.0
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 6.04,
+     "center": [
+      123.8241,
+      23.0
+     ],
+     "widthKm": 1900.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      124.8,
+      23.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.8,
+      25.61261
+     ],
+     "text": "BUILT TO BE SEEN",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      124.8,
+      25.07207
+     ],
+     "text": "THE DOUBT KEPT ALIVE",
+     "color": "#FFD23F",
+     "t": 2.84
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 8 KT NUKE",
+  "WHY FIRE AT EMPTY SEA?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

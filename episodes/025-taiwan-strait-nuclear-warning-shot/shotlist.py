@@ -531,27 +531,43 @@ a, b = b, S("p19")
 RG("c3-defeat", a, b, [(STR, 1500), (offp(STR, -100, 0), 2200), (offp(STR, -50, 0), 1700)], step=3.0, tag="REAL DATA", source="CSIS and MIT, Confronting Armageddon (reported December 2024)", highlight=HLCT,
    labels=[lb([121.0, 27.0], "GREATEST NUCLEAR PRESSURE", W("p18", "greatest"), YELLOW), lb([121.0, 26.3], "WHEN CHINA'S TEAM FACED DEFEAT", W("p18", "faced"), RED)])
 a, b = S("p19"), W("p19", "One")
+MIDK = [round((BRG17[0] + KAD[0]) / 2, 3), round((BRG17[1] + KAD[1]) / 2 + 0.3, 3)]
+
+
+def wide(w0=1900, w1=1750):
+    return [{"t": 0, "center": MIDK, "widthKm": w0}, {"t": 6, "center": MIDK, "widthKm": w1}]
+
+
+DFL = lambda t0, t1, lab=None: [ln(BRG17, KAD, t0, t1, RED, lab, True, 2.5)]
+KADM = lambda: mk(KAD, "KADENA AIR BASE", 0.1, BLUE, "target", 8)
 RG("c3-18h", a, b, [(BRG17, 1200), (offp(BRG17, 300, 0), 1700)], step=2.6, tag="SIMULATION", **STAT("T-18:00", "HOURS BEFORE THE SHOT"), highlight=HLCT,
-   labels=[lb([117.0, 27.5], "18 HOURS BEFORE", a + 0.2, YELLOW), lb([117.0, 26.9], "CHINA ANSWERS CONVENTIONALLY", W("p19", "answers"), WHITE)])
+   labels=[lb([117.0, 27.5], "18 HOURS BEFORE", a + 0.2, YELLOW), lb([117.0, 26.9], "CHINA ANSWERS CONVENTIONALLY", W("p19", "answers"), WHITE)],
+   short={"camera": wide(), "cities": [KADM(), mk(BRG17, "DF-17 BRIGADE", 0.1, AMBER, "base", 8)], "lines": DFL(0.2, 1.4, "1,087 KM"), "labels": [lb(offp(MIDK, 0, 330), "CHINA ANSWERS CONVENTIONALLY", 0.3, WHITE)]})
 a, b = b, W("p19", "flies")
 RG("c3-df17", a, b, [(BRG17, 900), (offp(BRG17, 150, 0), 650)], step=2.6, tag="SIMULATION", **STAT("T-18:00", "HOURS BEFORE THE SHOT"), highlight=HLC,
-   cities=[mk(BRG17, "DF-17 BRIGADE, FUJIAN (SIMULATED)", a + 0.2, AMBER, "base", 8)], labels=[lb(offp(BRG17, 60, 90), "ONE HYPERSONIC MISSILE", W("p19", "hypersonic"), RED)])
+   cities=[mk(BRG17, "DF-17 BRIGADE, FUJIAN (SIMULATED)", a + 0.2, AMBER, "base", 8)], labels=[lb(offp(BRG17, 60, 90), "ONE HYPERSONIC MISSILE", W("p19", "hypersonic"), RED)],
+   short={"camera": wide(), "cities": [KADM(), mk(BRG17, "DF-17 BRIGADE", 0.1, AMBER, "base", 8)], "lines": DFL(0.1, 0.8, "1,087 KM"), "labels": [lb(offp(MIDK, 0, 330), "ONE HYPERSONIC MISSILE", 0.3, RED)]})
 a, b = b, W("p19", "engine")
 T0 = a + 0.2
 RG("c3-df17-fly", a, b, [(offp(BRG17, 500, 80), 2000), (offp(BRG17, 900, 160), 2400), (offp(BRG17, 1000, 200), 1900)], step=2.8, tag="SIMULATION", **cd(a, b, T0, b - 0.2, 438, "SINCE LAUNCH"), highlight=HLALL,
-   ships=[fly(a, b, BRG17, KAD, T0, b - 0.2, "DF-17", 26)], cities=[mk(KAD, "KADENA AIR BASE", a + 0.3, BLUE, "target", 8)], lines=[ln(BRG17, KAD, a + 0.3, a + 2.0, RED, "1,087 KM", True, 2.5)])
+   ships=[fly(a, b, BRG17, KAD, T0, b - 0.2, "DF-17", 26)], cities=[mk(KAD, "KADENA AIR BASE", a + 0.3, BLUE, "target", 8)], lines=[ln(BRG17, KAD, a + 0.3, a + 2.0, RED, "1,087 KM", True, 2.5)],
+   short={"camera": wide(2000, 1750), "legend": None})
 a, b = b, S("p20")
 RG("c3-seven", a, b, [(KAD, 700), (offp(KAD, 40, 0), 500)], step=2.4, tag="SIMULATION", **STAT("T+07:18", "SINCE LAUNCH"), highlight=HLJ, rings=[rg(KAD, 15, a + 0.3, RED, "CONVENTIONAL IMPACT", False)],
-   cities=[mk(KAD, "KADENA AIR BASE", a, BLUE, "base", 8)], labels=[lb(offp(KAD, -60, 100), "ABOUT 7 MINUTES: CONVENTIONAL", a + 0.4, RED)])
+   cities=[mk(KAD, "KADENA AIR BASE", a, BLUE, "base", 8)], labels=[lb(offp(KAD, -60, 100), "ABOUT 7 MINUTES: CONVENTIONAL", a + 0.4, RED)],
+   short={"camera": [{"t": 0, "center": offp(KAD, -450, 0), "widthKm": 1500}, {"t": 6, "center": offp(KAD, -300, 0), "widthKm": 1100}], "lines": DFL(0, 0.1), "cities": [mk(KAD, "KADENA AIR BASE", 0, BLUE, "base", 8)], "labels": [lb(offp(KAD, -450, 220), "ABOUT 7 MINUTES: CONVENTIONAL", 0.4, RED)]})
 a, b = S("p20"), W("p20", "Hitting")
 RG("c3-kadena", a, b, [(offp(KAD, 0, 0), 500), (offp(KAD, 20, 0), 360)], step=3.0, tag="SIMULATION", highlight=HLJ, cities=[mk(KAD, "KADENA AIR BASE", a + 0.2, BLUE, "base", 8)],
-   labels=[lb(offp(KAD, -30, 60), "WHERE US AIRCRAFT FLY FROM", W("p20", "aircraft"), WHITE)])
+   labels=[lb(offp(KAD, -30, 60), "WHERE US AIRCRAFT FLY FROM", W("p20", "aircraft"), WHITE)],
+   short={"camera": [{"t": 0, "center": offp(KAD, -300, 0), "widthKm": 1100}, {"t": 6, "center": offp(KAD, -250, 0), "widthKm": 1000}], "lines": DFL(0, 0.1), "rings": [rg(KAD, 15, 0.1, RED, None, False)], "labels": [lb(offp(KAD, -300, 200), "WHERE US AIRCRAFT FLY FROM", W("p20", "aircraft") - a, WHITE)]})
 a, b = b, W("p20", "A")
 RG("c3-japan", a, b, [(offp(KAD, -300, 0), 1500), (offp(KAD, -100, 0), 2200)], step=2.6, tag="SIMULATION", highlight=HLJ + HLT, countryLabels=[cl("392", "JAPAN", WHITE)],
    cities=[mk(KAD, "KADENA", a, BLUE, "base", 8)], labels=[lb([128.0, 28.5], "JAPAN IS DRAGGED IN", W("p20", "Japan"), YELLOW)])
 a, b = b, S("p21")
-RG("c3-pm", a, b, [(offp(YONA, 400, 400), 3000), (offp(YONA, 100, 100), 2300), (STR, 1800)], step=3.0, tag="REAL DATA", source="Japanese Diet, 7 November 2025; see research.md A21", highlight=HLCT + HLJ,
-   caption="A Japanese prime minister: a blockade could be survival-threatening.", labels=[lb([121.0, 26.5], "BLOCKADE OF TAIWAN:", W("p20", "blockade"), WHITE), lb([121.0, 25.8], "SURVIVAL-THREATENING", W("p20", "survival-threatening"), RED)])
+RG("c3-pm", a, b, [(offp(YONA, 400, 400), 3000), (offp(YONA, 100, 100), 2300), (STR, 1800)], step=3.0, tag="REAL DATA", source="Japanese Diet, 7 November 2025", highlight=HLCT + HLJ,
+   caption="A Japanese prime minister: a blockade could be survival-threatening.", labels=[lb([121.0, 26.5], "BLOCKADE OF TAIWAN:", W("p20", "blockade"), WHITE), lb([121.0, 25.8], "SURVIVAL-THREATENING", W("p20", "survival-threatening"), RED)],
+   short={"camera": [{"t": 0, "center": [124.0, 25.5], "widthKm": 1700}, {"t": 4, "center": [124.0, 25.5], "widthKm": 1500}], "legend": None,
+          "labels": [lb([124.6, 23.6], "BLOCKADE OF TAIWAN:", round(W("p20", "blockade") - a, 2), WHITE), lb([124.6, 23.0], "SURVIVAL-THREATENING", round(W("p20", "survival-threatening") - a, 2), RED)]})
 a, b = S("p21"), W("p21", "But")
 RG("c3-quiet", a, b, [(STR, 1500), (offp(STR, 300, 0), 2400)], step=2.6, tag="SIMULATION", **STAT("T+06:00:00", "SINCE KADENA STRIKE", 600), highlight=HLALL, labels=[lb([121.0, 26.5], "18 HOURS: NOTHING NUCLEAR", a + 0.3, WHITE)])
 a, b = b, W("p21", "What")
@@ -592,10 +608,11 @@ RG("c4-path", a, b, [(offp(TW, 200, 0), 1900), (offp(TW, 0, 0), 2500)], step=2.8
    labels=[lb([123.4, 27.0], "OUR CHOICE OF PATH", W("p24", "choice"), YELLOW), lb([123.4, 26.2], "NOT A KNOWN CHINESE PLAN", W("p24", "known"), WHITE)])
 a, b = S("p25"), W("p25", "China's")
 RG("c4-choice", a, b, [(offp(GZ, -100, 0), 1300), (offp(GZ, -200, 0), 1800)], step=2.6, tag="SIMULATION", highlight=HLCT, cities=[mk(GZ, None, a, RED, "target", 8)],
-   labels=[lb(offp(GZ, -100, 280), "A WARNING SHOT: OUR CHOICE", a + 0.3, YELLOW), lb(offp(GZ, -100, 220), "NOT CHINESE DOCTRINE", W("p25", "not"), WHITE)])
+   labels=[lb(offp(GZ, -100, 280), "A WARNING SHOT: OUR CHOICE", a + 0.3, YELLOW), lb(offp(GZ, -100, 220), "NOT CHINESE DOCTRINE", W("p25", "not"), WHITE)],
+   short={"cities": [mk(GZ, "SIMULATED BURST POINT", 0.05, RED, "target", 8)], "camera": [{"t": 0, "center": offp(GZ, -150, 0), "widthKm": 1000}, {"t": 6, "center": offp(GZ, -250, 0), "widthKm": 1300}]})
 a, b = b, W("p25", "warning", 2)
 RG("c4-nfu", a, b, [(offp(BRG26, 200, 400), 2500), (offp(BRG26, 400, 400), 3000)], step=2.6, tag="REAL DATA", source="China defence white paper, 23 July 2019", highlight=HLC, countryLabels=[cl("156", "CHINA", AMBER)],
-   labels=[lb([121.0, 31.0], "DECLARED: NO FIRST USE", W("p25", "no"), AMBER)])
+   labels=[lb([121.0, 31.0], "DECLARED: NO FIRST USE", W("p25", "no"), AMBER)], short={"caption": None})
 a, b = b, W("p25", "The", 2)
 RG("c4-assume", a, b, [(offp(GZ, -300, 0), 2200), (offp(GZ, -200, 0), 1500)], step=2.6, tag="SIMULATION", highlight=HLCT, cities=[mk(GZ, None, a, RED, "target", 8)],
    labels=[lb(offp(GZ, -200, 300), "OUR ASSUMPTION ABOUT", a + 0.2, YELLOW), lb(offp(GZ, -200, 240), "A LOSING GOVERNMENT", W("p25", "losing"), WHITE)])
@@ -604,14 +621,17 @@ RG("c4-1945", a, b, [(GZ, 2400), (offp(GZ, -150, 0), 1700)], step=3.0, tag="SIMU
    labels=[lb(offp(GZ, -150, 330), "THE LINE HELD SINCE 1945", W("p25", "line"), WHITE)])
 a, b = b, S("p26")
 RG("c4-noone", a, b, [(GZ, 900), (GZ, 560)], step=2.2, tag="SIMULATION", highlight=HLCT, rings=[rg(GZ, 30, a + 0.2, RED, None, False)], cities=[mk(GZ, None, a, RED, "target", 8)],
-   labels=[lb(offp(GZ, 0, 160), "WITHOUT KILLING ANYONE", a + 0.2, TEAL)])
+   labels=[lb(offp(GZ, 0, 160), "WITHOUT KILLING ANYONE", a + 0.2, TEAL)],
+   short={"camera": [{"t": 0, "center": offp(GZ, -200, 0), "widthKm": 950}, {"t": 4, "center": offp(GZ, -180, 0), "widthKm": 800}]})
 a, b = S("p26"), W("p26", "bursts")
 T0 = a
 RG("c4-62", a, b, [(GZ, 1100), (GZ, 700)], step=2.2, tag="SIMULATION", **TCD(a, b, 0, F26 * 0.97), ships=[ship([pos(F26 * 0.75), pos(F26 * 0.99)], a, b, "pla", RED, "DF-26", 26, t=a + 0.02)], highlight=HLCT,
-   cities=[mk(GZ, None, a, RED, "target", 8)], labels=[lb(offp(GZ, 0, 190), "6.2 MINUTES LATER", a + 0.2, YELLOW)])
+   cities=[mk(GZ, None, a, RED, "target", 8)], labels=[lb(offp(GZ, 0, 190), "6.2 MINUTES LATER", a + 0.2, YELLOW)],
+   short={"camera": [{"t": 0, "center": offp(GZ, -250, 0), "widthKm": 1000}, {"t": 6, "center": offp(GZ, -200, 0), "widthKm": 800}]})
 a, b = b, W("p26", "simulation")
 RG("c4-burst", a, b, [(GZ, 650), (GZ, 420)], step=1.8, tag="SIMULATION", clock="T+06:12", clockLabel="SINCE LAUNCH", clockRate=1, highlight=HLCT, burst={"at": GZ, "t": a + 0.12, "km": 25, "fade": 6},
-   rings=[rg(GZ, 25, a + 0.9, WHITE, None, False)], labels=[lb(offp(GZ, 0, 110), "AIR BURST OVER THE SEA", a + 0.8, WHITE)])
+   rings=[rg(GZ, 25, a + 0.9, WHITE, None, False)], labels=[lb(offp(GZ, 0, 110), "AIR BURST OVER THE SEA", a + 0.8, WHITE)],
+   short={"camera": [{"t": 0, "center": offp(GZ, -170, 0), "widthKm": 850}, {"t": 4, "center": offp(GZ, -150, 0), "widthKm": 700}]})
 a, b = b, W("p26", "nuclear")
 RG("c4-doubt0", a, b, [(offp(GZ, -200, 0), 1500), (offp(GZ, -350, 0), 2000)], step=2.8, tag="SIMULATION", **STAT("T-06:12", "WHAT OBSERVERS KNEW"), highlight=HLCT,
    ships=[ship([pos(0), pos(F26 * 0.97)], 0, b, "pla", RED, None, 24, t=0.05)], labels=[lb([121.5, 26.3], "SIX MINUTES IN THE AIR", a + 0.3, WHITE), lb([121.5, 25.4], "NO OBSERVER COULD SAY", W("p26", "observer"), YELLOW)])
@@ -621,7 +641,8 @@ RG("c4-doubt", a, b, [(offp(GZ, -350, 0), 2000), (offp(GZ, -250, 0), 1400), (off
    labels=[lb([121.5, 26.3], "A NUCLEAR WARHEAD?", W("p26", "nuclear"), RED), lb([121.5, 25.4], "OR A CONVENTIONAL ONE?", W("p26", "conventional"), YELLOW)])
 a, b = b, W("p26", "built")
 RG("c4-half", a, b, [(GZ, 900), (offp(GZ, 50, 0), 1300)], step=2.6, tag="SIMULATION", highlight=HLCT, cities=[mk(GZ, None, a, RED, "target", 8)],
-   labels=[lb(offp(GZ, 0, 230), "THE SECOND HALF OF THE ANSWER", a + 0.2, YELLOW)])
+   labels=[lb(offp(GZ, 0, 230), "THE SECOND HALF OF THE ANSWER", a + 0.2, YELLOW)],
+   short={"camera": [{"t": 0, "center": offp(GZ, -250, 0), "widthKm": 1100}, {"t": 6, "center": offp(GZ, -220, 0), "widthKm": 1200}]})
 a, b = b, S("p27")
 RG("c4-seen", a, b, [(offp(GZ, 50, 0), 1300), (offp(GZ, -100, 0), 1900)], step=2.8, tag="SIMULATION", highlight=HLCT, cities=[mk(GZ, None, a, RED, "target", 8)],
    labels=[lb(offp(GZ, 0, 290), "BUILT TO BE SEEN", a + 0.2, WHITE), lb(offp(GZ, 0, 230), "THE DOUBT KEPT ALIVE", W("p26", "doubt"), YELLOW)])
@@ -638,22 +659,24 @@ RG("c4-sail", a, b, [(offp(YOKO, 80, -150), 1000), (offp(YOKO, 150, -250), 1500)
    ships=[ship([[140.5, 33.5], [141.5, 31.5]], a, b, "us", BLUE, None, 24, t=0.05)], labels=[lb(offp(YOKO, -100, 120), "NONE OF THIS IS SOURCED", a + 0.2, YELLOW), lb(offp(YOKO, -100, 60), "IT IS OUR ASSUMPTION", W("p27", "assumption"), WHITE)])
 a, b = S("p28"), W("p28", "nuclear")
 RG("c4-h9", a, b, [(offp(PHIL, 300, 300), 3000), (offp(PHIL, 100, 300), 2300)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU,
-   cities=[mk(BOMB, "US FORCES (SIMULATED)", a + 0.3, BLUE, "base", 8)], labels=[lb([128.0, 30.5], "HOUR NINE: THREE ANSWERS", a + 0.2, WHITE)])
+   cities=[mk(BOMB, "US FORCES (SIMULATED)", a + 0.3, BLUE, "base", 8)], labels=[lb([128.0, 30.5], "HOUR NINE: THREE ANSWERS", a + 0.2, WHITE)],
+   short={"legend": None, "camera": [{"t": 0, "center": offp(FUJ, 700, -100), "widthKm": 2000}, {"t": 6, "center": offp(FUJ, 800, -100), "widthKm": 2200}],
+          "cities": [mk(BOMB, "US FORCES (SIMULATED)", 0.1, BLUE, "base", 8), mk(FUJ, "FUJIAN", 0.1, AMBER, "target", 8)], "lines": [ln(BOMB, FUJ, 0.1, 1.5, RED, None, True, 2.5)]})
 a, b = b, W("p28", "conventional")
-RG("c4-nuc-reply", a, b, [(offp(PHIL, 100, 300), 2300), (offp(PHIL, 300, 300), 1700)], step=2.6, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU,
+RG("c4-nuc-reply", a, b, [(offp(PHIL, 100, 300), 2300), (offp(PHIL, 300, 300), 1700)], step=2.6, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
    labels=[lb([128.0, 28.5], "1: NUCLEAR REPLY", W("p28", "nuclear"), RED), lb([128.0, 27.6], "LOW-YIELD TRIDENT, ABOUT 5 KT", W("p28", "Trident"), YELLOW)])
 a, b = b, W("p28", "diplomacy")
-RG("c4-conv", a, b, [(offp(PHIL, 300, 300), 1700), (offp(PHIL, 0, 300), 2400)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU,
+RG("c4-conv", a, b, [(offp(PHIL, 300, 300), 1700), (offp(PHIL, 0, 300), 2400)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
    labels=[lb([128.0, 28.5], "2: A CONVENTIONAL REPLY", a + 0.2, WHITE)])
 a, b = b, S("p29")
-RG("c4-diplo", a, b, [(offp(PHIL, 0, 300), 2400), (offp(PHIL, 200, 300), 3200)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU,
+RG("c4-diplo", a, b, [(offp(PHIL, 0, 300), 2400), (offp(PHIL, 200, 300), 3200)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL + HLU, short={"legend": None},
    labels=[lb([128.0, 28.5], "3: DIPLOMACY", a + 0.2, TEAL)])
 a, b = S("p29"), W("p29", "launches")
-RG("c4-middle", a, b, [(offp(BOMB, -300, 0), 2400), (BOMB, 1500)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL,
+RG("c4-middle", a, b, [(offp(BOMB, -300, 0), 2400), (BOMB, 1500)], step=2.4, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL, short={"legend": None},
    ships=[ship([[128.0, 25.2], BOMB], a + 0.3, b, "us", BLUE, "US BOMBER (SIMULATED)", 24)], labels=[lb(offp(BOMB, 0, 200), "THE MIDDLE ONE: CONVENTIONAL", a + 0.2, YELLOW)])
 a, b = b, W("p29", "It")
 T0 = a + 0.2
-RG("c4-jassm", a, b, [(BOMB, 1500), (offp(BOMB, -300, 0), 2200)], step=2.6, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL,
+RG("c4-jassm", a, b, [(BOMB, 1500), (offp(BOMB, -300, 0), 2200)], step=2.6, tag="SIMULATION", **STAT("H+09:00", "HOUR NINE", 0), legend=LEG, highlight=HLALL, short={"legend": None},
    ships=[ship([BOMB, offp(BOMB, -200, 0)], a + 0.2, b, "us", RED, "ONE CRUISE MISSILE", 24)], rings=[rg(BOMB, 60, a + 0.2, RED, None, False)], lines=[ln(BOMB, FUJ, a + 0.5, a + 2.8, RED, "AT A MISSILE BRIGADE IN FUJIAN", True, 2.5)])
 a, b = b, W("p29", "It", 2)
 T1 = a + 0.2
@@ -661,7 +684,8 @@ RG("c4-jassm-fly", a, b, [(offp(STR, 400, 0), 3200), (offp(STR, 300, 0), 2600), 
    ships=[fly(a, b, BOMB, FUJ, T1, b - 0.3, "JASSM-ER", 24, RED, "pla")], labels=[lb([122.0, 27.2], "ABOUT 856 KM", a + 0.4, YELLOW)])
 a, b = b, S("p30")
 RG("c4-land", a, b, [(FUJ, 1200), (FUJ, 700)], step=2.4, tag="SIMULATION", **STAT("H+10:00", "HOUR TEN"), highlight=HLC, rings=[rg(FUJ, 25, a + 0.3, RED, None, False)], cities=[mk(FUJ, "MISSILE BRIGADE (SIMULATED)", a + 0.3, AMBER, "base", 8)],
-   labels=[lb(offp(FUJ, 0, 140), "LANDS AT HOUR TEN", W("p29", "lands"), RED)])
+   labels=[lb(offp(FUJ, 0, 140), "LANDS AT HOUR TEN", W("p29", "lands"), RED)],
+   short={"rings": [rg(FUJ, 12, 0.2, RED, "CONVENTIONAL IMPACT", False), rg(FUJ, 25, 0.6, RED, None, False)], "burst": {"at": FUJ, "t": 0.15, "km": 8, "fade": 2}})
 a, b = S("p30"), W("p30", "CSIS")
 RG("c4-whynot", a, b, [(offp(STR, 300, 0), 2800), (offp(STR, 100, 0), 2200)], step=2.4, tag="SIMULATION", highlight=HLALL, countryLabels=[cl("156", "CHINA", AMBER), cl("158", "TAIWAN", TEAL), cl("392", "JAPAN", WHITE)],
    cities=[mk(TPE, "TAIPEI", a + 0.2, TEAL, "dot", 8), mk(GZ, "SIMULATED BURST POINT", a + 0.5, RED, "target", 8)], lines=[ln(BRG26, GZ, a + 0.6, a + 2.0, RED, None, True, 2.6)], labels=[lb([123.4, 27.6], "WHY NOT NUCLEAR?", a + 0.2, YELLOW)])

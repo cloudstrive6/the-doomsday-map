@@ -1,0 +1,844 @@
+{
+ "subtitles": [
+  {
+   "start": 0.002,
+   "end": 1.097,
+   "text": "Hour 9:"
+  },
+  {
+   "start": 1.393,
+   "end": 5.077,
+   "text": "America can answer in three ways."
+  },
+  {
+   "start": 5.414,
+   "end": 7.087,
+   "text": "A nuclear reply with a"
+  },
+  {
+   "start": 7.087,
+   "end": 9.607,
+   "text": "low-yield Trident warhead of an"
+  },
+  {
+   "start": 9.607,
+   "end": 12.157,
+   "text": "estimated 5 kilotons."
+  },
+  {
+   "start": 12.63,
+   "end": 16.037,
+   "text": "A conventional reply. Or diplomacy."
+  },
+  {
+   "start": 16.681,
+   "end": 18.937,
+   "text": "The simulation picks the middle one."
+  },
+  {
+   "start": 19.299,
+   "end": 21.267,
+   "text": "A bomber over the Philippine Sea"
+  },
+  {
+   "start": 21.267,
+   "end": 24.867,
+   "text": "launches one conventional cruise missile at"
+  },
+  {
+   "start": 24.867,
+   "end": 27.051,
+   "text": "a missile brigade in Fujian."
+  },
+  {
+   "start": 27.051,
+   "end": 27.807,
+   "text": "It flies about"
+  },
+  {
+   "start": 27.807,
+   "end": 30.327,
+   "text": "856 km in"
+  },
+  {
+   "start": 30.327,
+   "end": 31.677,
+   "text": "about 60 minutes."
+  },
+  {
+   "start": 31.977,
+   "end": 33.497,
+   "text": "It lands at hour 10."
+  }
+ ],
+ "slug": "025-taiwan-strait-nuclear-warning-shot-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 33.847,
+ "shots": [
+  {
+   "id": "c4-h9",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.357,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     130.9066,
+     24.7027
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      123.9439,
+      24.1991
+     ],
+     "widthKm": 2000
+    },
+    {
+     "t": 6,
+     "center": [
+      124.93588,
+      24.1991
+     ],
+     "widthKm": 2200
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      125.5,
+      25.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "US FORCES (SIMULATED)",
+     "t": 0.1
+    },
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "FUJIAN",
+     "t": 0.1
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.0,
+      30.5
+     ],
+     "text": "HOUR NINE: THREE ANSWERS",
+     "color": "#FFFFFF",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      125.5,
+      25.0
+     ],
+     "to": [
+      117.0,
+      25.1
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.1,
+     "t1": 1.5,
+     "width": 2.5
+    }
+   ]
+  },
+  {
+   "id": "c4-nuc-reply",
+   "type": "region",
+   "start": 5.357,
+   "end": 12.577,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     128.9689,
+     24.7027
+    ],
+    "widthKm": 2300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      128.9689,
+      24.7027
+     ],
+     "widthKm": 2300.0
+    },
+    {
+     "t": 2.41,
+     "center": [
+      129.6148,
+      24.7027
+     ],
+     "widthKm": 2100.0
+    },
+    {
+     "t": 4.81,
+     "center": [
+      130.2607,
+      24.7027
+     ],
+     "widthKm": 1900.0
+    },
+    {
+     "t": 7.22,
+     "center": [
+      130.9066,
+      24.7027
+     ],
+     "widthKm": 1700.0
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.0,
+      28.5
+     ],
+     "text": "1: NUCLEAR REPLY",
+     "color": "#FF3B3B",
+     "t": 0.05
+    },
+    {
+     "at": [
+      128.0,
+      27.6
+     ],
+     "text": "LOW-YIELD TRIDENT, ABOUT 5 KT",
+     "color": "#FFD23F",
+     "t": 2.36
+    }
+   ]
+  },
+  {
+   "id": "c4-conv",
+   "type": "region",
+   "start": 12.577,
+   "end": 14.977,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     130.9066,
+     24.7027
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      130.9066,
+      24.7027
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 1.2,
+     "center": [
+      129.4533,
+      24.7027
+     ],
+     "widthKm": 2050.0
+    },
+    {
+     "t": 2.4,
+     "center": [
+      128.0,
+      24.7027
+     ],
+     "widthKm": 2400.0
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.0,
+      28.5
+     ],
+     "text": "2: A CONVENTIONAL REPLY",
+     "color": "#FFFFFF",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-diplo",
+   "type": "region",
+   "start": 14.977,
+   "end": 16.672,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     128.0,
+     24.7027
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      128.0,
+      24.7027
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 1.69,
+     "center": [
+      129.9377,
+      24.7027
+     ],
+     "widthKm": 3200.0
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.0,
+      28.5
+     ],
+     "text": "3: DIPLOMACY",
+     "color": "#3ED6C8",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-middle",
+   "type": "region",
+   "start": 16.672,
+   "end": 21.117,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     122.5265,
+     25.0
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.5265,
+      25.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      124.0132,
+      25.0
+     ],
+     "widthKm": 1950.0
+    },
+    {
+     "t": 4.44,
+     "center": [
+      125.5,
+      25.0
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       128.0,
+       25.2
+      ],
+      [
+       125.5,
+       25.0
+      ]
+     ],
+     "t0": 0.3,
+     "t1": 4.44,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "size": 24,
+     "wake": true,
+     "label": "US BOMBER (SIMULATED)",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      125.5,
+      26.8018
+     ],
+     "text": "THE MIDDLE ONE: CONVENTIONAL",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-jassm",
+   "type": "region",
+   "start": 21.117,
+   "end": 26.901,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     125.5,
+     25.0
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      125.5,
+      25.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 1.93,
+     "center": [
+      124.5088,
+      25.0
+     ],
+     "widthKm": 1733.3
+    },
+    {
+     "t": 3.86,
+     "center": [
+      123.5176,
+      25.0
+     ],
+     "widthKm": 1966.7
+    },
+    {
+     "t": 5.78,
+     "center": [
+      122.5265,
+      25.0
+     ],
+     "widthKm": 2200.0
+    }
+   ],
+   "clock": "H+09:00",
+   "clockLabel": "HOUR NINE",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       125.5,
+       25.0
+      ],
+      [
+       123.51765,
+       25.0
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 5.78,
+     "kind": "us",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "ONE CRUISE MISSILE",
+     "t": 0.2
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      125.5,
+      25.0
+     ],
+     "km": 60,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      125.5,
+      25.0
+     ],
+     "to": [
+      117.0,
+      25.1
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.5,
+     "t1": 2.8,
+     "width": 2.5,
+     "label": "AT A MISSILE BRIGADE IN FUJIAN"
+    }
+   ]
+  },
+  {
+   "id": "c4-jassm-fly",
+   "type": "region",
+   "start": 26.901,
+   "end": 31.827,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     123.9583,
+     24.8
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      123.9583,
+      24.8
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 1.65,
+     "center": [
+      123.2986,
+      24.8
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 3.29,
+     "center": [
+      121.6493,
+      24.8
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 4.93,
+     "center": [
+      119.0104,
+      24.8
+     ],
+     "widthKm": 2000.0
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 730.82,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       125.5,
+       25.0
+      ],
+      [
+       117.0,
+       25.1
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 4.63,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "JASSM-ER",
+     "t": 0.22
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.0,
+      27.2
+     ],
+     "text": "ABOUT 856 KM",
+     "color": "#FFD23F",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4-land",
+   "type": "region",
+   "start": 31.827,
+   "end": 33.847,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.0,
+     25.1
+    ],
+    "widthKm": 1200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      117.0,
+      25.1
+     ],
+     "widthKm": 1200.0
+    },
+    {
+     "t": 2.25,
+     "center": [
+      117.0,
+      25.1
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "clock": "H+10:00",
+   "clockLabel": "HOUR TEN",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "km": 12,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false,
+     "label": "CONVENTIONAL IMPACT"
+    },
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "km": 25,
+     "color": "#FF3B3B",
+     "t": 0.6,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MISSILE BRIGADE (SIMULATED)",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      117.0,
+      26.36126
+     ],
+     "text": "LANDS AT HOUR TEN",
+     "color": "#FF3B3B",
+     "t": 0.11
+    }
+   ],
+   "burst": {
+    "at": [
+     117.0,
+     25.1
+    ],
+    "t": 0.15,
+    "km": 8,
+    "fade": 2
+   }
+  }
+ ],
+ "shortTitle": [
+  "60 MIN TO FUJIAN",
+  "AMERICA'S ANSWER"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

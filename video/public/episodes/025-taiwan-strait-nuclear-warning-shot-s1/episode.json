@@ -1,0 +1,720 @@
+{
+ "subtitles": [
+  {
+   "start": 0.019,
+   "end": 2.452,
+   "text": "18 hours before the warning shot,"
+  },
+  {
+   "start": 2.452,
+   "end": 4.712,
+   "text": "China answers conventionally."
+  },
+  {
+   "start": 4.712,
+   "end": 7.672,
+   "text": "One DF-17 hypersonic missile leaves a"
+  },
+  {
+   "start": 7.672,
+   "end": 10.452,
+   "text": "simulated brigade in Fujian and flies"
+  },
+  {
+   "start": 10.452,
+   "end": 13.072,
+   "text": "about 1087 km"
+  },
+  {
+   "start": 13.072,
+   "end": 15.502,
+   "text": "to Kadena Air Base on Okinawa."
+  },
+  {
+   "start": 15.932,
+   "end": 17.092,
+   "text": "The engine puts its flight"
+  },
+  {
+   "start": 17.092,
+   "end": 18.642,
+   "text": "at about 7 minutes."
+  },
+  {
+   "start": 19.214,
+   "end": 20.712,
+   "text": "Kadena is where American"
+  },
+  {
+   "start": 20.712,
+   "end": 22.382,
+   "text": "aircraft would fly from."
+  },
+  {
+   "start": 22.618,
+   "end": 24.899,
+   "text": "Hitting it also drags Japan in."
+  },
+  {
+   "start": 24.899,
+   "end": 26.652,
+   "text": "A Japanese prime minister has already"
+  },
+  {
+   "start": 26.652,
+   "end": 28.272,
+   "text": "said that a blockade of Taiwan"
+  },
+  {
+   "start": 28.272,
+   "end": 30.742,
+   "text": "could be a survival-threatening situation."
+  }
+ ],
+ "slug": "025-taiwan-strait-nuclear-warning-shot-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 31.012,
+ "shots": [
+  {
+   "id": "c3-18h",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.562,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.0,
+     25.1
+    ],
+    "widthKm": 1200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 1900
+    },
+    {
+     "t": 6,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 1750
+    }
+   ],
+   "clock": "T-18:00",
+   "clockLabel": "HOURS BEFORE THE SHOT",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.384,
+      28.99997
+     ],
+     "text": "CHINA ANSWERS CONVENTIONALLY",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA AIR BASE",
+     "t": 0.1
+    },
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-17 BRIGADE",
+     "t": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.0,
+      25.1
+     ],
+     "to": [
+      127.768,
+      26.355
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.4,
+     "width": 2.5,
+     "label": "1,087 KM"
+    }
+   ]
+  },
+  {
+   "id": "c3-df17",
+   "type": "region",
+   "start": 4.562,
+   "end": 9.922,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.0,
+     25.1
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 1900
+    },
+    {
+     "t": 6,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 1750
+    }
+   ],
+   "clock": "T-18:00",
+   "clockLabel": "HOURS BEFORE THE SHOT",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA AIR BASE",
+     "t": 0.1
+    },
+    {
+     "at": [
+      117.0,
+      25.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-17 BRIGADE",
+     "t": 0.1
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.384,
+      28.99997
+     ],
+     "text": "ONE HYPERSONIC MISSILE",
+     "color": "#FF3B3B",
+     "t": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.0,
+      25.1
+     ],
+     "to": [
+      127.768,
+      26.355
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.1,
+     "t1": 0.8,
+     "width": 2.5,
+     "label": "1,087 KM"
+    }
+   ]
+  },
+  {
+   "id": "c3-df17-fly",
+   "type": "region",
+   "start": 9.922,
+   "end": 15.922,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.9599,
+     25.8207
+    ],
+    "widthKm": 2000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 2000
+    },
+    {
+     "t": 6,
+     "center": [
+      122.384,
+      26.027
+     ],
+     "widthKm": 1750
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 73.0,
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.0,
+       25.1
+      ],
+      [
+       127.768,
+       26.355
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 5.8,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "DF-17",
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA AIR BASE",
+     "t": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.0,
+      25.1
+     ],
+     "to": [
+      127.768,
+      26.355
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 2.0,
+     "width": 2.5,
+     "label": "1,087 KM"
+    }
+   ]
+  },
+  {
+   "id": "c3-seven",
+   "type": "region",
+   "start": 15.922,
+   "end": 19.192,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.768,
+     26.355
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      123.2567,
+      26.355
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 6,
+     "center": [
+      124.76047,
+      26.355
+     ],
+     "widthKm": 1100
+    }
+   ],
+   "clock": "T+07:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "km": 15,
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "dashed": false,
+     "label": "CONVENTIONAL IMPACT"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA AIR BASE",
+     "t": 0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.2567,
+      28.33698
+     ],
+     "text": "ABOUT 7 MINUTES: CONVENTIONAL",
+     "color": "#FF3B3B",
+     "t": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.0,
+      25.1
+     ],
+     "to": [
+      127.768,
+      26.355
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0,
+     "t1": 0.1,
+     "width": 2.5
+    }
+   ]
+  },
+  {
+   "id": "c3-kadena",
+   "type": "region",
+   "start": 19.192,
+   "end": 22.468,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     127.768,
+     26.355
+    ],
+    "widthKm": 500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      124.76047,
+      26.355
+     ],
+     "widthKm": 1100
+    },
+    {
+     "t": 6,
+     "center": [
+      125.26172,
+      26.355
+     ],
+     "widthKm": 1000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA AIR BASE",
+     "t": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.76047,
+      28.1568
+     ],
+     "text": "WHERE US AIRCRAFT FLY FROM",
+     "color": "#FFFFFF",
+     "t": 1.3700000000000045
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.0,
+      25.1
+     ],
+     "to": [
+      127.768,
+      26.355
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0,
+     "t1": 0.1,
+     "width": 2.5
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "km": 15,
+     "color": "#FF3B3B",
+     "t": 0.1,
+     "dashed": false
+    }
+   ]
+  },
+  {
+   "id": "c3-japan",
+   "type": "region",
+   "start": 22.468,
+   "end": 24.749,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     124.7605,
+     26.355
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      124.7605,
+      26.355
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.28,
+     "center": [
+      126.7655,
+      26.355
+     ],
+     "widthKm": 2200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "392",
+     "text": "JAPAN",
+     "color": "#FFFFFF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      127.768,
+      26.355
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KADENA",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.0,
+      28.5
+     ],
+     "text": "JAPAN IS DRAGGED IN",
+     "color": "#FFD23F",
+     "t": 1.29
+    }
+   ]
+  },
+  {
+   "id": "c3-pm",
+   "type": "region",
+   "start": 24.749,
+   "end": 31.012,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     126.9472,
+     28.0536
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      124.0,
+      25.5
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 4,
+     "center": [
+      124.0,
+      25.5
+     ],
+     "widthKm": 1500
+    }
+   ],
+   "source": "Japanese Diet, 7 November 2025",
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.12)"
+    },
+    {
+     "iso": "392",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.06)"
+    }
+   ],
+   "caption": "A Japanese prime minister: a blockade could be survival-threatening.",
+   "labels": [
+    {
+     "at": [
+      124.6,
+      23.6
+     ],
+     "text": "BLOCKADE OF TAIWAN:",
+     "color": "#FFFFFF",
+     "t": 2.35
+    },
+    {
+     "at": [
+      124.6,
+      23.0
+     ],
+     "text": "SURVIVAL-THREATENING",
+     "color": "#FF3B3B",
+     "t": 4.01
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "1,087 KM IN 7 MIN",
+  "DF-17 TO KADENA"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
