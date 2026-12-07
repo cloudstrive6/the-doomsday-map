@@ -338,7 +338,7 @@ FLT = round(W("p01", "nuclear") + 0.05, 2)
 a, b = 0.0, FLT
 RG("open-run", a, b, [([23.3, 51.15], 760), ([23.0, 50.9], 600), ([22.5, 50.5], 480)], step=1.4, tag="SIMULATION", **CD(a, b, 0, FL_S), highlight=HLALL,
    ships=[ship([lerp(LAU, GZ, 0.0), lerp(LAU, GZ, 0.97)], 0.05, b, "pla", RED, "ISKANDER-M", 28, t=0.05)],
-   cities=[mk(GZ, "RZESZOW-JASIONKA", 0.1, RED, "target", 8), mk(WAR, "WARSAW", 0.3, BLUE, "dot", 8), mk(LUB, "LUBLIN", 0.5, BLUE, "dot", 8)],
+   cities=[mk(GZ, "RZESZOW-JASIONKA", 0.0, RED, "target", 8), mk(WAR, "WARSAW", 0.3, BLUE, "dot", 8), mk(LUB, "LUBLIN", 0.5, BLUE, "dot", 8)],
    countryLabels=[cl("112", "BELARUS", AMBER), cl("804", "UKRAINE", TEAL)])
 a, b = FLT, S("p02")
 RG("open-flash", a, b, [(GZ, 420), (GZ, 300), (GZ, 200)], step=1.5, tag="SIMULATION", clock="T+03:48", clockLabel="THE BURST", clockRate=1, highlight=HLALL,
@@ -463,7 +463,7 @@ stamp("c2-hdw", a, b, "HOURS · DAYS · WEEKS", "Article 4, a mission, Article 5
 a, b = b, S("p15")
 T0 = a + 0.2
 RG("c2-four", a, b, [(offp(GZ, -80, 150), 700), (offp(GZ, 0, 60), 450)], step=1.8, tag="SIMULATION", **CD(a, b, 0, FL_S), highlight=HLALL,
-   ships=[FLY(a, b, T0, b - 0.2, "OUR MISSILE: 4 MINUTES", 26)], cities=[mk(GZ, None, a, RED, "target", 8)])
+   ships=[FLY(a, b, T0, b - 0.2, "OUR MISSILE: 4 MINUTES", 26)], cities=[mk(GZ, "RZESZOW-JASIONKA", a, RED, "target", 8)])
 
 # ================================================================== Chapter 03 [SIMULATION, with REAL DATA paragraphs]
 a = chapter("c3-card", S("p15"), 3.7, "CHAPTER 03", "The trigger", "SIMULATION")

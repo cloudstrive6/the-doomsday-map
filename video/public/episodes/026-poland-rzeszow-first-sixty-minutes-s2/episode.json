@@ -1,0 +1,892 @@
+{
+ "subtitles": [
+  {
+   "start": 18.594,
+   "end": 20.126,
+   "text": "Putin said in 2023"
+  },
+  {
+   "start": 20.126,
+   "end": 22.346,
+   "text": "that Russia had moved Iskander"
+  },
+  {
+   "start": 22.346,
+   "end": 23.956,
+   "text": "launchers to Belarus."
+  },
+  {
+   "start": 24.54,
+   "end": 26.724,
+   "text": "The Iskander is road-mobile:"
+  },
+  {
+   "start": 26.724,
+   "end": 29.436,
+   "text": "an eight-wheeled truck carries two missiles."
+  },
+  {
+   "start": 30.263,
+   "end": 30.016,
+   "text": "Its aim is good."
+  },
+  {
+   "start": 31.891,
+   "end": 30.016,
+   "text": "Sources disagree on how good:"
+  },
+  {
+   "start": 34.631,
+   "end": 30.016,
+   "text": "from a few metres to a"
+  },
+  {
+   "start": 35.946,
+   "end": 30.016,
+   "text": "few tens of metres off target."
+  }
+ ],
+ "slug": "026-poland-rzeszow-first-sixty-minutes-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 30.016,
+ "shots": [
+  {
+   "id": "c3-launch",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.578,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     24.0137,
+     51.6595
+    ],
+    "widthKm": 800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.0137,
+      51.6595
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 1.86,
+     "center": [
+      23.8183,
+      51.5393
+     ],
+     "widthKm": 706.7
+    },
+    {
+     "t": 3.72,
+     "center": [
+      23.6229,
+      51.4192
+     ],
+     "widthKm": 613.3
+    },
+    {
+     "t": 5.58,
+     "center": [
+      23.4275,
+      51.2991
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "LAUNCH SITE (SIMULATED)",
+     "t": 0.2
+    },
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RZESZOW",
+     "t": 0.8
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "WARSAW",
+     "t": 1.2000000000000002
+    },
+    {
+     "at": [
+      22.57,
+      51.25
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "LUBLIN",
+     "t": 1.6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.77253,
+      53.01081
+     ],
+     "text": "ONE LAUNCH, FROM BELARUS",
+     "color": "#FF3B3B",
+     "t": 0.64
+    }
+   ]
+  },
+  {
+   "id": "c3-range",
+   "type": "region",
+   "start": 5.578,
+   "end": 10.608,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.019,
+     51.0109
+    ],
+    "widthKm": 1100.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      51.0109
+     ],
+     "widthKm": 1100.0
+    },
+    {
+     "t": 2.52,
+     "center": [
+      22.7194,
+      51.2361
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 5.03,
+     "center": [
+      23.4197,
+      51.4614
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "WARSAW",
+     "t": 1.2000000000000002
+    },
+    {
+     "at": [
+      24.03,
+      49.84
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 6,
+     "label": "LVIV",
+     "t": 1.6
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "km": 400,
+     "color": "#F2B01E",
+     "t": 0.2,
+     "dashed": true,
+     "label": "ISKANDER-M: 400 KM"
+    },
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "km": 500,
+     "color": "#F2B01E",
+     "t": 1.6,
+     "dashed": true,
+     "label": "500 KM"
+    }
+   ]
+  },
+  {
+   "id": "c3-294",
+   "type": "region",
+   "start": 10.608,
+   "end": 15.192,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.4197,
+     51.4614
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      23.4197,
+      51.4614
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 2.29,
+     "center": [
+      23.4197,
+      51.3713
+     ],
+     "widthKm": 630.0
+    },
+    {
+     "t": 4.58,
+     "center": [
+      23.4197,
+      51.2812
+     ],
+     "widthKm": 560.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "LAUNCH POINT",
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RZESZOW",
+     "t": 0.05
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "WARSAW",
+     "t": 1.2000000000000002
+    },
+    {
+     "at": [
+      22.57,
+      51.25
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "LUBLIN",
+     "t": 1.6
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      24.6,
+      52.2
+     ],
+     "to": [
+      22.019,
+      50.11
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.2,
+     "t1": 2.4,
+     "width": 3,
+     "label": "ABOUT 294 KM"
+    }
+   ]
+  },
+  {
+   "id": "c3-choice",
+   "type": "region",
+   "start": 15.192,
+   "end": 18.435,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.8672,
+     51.6595
+    ],
+    "widthKm": 640.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      23.8672,
+      51.6595
+     ],
+     "widthKm": 640.0
+    },
+    {
+     "t": 1.62,
+     "center": [
+      23.5008,
+      51.4793
+     ],
+     "widthKm": 770.0
+    },
+    {
+     "t": 3.24,
+     "center": [
+      23.1343,
+      51.2991
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "OUR CHOICE OF SITE",
+     "t": 0.1
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "WARSAW",
+     "t": 1.2000000000000002
+    },
+    {
+     "at": [
+      22.57,
+      51.25
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "LUBLIN",
+     "t": 1.6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.18626,
+      53.1009
+     ],
+     "text": "A SIMULATION CHOICE",
+     "color": "#FFD23F",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c3-putin",
+   "type": "region",
+   "start": 18.435,
+   "end": 21.216,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     30.0,
+     54.5
+    ],
+    "widthKm": 2000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      30.0,
+      54.5
+     ],
+     "widthKm": 2000.0
+    },
+    {
+     "t": 1.39,
+     "center": [
+      28.0,
+      54.0
+     ],
+     "widthKm": 1750.0
+    },
+    {
+     "t": 2.78,
+     "center": [
+      26.0,
+      53.5
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "source": "Putin, March 2023; Bulletin of the Atomic Scientists",
+   "highlight": [
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MOSCOW",
+     "t": 0.2
+    },
+    {
+     "at": [
+      27.56,
+      53.9
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MINSK",
+     "t": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      32.0,
+      51.0
+     ],
+     "text": "PUTIN, 2023",
+     "color": "#FFFFFF",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c3-moved",
+   "type": "region",
+   "start": 21.216,
+   "end": 24.39,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     27.56,
+     53.9
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      27.56,
+      53.9
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 1.59,
+     "center": [
+      26.9594,
+      53.1401
+     ],
+     "widthKm": 850.0
+    },
+    {
+     "t": 3.17,
+     "center": [
+      26.3588,
+      52.3802
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "source": "Putin, March 2023; Bulletin of the Atomic Scientists",
+   "highlight": [
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       37.62,
+       55.75
+      ],
+      [
+       25.47939,
+       52.38018
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.17,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "ISKANDER LAUNCHERS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      27.5,
+      51.0
+     ],
+     "text": "MOVED TO BELARUS",
+     "color": "#F2B01E",
+     "t": 1.82
+    }
+   ]
+  },
+  {
+   "id": "c3-tel",
+   "type": "region",
+   "start": 24.39,
+   "end": 30.016,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     24.6,
+     52.2
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.6,
+      52.2
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 1.88,
+     "center": [
+      24.6489,
+      52.2
+     ],
+     "widthKm": 236.7
+    },
+    {
+     "t": 3.75,
+     "center": [
+      24.6977,
+      52.2
+     ],
+     "widthKm": 213.3
+    },
+    {
+     "t": 5.62,
+     "center": [
+      24.7466,
+      52.2
+     ],
+     "widthKm": 190.0
+    }
+   ],
+   "source": "CSIS Missile Threat",
+   "highlight": [
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ROAD-MOBILE LAUNCHER",
+     "t": 0.2
+    },
+    {
+     "at": [
+      23.66,
+      52.09
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 6,
+     "label": "BREST",
+     "t": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.0397,
+      52.47027
+     ],
+     "text": "EIGHT WHEELS, TWO MISSILES",
+     "color": "#F2B01E",
+     "t": 3.39
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ISKANDER FROM BELARUS",
+  "294 KM TO RZESZOW"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

@@ -1,0 +1,1008 @@
+{
+ "subtitles": [
+  {
+   "start": 0.417,
+   "end": 1.601,
+   "text": "Minute 4."
+  },
+  {
+   "start": 1.834,
+   "end": 4.421,
+   "text": "The warhead bursts above the airfield."
+  },
+  {
+   "start": 4.778,
+   "end": 5.671,
+   "text": "The hub is gone"
+  },
+  {
+   "start": 5.671,
+   "end": 6.801,
+   "text": "as an airport."
+  },
+  {
+   "start": 7.223,
+   "end": 8.111,
+   "text": "The only part of the"
+  },
+  {
+   "start": 8.111,
+   "end": 9.551,
+   "text": "60 minutes that nobody can"
+  },
+  {
+   "start": 9.551,
+   "end": 11.661,
+   "text": "shorten has just ended."
+  },
+  {
+   "start": 12.855,
+   "end": 14.441,
+   "text": "Minutes 4 to 15."
+  },
+  {
+   "start": 15.433,
+   "end": 17.421,
+   "text": "The first reports are confused."
+  },
+  {
+   "start": 17.869,
+   "end": 20.121,
+   "text": "A blast at a military airport,"
+  },
+  {
+   "start": 20.322,
+   "end": 21.801,
+   "text": "a radiation reading,"
+  },
+  {
+   "start": 22.08,
+   "end": 23.641,
+   "text": "a dozen phone calls."
+  },
+  {
+   "start": 24.476,
+   "end": 26.161,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 26.326,
+   "end": 27.691,
+   "text": "nobody is sure yet what"
+  },
+  {
+   "start": 27.691,
+   "end": 29.341,
+   "text": "kind of weapon it was."
+  },
+  {
+   "start": 29.953,
+   "end": 32.271,
+   "text": "In 2022 a missile"
+  },
+  {
+   "start": 32.271,
+   "end": 34.541,
+   "text": "killed two men at Przewodow."
+  },
+  {
+   "start": 35.166,
+   "end": 34.541,
+   "text": "Within a day Warsaw and NATO"
+  },
+  {
+   "start": 37.551,
+   "end": 34.541,
+   "text": "said it was most likely Ukrainian,"
+  },
+  {
+   "start": 40.492,
+   "end": 34.541,
+   "text": "but the final finding"
+  },
+  {
+   "start": 41.591,
+   "end": 34.541,
+   "text": "took ten months."
+  },
+  {
+   "start": 43.992,
+   "end": 34.541,
+   "text": "Here,"
+  },
+  {
+   "start": 44.682,
+   "end": 34.541,
+   "text": "Warsaw asks for Article 4 consultations,"
+  },
+  {
+   "start": 47.918,
+   "end": 34.541,
+   "text": "as it did in 2025."
+  }
+ ],
+ "slug": "026-poland-rzeszow-first-sixty-minutes-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.541,
+ "shots": [
+  {
+   "id": "c4-min4",
+   "type": "region",
+   "start": 0.0,
+   "end": 2.301,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.2992,
+     50.3803
+    ],
+    "widthKm": 330.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.2992,
+      50.3803
+     ],
+     "widthKm": 330.0
+    },
+    {
+     "t": 1.15,
+     "center": [
+      22.1591,
+      50.2451
+     ],
+     "widthKm": 265.0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "clock": "T+03:48",
+   "clockLabel": "MINUTE FOUR",
+   "clockRate": 1,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       22.2771,
+       50.319
+      ],
+      [
+       22.04481,
+       50.1309
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.3,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "MINUTE FOUR",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RZESZOW-JASIONKA",
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.77,
+      49.78
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "PRZEMYSL",
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.0,
+      50.01
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "TARNOW",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c4-burst",
+   "type": "city",
+   "start": 2.301,
+   "end": 4.628,
+   "tag": "SIMULATION",
+   "city": "rzeszow-jasionka",
+   "view": {
+    "center": [
+     22.019,
+     50.11
+    ],
+    "widthKm": 5.6
+   },
+   "gz": [
+    22.019,
+    50.11
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 5.6
+    },
+    {
+     "t": 1.16,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 2.33,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 2.4
+    }
+   ],
+   "rings": [],
+   "clock": "T+04:00",
+   "clockLabel": "THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      22.019,
+      50.11757
+     ],
+     "text": "10 KT, ABOVE THE AIRFIELD",
+     "color": "#FFFFFF",
+     "t": 0.8
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-gone",
+   "type": "city",
+   "start": 4.628,
+   "end": 7.073,
+   "tag": "SIMULATION",
+   "city": "rzeszow-jasionka",
+   "view": {
+    "center": [
+     22.019,
+     50.11
+    ],
+    "widthKm": 2.4
+   },
+   "gz": [
+    22.019,
+    50.11
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 1.22,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 2.44,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 4.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    }
+   ],
+   "clock": "T+04:10",
+   "clockLabel": "THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      22.019,
+      50.11605
+     ],
+     "text": "NO LONGER AN AIRPORT",
+     "color": "#FF3B3B",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "c4-over",
+   "type": "region",
+   "start": 7.073,
+   "end": 12.137,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.019,
+     50.11
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 1.69,
+     "center": [
+      22.2058,
+      50.1701
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 3.38,
+     "center": [
+      22.3925,
+      50.2301
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 5.06,
+     "center": [
+      22.5793,
+      50.2902
+     ],
+     "widthKm": 380.0
+    }
+   ],
+   "clock": "T+04:20",
+   "clockLabel": "THE BURST",
+   "clockRate": 1,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RZESZOW-JASIONKA",
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.77,
+      49.78
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "PRZEMYSL",
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.0,
+      50.01
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "TARNOW",
+     "t": 0.8
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "km": 4,
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.03849,
+      50.65054
+     ],
+     "text": "THE 4 MINUTES ARE OVER",
+     "color": "#FFD23F",
+     "t": 2.07
+    }
+   ]
+  },
+  {
+   "id": "c4-confused",
+   "type": "region",
+   "start": 12.137,
+   "end": 17.719,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.019,
+     50.11
+    ],
+    "widthKm": 280.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 280.0
+    },
+    {
+     "t": 1.86,
+     "center": [
+      21.8789,
+      50.2001
+     ],
+     "widthKm": 320.0
+    },
+    {
+     "t": 3.72,
+     "center": [
+      21.7389,
+      50.2902
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 5.58,
+     "center": [
+      21.5988,
+      50.3803
+     ],
+     "widthKm": 400.0
+    }
+   ],
+   "clock": "T+04:00",
+   "clockLabel": "MINUTES 4 TO 15",
+   "clockRate": 17.29,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.77,
+      49.78
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "PRZEMYSL",
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.0,
+      50.01
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "TARNOW",
+     "t": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.99951,
+      50.65054
+     ],
+     "text": "MINUTES 4 TO 15",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      22.99951,
+      50.38027
+     ],
+     "text": "REPORTS ARE CONFUSED",
+     "color": "#FFFFFF",
+     "t": 4.24
+    }
+   ]
+  },
+  {
+   "id": "c4-calls",
+   "type": "region",
+   "start": 17.719,
+   "end": 24.326,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     21.5988,
+     50.6505
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      21.5988,
+      50.6505
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 2.2,
+     "center": [
+      21.6959,
+      50.9368
+     ],
+     "widthKm": 586.7
+    },
+    {
+     "t": 4.4,
+     "center": [
+      21.7929,
+      51.223
+     ],
+     "widthKm": 573.3
+    },
+    {
+     "t": 6.61,
+     "center": [
+      21.89,
+      51.5093
+     ],
+     "widthKm": 560.0
+    }
+   ],
+   "clock": "T+05:37",
+   "clockLabel": "MINUTES 4 TO 15",
+   "clockRate": 17.29,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WARSAW",
+     "t": 0.4
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      22.57,
+      51.25
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "LUBLIN",
+     "t": 1.2000000000000002
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      23.13959,
+      50.83072
+     ],
+     "text": "A BLAST AT A MILITARY AIRPORT",
+     "color": "#FF3B3B",
+     "t": 0.08
+    },
+    {
+     "at": [
+      23.13959,
+      50.56045
+     ],
+     "text": "A RADIATION READING",
+     "color": "#FFD23F",
+     "t": 2.54
+    },
+    {
+     "at": [
+      23.13959,
+      50.29018
+     ],
+     "text": "A DOZEN PHONE CALLS",
+     "color": "#FFFFFF",
+     "t": 4.3
+    }
+   ]
+  },
+  {
+   "id": "c4-unsure",
+   "type": "region",
+   "start": 24.326,
+   "end": 29.803,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.2992,
+     50.4704
+    ],
+    "widthKm": 400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.2992,
+      50.4704
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 2.74,
+     "center": [
+      22.2992,
+      50.3803
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 5.48,
+     "center": [
+      22.2992,
+      50.2902
+     ],
+     "widthKm": 280.0
+    }
+   ],
+   "clock": "T+07:31",
+   "clockLabel": "MINUTES 4 TO 15",
+   "clockRate": 17.29,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.05
+    },
+    {
+     "at": [
+      22.77,
+      49.78
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "PRZEMYSL",
+     "t": 0.4
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.8
+    },
+    {
+     "at": [
+      21.0,
+      50.01
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "TARNOW",
+     "t": 1.2000000000000002
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.85944,
+      50.74063
+     ],
+     "text": "NOBODY IS SURE YET",
+     "color": "#FFD23F",
+     "t": 1.85
+    },
+    {
+     "at": [
+      22.85944,
+      50.47036
+     ],
+     "text": "WHAT KIND OF WEAPON",
+     "color": "#FFFFFF",
+     "t": 3.22
+    }
+   ]
+  },
+  {
+   "id": "c4-przew",
+   "type": "region",
+   "start": 29.803,
+   "end": 34.541,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     23.93,
+     50.8
+    ],
+    "widthKm": 450.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      23.93,
+      50.8
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 1.74,
+     "center": [
+      23.6457,
+      50.8
+     ],
+     "widthKm": 406.7
+    },
+    {
+     "t": 3.48,
+     "center": [
+      23.3615,
+      50.8
+     ],
+     "widthKm": 363.3
+    },
+    {
+     "t": 5.21,
+     "center": [
+      23.0772,
+      50.8
+     ],
+     "widthKm": 320.0
+    }
+   ],
+   "source": "Al Jazeera, 16 November 2022; Ukrainska Pravda, 28 September 2023",
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ],
+   "caption": "November 2022.",
+   "cities": [
+    {
+     "at": [
+      23.93,
+      50.8
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "PRZEWODOW",
+     "t": 0.2
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "804",
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.65082,
+      51.43063
+     ],
+     "text": "A MISSILE KILLED TWO MEN",
+     "color": "#FF3B3B",
+     "t": 2.32
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 10 KT NUKE",
+  "ON RZESZOW"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
