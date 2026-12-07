@@ -70,7 +70,9 @@ def tl(a, t):
 def fixt(a, b, kw):
     for key in ("labels", "cities", "rings", "zones"):
         for it in kw.get(key, []):
-            if "t" in it:
+            if "t" in it and key in ("labels", "cities") and it["t"] <= a + 0.01:
+                del it["t"]  # present from the first frame (no fade-in)
+            elif "t" in it:
                 it["t"] = tl(a, it["t"])
             if key == "labels" and len(it["text"]) > 30:
                 print("LONG LABEL", len(it["text"]), it["text"])
@@ -461,7 +463,7 @@ stamp("c2-oct", a, b, "2 OCTOBER 2001", "Confirmed three weeks later", AMBER, "R
 a, b = S("p14"), W("p14", "Our")
 stamp("c2-hdw", a, b, "HOURS · DAYS · WEEKS", "Article 4, a mission, Article 5", YELLOW, "REAL HISTORY", source=SRC_NATO)
 a, b = b, S("p15")
-T0 = a + 0.2
+T0 = a
 RG("c2-four", a, b, [(offp(GZ, -80, 150), 700), (offp(GZ, 0, 60), 450)], step=1.8, tag="SIMULATION", **CD(a, b, 0, FL_S), highlight=HLALL,
    ships=[FLY(a, b, T0, b - 0.2, "OUR MISSILE: 4 MINUTES", 26)], cities=[mk(GZ, "RZESZOW-JASIONKA", a, RED, "target", 8)])
 
@@ -487,10 +489,10 @@ RG("c3-putin", a, b, [([30.0, 54.5], 2000), ([26.0, 53.5], 1500)], step=2.6, tag
    cities=[mk(MOSC, "MOSCOW", a + 0.2, AMBER, "dot", 8), mk(MINSK, "MINSK", a + 0.7, AMBER, "dot", 8)], labels=[lb([32.0, 51.0], "PUTIN, 2023", W("p16", "Putin"), WHITE)])
 a, b = b, W("p16", "The")
 RG("c3-moved", a, b, [(MINSK, 1000), (offp(LAU, 120, 20), 700)], step=2.6, tag="REAL DATA", source="Putin, March 2023; Bulletin of the Atomic Scientists", highlight=HLB,
-   ships=[ship([MOSC, offp(LAU, 60, 20)], a, b, "pla", AMBER, "ISKANDER LAUNCHERS", 22)], cities=[mk(LAU, None, a, AMBER, "base", 8)], labels=[lb([27.5, 51.0], "MOVED TO BELARUS", W("p16", "Belarus"), AMBER)])
+   ships=[ship([MOSC, offp(LAU, 60, 20)], a, b, "pla", AMBER, "ISKANDER LAUNCHERS", 22)], cities=[mk(LAU, "BELARUS SITE", a, AMBER, "base", 8)], labels=[lb([27.5, 51.0], "MOVED TO BELARUS", W("p16", "Belarus"), AMBER)])
 a, b = b, S("p17")
-RG("c3-tel", a, b, [(LAU, 260), (offp(LAU, 10, 0), 190)], step=2.6, tag="REAL DATA", source="CSIS Missile Threat", highlight=HLB, cities=[mk(LAU, "ROAD-MOBILE LAUNCHER", a + 0.2, AMBER, "base", 8)],
-   labels=[lb(offp(LAU, 30, 30), "EIGHT WHEELS, TWO MISSILES", W("p16", "carries"), AMBER)])
+RG("c3-tel", a, b, [(LAU, 260), (offp(LAU, 10, 0), 190)], step=2.6, tag="REAL DATA", source="CSIS Missile Threat", highlight=HLB, cities=[mk(LAU, "ROAD-MOBILE LAUNCHER", a, AMBER, "base", 8)],
+   labels=[lb(offp(LAU, 40, -60), "TOWARD RZESZOW-JASIONKA", a, RED), lb(offp(LAU, 30, 30), "EIGHT WHEELS, TWO MISSILES", W("p16", "carries"), AMBER)])
 a, b = S("p17"), S("p18")
 CT("c3-aim", a, b, "rzeszow-jasionka", GZ, [(GZ, 1.4), (GZ, 1.2), (GZ, 1.0)], step=4.0, tag="REAL DATA", source="CSIS Missile Threat; Wikipedia, 9K720 Iskander",
    labels=[fl(GZ, 0.0, 0.38, 1.0, "AIM IS GOOD", a + 0.3, WHITE)])
@@ -511,7 +513,7 @@ RG("c3-news", a, b, [([31.0, 49.0], 1500), ([34.0, 49.0], 1900)], step=2.4, tag=
 a, b = b, W("p18", "up")
 num("c3-quarter", a, b, "ABOUT 25%", "of Iskanders and Kinzhals together", "RUSI", TEAL, "REAL DATA", source=SRC_A14)
 a, b = b, S("p19")
-RG("c3-oct", a, b, [([31.0, 49.0], 1900), ([33.0, 50.0], 1500)], step=2.4, tag="REAL DATA", source=SRC_A14, highlight=HLU, labels=[lb([31.0, 52.5], "UP TO OCTOBER 2025", a + 0.2, WHITE)])
+RG("c3-oct", a, b, [([31.0, 49.0], 1900), ([33.0, 50.0], 1500)], step=2.4, tag="REAL DATA", source=SRC_A14, highlight=HLU, cities=[mk([30.52, 50.45], "KYIV", a, TEAL, "dot", 8)], labels=[lb([31.0, 52.5], "UP TO OCTOBER 2025", a, WHITE)])
 # p19 nuclear option
 a, b = S("p19"), W("p19", "Russia")
 RG("c3-dual", a, b, [(offp(LAU, -40, -80), 900), (offp(GZ, 80, 130), 800)], step=2.6, tag="SIMULATION", highlight=HLALL, cities=[mk(LAU, None, a, AMBER, "base", 8), mk(GZ, None, a, RED, "target", 8)],
@@ -540,7 +542,7 @@ RG("c3-doctrine", a, b, [(offp(MOSC, 0, 0), 2400), (offp(MOSC, -300, -150), 3400
 a, b = b, S("p21")
 RG("c3-analysts", a, b, [([24.0, 52.0], 2000), ([20.0, 51.0], 2800)], step=2.4, tag="REAL DATA", source=SRC_DR, highlight=HLEU, labels=[lb([22.0, 55.5], "ANALYSTS DISAGREE", a + 0.3, YELLOW), lb([22.0, 54.5], "HOW SERIOUSLY TO READ IT", W("p20", "seriously"), WHITE)])
 a, b = S("p21"), W("p21", "The", 2)
-CTt("c3-pat", a, b, [(GZ, 12), (GZ, 8)], step=2.4, tag="SIMULATION", labels=[fl(GZ, 0.0, 0.3, 10, "PATRIOT BATTERY FAILS", W("p21", "fails") - 1.2, RED), fl(GZ, 0.0, -0.3, 10, "OUR ASSUMPTION", W("p21", "also"), YELLOW)])
+CTt("c3-pat", a, b, [(GZ, 12), (GZ, 8)], step=2.4, tag="SIMULATION", labels=[fl(GZ, 0.0, 0.3, 10, "PATRIOT BATTERY FAILS", a, RED), fl(GZ, 0.0, -0.6, 10, "RZESZOW-JASIONKA", a, WHITE), fl(GZ, 0.0, -0.3, 10, "OUR ASSUMPTION", W("p21", "also"), YELLOW)])
 a, b = b, S("p22")
 T0 = a + 0.2
 RG("c3-arrive", a, b, [(offp(GZ, 80, 110), 800), (offp(GZ, 50, 90), 520)], step=2.0, tag="SIMULATION", **CD(a, b, 0, FL_S), highlight=HLALL, ships=[FLY(a, b, T0, b - 0.2, "ARRIVES IN ABOUT 4 MINUTES", 26)], cities=[mk(GZ, None, a, RED, "target", 8)])
@@ -573,7 +575,7 @@ a, b = b, W("p23", "The", 4)
 CTt("c4-gone", a, b, [(GZ, 3.0), (GZ, 6.0)], step=1.6, tag="SIMULATION", clock="T+04:10", clockLabel="THE BURST", clockRate=1, rings=[rk("fire", 0.4), rk("p20", 0.8)], labels=[fl(GZ, 0.0, 0.3, 4, "NO LONGER AN AIRPORT", a + 0.6, RED)])
 a, b = b, S("p24")
 RG("c4-over", a, b, [(GZ, 260), (offp(GZ, 40, 20), 380)], step=2.4, tag="SIMULATION", clock="T+04:20", clockLabel="THE BURST", clockRate=1, highlight=HLALL, cities=[mk(GZ, "RZESZOW-JASIONKA", a, RED, "target", 8)],
-   rings=[rg(GZ, 4, a + 0.3, RED, None, False)], labels=[lb(offp(GZ, -70, 60), "THE 4 MINUTES ARE OVER", W("p23", "ended") - 1.5, YELLOW)])
+   rings=[rg(GZ, 4, a + 0.3, RED, "BURST AREA", False)], labels=[lb(offp(GZ, -70, 60), "THE 4 MINUTES ARE OVER", W("p23", "ended") - 1.5, YELLOW)])
 # p24 minutes four to fifteen
 ck24 = MC(S("p24"), S("p25"), 4 * 60, 15 * 60)
 a, b = S("p24"), W("p24", "A")

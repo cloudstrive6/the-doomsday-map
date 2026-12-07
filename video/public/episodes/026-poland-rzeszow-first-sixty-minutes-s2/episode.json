@@ -1,62 +1,341 @@
 {
  "subtitles": [
   {
-   "start": 18.594,
-   "end": 20.126,
+   "start": 3.747,
+   "end": 4.977,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 5.252,
+   "end": 7.017,
+   "text": "a crisis has been building,"
+  },
+  {
+   "start": 7.181,
+   "end": 9.017,
+   "text": "and the cause is left open."
+  },
+  {
+   "start": 9.431,
+   "end": 12.157,
+   "text": "We assume one launch, from Belarus,"
+  },
+  {
+   "start": 12.691,
+   "end": 14.237,
+   "text": "because the range works."
+  },
+  {
+   "start": 15.009,
+   "end": 17.207,
+   "text": "An Iskander-M flies about"
+  },
+  {
+   "start": 17.207,
+   "end": 18.067,
+   "text": "400 to"
+  },
+  {
+   "start": 18.067,
+   "end": 19.722,
+   "text": "500 km."
+  },
+  {
+   "start": 20.039,
+   "end": 21.107,
+   "text": "Rzeszow is about"
+  },
+  {
+   "start": 21.107,
+   "end": 23.207,
+   "text": "294 km from"
+  },
+  {
+   "start": 23.207,
+   "end": 24.257,
+   "text": "our launch point."
+  },
+  {
+   "start": 24.623,
+   "end": 25.667,
+   "text": "The launch site is"
+  },
+  {
+   "start": 25.667,
+   "end": 27.217,
+   "text": "a simulation choice."
+  },
+  {
+   "start": 27.875,
+   "end": 29.407,
    "text": "Putin said in 2023"
   },
   {
-   "start": 20.126,
-   "end": 22.346,
+   "start": 29.407,
+   "end": 31.627,
    "text": "that Russia had moved Iskander"
   },
   {
-   "start": 22.346,
-   "end": 23.956,
+   "start": 31.627,
+   "end": 33.197,
    "text": "launchers to Belarus."
   },
   {
-   "start": 24.54,
-   "end": 26.724,
+   "start": 33.821,
+   "end": 33.197,
    "text": "The Iskander is road-mobile:"
   },
   {
-   "start": 26.724,
-   "end": 29.436,
+   "start": 36.005,
+   "end": 33.197,
    "text": "an eight-wheeled truck carries two missiles."
-  },
-  {
-   "start": 30.263,
-   "end": 30.016,
-   "text": "Its aim is good."
-  },
-  {
-   "start": 31.891,
-   "end": 30.016,
-   "text": "Sources disagree on how good:"
-  },
-  {
-   "start": 34.631,
-   "end": 30.016,
-   "text": "from a few metres to a"
-  },
-  {
-   "start": 35.946,
-   "end": 30.016,
-   "text": "few tens of metres off target."
   }
  ],
  "slug": "026-poland-rzeszow-first-sixty-minutes-s2",
  "fps": 60,
  "width": 1080,
  "height": 1920,
- "durationSeconds": 30.016,
+ "durationSeconds": 33.197,
  "shots": [
+  {
+   "id": "c2-four",
+   "type": "region",
+   "start": 0.0,
+   "end": 3.036,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     20.8984,
+     51.4614
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      20.8984,
+      51.4614
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 1.52,
+     "center": [
+      21.4587,
+      51.0559
+     ],
+     "widthKm": 575.0
+    },
+    {
+     "t": 3.04,
+     "center": [
+      22.019,
+      50.6505
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "clock": "T-03:48",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 75.1,
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       24.6,
+       52.2
+      ],
+      [
+       22.019,
+       50.11
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.84,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "OUR MISSILE: 4 MINUTES",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      22.019,
+      50.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RZESZOW-JASIONKA"
+    },
+    {
+     "at": [
+      23.25,
+      50.72
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "ZAMOSC",
+     "t": 0.4
+    },
+    {
+     "at": [
+      20.63,
+      50.87
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KIELCE",
+     "t": 0.8
+    },
+    {
+     "at": [
+      22.57,
+      51.25
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "LUBLIN",
+     "t": 1.2000000000000002
+    },
+    {
+     "at": [
+      19.94,
+      50.06
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 6,
+     "label": "KRAKOW",
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "c3-crisis",
+   "type": "region",
+   "start": 6.736,
+   "end": 9.281,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     24.0,
+     52.0
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.0,
+      52.0
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 1.27,
+     "center": [
+      24.0,
+      52.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.54,
+     "center": [
+      24.0,
+      52.0
+     ],
+     "widthKm": 1300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "RUSSIA AND BELARUS",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.0,
+      55.0
+     ],
+     "text": "A CRISIS HAS BEEN BUILDING",
+     "color": "#FFD23F",
+     "t": 0.1
+    },
+    {
+     "at": [
+      22.0,
+      54.2
+     ],
+     "text": "THE CAUSE IS LEFT OPEN",
+     "color": "#FFFFFF",
+     "t": 0.5
+    }
+   ]
+  },
   {
    "id": "c3-launch",
    "type": "region",
-   "start": 0.0,
-   "end": 5.578,
+   "start": 9.281,
+   "end": 14.859,
    "tag": "SIMULATION",
    "view": {
     "center": [
@@ -199,8 +478,8 @@
   {
    "id": "c3-range",
    "type": "region",
-   "start": 5.578,
-   "end": 10.608,
+   "start": 14.859,
+   "end": 19.889,
    "tag": "SIMULATION",
    "view": {
     "center": [
@@ -260,8 +539,7 @@
      ],
      "kind": "base",
      "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -270,8 +548,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -346,8 +623,8 @@
   {
    "id": "c3-294",
    "type": "region",
-   "start": 10.608,
-   "end": 15.192,
+   "start": 19.889,
+   "end": 24.473,
    "tag": "SIMULATION",
    "view": {
     "center": [
@@ -408,8 +685,7 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "label": "LAUNCH POINT",
-     "t": 0.05
+     "label": "LAUNCH POINT"
     },
     {
      "at": [
@@ -419,8 +695,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW",
-     "t": 0.05
+     "label": "RZESZOW"
     },
     {
      "at": [
@@ -489,8 +764,8 @@
   {
    "id": "c3-choice",
    "type": "region",
-   "start": 15.192,
-   "end": 18.435,
+   "start": 24.473,
+   "end": 27.716,
    "tag": "SIMULATION",
    "view": {
     "center": [
@@ -614,8 +889,8 @@
   {
    "id": "c3-putin",
    "type": "region",
-   "start": 18.435,
-   "end": 21.216,
+   "start": 27.716,
+   "end": 30.497,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -694,16 +969,15 @@
       51.0
      ],
      "text": "PUTIN, 2023",
-     "color": "#FFFFFF",
-     "t": 0.05
+     "color": "#FFFFFF"
     }
    ]
   },
   {
    "id": "c3-moved",
    "type": "region",
-   "start": 21.216,
-   "end": 24.39,
+   "start": 30.497,
+   "end": 33.197,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -777,7 +1051,7 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "t": 0.05
+     "label": "BELARUS SITE"
     }
    ],
    "labels": [
@@ -789,97 +1063,6 @@
      "text": "MOVED TO BELARUS",
      "color": "#F2B01E",
      "t": 1.82
-    }
-   ]
-  },
-  {
-   "id": "c3-tel",
-   "type": "region",
-   "start": 24.39,
-   "end": 30.016,
-   "tag": "REAL DATA",
-   "view": {
-    "center": [
-     24.6,
-     52.2
-    ],
-    "widthKm": 260.0
-   },
-   "camera": [
-    {
-     "t": 0,
-     "center": [
-      24.6,
-      52.2
-     ],
-     "widthKm": 260.0
-    },
-    {
-     "t": 1.88,
-     "center": [
-      24.6489,
-      52.2
-     ],
-     "widthKm": 236.7
-    },
-    {
-     "t": 3.75,
-     "center": [
-      24.6977,
-      52.2
-     ],
-     "widthKm": 213.3
-    },
-    {
-     "t": 5.62,
-     "center": [
-      24.7466,
-      52.2
-     ],
-     "widthKm": 190.0
-    }
-   ],
-   "source": "CSIS Missile Threat",
-   "highlight": [
-    {
-     "iso": "112",
-     "color": "#F2B01E",
-     "fill": "rgba(242,176,30,0.1)"
-    }
-   ],
-   "cities": [
-    {
-     "at": [
-      24.6,
-      52.2
-     ],
-     "kind": "base",
-     "color": "#F2B01E",
-     "size": 8,
-     "label": "ROAD-MOBILE LAUNCHER",
-     "t": 0.2
-    },
-    {
-     "at": [
-      23.66,
-      52.09
-     ],
-     "kind": "dot",
-     "color": "#F2B01E",
-     "size": 6,
-     "label": "BREST",
-     "t": 0.4
-    }
-   ],
-   "labels": [
-    {
-     "at": [
-      25.0397,
-      52.47027
-     ],
-     "text": "EIGHT WHEELS, TWO MISSILES",
-     "color": "#F2B01E",
-     "t": 3.39
     }
    ]
   }

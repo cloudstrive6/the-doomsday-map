@@ -202,8 +202,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -815,8 +814,7 @@
      ],
      "kind": "base",
      "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     }
    ],
    "labels": [
@@ -938,8 +936,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -1051,8 +1048,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     }
    ],
    "labels": [
@@ -1145,8 +1141,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW",
-     "t": 0.05
+     "label": "RZESZOW"
     },
     {
      "at": [
@@ -1453,8 +1448,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -1701,8 +1695,7 @@
      ],
      "kind": "base",
      "color": "#6EA8FF",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -1810,8 +1803,7 @@
      ],
      "kind": "base",
      "color": "#6EA8FF",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -2265,8 +2257,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -2437,8 +2428,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     }
    ],
    "labels": [
@@ -2551,8 +2541,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "RUNWAY",
-     "t": 0.05
+     "label": "RUNWAY"
     }
    ],
    "labels": [
@@ -2646,8 +2635,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "WARSAW",
-     "t": 0.05
+     "label": "WARSAW"
     },
     {
      "at": [
@@ -2766,8 +2754,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -2895,8 +2882,7 @@
       46.5
      ],
      "text": "ARTICLE 4: THE ALLIES CONSULT",
-     "color": "#FFD23F",
-     "t": 0.05
+     "color": "#FFD23F"
     }
    ]
   },
@@ -2984,8 +2970,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     },
     {
      "at": [
@@ -3100,8 +3085,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "WARSAW",
-     "t": 0.05
+     "label": "WARSAW"
     },
     {
      "at": [
@@ -3788,14 +3772,14 @@
        50.11
       ]
      ],
-     "t0": 0.2,
+     "t0": 0,
      "t1": 2.84,
      "kind": "pla",
      "color": "#FF3B3B",
      "size": 26,
      "wake": true,
      "label": "OUR MISSILE: 4 MINUTES",
-     "t": 0.22
+     "t": 0.05
     }
    ],
    "cities": [
@@ -3807,8 +3791,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -4169,8 +4152,7 @@
      ],
      "kind": "base",
      "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -4179,8 +4161,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -4317,8 +4298,7 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "label": "LAUNCH POINT",
-     "t": 0.05
+     "label": "LAUNCH POINT"
     },
     {
      "at": [
@@ -4328,8 +4308,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW",
-     "t": 0.05
+     "label": "RZESZOW"
     },
     {
      "at": [
@@ -4603,8 +4582,7 @@
       51.0
      ],
      "text": "PUTIN, 2023",
-     "color": "#FFFFFF",
-     "t": 0.05
+     "color": "#FFFFFF"
     }
    ]
   },
@@ -4686,7 +4664,7 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "t": 0.05
+     "label": "BELARUS SITE"
     }
    ],
    "labels": [
@@ -4765,8 +4743,7 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "label": "ROAD-MOBILE LAUNCHER",
-     "t": 0.2
+     "label": "ROAD-MOBILE LAUNCHER"
     },
     {
      "at": [
@@ -4781,6 +4758,14 @@
     }
    ],
    "labels": [
+    {
+     "at": [
+      25.18626,
+      51.65946
+     ],
+     "text": "TOWARD RZESZOW-JASIONKA",
+     "color": "#FF3B3B"
+    },
     {
      "at": [
       25.0397,
@@ -4948,8 +4933,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -5095,8 +5079,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -5321,6 +5304,18 @@
      "fill": "rgba(62,214,200,0.1)"
     }
    ],
+   "cities": [
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "KYIV"
+    }
+   ],
    "labels": [
     {
      "at": [
@@ -5328,8 +5323,7 @@
       52.5
      ],
      "text": "UP TO OCTOBER 2025",
-     "color": "#FFFFFF",
-     "t": 0.2
+     "color": "#FFFFFF"
     }
    ]
   },
@@ -5397,8 +5391,7 @@
      ],
      "kind": "base",
      "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -5407,8 +5400,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -6300,8 +6292,15 @@
       50.12514
      ],
      "text": "PATRIOT BATTERY FAILS",
-     "color": "#FF3B3B",
-     "t": 0.76
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      22.019,
+      50.07973
+     ],
+     "text": "RZESZOW-JASIONKA",
+     "color": "#FFFFFF"
     },
     {
      "at": [
@@ -6309,8 +6308,7 @@
       50.09486
      ],
      "text": "OUR ASSUMPTION",
-     "color": "#FFD23F",
-     "t": 0.05
+     "color": "#FFD23F"
     }
    ]
   },
@@ -6403,8 +6401,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -6550,8 +6547,7 @@
      ],
      "kind": "base",
      "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -6560,8 +6556,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -6716,8 +6711,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -6885,8 +6879,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -7011,8 +7004,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -7157,8 +7149,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BATTERY",
-     "t": 0.05
+     "label": "BATTERY"
     },
     {
      "at": [
@@ -7307,8 +7298,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -7546,8 +7536,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -7581,7 +7570,8 @@
      "km": 4,
      "color": "#FF3B3B",
      "t": 0.3,
-     "dashed": false
+     "dashed": false,
+     "label": "BURST AREA"
     }
    ],
    "labels": [
@@ -7671,8 +7661,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -7793,8 +7782,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -7938,8 +7926,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -8158,8 +8145,7 @@
      "kind": "target",
      "color": "#FFFFFF",
      "size": 8,
-     "label": "PRZEWODOW",
-     "t": 0.05
+     "label": "PRZEWODOW"
     }
    ],
    "countryLabels": [
@@ -8283,8 +8269,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "WARSAW",
-     "t": 0.05
+     "label": "WARSAW"
     },
     {
      "at": [
@@ -8645,8 +8630,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -8788,8 +8772,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     }
    ],
    "labels": [
@@ -8877,8 +8860,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS, 03:40",
-     "t": 0.05
+     "label": "BRUSSELS, 03:40"
     }
    ],
    "labels": [
@@ -8975,8 +8957,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     },
     {
      "at": [
@@ -9191,8 +9172,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -9355,8 +9335,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BERLIN",
-     "t": 0.05
+     "label": "BERLIN"
     },
     {
      "at": [
@@ -9366,8 +9345,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "PARIS",
-     "t": 0.05
+     "label": "PARIS"
     },
     {
      "at": [
@@ -9464,8 +9442,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -9609,8 +9586,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     },
     {
      "at": [
@@ -9620,8 +9596,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "WARSAW",
-     "t": 0.05
+     "label": "WARSAW"
     }
    ],
    "labels": [
@@ -9707,8 +9682,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     }
    ],
    "labels": [
@@ -9882,8 +9856,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     }
    ],
    "labels": [
@@ -9979,8 +9952,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     }
    ],
    "labels": [
@@ -11510,8 +11482,7 @@
       50.11757
      ],
      "text": "AIRFIELD, TERMINAL, APRON",
-     "color": "#FFFFFF",
-     "t": 0.05
+     "color": "#FFFFFF"
     }
    ]
   },
@@ -12343,8 +12314,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -12536,8 +12506,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -12658,8 +12627,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -14188,8 +14156,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     }
    ]
   },
@@ -14256,8 +14223,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "RZESZOW-JASIONKA",
-     "t": 0.05
+     "label": "RZESZOW-JASIONKA"
     },
     {
      "at": [
@@ -14372,8 +14338,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -14496,8 +14461,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -14638,8 +14602,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -15177,8 +15140,7 @@
      "kind": "dot",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "BRUSSELS",
-     "t": 0.05
+     "label": "BRUSSELS"
     }
    ],
    "labels": [
@@ -15371,8 +15333,7 @@
      ],
      "kind": "dot",
      "color": "#6EA8FF",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -15381,8 +15342,7 @@
      ],
      "kind": "dot",
      "color": "#6EA8FF",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     }
    ],
    "labels": [
@@ -15392,8 +15352,7 @@
       57.0
      ],
      "text": "ARTICLE 4: UNDER WAY",
-     "color": "#3ED6C8",
-     "t": 0.05
+     "color": "#3ED6C8"
     },
     {
      "at": [

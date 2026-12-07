@@ -59,7 +59,12 @@
       "stage": "visual_approved",
       "note": "visual PASS",
       "at": "2026-12-07T05:45:30+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "packaged 2026-12-07",
+      "at": "2026-12-07T06:00:27+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }

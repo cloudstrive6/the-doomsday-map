@@ -1,142 +1,266 @@
 {
  "subtitles": [
   {
-   "start": 0.635,
-   "end": 2.11,
+   "start": 5.873,
+   "end": 7.501,
+   "text": "Its aim is good."
+  },
+  {
+   "start": 7.501,
+   "end": 9.946,
+   "text": "Sources disagree on how good:"
+  },
+  {
+   "start": 10.241,
+   "end": 11.556,
+   "text": "from a few metres to a"
+  },
+  {
+   "start": 11.556,
+   "end": 13.946,
+   "text": "few tens of metres off target."
+  },
+  {
+   "start": 15.201,
+   "end": 16.676,
    "text": "It flies low and flat"
   },
   {
-   "start": 2.11,
-   "end": 3.876,
+   "start": 16.676,
+   "end": 18.442,
    "text": "for a ballistic missile,"
   },
   {
-   "start": 3.876,
-   "end": 5.646,
+   "start": 18.442,
+   "end": 20.212,
    "text": "and it steers near the end,"
   },
   {
-   "start": 5.646,
-   "end": 6.69,
+   "start": 20.212,
+   "end": 21.256,
    "text": "which is why it"
   },
   {
-   "start": 6.69,
-   "end": 8.12,
+   "start": 21.256,
+   "end": 22.686,
    "text": "is hard to stop."
   },
   {
-   "start": 9.23,
-   "end": 11.77,
+   "start": 23.796,
+   "end": 26.336,
    "text": "Ukraine's air defences have intercepted anything"
   },
   {
-   "start": 11.77,
-   "end": 13.83,
+   "start": 26.336,
+   "end": 28.396,
    "text": "from about six to about"
   },
   {
-   "start": 13.83,
-   "end": 16.57,
+   "start": 28.396,
+   "end": 31.136,
    "text": "37% of Iskanders in a"
   },
   {
-   "start": 16.57,
-   "end": 18.08,
+   "start": 31.136,
+   "end": 32.646,
    "text": "month in 2025,"
   },
   {
-   "start": 18.448,
-   "end": 20.3,
+   "start": 33.014,
+   "end": 34.866,
    "text": "by one newspaper's count."
   },
   {
-   "start": 21.012,
-   "end": 22.55,
+   "start": 35.578,
+   "end": 37.116,
    "text": "RUSI counted about a quarter"
   },
   {
-   "start": 22.55,
-   "end": 25.436,
+   "start": 37.116,
+   "end": 40.002,
    "text": "of Iskanders and Kinzhals together,"
   },
   {
-   "start": 25.436,
-   "end": 27.12,
+   "start": 40.002,
+   "end": 41.526,
    "text": "up to October 2025."
-  },
-  {
-   "start": 28.594,
-   "end": 30.62,
-   "text": "The Iskander is dual-capable:"
-  },
-  {
-   "start": 30.783,
-   "end": 31.65,
-   "text": "it can also carry"
-  },
-  {
-   "start": 31.65,
-   "end": 32.96,
-   "text": "a nuclear warhead."
-  },
-  {
-   "start": 33.316,
-   "end": 32.96,
-   "text": "Russia publishes no yield."
-  },
-  {
-   "start": 35.367,
-   "end": 32.96,
-   "text": "One open-source estimate puts it"
-  },
-  {
-   "start": 37.11,
-   "end": 32.96,
-   "text": "at 5 to 50 kilotons."
-  },
-  {
-   "start": 39.199,
-   "end": 32.96,
-   "text": "We choose 10 kilotons,"
-  },
-  {
-   "start": 40.798,
-   "end": 32.96,
-   "text": "at the low end,"
-  },
-  {
-   "start": 42.138,
-   "end": 32.96,
-   "text": "and we assume it is"
-  },
-  {
-   "start": 42.97,
-   "end": 32.96,
-   "text": "already mated and issued."
-  },
-  {
-   "start": 44.999,
-   "end": 32.96,
-   "text": "That is our choice,"
-  },
-  {
-   "start": 46.503,
-   "end": 32.96,
-   "text": "not a claim about Russia."
   }
  ],
  "slug": "026-poland-rzeszow-first-sixty-minutes-s3",
  "fps": 60,
  "width": 1080,
  "height": 1920,
- "durationSeconds": 32.96,
+ "durationSeconds": 41.526,
  "shots": [
+  {
+   "id": "c3-tel",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.621,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     24.6,
+     52.2
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.6,
+      52.2
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 1.88,
+     "center": [
+      24.6489,
+      52.2
+     ],
+     "widthKm": 236.7
+    },
+    {
+     "t": 3.75,
+     "center": [
+      24.6977,
+      52.2
+     ],
+     "widthKm": 213.3
+    },
+    {
+     "t": 5.62,
+     "center": [
+      24.7466,
+      52.2
+     ],
+     "widthKm": 190.0
+    }
+   ],
+   "source": "CSIS Missile Threat",
+   "highlight": [
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.6,
+      52.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ROAD-MOBILE LAUNCHER"
+    },
+    {
+     "at": [
+      23.66,
+      52.09
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 6,
+     "label": "BREST",
+     "t": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.18626,
+      51.65946
+     ],
+     "text": "TOWARD RZESZOW-JASIONKA",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      25.0397,
+      52.47027
+     ],
+     "text": "EIGHT WHEELS, TWO MISSILES",
+     "color": "#F2B01E",
+     "t": 3.39
+    }
+   ]
+  },
+  {
+   "id": "c3-aim",
+   "type": "city",
+   "start": 5.621,
+   "end": 14.566,
+   "tag": "REAL DATA",
+   "city": "rzeszow-jasionka",
+   "view": {
+    "center": [
+     22.019,
+     50.11
+    ],
+    "widthKm": 1.12
+   },
+   "gz": [
+    22.019,
+    50.11
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 1.12
+    },
+    {
+     "t": 2.99,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 1.04
+    },
+    {
+     "t": 5.97,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 0.88
+    },
+    {
+     "t": 8.94,
+     "center": [
+      22.019,
+      50.11
+     ],
+     "widthKm": 0.8
+    }
+   ],
+   "rings": [],
+   "source": "CSIS Missile Threat; Wikipedia, 9K720 Iskander",
+   "labels": [
+    {
+     "at": [
+      22.019,
+      50.11192
+     ],
+     "text": "AIM IS GOOD",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
   {
    "id": "c3-low",
    "type": "region",
-   "start": 0.0,
-   "end": 3.726,
+   "start": 14.566,
+   "end": 18.292,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -222,8 +346,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -274,8 +397,8 @@
   {
    "id": "c3-steer",
    "type": "region",
-   "start": 3.726,
-   "end": 9.08,
+   "start": 18.292,
+   "end": 23.646,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -369,8 +492,7 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
+     "size": 8
     },
     {
      "at": [
@@ -410,8 +532,8 @@
   {
    "id": "c3-ukr",
    "type": "region",
-   "start": 9.08,
-   "end": 12.38,
+   "start": 23.646,
+   "end": 26.946,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -476,8 +598,8 @@
   {
    "id": "c3-6to37",
    "type": "number",
-   "start": 12.38,
-   "end": 18.598,
+   "start": 26.946,
+   "end": 33.164,
    "tag": "REAL DATA",
    "value": "6 TO 37%",
    "label": "of Iskanders intercepted in a month",
@@ -488,8 +610,8 @@
   {
    "id": "c3-news",
    "type": "region",
-   "start": 18.598,
-   "end": 20.862,
+   "start": 33.164,
+   "end": 35.428,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -539,8 +661,8 @@
   {
    "id": "c3-quarter",
    "type": "number",
-   "start": 20.862,
-   "end": 25.286,
+   "start": 35.428,
+   "end": 39.852,
    "tag": "REAL DATA",
    "value": "ABOUT 25%",
    "label": "of Iskanders and Kinzhals together",
@@ -551,8 +673,8 @@
   {
    "id": "c3-oct",
    "type": "region",
-   "start": 25.286,
-   "end": 28.096,
+   "start": 39.852,
+   "end": 41.526,
    "tag": "REAL DATA",
    "view": {
     "center": [
@@ -595,6 +717,18 @@
      "fill": "rgba(62,214,200,0.1)"
     }
    ],
+   "cities": [
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "KYIV"
+    }
+   ],
    "labels": [
     {
      "at": [
@@ -602,158 +736,14 @@
       52.5
      ],
      "text": "UP TO OCTOBER 2025",
-     "color": "#FFFFFF",
-     "t": 0.2
-    }
-   ]
-  },
-  {
-   "id": "c3-dual",
-   "type": "region",
-   "start": 28.096,
-   "end": 32.96,
-   "tag": "SIMULATION",
-   "view": {
-    "center": [
-     24.0137,
-     51.4793
-    ],
-    "widthKm": 900.0
-   },
-   "camera": [
-    {
-     "t": 0,
-     "center": [
-      24.0137,
-      51.4793
-     ],
-     "widthKm": 900.0
-    },
-    {
-     "t": 2.53,
-     "center": [
-      23.5767,
-      51.3802
-     ],
-     "widthKm": 850.0
-    },
-    {
-     "t": 5.07,
-     "center": [
-      23.1396,
-      51.2812
-     ],
-     "widthKm": 800.0
-    }
-   ],
-   "highlight": [
-    {
-     "iso": "616",
-     "color": "#6EA8FF",
-     "fill": "rgba(110,168,255,0.1)"
-    },
-    {
-     "iso": "804",
-     "color": "#3ED6C8",
-     "fill": "rgba(62,214,200,0.1)"
-    },
-    {
-     "iso": "112",
-     "color": "#F2B01E",
-     "fill": "rgba(242,176,30,0.1)"
-    }
-   ],
-   "cities": [
-    {
-     "at": [
-      24.6,
-      52.2
-     ],
-     "kind": "base",
-     "color": "#F2B01E",
-     "size": 8,
-     "t": 0.05
-    },
-    {
-     "at": [
-      22.019,
-      50.11
-     ],
-     "kind": "target",
-     "color": "#FF3B3B",
-     "size": 8,
-     "t": 0.05
-    },
-    {
-     "at": [
-      23.25,
-      50.72
-     ],
-     "kind": "dot",
-     "color": "#6EA8FF",
-     "size": 6,
-     "label": "ZAMOSC",
-     "t": 0.4
-    },
-    {
-     "at": [
-      20.63,
-      50.87
-     ],
-     "kind": "dot",
-     "color": "#6EA8FF",
-     "size": 6,
-     "label": "KIELCE",
-     "t": 0.8
-    },
-    {
-     "at": [
-      21.01,
-      52.23
-     ],
-     "kind": "dot",
-     "color": "#6EA8FF",
-     "size": 6,
-     "label": "WARSAW",
-     "t": 1.2000000000000002
-    },
-    {
-     "at": [
-      22.57,
-      51.25
-     ],
-     "kind": "dot",
-     "color": "#6EA8FF",
-     "size": 6,
-     "label": "LUBLIN",
-     "t": 1.6
-    }
-   ],
-   "labels": [
-    {
-     "at": [
-      26.06566,
-      52.38018
-     ],
-     "text": "DUAL-CAPABLE",
-     "color": "#FFD23F",
-     "t": 1.2
-    },
-    {
-     "at": [
-      26.06566,
-      51.83964
-     ],
-     "text": "CAN CARRY A NUCLEAR WARHEAD",
-     "color": "#FF3B3B",
-     "t": 3.56
+     "color": "#FFFFFF"
     }
    ]
   }
  ],
  "shortTitle": [
-  "CAN PATRIOT STOP",
-  "A NUKE ISKANDER?"
+  "CAN AIR DEFENCE",
+  "STOP AN ISKANDER?"
  ],
  "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
 }
