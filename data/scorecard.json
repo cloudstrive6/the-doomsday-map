@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-07",
-  "latest_snapshot": "2026-12-07",
+  "built": "2026-12-08",
+  "latest_snapshot": "2026-12-08",
   "subscribers": 34,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.041,
-      "n": 16,
+      "median": 0.0403,
+      "n": 17,
       "met": false
     },
     "C2@7d": {
@@ -24,29 +24,29 @@
     "C3@7d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 33.24,
-      "n": 7,
+      "median": 33.265,
+      "n": 8,
       "met": false
     },
     "C4@7d": {
       "label": "Long views",
       "target": 150,
-      "median": 25,
-      "n": 7,
+      "median": 26.0,
+      "n": 8,
       "met": false
     },
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 293.5,
-      "n": 40,
+      "median": 286.5,
+      "n": 42,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
       "median": 60.485,
-      "n": 40,
+      "n": 42,
       "met": false
     },
     "C1@28d": {
@@ -425,8 +425,15 @@
       "publish_at": "2026-11-10T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.028,
+      "impressions": 107
     },
     {
       "episode": "003-north-korea-strikes-west-coast",
@@ -456,8 +463,15 @@
       "publish_at": "2026-11-10T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": 965,
+      "avp": 69.63,
+      "avd": 41,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0222,
+      "impressions": 90
     },
     {
       "episode": "003-north-korea-strikes-west-coast",
@@ -487,8 +501,15 @@
       "publish_at": "2026-11-10T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": 591,
+      "avp": 89.14,
+      "avd": 45,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0345,
+      "impressions": 203
     },
     {
       "episode": "003-north-korea-strikes-west-coast",
@@ -2593,8 +2614,15 @@
       "publish_at": "2026-12-01T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": 75,
+      "avp": 50.11,
+      "avd": 20,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0352,
+      "impressions": 142
     },
     {
       "episode": "021-london-four-submarines-one-warhead",
@@ -2617,8 +2645,15 @@
       "publish_at": "2026-12-01T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": 104,
+      "avp": 38.97,
+      "avd": 245,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0227,
+      "impressions": 2645
     },
     {
       "episode": "022-tsar-bomba-london-tokyo-new-york",
@@ -2641,8 +2676,15 @@
       "publish_at": "2026-12-01T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0147,
+      "impressions": 204
     },
     {
       "episode": "022-tsar-bomba-london-tokyo-new-york",
@@ -2665,8 +2707,15 @@
       "publish_at": "2026-12-01T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-08",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-08",
+      "status": "measured",
+      "views": 93,
+      "avp": 91.67,
+      "avd": 33,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0156,
+      "impressions": 256
     },
     {
       "episode": "022-tsar-bomba-london-tokyo-new-york",
@@ -3085,6 +3134,102 @@
       "publish_at": "2026-12-10T00:00:00Z",
       "horizon": 28,
       "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "long",
+      "id": "Sx2Ve3qyhp0",
+      "title": "What If Poseidon Nuked New York? The 500 m Wave Tested",
+      "publish_at": "2026-12-10T00:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-17",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "long",
+      "id": "Sx2Ve3qyhp0",
+      "title": "What If Poseidon Nuked New York? The 500 m Wave Tested",
+      "publish_at": "2026-12-10T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "01tIIBZKMwI",
+      "title": "Can a Poseidon Nuke Make a 500 m Wave at New York? #shorts",
+      "publish_at": "2026-12-10T14:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-17",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "01tIIBZKMwI",
+      "title": "Can a Poseidon Nuke Make a 500 m Wave at New York? #shorts",
+      "publish_at": "2026-12-10T14:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "RqLyoNpXkV4",
+      "title": "What If a 2 Megaton Nuke Hit New York Harbor? Simulated #shorts",
+      "publish_at": "2026-12-10T19:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-17",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "RqLyoNpXkV4",
+      "title": "What If a 2 Megaton Nuke Hit New York Harbor? Simulated #shorts",
+      "publish_at": "2026-12-10T19:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "YuIx3CEx2lM",
+      "title": "Poseidon Nuke Countdown: 3 Days to New York Harbor #shorts",
+      "publish_at": "2026-12-11T00:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-18",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "027-poseidon-us-port-wave",
+      "num": 27,
+      "kind": "short",
+      "id": "YuIx3CEx2lM",
+      "title": "Poseidon Nuke Countdown: 3 Days to New York Harbor #shorts",
+      "publish_at": "2026-12-11T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-08",
       "snapshot": null,
       "status": "pending"
     }
