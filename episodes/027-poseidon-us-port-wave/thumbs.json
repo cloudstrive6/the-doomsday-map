@@ -1,0 +1,38 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "skyline-strike",
+  "palette": "daylight",
+  "line1": "2 MEGATONS",
+  "line2": "NO WARNING",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal late-afternoon daylight photo from a boat on the water of New York Upper Bay looking at the Statue of Liberty and the lower Manhattan skyline; behind the skyline a huge white and orange fireball and a tall column of white water and spray rise from the harbour, bright and sunlit, calm blue water in the foreground, clear blue sky. The statue, skyline and blast sit in the right 60 percent of the frame; the left 40 percent and the top are open blue sky and water, empty. No ring, no halo, no people, no text.",
+  "image": "thumbs/027-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "radar-green",
+  "line1": "20 METRES",
+  "line2": "LONG",
+  "tag": "NO PILOT",
+  "align": "right",
+  "image_prompt": "Photoreal underwater photo of exactly one long slim dark grey torpedo-shaped autonomous drone gliding through bright blue-green water, shafts of sunlight from the surface above lighting the whole scene, the nose pointing to the left, a faint wake of bubbles behind it. The torpedo sits in the left 60 percent of the frame; the right 40 percent is plain bright blue-green water. No people, no text, no ring.",
+  "image": "thumbs/027-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "ash",
+  "line1": "HARBOR",
+  "line2": "CLOSED",
+  "tag": "SHIPS TURN BACK",
+  "align": "left",
+  "image_prompt": "Aerial daytime photo of a huge empty container port in bright pale haze: rows of tall idle gantry cranes, stacked containers, not one ship at the berths, a pale grey smoke plume leaning away over calm water, cargo ships far out turning away toward the horizon, soft pale grey-white sky, everything evenly and brightly lit. The port sits in the right half of the frame; the left half is open pale water and sky. No people, no text.",
+  "image": "thumbs/027-c.jpg"
+ }
+]
