@@ -1,0 +1,1016 @@
+{
+ "subtitles": [
+  {
+   "start": 0.011,
+   "end": 1.326,
+   "text": "3 days before,"
+  },
+  {
+   "start": 1.326,
+   "end": 3.036,
+   "text": "the torpedo leaves its submarine"
+  },
+  {
+   "start": 3.036,
+   "end": 4.746,
+   "text": "far out in the Atlantic."
+  },
+  {
+   "start": 5.067,
+   "end": 6.456,
+   "text": "At the reported speeds,"
+  },
+  {
+   "start": 6.456,
+   "end": 7.836,
+   "text": "an ocean takes days,"
+  },
+  {
+   "start": 7.836,
+   "end": 9.176,
+   "text": "and nothing on the surface"
+  },
+  {
+   "start": 9.176,
+   "end": 10.426,
+   "text": "shows it is there."
+  },
+  {
+   "start": 10.694,
+   "end": 11.796,
+   "text": "In the final hours,"
+  },
+  {
+   "start": 11.796,
+   "end": 12.956,
+   "text": "the weapon turns toward"
+  },
+  {
+   "start": 12.956,
+   "end": 14.406,
+   "text": "the coast and slows."
+  },
+  {
+   "start": 14.586,
+   "end": 16.747,
+   "text": "No radar sees a missile rise,"
+  },
+  {
+   "start": 16.747,
+   "end": 18.443,
+   "text": "and no warning sounds,"
+  },
+  {
+   "start": 18.443,
+   "end": 19.736,
+   "text": "because nothing is falling"
+  },
+  {
+   "start": 19.736,
+   "end": 20.746,
+   "text": "from the sky."
+  },
+  {
+   "start": 21.046,
+   "end": 21.939,
+   "text": "Somewhere,"
+  },
+  {
+   "start": 21.939,
+   "end": 24.036,
+   "text": "an officer sees one faint contact"
+  },
+  {
+   "start": 24.036,
+   "end": 26.176,
+   "text": "on a sonar screen and has"
+  },
+  {
+   "start": 26.176,
+   "end": 27.906,
+   "text": "to decide what it is."
+  },
+  {
+   "start": 28.289,
+   "end": 29.566,
+   "text": "In this simulation,"
+  },
+  {
+   "start": 29.739,
+   "end": 30.536,
+   "text": "there is not enough"
+  },
+  {
+   "start": 30.536,
+   "end": 31.864,
+   "text": "time to decide,"
+  },
+  {
+   "start": 31.864,
+   "end": 33.316,
+   "text": "and the contact is lost in"
+  },
+  {
+   "start": 33.316,
+   "end": 35.026,
+   "text": "the noise of a busy harbour."
+  },
+  {
+   "start": 35.584,
+   "end": 39.466,
+   "text": "Minute 0. 5:12, late afternoon."
+  },
+  {
+   "start": 39.889,
+   "end": 40.896,
+   "text": "The low sun lies"
+  },
+  {
+   "start": 40.896,
+   "end": 42.386,
+   "text": "flat on the water."
+  },
+  {
+   "start": 42.599,
+   "end": 43.963,
+   "text": "The warhead goes off."
+  }
+ ],
+ "slug": "027-poseidon-us-port-wave-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.963,
+ "shots": [
+  {
+   "id": "c4-sub",
+   "type": "region",
+   "start": 0.0,
+   "end": 6.846,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -40.0,
+     46.0
+    ],
+    "widthKm": 3500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -40.0,
+      46.0
+     ],
+     "widthKm": 3500.0
+    },
+    {
+     "t": 1.58,
+     "center": [
+      -45.0,
+      45.0
+     ],
+     "widthKm": 3050.0
+    },
+    {
+     "t": 3.15,
+     "center": [
+      -50.0,
+      44.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-72:00",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -40.0,
+       47.0
+      ],
+      [
+       -52.0,
+       44.0
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.15,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "LEAVES ITS SUBMARINE",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -46.0,
+      51.0
+     ],
+     "text": "FAR OUT IN THE ATLANTIC",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-days",
+   "type": "region",
+   "start": 6.846,
+   "end": 10.68,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -52.0,
+     43.0
+    ],
+    "widthKm": 2800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -52.0,
+      43.0
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 1.92,
+     "center": [
+      -57.0,
+      42.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 3.83,
+     "center": [
+      -62.0,
+      41.0
+     ],
+     "widthKm": 2000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-70:00",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -52.0,
+       44.0
+      ],
+      [
+       -66.0,
+       40.5
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.83,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "AN OCEAN TAKES DAYS",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -56.0,
+      47.5
+     ],
+     "text": "NOTHING ON THE SURFACE",
+     "color": "#FFD23F",
+     "t": 1.26
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NEW YORK"
+    }
+   ]
+  },
+  {
+   "id": "c4-turn",
+   "type": "region",
+   "start": 10.68,
+   "end": 14.436,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -70.0,
+     40.0
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -70.0,
+      40.0
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 1.88,
+     "center": [
+      -72.5,
+      40.3
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.76,
+     "center": [
+      -73.4,
+      40.3
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-06:00",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -69.0,
+       39.6
+      ],
+      [
+       -71.5,
+       39.9
+      ],
+      [
+       -72.8,
+       40.1
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.76,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "TURNS TOWARD THE COAST, SLOWS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NEW YORK"
+    }
+   ]
+  },
+  {
+   "id": "c4-radar",
+   "type": "radar",
+   "start": 14.436,
+   "end": 18.293,
+   "tag": "SIMULATION",
+   "title": "AIR DEFENCE RADAR",
+   "lines": [
+    {
+     "k": "BALLISTIC LAUNCHES",
+     "v": "0"
+    },
+    {
+     "k": "MISSILES RISING",
+     "v": "0"
+    },
+    {
+     "k": "WARNING",
+     "v": "NONE"
+    }
+   ],
+   "tracks": 0,
+   "big": "NO WARNING",
+   "bigColor": "#FFD23F",
+   "footer": "SIMULATION"
+  },
+  {
+   "id": "c4-sky",
+   "type": "region",
+   "start": 18.293,
+   "end": 21.024,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -74.2768,
+     40.9253
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.2768,
+      40.9253
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 1.36,
+     "center": [
+      -74.1584,
+      40.8352
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 2.73,
+     "center": [
+      -74.04,
+      40.7451
+     ],
+     "widthKm": 180.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -73.975,
+       40.54
+      ],
+      [
+       -73.99187,
+       40.555
+      ],
+      [
+       -74.00875,
+       40.57
+      ],
+      [
+       -74.02187,
+       40.58281
+      ],
+      [
+       -74.0275,
+       40.59125
+      ],
+      [
+       -74.03312,
+       40.59969
+      ],
+      [
+       -74.03875,
+       40.60813
+      ],
+      [
+       -74.04438,
+       40.61656
+      ],
+      [
+       -74.05,
+       40.625
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.73,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 26,
+     "wake": true,
+     "label": "NOTHING FALLS FROM THE SKY",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NEW YORK"
+    }
+   ]
+  },
+  {
+   "id": "c4-contact",
+   "type": "region",
+   "start": 21.024,
+   "end": 24.406,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -74.1584,
+     40.5649
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.1584,
+      40.5649
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 1.69,
+     "center": [
+      -74.0992,
+      40.61
+     ],
+     "widthKm": 205.0
+    },
+    {
+     "t": 3.38,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 170.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -74.035,
+       40.6025
+      ],
+      [
+       -74.03875,
+       40.60813
+      ],
+      [
+       -74.0425,
+       40.61375
+      ],
+      [
+       -74.04625,
+       40.61937
+      ],
+      [
+       -74.05,
+       40.625
+      ],
+      [
+       -74.04875,
+       40.62875
+      ],
+      [
+       -74.0475,
+       40.6325
+      ],
+      [
+       -74.04625,
+       40.63625
+      ],
+      [
+       -74.045,
+       40.64
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.38,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "ONE FAINT CONTACT",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.39523,
+      40.83518
+     ],
+     "text": "AN OFFICER, SOMEWHERE",
+     "color": "#FFFFFF",
+     "t": 0.88
+    }
+   ]
+  },
+  {
+   "id": "c4-sonar",
+   "type": "radar",
+   "start": 24.406,
+   "end": 28.139,
+   "tag": "SIMULATION",
+   "title": "SONAR SCREEN",
+   "lines": [
+    {
+     "k": "CONTACTS",
+     "v": "1"
+    },
+    {
+     "k": "CLASSIFICATION",
+     "v": "UNKNOWN"
+    }
+   ],
+   "tracks": 1,
+   "big": "WHAT IS IT?",
+   "bigColor": "#FFD23F",
+   "footer": "SIMULATION"
+  },
+  {
+   "id": "c4-notime",
+   "type": "region",
+   "start": 28.139,
+   "end": 31.714,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 150.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 150.0
+    },
+    {
+     "t": 1.79,
+     "center": [
+      -74.0104,
+      40.6685
+     ],
+     "widthKm": 175.0
+    },
+    {
+     "t": 3.57,
+     "center": [
+      -73.9808,
+      40.682
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-00:30",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       -74.0475,
+       40.6325
+      ],
+      [
+       -74.04675,
+       40.63475
+      ],
+      [
+       -74.046,
+       40.637
+      ],
+      [
+       -74.04525,
+       40.63925
+      ],
+      [
+       -74.0445,
+       40.6415
+      ],
+      [
+       -74.04375,
+       40.64375
+      ],
+      [
+       -74.043,
+       40.646
+      ],
+      [
+       -74.04225,
+       40.64825
+      ],
+      [
+       -74.0415,
+       40.6505
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.57,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.27682,
+      40.87122
+     ],
+     "text": "NOT ENOUGH TIME TO DECIDE",
+     "color": "#FF3B3B",
+     "t": 1.95
+    }
+   ]
+  },
+  {
+   "id": "c4-noise",
+   "type": "city",
+   "start": 31.714,
+   "end": 35.569,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 32.0
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 1.93,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 28.0
+    },
+    {
+     "t": 3.86,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [],
+   "clock": "T-00:10",
+   "clockLabel": "BEFORE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70905
+     ],
+     "text": "LOST IN HARBOUR NOISE",
+     "color": "#FFD23F",
+     "t": 0.91
+    },
+    {
+     "at": [
+      -74.008,
+      40.676
+     ],
+     "text": "RED HOOK",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -74.115,
+      40.668
+     ],
+     "text": "BAYONNE",
+     "color": "#FFFFFF",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "c4-zero",
+   "type": "city",
+   "start": 35.569,
+   "end": 42.446,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 22.4
+    },
+    {
+     "t": 4.59,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 6.88,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [],
+   "clock": "T-00:04",
+   "clockLabel": "UNTIL THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.0992,
+      40.70005
+     ],
+     "text": "5:12 PM",
+     "color": "#FFFFFF",
+     "t": 0.74
+    },
+    {
+     "at": [
+      -73.96895,
+      40.61896
+     ],
+     "text": "LOW SUN ON THE WATER",
+     "color": "#F2B01E",
+     "t": 4.46
+    }
+   ]
+  },
+  {
+   "id": "c4-flash",
+   "type": "city",
+   "start": 42.446,
+   "end": 43.963,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 20.8
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 1.03,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 2.07,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 1.0,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70005
+     ],
+     "text": "THE WARHEAD GOES OFF",
+     "color": "#FF3B3B",
+     "t": 0.5
+    }
+   ],
+   "flashT": 0.1
+  }
+ ],
+ "shortTitle": [
+  "3 DAYS TO",
+  "NEW YORK HARBOR"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

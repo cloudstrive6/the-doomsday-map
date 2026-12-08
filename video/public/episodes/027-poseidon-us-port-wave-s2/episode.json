@@ -1,0 +1,1051 @@
+{
+ "subtitles": [
+  {
+   "start": 0.528,
+   "end": 2.393,
+   "text": "The first thing is light,"
+  },
+  {
+   "start": 2.662,
+   "end": 4.713,
+   "text": "flat white across the water."
+  },
+  {
+   "start": 5.285,
+   "end": 6.583,
+   "text": "The fireball has a radius"
+  },
+  {
+   "start": 6.583,
+   "end": 8.593,
+   "text": "of 1.6 km."
+  },
+  {
+   "start": 9.173,
+   "end": 10.833,
+   "text": "Much of it is over water."
+  },
+  {
+   "start": 12.05,
+   "end": 13.225,
+   "text": "Then the water."
+  },
+  {
+   "start": 13.225,
+   "end": 15.233,
+   "text": "A column rises from the harbour,"
+  },
+  {
+   "start": 15.39,
+   "end": 17.163,
+   "text": "and a contaminated base surge"
+  },
+  {
+   "start": 17.163,
+   "end": 18.986,
+   "text": "spreads outward from it,"
+  },
+  {
+   "start": 18.986,
+   "end": 20.613,
+   "text": "as it did at Bikini"
+  },
+  {
+   "start": 20.785,
+   "end": 22.443,
+   "text": "and in the Hardtack Umbrella"
+  },
+  {
+   "start": 22.443,
+   "end": 24.093,
+   "text": "shot of 1958."
+  },
+  {
+   "start": 24.722,
+   "end": 25.813,
+   "text": "Then the shock."
+  },
+  {
+   "start": 26.198,
+   "end": 27.523,
+   "text": "It crosses Brooklyn and"
+  },
+  {
+   "start": 27.523,
+   "end": 29.282,
+   "text": "Jersey City in seconds,"
+  },
+  {
+   "start": 29.282,
+   "end": 30.539,
+   "text": "and the glass goes first."
+  }
+ ],
+ "slug": "027-poseidon-us-port-wave-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 30.539,
+ "shots": [
+  {
+   "id": "c4-light",
+   "type": "city",
+   "start": 0.0,
+   "end": 3.573,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 14.4
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 1.78,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 3.57,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 20.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:04",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70005
+     ],
+     "text": "FLAT WHITE LIGHT, OVER WATER",
+     "color": "#FFFFFF",
+     "t": 1.41
+    }
+   ]
+  },
+  {
+   "id": "c4-fire",
+   "type": "city",
+   "start": 3.573,
+   "end": 9.023,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 20.8
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 1.82,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 3.63,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 5.45,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 11.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:09",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.00685,
+      40.67619
+     ],
+     "text": "FIREBALL: 1.6 KM RADIUS",
+     "color": "#FFFFFF",
+     "t": 2.48
+    }
+   ]
+  },
+  {
+   "id": "c4-overwater",
+   "type": "city",
+   "start": 9.023,
+   "end": 11.296,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 11.2
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 2.27,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 17.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:14",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70005
+     ],
+     "text": "MUCH OF IT OVER WATER",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-column",
+   "type": "city",
+   "start": 11.296,
+   "end": 15.24,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 17.6
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 1.97,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 15.2
+    },
+    {
+     "t": 3.94,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:20",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.69104
+     ],
+     "text": "A COLUMN RISES",
+     "color": "#FFFFFF",
+     "t": 1.88
+    }
+   ]
+  },
+  {
+   "id": "c4-surge",
+   "type": "city",
+   "start": 15.24,
+   "end": 18.836,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 12.8
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 1.79,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 18.4
+    },
+    {
+     "t": 3.6,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.593,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+00:25",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70905
+     ],
+     "text": "CONTAMINATED BASE SURGE",
+     "color": "#F2B01E",
+     "t": 0.19
+    }
+   ]
+  },
+  {
+   "id": "c4-bikini",
+   "type": "region",
+   "start": 18.836,
+   "end": 20.813,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     165.44498,
+     11.6
+    ],
+    "widthKm": 128.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      165.44498,
+      11.6
+     ],
+     "widthKm": 128.0
+    },
+    {
+     "t": 1.98,
+     "center": [
+      165.44498,
+      11.6
+     ],
+     "widthKm": 104.0
+    }
+   ],
+   "source": "Operation Crossroads; US Navy and DOE histories",
+   "cities": [
+    {
+     "at": [
+      165.5,
+      11.6
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "BIKINI, 1946"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      165.61004,
+      11.77117
+     ],
+     "text": "AS AT BIKINI",
+     "color": "#FFD23F",
+     "t": 0.74
+    },
+    {
+     "at": [
+      165.36245,
+      11.43784
+     ],
+     "text": "BIKINI ATOLL, MARSHALL ISLANDS",
+     "color": "#FFFFFF"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       165.60088,
+       11.6
+      ],
+      [
+       165.60011,
+       11.61099
+      ],
+      [
+       165.59781,
+       11.6219
+      ],
+      [
+       165.594,
+       11.63264
+      ],
+      [
+       165.58871,
+       11.64314
+      ],
+      [
+       165.58198,
+       11.6533
+      ],
+      [
+       165.57385,
+       11.66306
+      ],
+      [
+       165.56439,
+       11.67234
+      ],
+      [
+       165.55368,
+       11.68107
+      ],
+      [
+       165.54179,
+       11.68918
+      ],
+      [
+       165.52881,
+       11.69662
+      ],
+      [
+       165.51485,
+       11.70332
+      ],
+      [
+       165.5,
+       11.70923
+      ],
+      [
+       165.48439,
+       11.71431
+      ],
+      [
+       165.46813,
+       11.71852
+      ],
+      [
+       165.45135,
+       11.72183
+      ],
+      [
+       165.43416,
+       11.72421
+      ],
+      [
+       165.41671,
+       11.72565
+      ],
+      [
+       165.39913,
+       11.72613
+      ],
+      [
+       165.38155,
+       11.72565
+      ],
+      [
+       165.3641,
+       11.72421
+      ],
+      [
+       165.34691,
+       11.72183
+      ],
+      [
+       165.33013,
+       11.71852
+      ],
+      [
+       165.31387,
+       11.71431
+      ],
+      [
+       165.29826,
+       11.70923
+      ],
+      [
+       165.28341,
+       11.70332
+      ],
+      [
+       165.26945,
+       11.69662
+      ],
+      [
+       165.25647,
+       11.68918
+      ],
+      [
+       165.24458,
+       11.68107
+      ],
+      [
+       165.23387,
+       11.67234
+      ],
+      [
+       165.22441,
+       11.66306
+      ],
+      [
+       165.21628,
+       11.6533
+      ],
+      [
+       165.20955,
+       11.64314
+      ],
+      [
+       165.20426,
+       11.63264
+      ],
+      [
+       165.20045,
+       11.6219
+      ],
+      [
+       165.19815,
+       11.61099
+      ],
+      [
+       165.19738,
+       11.6
+      ],
+      [
+       165.19815,
+       11.58901
+      ],
+      [
+       165.20045,
+       11.5781
+      ],
+      [
+       165.20426,
+       11.56736
+      ],
+      [
+       165.20955,
+       11.55686
+      ],
+      [
+       165.21628,
+       11.5467
+      ],
+      [
+       165.22441,
+       11.53694
+      ],
+      [
+       165.23387,
+       11.52766
+      ],
+      [
+       165.24458,
+       11.51893
+      ],
+      [
+       165.25647,
+       11.51082
+      ],
+      [
+       165.26945,
+       11.50338
+      ],
+      [
+       165.28341,
+       11.49668
+      ],
+      [
+       165.29826,
+       11.49077
+      ],
+      [
+       165.31387,
+       11.48569
+      ],
+      [
+       165.33013,
+       11.48148
+      ],
+      [
+       165.34691,
+       11.47817
+      ],
+      [
+       165.3641,
+       11.47579
+      ],
+      [
+       165.38155,
+       11.47435
+      ],
+      [
+       165.39913,
+       11.47387
+      ],
+      [
+       165.41671,
+       11.47435
+      ],
+      [
+       165.43416,
+       11.47579
+      ],
+      [
+       165.45135,
+       11.47817
+      ],
+      [
+       165.46813,
+       11.48148
+      ],
+      [
+       165.48439,
+       11.48569
+      ],
+      [
+       165.5,
+       11.49077
+      ],
+      [
+       165.51485,
+       11.49668
+      ],
+      [
+       165.52881,
+       11.50338
+      ],
+      [
+       165.54179,
+       11.51082
+      ],
+      [
+       165.55368,
+       11.51893
+      ],
+      [
+       165.56439,
+       11.52766
+      ],
+      [
+       165.57385,
+       11.53694
+      ],
+      [
+       165.58198,
+       11.5467
+      ],
+      [
+       165.58871,
+       11.55686
+      ],
+      [
+       165.594,
+       11.56736
+      ],
+      [
+       165.59781,
+       11.5781
+      ],
+      [
+       165.60011,
+       11.58901
+      ]
+     ],
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "fillOpacity": 0.1,
+     "strokeWidth": 2.4,
+     "solid": true
+    }
+   ]
+  },
+  {
+   "id": "c4-umbrella",
+   "type": "region",
+   "start": 20.813,
+   "end": 24.721,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     162.35,
+     11.5
+    ],
+    "widthKm": 200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      162.35,
+      11.5
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 1.95,
+     "center": [
+      162.35,
+      11.5
+     ],
+     "widthKm": 175.0
+    },
+    {
+     "t": 3.91,
+     "center": [
+      162.35,
+      11.5
+     ],
+     "widthKm": 150.0
+    }
+   ],
+   "source": "Operation Hardtack I; DOE history",
+   "cities": [
+    {
+     "at": [
+      162.35,
+      11.5
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "ENEWETAK, 1958"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      162.57918,
+      11.6982
+     ],
+     "text": "HARDTACK UMBRELLA",
+     "color": "#FFD23F",
+     "t": 0.32
+    }
+   ]
+  },
+  {
+   "id": "c4-shock",
+   "type": "city",
+   "start": 24.721,
+   "end": 26.048,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 14.4
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 1.33,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -74.04,
+      40.655
+     ],
+     "km": 6.825,
+     "color": "#FF3B3B",
+     "label": "THE SHOCK",
+     "t": 0.4,
+     "dashed": true,
+     "angle": 80
+    }
+   ],
+   "clock": "T+00:34",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1
+  },
+  {
+   "id": "c4-cross",
+   "type": "city",
+   "start": 26.048,
+   "end": 29.132,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 20.8
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 1.54,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 23.2
+    },
+    {
+     "t": 3.08,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 25.6
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -74.04,
+      40.655
+     ],
+     "km": 6.825,
+     "color": "#FF3B3B",
+     "label": "SHOCK",
+     "t": 0.05,
+     "dashed": true,
+     "angle": 80
+    }
+   ],
+   "clock": "T+00:40",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -73.95,
+      40.65
+     ],
+     "text": "BROOKLYN",
+     "color": "#FFFFFF",
+     "t": 0.54
+    },
+    {
+     "at": [
+      -74.06,
+      40.72
+     ],
+     "text": "JERSEY CITY",
+     "color": "#FFFFFF",
+     "t": 1.32
+    }
+   ]
+  },
+  {
+   "id": "c4-glass",
+   "type": "city",
+   "start": 29.132,
+   "end": 30.539,
+   "tag": "SIMULATION",
+   "city": "new-york",
+   "view": {
+    "center": [
+     -74.04,
+     40.655
+    ],
+    "widthKm": 25.6
+   },
+   "gz": [
+    -74.04,
+    40.655
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 25.6
+    },
+    {
+     "t": 1.96,
+     "center": [
+      -74.04,
+      40.655
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [],
+   "clock": "T+00:46",
+   "clockLabel": "SINCE THE BURST",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -74.04,
+      40.70905
+     ],
+     "text": "THE GLASS GOES FIRST",
+     "color": "#FFD23F",
+     "t": 0.16
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 2 MT TORPEDO",
+  "IN NEW YORK HARBOR"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
