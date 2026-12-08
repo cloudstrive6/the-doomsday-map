@@ -65,7 +65,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 020 | 5QuZrxLGi5c | 28 | due 2026-12-27 | - | - | - | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
 | 021 | ExwBlJYHn0c | 28 | due 2026-12-28 | - | - | - | - | - | - |
-| 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 39% | 245 |
+| 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 7 | due 2026-12-09 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
@@ -200,11 +200,11 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 021 | 66LiPJTJ59g | 28 | due 2026-12-28 | - | - | - |
 | 021 | KG5LV5126Bw | 7 | measured | - | - | - |
 | 021 | KG5LV5126Bw | 28 | due 2026-12-28 | - | - | - |
-| 021 | GAotXzyRdLM | 7 | measured | 75 | 50% | 20 |
+| 021 | GAotXzyRdLM | 7 | measured | 75 | 49% | 19 |
 | 021 | GAotXzyRdLM | 28 | due 2026-12-29 | - | - | - |
 | 022 | 19wqXkZy9X4 | 7 | measured | - | - | - |
 | 022 | 19wqXkZy9X4 | 28 | due 2026-12-29 | - | - | - |
-| 022 | ttwKNhcLdUI | 7 | measured | 93 | 92% | 33 |
+| 022 | ttwKNhcLdUI | 7 | measured | 93 | 90% | 33 |
 | 022 | ttwKNhcLdUI | 28 | due 2026-12-29 | - | - | - |
 | 022 | gpMo-yxGTIU | 7 | due 2026-12-09 | - | - | - |
 | 022 | gpMo-yxGTIU | 28 | due 2026-12-30 | - | - | - |
