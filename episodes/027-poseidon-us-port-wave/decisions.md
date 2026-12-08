@@ -7,3 +7,5 @@ Top titles (title.py, thumb "2 MEGATONS NO WARNING"):
 3. What If Poseidon Nuked New York? Can the Wave Be Real? (54) 84/100
 Thumbs: A skyline-strike/daylight (025 A daylight-flash fire-night, 026 A weapon dawn-fire), B weapon/radar-green, C aftermath/ash.
 Shorts: question (wave), strike, clock. Only s2 is a single strike.
+
+- Thumbnail review (2026-12-08): 2 rounds. A (glow 17.3, score 17/20) replaced the 022-like skyline picture; C stray red box removed. PASS.
