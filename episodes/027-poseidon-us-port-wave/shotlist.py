@@ -526,7 +526,8 @@ RG("c3-clockq", a, b, [(offp(GZ, 30, -30), 260), (GZ, 150)], step=1.6, highlight
 a = chapter("c4-card", S("p24"), 3.7, "CHAPTER 04", "Minute by minute", "SIMULATION")
 b = W("p24", "takes")
 RG("c4-sub", a, b, [([-40.0, 46.0], 3500), ([-50.0, 44.0], 2600)], step=2.4, highlight=HLUS, clock="T-72:00", clockLabel="BEFORE THE BURST", clockRate=0,
-   ships=[ship([[-40.0, 47.0], [-52.0, 44.0]], a, b, "pla", AMBER, "LEAVES ITS SUBMARINE", 26)], labels=[lb([-46.0, 51.0], "FAR OUT IN THE ATLANTIC", a + 0.3, WHITE)])
+   ships=[ship([[-40.0, 47.0], [-52.0, 44.0]], a, b, "pla", AMBER, "LEAVES ITS SUBMARINE", 26)], labels=[lb([-46.0, 51.0], "FAR OUT IN THE ATLANTIC", a + 0.3, WHITE)],
+   short={"camera": [{"t": 0, "center": [-46.0, 46.0], "widthKm": 3000}, {"t": 6, "center": [-50.0, 44.0], "widthKm": 2300}], "ships": [{"path": [[-40.0, 47.0], [-52.0, 44.0]], "t0": 0, "t1": round(b - a, 2), "kind": "pla", "color": AMBER, "size": 26, "wake": True, "label": "LEAVES ITS SUBMARINE"}], "labels": [{"at": [-46.0, 51.0], "text": "FAR OUT IN THE ATLANTIC", "color": WHITE}]})
 a, b = b, S("p25")
 RG("c4-days", a, b, [([-52.0, 43.0], 2800), ([-62.0, 41.0], 2000)], step=2.4, highlight=HLUS, clock="T-70:00", clockLabel="BEFORE THE BURST", clockRate=0,
    ships=[ship([[-52.0, 44.0], [-66.0, 40.5]], a, b, "pla", AMBER, "AN OCEAN TAKES DAYS", 26)], labels=[lb([-56.0, 47.5], "NOTHING ON THE SURFACE", W("p24", "nothing"), YELLOW)], cities=[mk(NYC, "NEW YORK", a, BLUE, "dot", 8)])
@@ -628,7 +629,8 @@ CN("c5-glass", a, b, [(GZ, 56), (GZ, 62)], step=2.6, rings=RS("p1", a), clock="T
 a, b = b, S("p38")
 CN("c5-edge", a, b, [(GZ, 62), (GZ, 66)], step=2.4, rings=RS("p1", a), clock="T+00:50", clockLabel="SINCE THE BURST", clockRate=0, labels=[fl(GZ, 0.0, 0.36, 64, "THE EDGE OF THE MAP", W("p37", "edge"), WHITE)])
 a, b = b, W("p38", "engine")
-CN("c5-wave", a, b, [(GZ, 44), (GZ, 32)], step=2.4, labels=[lb(offp(GZ, 0, 6), "NOW THE WAVE", W("p38", "wave"), YELLOW), lb(NARR, "THE NARROWS", a + 0.8, WHITE)])
+CN("c5-wave", a, b, [(GZ, 44), (GZ, 32)], step=2.4, labels=[lb(offp(GZ, 0, 6), "NOW THE WAVE", W("p38", "wave"), YELLOW), lb(NARR, "THE NARROWS", a + 0.8, WHITE)],
+   short={"cities": [mk(GZ, "UPPER NEW YORK BAY", None, RED, "target", 8)], "labels": [{"at": offp(GZ, 0, 6), "text": "NOW THE WAVE", "color": YELLOW}, {"at": offp(GZ, 0, -5), "text": "UPPER NEW YORK BAY", "color": RED}, {"at": NARR, "text": "THE NARROWS", "color": WHITE}]})
 a, b = b, W("p38", "bay")
 CN("c5-noheight", a, b, [(GZ, 32), (GZ, 26), (GZ, 30)], step=2.6, labels=[lb(offp(GZ, 0, 5), "ENGINE DOES NOT MODEL WATER", a + 0.1, WHITE), lb(offp(GZ, 0, 3.5), "NO STUDY SCALES TO A HARBOUR", W("p38", "study"), WHITE), lb(offp(GZ, 0, -4), "WE GIVE NO HEIGHT", W("p38", "give"), RED)])
 a, b = b, W("p38", "surge")

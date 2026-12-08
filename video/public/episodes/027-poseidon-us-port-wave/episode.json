@@ -6591,7 +6591,58 @@
      "color": "#FFFFFF",
      "t": 0.3
     }
-   ]
+   ],
+   "short": {
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       -46.0,
+       46.0
+      ],
+      "widthKm": 3000
+     },
+     {
+      "t": 6,
+      "center": [
+       -50.0,
+       44.0
+      ],
+      "widthKm": 2300
+     }
+    ],
+    "ships": [
+     {
+      "path": [
+       [
+        -40.0,
+        47.0
+       ],
+       [
+        -52.0,
+        44.0
+       ]
+      ],
+      "t0": 0,
+      "t1": 3.15,
+      "kind": "pla",
+      "color": "#F2B01E",
+      "size": 26,
+      "wake": true,
+      "label": "LEAVES ITS SUBMARINE"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -46.0,
+       51.0
+      ],
+      "text": "FAR OUT IN THE ATLANTIC",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c4-days",
@@ -10830,7 +10881,47 @@
      "color": "#FFFFFF",
      "t": 0.8
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -74.04,
+       40.655
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 8,
+      "label": "UPPER NEW YORK BAY"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -74.04,
+       40.70905
+      ],
+      "text": "NOW THE WAVE",
+      "color": "#FFD23F"
+     },
+     {
+      "at": [
+       -74.04,
+       40.60995
+      ],
+      "text": "UPPER NEW YORK BAY",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       -74.045,
+       40.605
+      ],
+      "text": "THE NARROWS",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c5-noheight",

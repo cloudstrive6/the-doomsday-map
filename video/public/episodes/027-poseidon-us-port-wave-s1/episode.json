@@ -189,8 +189,15 @@
       40.70905
      ],
      "text": "NOW THE WAVE",
-     "color": "#FFD23F",
-     "t": 0.88
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      -74.04,
+      40.60995
+     ],
+     "text": "UPPER NEW YORK BAY",
+     "color": "#FF3B3B"
     },
     {
      "at": [
@@ -198,8 +205,19 @@
       40.605
      ],
      "text": "THE NARROWS",
-     "color": "#FFFFFF",
-     "t": 0.8
+     "color": "#FFFFFF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -74.04,
+      40.655
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "UPPER NEW YORK BAY"
     }
    ]
   },

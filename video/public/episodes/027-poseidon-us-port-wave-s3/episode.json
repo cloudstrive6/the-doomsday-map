@@ -159,26 +159,18 @@
     {
      "t": 0,
      "center": [
-      -40.0,
+      -46.0,
       46.0
      ],
-     "widthKm": 3500.0
+     "widthKm": 3000
     },
     {
-     "t": 1.58,
-     "center": [
-      -45.0,
-      45.0
-     ],
-     "widthKm": 3050.0
-    },
-    {
-     "t": 3.15,
+     "t": 6,
      "center": [
       -50.0,
       44.0
      ],
-     "widthKm": 2600.0
+     "widthKm": 2300
     }
    ],
    "highlight": [
@@ -209,8 +201,7 @@
      "color": "#F2B01E",
      "size": 26,
      "wake": true,
-     "label": "LEAVES ITS SUBMARINE",
-     "t": 0.05
+     "label": "LEAVES ITS SUBMARINE"
     }
    ],
    "labels": [
@@ -220,8 +211,7 @@
       51.0
      ],
      "text": "FAR OUT IN THE ATLANTIC",
-     "color": "#FFFFFF",
-     "t": 0.3
+     "color": "#FFFFFF"
     }
    ]
   },
