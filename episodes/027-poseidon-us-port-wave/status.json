@@ -9,7 +9,22 @@
       "stage": "researched",
       "note": "research done",
       "at": "2026-12-08T05:08:55+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script written",
+      "at": "2026-12-08T05:11:28+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script round 2",
+      "at": "2026-12-08T05:13:32+00:00"
+    },
+    {
+      "stage": "script_approved",
+      "note": "screener pass round 2",
+      "at": "2026-12-08T05:14:41+00:00"
     }
   ],
-  "stage": "researched"
+  "stage": "script_approved"
 }
