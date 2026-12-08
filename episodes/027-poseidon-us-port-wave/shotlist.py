@@ -311,6 +311,25 @@ def TORP(a, b, f0, f1, label=None, size=26, t=None, path=None, color=AMBER, n=8)
     return ship(pts, a, b, "pla", color, label, size, t=(a + 0.02 if t is None else t))
 
 
+ATC = offp(BIKINI, -11, 0)
+ATOLL_PTS = [offp(ATC, 22 * math.cos(2 * math.pi * i / 72), 14 * math.sin(2 * math.pi * i / 72)) for i in range(72)]  # schematic reef outline, about 44 x 28 km
+
+
+def bikini_fix():
+    """Bikini region shots: widen to the lagoon (100 to 165 km), draw the atoll outline, name it, keep labels clear of the edges."""
+    for sh in shots:
+        if sh["type"] != "region" or sh["view"]["center"] != BIKINI:
+            continue
+        for k in sh["camera"]:
+            k["widthKm"] = round(100 + (k["widthKm"] - 150) * 0.4, 1)
+            k["center"] = offp(BIKINI, -6, 0)
+        sh["view"] = {"center": sh["camera"][0]["center"], "widthKm": sh["camera"][0]["widthKm"]}
+        sh["zones"] = [zn(ATOLL_PTS, 0.05, WHITE, None, 0.10, False, 2.4, True)]
+        for i, l in enumerate(sh.get("labels", [])):
+            l["at"] = offp(BIKINI, 12, 19 + 6 * i)
+        sh.setdefault("labels", []).append({"at": offp(ATC, -4, -18), "text": "BIKINI ATOLL, MARSHALL ISLANDS", "color": WHITE})
+
+
 shots_end = None
 
 # ================================================================== Cold open [SIMULATION]
@@ -318,15 +337,15 @@ FLT = round(W("p01", "nuclear") + 0.05, 2)
 S2, S3, S4, S5, S6 = S("p02"), S("p03"), S("p04"), S("p05"), S("p06")
 a, b = 0.0, FLT
 RG("open-run", a, b, [([-73.3, 40.3], 230), (offp(GZ, 0, 0), 150)], step=2.0, highlight=HLUS, clock="T-00:04", clockLabel="UNTIL THE BURST", clockRate=1,
-   ships=[TORP(a, b, 0.2, 1.0, "POSEIDON", 28)],
+   ships=[TORP(a, b, 0.2, 1.0, "POSEIDON", 28)], lines=[ln(PATH[i], PATH[i + 1], 0.3 + 0.7 * i / 5, 0.3 + 0.7 * (i + 1) / 5, AMBER, None, True, 3) for i in range(5)],
    cities=[mk(GZ, "UPPER NEW YORK BAY", 0.0, RED, "target", 8), mk(NYC, "NEW YORK CITY", 0.4, BLUE, "dot", 8)],
    labels=[lb([-73.2, 40.82], "LONG ISLAND", 0.8, WHITE)])
 a, b = FLT, S2
-CN("open-flash", a, b, [(GZ, 30), (GZ, 24), (GZ, 20)], step=1.5, flash=a + 0.1, clock="T+00:00", clockLabel="THE BURST", clockRate=1, rings=[rk("fire", a + 0.9)],
-   labels=[lb(REDHOOK, "RED HOOK", a + 0.3, WHITE), lb(BAYONNE, "BAYONNE", a + 0.6, WHITE), lb(LMAN, "LOWER MANHATTAN", a + 1.2, WHITE)])
+CN("open-flash", a, b, [(offp(GZ, 0, -1.5), 28), (offp(GZ, 0, -1.5), 24), (offp(GZ, 0, -1.5), 20)], step=1.5, flash=a + 0.1, clock="T+00:00", clockLabel="THE BURST", clockRate=1, rings=[rk("fire", a + 0.9)],
+   labels=[lb(REDHOOK, "RED HOOK", a + 0.3, WHITE), lb(BAYONNE, "BAYONNE", a + 0.6, WHITE)])
 a, b = S2, S3
-CN("open-notreal", a, b, [(GZ, 22), (GZ, 36), (GZ, 50)], step=2.5, clock="T+00:08", clockLabel="THE BURST", clockRate=1, rings=[rk("fire", a - 1), rk("p20", a + 0.4), rk("p5", a + 1.8)],
-   labels=[lb(offp(GZ, -9, 7), "IT HAS NOT HAPPENED", W("p02", "not"), YELLOW), lb(offp(GZ, 12, -6), "SIMULATION", a + 1.0, RED)])
+CN("open-notreal", a, b, [(offp(GZ, 0, -1.5), 22), (offp(GZ, 0, -1.5), 26), (offp(GZ, 0, -1.5), 29)], step=2.5, clock="T+00:08", clockLabel="THE BURST", clockRate=1, rings=[rk("fire", a - 1), rk("p20", a + 0.4), rk("p5", a + 1.8)],
+   labels=[lb(offp(GZ, -8, 3), "IT HAS NOT HAPPENED", W("p02", "not"), YELLOW), lb(offp(GZ, 12, -6), "SIMULATION", a + 1.0, RED)])
 a, b = S3, W("p03", "In")
 G2("open-sub-a", a, b, [("s", 52, -40, 190), (a + 2.6, 50, -30, 205), (b - 0.1, 48, -22, 215)], markers=[mk(SEVM, None, 0.1, AMBER, "base", 7)], arcs=[{"from": SEVM, "to": [-40.0, 47.0], "t0": 0.5, "t1": 5.0, "color": AMBER, "width": 2.5, "loft": 0.25}],
    highlight=[{"iso": "643", "color": AMBER}, {"iso": "840", "color": BLUE}], caption="Three days earlier.")
@@ -413,8 +432,8 @@ RG("c2-bikini", a, b, [(BIKINI, 200), (BIKINI, 160)], step=2.4, tag="REAL HISTOR
    labels=[lb(offp(BIKINI, 25, 25), "WATER COLUMN: ABOUT 1,800 M", W("p13", "column"), WHITE)])
 a, b = b, S("p14")
 RG("c2-ships", a, b, [(BIKINI, 170), (BIKINI, 220)], step=2.2, tag="REAL HISTORY", source=SRC_C,
-   ships=[ship([offp(BIKINI, -30 + 12 * i, -20 + 8 * i), offp(BIKINI, -30 + 12 * i, -20 + 8 * i)], a, b, "us", WHITE, "ABOUT 9 SHIPS SANK" if i == 0 else None, 20, t=a + 0.1, wake=False) for i in range(3)],
-   cities=[mk(BIKINI, None, a, WHITE, "target", 8)], labels=[lb(offp(BIKINI, 30, -25), "REST COULD NOT BE SCRUBBED", W("p13", "rest"), YELLOW)])
+   ships=[ship([offp(BIKINI, -26 + 9 * i, -7 + 4 * i), offp(BIKINI, -26 + 9 * i, -7 + 4 * i)], a, b, "us", WHITE, "ABOUT 9 SHIPS SANK" if i == 0 else None, 20, t=a + 0.1, wake=False) for i in range(3)], legend=[{"text": "TARGET FLEET", "color": WHITE}, {"text": "SHOT POINT, BAKER", "color": RED}],
+   cities=[mk(BIKINI, None, a, RED, "target", 8)], labels=[lb(offp(BIKINI, 30, -25), "REST COULD NOT BE SCRUBBED", W("p13", "rest"), YELLOW)])
 shots[-1]["ships"][0]["sunkAt"] = 2.0
 a, b = S("p14"), W("p14", "It")
 RG("c2-splash", a, b, [(BIKINI, 220), (offp(BIKINI, 0, 0), 300)], step=2.6, tag="REAL HISTORY", source=SRC_C, cities=[mk(BIKINI, "BIKINI LAGOON", a, WHITE, "target", 8)],
@@ -464,7 +483,7 @@ RG("c3-around", a, b, [([-72.0, 40.0], 900), ([-73.5, 40.3], 450), ([-73.9, 40.5
 a, b = S("p19"), W("p19", "beside")
 CN("c3-target", a, b, [(offp(GZ, 3, 3), 60), (GZ, 28)], step=2.4, labels=[lb(GZ, "UPPER NEW YORK BAY", a + 0.2, RED), lb(BAYONNE, "BAYONNE", W("p19", "Bayonne"), WHITE), lb(REDHOOK, "RED HOOK", W("p19", "Red"), WHITE)])
 a, b = b, W("p19", "Ships")
-CN("c3-port", a, b, [(offp(GZ, -3, 0), 36), (offp(GZ, -6, 2), 44)], step=2.6, labels=[lb(PORT, "PORT NEWARK AREA", W("p19", "port"), AMBER), lb(offp(GZ, -2, 4), "ONE OF AMERICA'S BUSIEST", W("p19", "busiest"), YELLOW), lb(QUEENS, "QUEENS", a + 0.5, WHITE)])
+CN("c3-port", a, b, [(offp(GZ, -3, 0), 36), (offp(GZ, -6, 2), 44)], step=2.6, labels=[lb(PORT, "PORT NEWARK AREA", W("p19", "port"), AMBER), lb(offp(GZ, -2, 4), "ONE OF AMERICA'S BUSIEST", W("p19", "busiest"), YELLOW), lb(QUEENS, "QUEENS", a + 0.5, WHITE), lb([-74.0305, 40.7127], "MANHATTAN", a + 0.4, WHITE)])
 a, b = b, S("p20")
 RG("c3-ships", a, b, [(offp(GZ, 10, 0), 220), (offp(GZ, -5, 5), 160), (offp(GZ, 0, 0), 190)], step=3.0, highlight=HLUS, labels=[lb(offp(GZ, -20, 24), "SHIPS AND CRANES", W("p19", "cranes"), WHITE), lb(offp(GZ, 20, 18), "FUEL", W("p19", "fuel"), AMBER), lb(offp(GZ, 20, -18), "CHANNELS", W("p19", "channels"), WHITE), lb(offp(GZ, -25, -16), "A FEW SQUARE KM OF WATER", W("p19", "few"), YELLOW)],
    ships=[ship([[-73.2, 40.4], GZ], a, b, "cargo", WHITE, "CARGO SHIPS", 20, t=a + 0.1), ship([[-73.9, 40.35], GZ], a + 0.6, b, "tanker", WHITE, "TANKERS", 20, t=a + 0.6), ship([[-74.4, 40.3], BAYONNE], a + 1.0, b, "cargo", WHITE, None, 20, t=a + 1.0)],
@@ -623,8 +642,8 @@ a, b = b, W("p38", "three")
 RG("c5-baker", a, b, [(BIKINI, 200), (BIKINI, 160)], step=2.4, tag="REAL HISTORY", source=SRC_C, cities=[mk(BIKINI, "BAKER, 1946: 23 KT", a, WHITE, "target", 8)],
    labels=[lb(offp(BIKINI, 28, 25), "THE ONLY WAVE WE CAN QUOTE", W("p38", "quote"), YELLOW)])
 a, b = b, S("p39")
-RG("c5-fell", a, b, [(BIKINI, 160), (BIKINI, 230)], step=2.4, tag="REAL HISTORY", source=SRC_C, cities=[mk(BIKINI, "BAKER, 1946", a, WHITE, "target", 8)],
-   labels=[lb(offp(BIKINI, 38, 30), "FELL OFF QUICKLY WITH DISTANCE", W("p38", "quickly"), YELLOW), lb(offp(BIKINI, 38, 38), "MEASURED 300 M FROM THE SHOT", a + 0.3, WHITE)])
+RG("c5-fell", a, b, [(BIKINI, 160), (BIKINI, 230)], step=2.4, tag="REAL HISTORY", source=SRC_C, cities=[mk(BIKINI, "BAKER: MEASURED 300 M OUT", a, WHITE, "target", 8)], rings=[rg(BIKINI, 4, a + 0.3, RED, None, False)],
+   labels=[lb(offp(BIKINI, 38, 30), "FELL OFF QUICKLY WITH DISTANCE", W("p38", "quickly"), YELLOW)])
 a, b = S("p39"), W("p39", "and")
 num("c5-87", a, b, "87 TIMES", "Baker's yield: this simulation's warhead", "23 kt against about 2,000 kt", ORANGE, "SIMULATION", source="Scenario engine; Operation Crossroads")
 a, b = b, W("p39", "That", 2)
@@ -714,6 +733,8 @@ RG("c6-night", a, b, [(offp(GZ, 20, -5), 220), (offp(GZ, 20, -5), 170)], step=2.
 a, b = b, S("p47")
 RG("c6-final", a, b, [(offp(GZ, 25, -6), 170), (offp(GZ, 45, -12), 260), (offp(GZ, 60, -15), 340)], step=2.4, **DA, highlight=HLUS, cities=[mk(GZ, None, a, RED, "target", 8)],
    plume=dict(PL, t0=a + 0.2, t1=b - 0.3), labels=[lb(offp(GZ, 20, 38), "A PLUME LEANING EAST", W("p46", "plume"), YELLOW)])
+
+bikini_fix()
 
 # ------------------------------------------------------------------ End slate
 add(id="end", type="endslate", start=round(S("p47"), 3), end=END, tag="", title="Next scenario", line="False alarm to real launch: Petrov, 1983, and a simulated spoofed warning.")
