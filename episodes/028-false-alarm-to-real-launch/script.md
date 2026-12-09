@@ -108,7 +108,7 @@ Alert phones would be the next thing to carry panic, as Hawaii showed: about a m
 
 Our engine runs one salvo and stops at minute twenty-seven point four, the last impact it models. Under launch on warning, the American answer would already be on its way, and we do not show it. [A12, C]
 
-So far, every real false alarm has been stopped before anyone launched. In this simulation, nothing stops it. [A14 to A26, C]
+So far, every real false alarm has been stopped before anyone launched. In this simulation, nothing stops it. [A14, A26, C]
 
 ## End slate
 
