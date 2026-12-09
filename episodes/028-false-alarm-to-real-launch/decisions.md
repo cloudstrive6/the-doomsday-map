@@ -8,3 +8,6 @@ Thumbnails revised after the reviewer (first set failed: control-room A was an u
 
 ## Thumbnail review (2026-12-09)
 Three rounds. Round 1 failed (orange wall, repeated sea launch, daylight vs 12:42 AM). Round 2 (Monument at night) and round 3 (Capitol street) gave the best pictures, but thumbcheck variety called both a near copy of 027's A (0.76, 0.79), a measured FAIL. Kept: control-room as A (passes all gates, score 15, minimum), skyline-strike Capitol as C, orbit as B. The ids were swapped in thumbs.json and `package` rerun.
+
+## Showrunner summary (2026-12-09)
+Rounds: script 3 (fact-screener FAIL, FAIL, PASS), visual 1 (PASS, five non-blocking polish notes), Shorts 2 (FAIL then PASS), thumbnails 3 (kept best set, A scores 15/20, borderline; "NO DOUBT" is editorial wording). pace: lines left 0, retention: lines 0. Titles: 98/100 for the shipped title and both runners-up (see Packaging). Hard rules: trigger by 3:00 (simulation starts about 2:56), chapter 06 under 20% (16%), thumbnail variety versus 027 (A is the control-room concept). Fixed a spoken ref "[A14 to A26, C]" by writing "[A14, A26, C]" and re-narrating. Risks: single-source claims softened in the script; six-minute window is stated as our assumption.

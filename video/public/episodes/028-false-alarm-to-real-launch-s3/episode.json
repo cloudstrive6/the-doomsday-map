@@ -95,35 +95,27 @@
    "tag": "SIMULATION",
    "view": {
     "center": [
-     -124.0,
-     47.0
+     -125.39055,
+     47.72
     ],
-    "widthKm": 1500.0
+    "widthKm": 900.0
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      -124.0,
-      47.0
-     ],
-     "widthKm": 1500.0
-    },
-    {
-     "t": 2.01,
-     "center": [
-      -123.0576,
-      47.48
-     ],
-     "widthKm": 1033.3
-    },
-    {
-     "t": 4.03,
-     "center": [
-      -122.631,
+      -124.72291,
       47.72
      ],
-     "widthKm": 666.7
+     "widthKm": 900.0
+    },
+    {
+     "t": 3.0,
+     "center": [
+      -122.72,
+      47.72
+     ],
+     "widthKm": 500.0
     },
     {
      "t": 6.04,
@@ -148,22 +140,22 @@
     {
      "path": [
       [
-       -136.0,
-       53.0
+       -128.0,
+       49.5
       ],
       [
        -122.72,
        47.72
       ]
      ],
-     "t0": 0.3,
-     "t1": 6.04,
+     "t0": 0.0,
+     "t1": 2.0,
      "kind": "pla",
      "color": "#FF3B3B",
      "size": 24,
      "wake": true,
      "label": "BULAVA",
-     "t": 0.3
+     "t": 0.0
     }
    ],
    "cities": [
@@ -175,8 +167,7 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 8,
-     "label": "BANGOR, PUGET SOUND",
-     "t": 2.05
+     "label": "BANGOR, PUGET SOUND"
     }
    ],
    "labels": [
@@ -187,9 +178,18 @@
      ],
      "text": "THE FIRST IMPACT",
      "color": "#FFD23F",
-     "t": 4.6
+     "t": 2.3
     }
-   ]
+   ],
+   "burst": {
+    "at": [
+     -122.72,
+     47.72
+    ],
+    "t": 2.0,
+    "km": 14,
+    "fade": 4
+   }
   },
   {
    "id": "c4-bangor",

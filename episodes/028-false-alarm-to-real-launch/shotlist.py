@@ -913,6 +913,49 @@ def clamp_labels(lim=0.78):
 
 clamp_labels()
 
+# ------------------------------------------------------------------ vertical-cut overrides (Shorts only; the long video is unchanged)
+# s1 opens on the Andoya map (not the stamp), s2 opens on Moscow with the countdown (not two stamps), s3 opens on the Bangor
+# target with the flash inside 2 s; the source credit is hidden in Shorts (it sat under the subtitle plate).
+SHORT_OVR = {
+    "c2-1995": {"type": "region", "text": None, "line": None, "color": None, "source": None, "highlight": [],
+                "view": {"center": offp(ANDOYA, 100, 150), "widthKm": 2100.0},
+                "camera": [{"t": 0, "center": offp(ANDOYA, 100, 150), "widthKm": 2100.0}, {"t": 3.9, "center": offp(ANDOYA, 100, 150), "widthKm": 1700.0}],
+                "cities": [mk(ANDOYA, "ANDOYA, NORWAY", None, WHITE, "dot", 8)],
+                "ships": [ship([ANDOYA, offp(ANDOYA, 60, 500)], 0.3, 3.9, "ally", WHITE, "SCIENCE ROCKET", 22, t=0.3)],
+                "labels": [lb(offp(ANDOYA, 330, 330), "25 JANUARY 1995", 0.0, WHITE)]},
+    "c3-offclock": {"type": "region", "title": None, "sub": None, "total": None, "unit": None, "segments": None, "cursorTo": None, "highlight": HLRU + HLUS,
+                    "view": {"center": [-15.0, 55.0], "widthKm": 9000.0},
+                    "camera": [{"t": 0, "center": [-15.0, 55.0], "widthKm": 9000.0}, {"t": 5.06, "center": [-25.0, 52.0], "widthKm": 8000.0}],
+                    "clock": "T-06:00", "clockLabel": "TO DECIDE", "clockRate": 0,
+                    "cities": [mk(WASH, "WASHINGTON", None, BLUE, "dot", 8), mk(TAT, "RUSSIA", None, AMBER, "base", 8)],
+                    "lines": [ln(TAT, WASH, 0.0, 3.5, RED, None, False, 4)],
+                    "labels": [lb([-30.0, 60.0], "ABOUT 30 MINUTES OF FLIGHT", 0.5, RED)]},
+    "c3-m5": {"type": "region", "text": None, "line": None, "color": None, "highlight": HLRU,
+              "view": {"center": MOSCOW, "widthKm": 1100.0},
+              "camera": [{"t": 0, "center": MOSCOW, "widthKm": 1100.0}, {"t": 3.5, "center": offp(MOSCOW, 40, 20), "widthKm": 1300.0}],
+              "clock": "T-05:00", "clockLabel": "TO DECIDE", "clockRate": 0,
+              "cities": [mk(MOSCOW, "THE LEADER", None, AMBER, "dot", 9)],
+              "labels": [lb(offp(MOSCOW, 120, 130), "MINUS FIVE: NO SECOND SOURCE", 0.0, RED)]},
+    "c3-m4": {"type": "region", "text": None, "line": None, "color": None, "highlight": HLRU,
+              "view": {"center": offp(MOSCOW, 40, 20), "widthKm": 1300.0},
+              "camera": [{"t": 0, "center": offp(MOSCOW, 40, 20), "widthKm": 1300.0}, {"t": 2.3, "center": offp(MOSCOW, 80, 40), "widthKm": 1050.0}],
+              "clock": "T-04:00", "clockLabel": "TO DECIDE", "clockRate": 0,
+              "cities": [mk(MOSCOW, "THE LEADER", None, AMBER, "dot", 9)],
+              "labels": [lb(offp(MOSCOW, 120, 130), "MINUS FOUR: NO ONE ASKS", 0.0, RED)]},
+    "c4-bangor-run": {"ships": [ship([[-128.0, 49.5], BANGOR], 0.0, 2.0, "pla", RED, "BULAVA", 24, t=0.0)],
+                      "view": {"center": offp(BANGOR, -200, 0), "widthKm": 900.0},
+                      "camera": [{"t": 0, "center": offp(BANGOR, -150, 0), "widthKm": 900.0}, {"t": 3.0, "center": offp(BANGOR, 0, 0), "widthKm": 500.0}, {"t": 6.04, "center": offp(BANGOR, 0, 0), "widthKm": 400.0}],
+                      "cities": [mk(BANGOR, "BANGOR, PUGET SOUND", None, RED, "target", 8)],
+                      "burst": {"at": BANGOR, "t": 2.0, "km": 14, "fade": 4},
+                      "labels": [lb(offp(BANGOR, -80, 60), "THE FIRST IMPACT", 2.3, YELLOW)]},
+}
+for sh in shots:
+    ov = dict(SHORT_OVR.get(sh["id"], {}))
+    if sh.get("source"):
+        ov.setdefault("source", None)
+    if ov:
+        sh["short"] = ov
+
 # ------------------------------------------------------------------ End slate
 add(id="end", type="endslate", start=round(S("p48"), 3), end=END, tag="", title="Next scenario", line="What if Russia seals the Baltic Sea: the Gulf of Finland and the Danish straits.")
 

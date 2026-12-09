@@ -84,14 +84,81 @@
  "shots": [
   {
    "id": "c2-1995",
-   "type": "stamp",
+   "type": "region",
    "start": 0.0,
    "end": 3.9,
    "tag": "REAL HISTORY",
-   "text": "25 JANUARY 1995",
-   "line": "A Norwegian science rocket",
-   "color": "#FFFFFF",
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+   "highlight": [],
+   "view": {
+    "center": [
+     18.54137,
+     70.65135
+    ],
+    "widthKm": 2100.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      18.54137,
+      70.65135
+     ],
+     "widthKm": 2100.0
+    },
+    {
+     "t": 3.9,
+     "center": [
+      18.54137,
+      70.65135
+     ],
+     "widthKm": 1700.0
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "ANDOYA, NORWAY"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       16.0,
+       69.3
+      ],
+      [
+       17.52482,
+       73.8045
+      ]
+     ],
+     "t0": 0.3,
+     "t1": 3.9,
+     "kind": "ally",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": true,
+     "label": "SCIENCE ROCKET",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.38653,
+      72.27297
+     ],
+     "text": "25 JANUARY 1995",
+     "color": "#FFFFFF",
+     "t": 0.0
+    }
+   ]
   },
   {
    "id": "c2-rocket",
@@ -132,7 +199,6 @@
      "widthKm": 1250.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "cities": [
     {
      "at": [
@@ -218,7 +284,6 @@
      "widthKm": 1300.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "highlight": [
     {
      "iso": "643",
@@ -323,7 +388,6 @@
      "widthKm": 1500.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "highlight": [
     {
      "iso": "643",
@@ -404,7 +468,6 @@
      "widthKm": 340.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "highlight": [
     {
      "iso": "643",
@@ -483,7 +546,6 @@
      "widthKm": 800.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "highlight": [
     {
      "iso": "643",
@@ -552,8 +614,7 @@
      "color": "#F2B01E"
     }
    ],
-   "cursorTo": 10,
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+   "cursorTo": 10
   },
   {
    "id": "c2-spits",
@@ -594,7 +655,6 @@
      "widthKm": 900.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "cities": [
     {
      "at": [
@@ -679,7 +739,6 @@
      "widthKm": 3000.0
     }
    ],
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
    "highlight": [
     {
      "iso": "643",

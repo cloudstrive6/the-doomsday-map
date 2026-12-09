@@ -1101,7 +1101,10 @@
      "color": "#FFD23F",
      "t": 1.2
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-buzz",
@@ -1218,7 +1221,10 @@
      "text": "PHONES ACROSS HAWAII",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-quote1",
@@ -1286,7 +1292,10 @@
      "t": 0.2
     }
    ],
-   "caption": "\"Ballistic missile threat inbound to Hawaii.\""
+   "caption": "\"Ballistic missile threat inbound to Hawaii.\"",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-quote2",
@@ -1362,7 +1371,10 @@
      "t": 3.12
     }
    ],
-   "caption": "\"Seek immediate shelter. This is not a drill.\""
+   "caption": "\"Seek immediate shelter. This is not a drill.\"",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-million",
@@ -1374,7 +1386,10 @@
    "label": "people got the alert",
    "sub": "across Hawaii",
    "color": "#FFFFFF",
-   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia"
+   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-agency",
@@ -1438,7 +1453,10 @@
      "color": "#FFD23F",
      "t": 1.4
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-nomil",
@@ -1501,7 +1519,10 @@
      "color": "#FFD23F",
      "t": 0.39
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-fcc",
@@ -1512,7 +1533,10 @@
    "text": "THE FCC FOUND",
    "line": "a worker took a drill for the real thing",
    "color": "#FFFFFF",
-   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia"
+   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-38",
@@ -1526,7 +1550,10 @@
    "color": "#FF3B3B",
    "countTo": 38,
    "suffix": " MINUTES",
-   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia"
+   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-cancel",
@@ -1589,7 +1616,10 @@
      "color": "#FFD23F",
      "t": 1.09
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-keep",
@@ -1610,7 +1640,10 @@
     }
    ],
    "cursorTo": 38,
-   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia"
+   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-bunker",
@@ -1686,7 +1719,10 @@
      "size": 8,
      "label": "HAWAII: A PHONE ALERT"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c1-military",
@@ -1864,7 +1900,10 @@
      "color": "#FFD23F",
      "t": 0.13
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-petrov",
@@ -1965,7 +2004,10 @@
      "color": "#FFD23F",
      "t": 5.33
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-five",
@@ -2101,7 +2143,10 @@
      "loft": 0.3
     }
    ],
-   "caption": "One missile, then four more."
+   "caption": "One missile, then four more.",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-reasons",
@@ -2174,7 +2219,10 @@
      "color": "#FFD23F",
      "t": 2.98
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-radar",
@@ -2274,7 +2322,10 @@
      "size": 6,
      "label": "TVER"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-sun",
@@ -2355,7 +2406,10 @@
      "color": "#FFFFFF",
      "t": 2.62
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-doubt",
@@ -2436,7 +2490,10 @@
      "color": "#FFD23F",
      "t": 1.26
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-nodoubt",
@@ -2538,7 +2595,85 @@
    "text": "25 JANUARY 1995",
    "line": "A Norwegian science rocket",
    "color": "#FFFFFF",
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "short": {
+    "type": "region",
+    "text": null,
+    "line": null,
+    "color": null,
+    "source": null,
+    "highlight": [],
+    "view": {
+     "center": [
+      18.54137,
+      70.65135
+     ],
+     "widthKm": 2100.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       18.54137,
+       70.65135
+      ],
+      "widthKm": 2100.0
+     },
+     {
+      "t": 3.9,
+      "center": [
+       18.54137,
+       70.65135
+      ],
+      "widthKm": 1700.0
+     }
+    ],
+    "cities": [
+     {
+      "at": [
+       16.0,
+       69.3
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 8,
+      "label": "ANDOYA, NORWAY"
+     }
+    ],
+    "ships": [
+     {
+      "path": [
+       [
+        16.0,
+        69.3
+       ],
+       [
+        17.52482,
+        73.8045
+       ]
+      ],
+      "t0": 0.3,
+      "t1": 3.9,
+      "kind": "ally",
+      "color": "#FFFFFF",
+      "size": 22,
+      "wake": true,
+      "label": "SCIENCE ROCKET",
+      "t": 0.3
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       24.38653,
+       72.27297
+      ],
+      "text": "25 JANUARY 1995",
+      "color": "#FFFFFF",
+      "t": 0.0
+     }
+    ]
+   }
   },
   {
    "id": "c2-rocket",
@@ -2624,7 +2759,10 @@
      "color": "#FFFFFF",
      "t": 3.44
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-radar95",
@@ -2721,7 +2859,10 @@
      "color": "#FF3B3B",
      "t": 1.79
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-notice",
@@ -2810,7 +2951,10 @@
      "color": "#FFD23F",
      "t": 0.5
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-yeltsin",
@@ -2881,7 +3025,10 @@
      "color": "#FFFFFF",
      "t": 2.66
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-first",
@@ -2979,7 +3126,10 @@
      "color": "#FFD23F",
      "t": 1.7
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-ten",
@@ -3000,7 +3150,10 @@
     }
    ],
    "cursorTo": 10,
-   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-spits",
@@ -3085,7 +3238,10 @@
      "wake": true,
      "t": 0.05
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-noorder",
@@ -3166,7 +3322,10 @@
      "size": 6,
      "label": "MURMANSK"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-1980",
@@ -3177,7 +3336,10 @@
    "text": "3 JUNE 1980",
    "line": "About 3 a.m., a NORAD computer",
    "color": "#FFFFFF",
-   "source": "Arms Control Association, 2019-12; Gulf News"
+   "source": "Arms Control Association, 2019-12; Gulf News",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-2200",
@@ -3190,7 +3352,10 @@
    "sub": "a computer fault; none were launched",
    "color": "#FF3B3B",
    "countTo": 2200,
-   "source": "Arms Control Association, 2019-12; Gulf News"
+   "source": "Arms Control Association, 2019-12; Gulf News",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-adviser",
@@ -3261,7 +3426,10 @@
      "color": "#FFFFFF",
      "t": 1.89
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-false",
@@ -3349,7 +3517,10 @@
      "color": "#FF3B3B",
      "t": 3.86
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-oneminute",
@@ -3360,7 +3531,10 @@
    "text": "ONE MINUTE",
    "line": "was all that was left",
    "color": "#FF3B3B",
-   "source": "Arms Control Association, 2019-12; Gulf News"
+   "source": "Arms Control Association, 2019-12; Gulf News",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-chain",
@@ -3438,7 +3612,10 @@
      "t": 1.5300000000000011
     }
    ],
-   "caption": "A radar, a second system or one person broke the chain."
+   "caption": "A radar, a second system or one person broke the chain.",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-nov",
@@ -3536,7 +3713,10 @@
      "size": 6,
      "label": "DNIPRO"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-hacked",
@@ -3656,7 +3836,10 @@
      "color": "#FF3B3B",
      "t": 3.12
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-civil",
@@ -3739,7 +3922,10 @@
      "size": 6,
      "label": "KAZAN"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-spoof",
@@ -3782,7 +3968,10 @@
      "color": "#6EA8FF"
     }
    ],
-   "caption": "No longer only a thought experiment."
+   "caption": "No longer only a thought experiment.",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c2-ifnot",
@@ -4868,7 +5057,10 @@
      "display": "ABOUT 10 MIN",
      "color": "#F2B01E"
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c3-us",
@@ -4956,7 +5148,10 @@
      "t": 5.14
     }
    ],
-   "source": "CRS IF10521; Senate Foreign Relations hearing, 2017-11-14"
+   "source": "CRS IF10521; Senate Foreign Relations hearing, 2017-11-14",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c3-m5",
@@ -4966,7 +5161,71 @@
    "tag": "SIMULATION",
    "text": "MINUS FIVE",
    "line": "no second source",
-   "color": "#FF3B3B"
+   "color": "#FF3B3B",
+   "short": {
+    "type": "region",
+    "text": null,
+    "line": null,
+    "color": null,
+    "highlight": [
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.09)"
+     }
+    ],
+    "view": {
+     "center": [
+      37.62,
+      55.75
+     ],
+     "widthKm": 1100.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       37.62,
+       55.75
+      ],
+      "widthKm": 1100.0
+     },
+     {
+      "t": 3.5,
+      "center": [
+       38.25845,
+       55.93018
+      ],
+      "widthKm": 1300.0
+     }
+    ],
+    "clock": "T-05:00",
+    "clockLabel": "TO DECIDE",
+    "clockRate": 0,
+    "cities": [
+     {
+      "at": [
+       37.62,
+       55.75
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 9,
+      "label": "THE LEADER"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       39.53536,
+       56.92117
+      ],
+      "text": "MINUS FIVE: NO SECOND SOURCE",
+      "color": "#FF3B3B",
+      "t": 0.0
+     }
+    ]
+   }
   },
   {
    "id": "c3-m4",
@@ -4976,7 +5235,71 @@
    "tag": "SIMULATION",
    "text": "MINUS FOUR",
    "line": "no one asks for more",
-   "color": "#FF3B3B"
+   "color": "#FF3B3B",
+   "short": {
+    "type": "region",
+    "text": null,
+    "line": null,
+    "color": null,
+    "highlight": [
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.09)"
+     }
+    ],
+    "view": {
+     "center": [
+      38.25845,
+      55.93018
+     ],
+     "widthKm": 1300.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       38.25845,
+       55.93018
+      ],
+      "widthKm": 1300.0
+     },
+     {
+      "t": 2.3,
+      "center": [
+       38.89691,
+       56.11036
+      ],
+      "widthKm": 1050.0
+     }
+    ],
+    "clock": "T-04:00",
+    "clockLabel": "TO DECIDE",
+    "clockRate": 0,
+    "cities": [
+     {
+      "at": [
+       37.62,
+       55.75
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 9,
+      "label": "THE LEADER"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       39.53536,
+       56.92117
+      ],
+      "text": "MINUS FOUR: NO ONE ASKS",
+      "color": "#FF3B3B",
+      "t": 0.0
+     }
+    ]
+   }
   },
   {
    "id": "c3-nosecond",
@@ -5504,7 +5827,107 @@
     }
    ],
    "cursorTo": 6,
-   "source": "Arms Control Association; Bulletin of the Atomic Scientists"
+   "source": "Arms Control Association; Bulletin of the Atomic Scientists",
+   "short": {
+    "type": "region",
+    "title": null,
+    "sub": null,
+    "total": null,
+    "unit": null,
+    "segments": null,
+    "cursorTo": null,
+    "highlight": [
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.09)"
+     },
+     {
+      "iso": "840",
+      "color": "#6EA8FF",
+      "fill": "rgba(110,168,255,0.07)"
+     }
+    ],
+    "view": {
+     "center": [
+      -15.0,
+      55.0
+     ],
+     "widthKm": 9000.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       -15.0,
+       55.0
+      ],
+      "widthKm": 9000.0
+     },
+     {
+      "t": 5.06,
+      "center": [
+       -25.0,
+       52.0
+      ],
+      "widthKm": 8000.0
+     }
+    ],
+    "clock": "T-06:00",
+    "clockLabel": "TO DECIDE",
+    "clockRate": 0,
+    "cities": [
+     {
+      "at": [
+       -77.04,
+       38.9
+      ],
+      "kind": "dot",
+      "color": "#6EA8FF",
+      "size": 8,
+      "label": "WASHINGTON"
+     },
+     {
+      "at": [
+       45.58,
+       51.67
+      ],
+      "kind": "base",
+      "color": "#F2B01E",
+      "size": 8,
+      "label": "RUSSIA"
+     }
+    ],
+    "lines": [
+     {
+      "from": [
+       45.58,
+       51.67
+      ],
+      "to": [
+       -77.04,
+       38.9
+      ],
+      "color": "#FF3B3B",
+      "dashed": false,
+      "t0": 0.0,
+      "t1": 3.5,
+      "width": 4
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -30.0,
+       60.0
+      ],
+      "text": "ABOUT 30 MINUTES OF FLIGHT",
+      "color": "#FF3B3B",
+      "t": 0.5
+     }
+    ],
+    "source": null
+   }
   },
   {
    "id": "c3-options",
@@ -5790,7 +6213,10 @@
    "text": "RUSSIA'S DOCTRINE",
    "line": "rewritten in 2024",
    "color": "#F2B01E",
-   "source": "Carnegie Endowment, 2024-11"
+   "source": "Carnegie Endowment, 2024-11",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c3-verified",
@@ -5908,7 +6334,10 @@
      "color": "#FFD23F",
      "t": 4.24
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c3-believes",
@@ -7712,7 +8141,10 @@
      "color": "#FFD23F",
      "t": 4.62
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-hayden",
@@ -7782,7 +8214,10 @@
      "color": "#FFFFFF",
      "t": 2.14
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-speed",
@@ -7870,7 +8305,10 @@
      "t": 3.63
     }
    ],
-   "caption": "Designed for speed and decisiveness."
+   "caption": "Designed for speed and decisiveness.",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-noprez",
@@ -8036,7 +8474,10 @@
      "color": "#FFD23F",
      "t": 3.03
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-before",
@@ -8143,7 +8584,10 @@
      "color": "#FFD23F",
      "t": 1.02
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-senate",
@@ -8214,7 +8658,10 @@
      "color": "#FFFFFF",
      "t": 0.53
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-waitstop",
@@ -8225,7 +8672,10 @@
    "text": "\"WAIT. STOP.\"",
    "line": "can be a valid response",
    "color": "#FFFFFF",
-   "source": "CRS IF10521; Senate Foreign Relations hearing, 2017-11-14"
+   "source": "CRS IF10521; Senate Foreign Relations hearing, 2017-11-14",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c4-nosecond",
@@ -8676,7 +9126,96 @@
      "color": "#FFD23F",
      "t": 4.6
     }
-   ]
+   ],
+   "short": {
+    "ships": [
+     {
+      "path": [
+       [
+        -128.0,
+        49.5
+       ],
+       [
+        -122.72,
+        47.72
+       ]
+      ],
+      "t0": 0.0,
+      "t1": 2.0,
+      "kind": "pla",
+      "color": "#FF3B3B",
+      "size": 24,
+      "wake": true,
+      "label": "BULAVA",
+      "t": 0.0
+     }
+    ],
+    "view": {
+     "center": [
+      -125.39055,
+      47.72
+     ],
+     "widthKm": 900.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       -124.72291,
+       47.72
+      ],
+      "widthKm": 900.0
+     },
+     {
+      "t": 3.0,
+      "center": [
+       -122.72,
+       47.72
+      ],
+      "widthKm": 500.0
+     },
+     {
+      "t": 6.04,
+      "center": [
+       -122.72,
+       47.72
+      ],
+      "widthKm": 400.0
+     }
+    ],
+    "cities": [
+     {
+      "at": [
+       -122.72,
+       47.72
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 8,
+      "label": "BANGOR, PUGET SOUND"
+     }
+    ],
+    "burst": {
+     "at": [
+      -122.72,
+      47.72
+     ],
+     "t": 2.0,
+     "km": 14,
+     "fade": 4
+    },
+    "labels": [
+     {
+      "at": [
+       -123.78822,
+       48.26054
+      ],
+      "text": "THE FIRST IMPACT",
+      "color": "#FFD23F",
+      "t": 2.3
+     }
+    ]
+   }
   },
   {
    "id": "c4-bangor",
@@ -12162,7 +12701,10 @@
      "color": "#FFFFFF",
      "t": 0.3
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c6-400",
@@ -12176,7 +12718,10 @@
    "color": "#6EA8FF",
    "countTo": 400,
    "prefix": "ABOUT ",
-   "source": "FAS, The Expiration of New START"
+   "source": "FAS, The Expiration of New START",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c6-struck",
@@ -13662,7 +14207,10 @@
      "color": "#FFFFFF",
      "t": 2.04
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c6-38",
@@ -13676,7 +14224,10 @@
    "color": "#FF3B3B",
    "countTo": 38,
    "suffix": " MINUTES",
-   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia"
+   "source": "FCC report on the 2018 Hawaii alert; KPBS/NPR; Wikipedia",
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c6-two",
@@ -13805,7 +14356,10 @@
      "color": "#FFD23F",
      "t": 3.45
     }
-   ]
+   ],
+   "short": {
+    "source": null
+   }
   },
   {
    "id": "c6-stop",
