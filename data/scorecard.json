@@ -66,7 +66,7 @@
     "C3@28d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 43.19,
+      "median": 42.44,
       "n": 1,
       "met": true
     },
@@ -80,7 +80,7 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 129.0,
+      "median": 129.5,
       "n": 2,
       "met": false
     },
@@ -580,8 +580,8 @@
       "snapshot": "2026-12-09",
       "status": "measured",
       "views": 91,
-      "avp": 43.19,
-      "avd": 291,
+      "avp": 42.44,
+      "avd": 286,
       "hold": null,
       "subs": 0,
       "ctr": 0.0535,
@@ -617,7 +617,7 @@
       "due": "2026-12-09",
       "snapshot": "2026-12-09",
       "status": "measured",
-      "views": 63,
+      "views": 64,
       "avp": 51.85999999999999,
       "avd": 21,
       "hold": null,
@@ -2768,7 +2768,7 @@
       "due": "2026-12-09",
       "snapshot": "2026-12-09",
       "status": "measured",
-      "views": 132,
+      "views": 133,
       "avp": 44.31,
       "avd": 16,
       "hold": null,

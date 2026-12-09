@@ -16,9 +16,9 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | C5b Shorts avg % viewed | 7d | 80% | 60% | 45 | no |
 | C1 Long CTR | 28d | 5.0% | 5.3% | 1 | yes |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 43% | 1 | yes |
+| C3 Avg % viewed | 28d | 40% | 42% | 1 | yes |
 | C4 Long views | 28d | 150 | 91 | 1 | no |
-| C5a Shorts views | 28d | 300 | 129.0 | 2 | no |
+| C5a Shorts views | 28d | 300 | 129.5 | 2 | no |
 | C5b Shorts avg % viewed | 28d | 80% | 58% | 2 | no |
 
 ## Long videos
@@ -32,7 +32,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 003 | up8u4934iUM | 7 | measured | 9 | 6.7% | 45 | - | 20% | 147 |
 | 003 | up8u4934iUM | 28 | measured | - | 2.8% | 107 | - | - | - |
 | 004 | lufMFIv5AeY | 7 | measured | 60 | 6.3% | 190 | - | 47% | 316 |
-| 004 | lufMFIv5AeY | 28 | measured | 91 | 5.3% | 561 | - | 43% | 291 |
+| 004 | lufMFIv5AeY | 28 | measured | 91 | 5.3% | 561 | - | 42% | 286 |
 | 005 | u1EWhaWRoyc | 7 | measured | 11 | 3.7% | 82 | - | 10% | 69 |
 | 005 | u1EWhaWRoyc | 28 | due 2026-12-10 | - | - | - | - | - | - |
 | 006 | DK6UC3_BT6Q | 7 | measured | 27 | 4.0% | 149 | - | 33% | 217 |
@@ -103,7 +103,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 003 | NxaU3CIMJ2A | 7 | measured | 1,095 | 88% | 33 |
 | 003 | NxaU3CIMJ2A | 28 | measured | - | - | - |
 | 004 | Qe5PtpijICA | 7 | measured | 57 | 55% | 22 |
-| 004 | Qe5PtpijICA | 28 | measured | 63 | 52% | 21 |
+| 004 | Qe5PtpijICA | 28 | measured | 64 | 52% | 21 |
 | 004 | Km51s_0dCMI | 7 | measured | 190 | 64% | 36 |
 | 004 | Km51s_0dCMI | 28 | measured | 195 | 65% | 36 |
 | 004 | Xh-d91arwTU | 7 | measured | 51 | 63% | 21 |
@@ -208,7 +208,7 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 022 | 19wqXkZy9X4 | 28 | due 2026-12-29 | - | - | - |
 | 022 | ttwKNhcLdUI | 7 | measured | 93 | 90% | 33 |
 | 022 | ttwKNhcLdUI | 28 | due 2026-12-29 | - | - | - |
-| 022 | gpMo-yxGTIU | 7 | measured | 132 | 44% | 16 |
+| 022 | gpMo-yxGTIU | 7 | measured | 133 | 44% | 16 |
 | 022 | gpMo-yxGTIU | 28 | due 2026-12-30 | - | - | - |
 | 023 | VcLQ3LjpboM | 7 | measured | 66 | 53% | 22 |
 | 023 | VcLQ3LjpboM | 28 | due 2026-12-30 | - | - | - |
