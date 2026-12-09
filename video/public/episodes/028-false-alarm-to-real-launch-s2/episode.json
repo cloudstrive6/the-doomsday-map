@@ -1,0 +1,596 @@
+{
+ "subtitles": [
+  {
+   "start": 0.016,
+   "end": 1.072,
+   "text": "The clock that matters"
+  },
+  {
+   "start": 1.072,
+   "end": 2.779,
+   "text": "is flight time."
+  },
+  {
+   "start": 2.779,
+   "end": 4.732,
+   "text": "A long-range missile fired from"
+  },
+  {
+   "start": 4.732,
+   "end": 6.972,
+   "text": "Russia reaches the United States"
+  },
+  {
+   "start": 6.972,
+   "end": 8.642,
+   "text": "in about 30 minutes,"
+  },
+  {
+   "start": 8.858,
+   "end": 11.902,
+   "text": "and a submarine missile arrives sooner."
+  },
+  {
+   "start": 12.151,
+   "end": 14.572,
+   "text": "Every minute spent deciding is"
+  },
+  {
+   "start": 14.572,
+   "end": 16.522,
+   "text": "a minute off that clock."
+  },
+  {
+   "start": 17.464,
+   "end": 19.302,
+   "text": "The options are the real ones."
+  },
+  {
+   "start": 19.621,
+   "end": 20.982,
+   "text": "Wait for confirmation."
+  },
+  {
+   "start": 21.331,
+   "end": 22.882,
+   "text": "Answer on warning."
+  },
+  {
+   "start": 23.3,
+   "end": 25.242,
+   "text": "Or a limited response."
+  },
+  {
+   "start": 26.017,
+   "end": 27.322,
+   "text": "Each has a cost,"
+  },
+  {
+   "start": 27.523,
+   "end": 28.472,
+   "text": "and the screen gives no"
+  },
+  {
+   "start": 28.472,
+   "end": 29.782,
+   "text": "time to weigh them."
+  }
+ ],
+ "slug": "028-false-alarm-to-real-launch-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 30.062,
+ "shots": [
+  {
+   "id": "c3-flight",
+   "type": "globe",
+   "start": 0.0,
+   "end": 2.629,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -5.21,
+    "lon": 102.81
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 55,
+     "lon": -20,
+     "scale": 332
+    },
+    {
+     "t": 1.2,
+     "lat": 52,
+     "lon": 10,
+     "scale": 350
+    },
+    {
+     "t": 2.63,
+     "lat": 55,
+     "lon": 40,
+     "scale": 359
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "caption": "The clock that matters is flight time."
+  },
+  {
+   "id": "c3-30",
+   "type": "globe",
+   "start": 2.629,
+   "end": 8.708,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -5.21,
+    "lon": 102.81
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 52,
+     "lon": 20,
+     "scale": 341
+    },
+    {
+     "t": 3.0,
+     "lat": 50,
+     "lon": -20,
+     "scale": 359
+    },
+    {
+     "t": 6.08,
+     "lat": 46,
+     "lon": -50,
+     "scale": 376
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "ICBM FLIGHT",
+   "clockRate": 296.1,
+   "markers": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON",
+     "t": 0.3
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      45.58,
+      51.67
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "t0": 0.4,
+     "t1": 5.8790000000000076,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "caption": "From Russia: about thirty minutes."
+  },
+  {
+   "id": "c3-sub",
+   "type": "globe",
+   "start": 8.708,
+   "end": 12.001,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -5.21,
+    "lon": 102.81
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 60,
+     "lon": 10,
+     "scale": 350
+    },
+    {
+     "t": 1.5,
+     "lat": 58,
+     "lon": -20,
+     "scale": 368
+    },
+    {
+     "t": 3.29,
+     "lat": 52,
+     "lon": -50,
+     "scale": 376
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SUBMARINE FLIGHT",
+   "clockRate": 334.04,
+   "markers": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON",
+     "t": 0.3
+    },
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "BARENTS SEA (LOCATION SIMULATED)",
+     "t": 0.2
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.0,
+      72.0
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "t0": 0.2,
+     "t1": 3.0929999999999493,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ],
+   "caption": "A submarine missile arrives sooner."
+  },
+  {
+   "id": "c3-offclock",
+   "type": "timeline",
+   "start": 12.001,
+   "end": 17.064,
+   "tag": "SIMULATION",
+   "title": "ABOUT 30 MINUTES OF FLIGHT",
+   "sub": "every minute spent deciding comes off the clock",
+   "total": 30,
+   "unit": "MIN",
+   "segments": [
+    {
+     "from": 0,
+     "to": 6,
+     "label": "DECIDING (6, OUR CHOICE)",
+     "color": "#FFD23F"
+    },
+    {
+     "from": 6,
+     "to": 30,
+     "label": "WHAT IS LEFT",
+     "color": "#FF3B3B"
+    }
+   ],
+   "cursorTo": 6,
+   "source": "Arms Control Association; Bulletin of the Atomic Scientists"
+  },
+  {
+   "id": "c3-options",
+   "type": "region",
+   "start": 17.064,
+   "end": 21.181,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -75.8273,
+     40.0
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -75.8273,
+      40.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 2.06,
+     "center": [
+      -76.1205,
+      40.0
+     ],
+     "widthKm": 1950.0
+    },
+    {
+     "t": 4.12,
+     "center": [
+      -76.4137,
+      40.0
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-02:30",
+   "clockLabel": "TO DECIDE",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NEW YORK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -80.79439,
+      42.96453
+     ],
+     "text": "THE OPTIONS ARE THE REAL ONES",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -81.10432,
+      41.8018
+     ],
+     "text": "1. WAIT FOR CONFIRMATION",
+     "color": "#3ED6C8",
+     "t": 2.41
+    }
+   ]
+  },
+  {
+   "id": "c3-opts2",
+   "type": "region",
+   "start": 21.181,
+   "end": 25.867,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.4137,
+     40.0
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.4137,
+      40.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.34,
+     "center": [
+      -75.8273,
+      40.0
+     ],
+     "widthKm": 1750.0
+    },
+    {
+     "t": 4.69,
+     "center": [
+      -75.241,
+      40.0
+     ],
+     "widthKm": 2000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-02:10",
+   "clockLabel": "TO DECIDE",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NEW YORK"
+    },
+    {
+     "at": [
+      -77.43,
+      37.54
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "RICHMOND"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -80.51799,
+      42.52252
+     ],
+     "text": "2. ANSWER ON WARNING",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      -80.51799,
+      41.44144
+     ],
+     "text": "3. A LIMITED RESPONSE",
+     "color": "#FFD23F",
+     "t": 2.56
+    }
+   ]
+  },
+  {
+   "id": "c3-cost",
+   "type": "region",
+   "start": 25.867,
+   "end": 30.062,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -75.241,
+     40.0
+    ],
+    "widthKm": 2000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -75.241,
+      40.0
+     ],
+     "widthKm": 2000.0
+    },
+    {
+     "t": 2.12,
+     "center": [
+      -76.1205,
+      40.0
+     ],
+     "widthKm": 1550.0
+    },
+    {
+     "t": 4.23,
+     "center": [
+      -77.0,
+      40.0
+     ],
+     "widthKm": 1100.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T-01:35",
+   "clockLabel": "TO DECIDE",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.94799,
+      42.17399
+     ],
+     "text": "EACH HAS A COST",
+     "color": "#FFD23F",
+     "t": 0.51
+    },
+    {
+     "at": [
+      -74.65468,
+      41.17117
+     ],
+     "text": "NO TIME TO WEIGH THEM",
+     "color": "#FF3B3B",
+     "t": 1.95
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "30 MINUTES OF FLIGHT",
+  "RUSSIA TO THE US"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

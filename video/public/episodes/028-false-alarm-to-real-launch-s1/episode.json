@@ -1,0 +1,730 @@
+{
+ "subtitles": [
+  {
+   "start": 0.525,
+   "end": 3.663,
+   "text": "January twenty-fifth, 1995."
+  },
+  {
+   "start": 4.615,
+   "end": 6.653,
+   "text": "A Norwegian science rocket climbs"
+  },
+  {
+   "start": 6.653,
+   "end": 8.183,
+   "text": "to study the aurora."
+  },
+  {
+   "start": 8.705,
+   "end": 10.153,
+   "text": "A Russian radar reads it"
+  },
+  {
+   "start": 10.153,
+   "end": 12.223,
+   "text": "as a submarine-launched missile,"
+  },
+  {
+   "start": 12.452,
+   "end": 14.033,
+   "text": "because the notice of the launch"
+  },
+  {
+   "start": 14.033,
+   "end": 16.203,
+   "text": "never reached the radar crews."
+  },
+  {
+   "start": 17.091,
+   "end": 19.333,
+   "text": "President Boris Yeltsin is handed the"
+  },
+  {
+   "start": 19.333,
+   "end": 22.252,
+   "text": "nuclear briefcase and activates it,"
+  },
+  {
+   "start": 22.252,
+   "end": 24.863,
+   "text": "reportedly the first time anyone had."
+  },
+  {
+   "start": 25.381,
+   "end": 27.233,
+   "text": "Russia's process allowed about"
+  },
+  {
+   "start": 27.233,
+   "end": 29.003,
+   "text": "10 minutes to decide."
+  },
+  {
+   "start": 29.419,
+   "end": 31.623,
+   "text": "The rocket falls near Spitsbergen."
+  },
+  {
+   "start": 31.801,
+   "end": 33.182,
+   "text": "No order was given,"
+  },
+  {
+   "start": 33.182,
+   "end": 34.563,
+   "text": "and the rocket fell."
+  }
+ ],
+ "slug": "028-false-alarm-to-real-launch-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.693,
+ "shots": [
+  {
+   "id": "c2-1995",
+   "type": "stamp",
+   "start": 0.0,
+   "end": 3.9,
+   "tag": "REAL HISTORY",
+   "text": "25 JANUARY 1995",
+   "line": "A Norwegian science rocket",
+   "color": "#FFFFFF",
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+  },
+  {
+   "id": "c2-rocket",
+   "type": "region",
+   "start": 3.9,
+   "end": 8.555,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     18.5414,
+     70.6513
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      18.5414,
+      70.6513
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      18.0331,
+      70.9667
+     ],
+     "widthKm": 1475.0
+    },
+    {
+     "t": 4.65,
+     "center": [
+      17.5248,
+      71.282
+     ],
+     "widthKm": 1250.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "ANDOYA, NORWAY"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       16.0,
+       69.3
+      ],
+      [
+       17.52482,
+       73.8045
+      ]
+     ],
+     "t0": 0.5,
+     "t1": 4.65,
+     "kind": "ally",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": true,
+     "label": "SCIENCE ROCKET",
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.08274,
+      72.72342
+     ],
+     "text": "STUDYING THE AURORA",
+     "color": "#FFFFFF",
+     "t": 3.44
+    }
+   ]
+  },
+  {
+   "id": "c2-radar95",
+   "type": "region",
+   "start": 8.555,
+   "end": 12.302,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     26.2747,
+     69.4514
+    ],
+    "widthKm": 1900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.2747,
+      69.4514
+     ],
+     "widthKm": 1900.0
+    },
+    {
+     "t": 1.88,
+     "center": [
+      27.479,
+      69.9018
+     ],
+     "widthKm": 1600.0
+    },
+    {
+     "t": 3.75,
+     "center": [
+      28.6832,
+      70.3522
+     ],
+     "widthKm": 1300.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      33.5,
+      68.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "RUSSIAN RADAR"
+    },
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      33.5,
+      68.1
+     ],
+     "to": [
+      17.52482,
+      73.8045
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 1.6,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      31.57326,
+      69.45135
+     ],
+     "text": "READ AS A SUBMARINE MISSILE",
+     "color": "#FF3B3B",
+     "t": 1.79
+    }
+   ]
+  },
+  {
+   "id": "c2-notice",
+   "type": "region",
+   "start": 12.302,
+   "end": 16.941,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     35.9084,
+     68.1
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      35.9084,
+      68.1
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 1.55,
+     "center": [
+      37.514,
+      67.7997
+     ],
+     "widthKm": 1166.7
+    },
+    {
+     "t": 3.09,
+     "center": [
+      39.1196,
+      67.4994
+     ],
+     "widthKm": 1333.3
+    },
+    {
+     "t": 4.64,
+     "center": [
+      40.7253,
+      67.1991
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      33.5,
+      68.1
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "RADAR CREWS"
+    },
+    {
+     "at": [
+      33.08,
+      68.97
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "MURMANSK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.79852,
+      69.18108
+     ],
+     "text": "NOTICE NEVER REACHED THEM",
+     "color": "#FFD23F",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c2-yeltsin",
+   "type": "region",
+   "start": 16.941,
+   "end": 20.403,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     37.62,
+     55.75
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      37.62,
+      55.75
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 1.73,
+     "center": [
+      37.9392,
+      55.8401
+     ],
+     "widthKm": 470.0
+    },
+    {
+     "t": 3.46,
+     "center": [
+      38.2585,
+      55.9302
+     ],
+     "widthKm": 340.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "PRESIDENT YELTSIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.60073,
+      55.25824
+     ],
+     "text": "THE NUCLEAR BRIEFCASE",
+     "color": "#FFFFFF",
+     "t": 2.66
+    }
+   ]
+  },
+  {
+   "id": "c2-first",
+   "type": "region",
+   "start": 20.403,
+   "end": 25.231,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     38.0988,
+     55.75
+    ],
+    "widthKm": 400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      38.0988,
+      55.75
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 1.61,
+     "center": [
+      37.5136,
+      55.8701
+     ],
+     "widthKm": 533.3
+    },
+    {
+     "t": 3.22,
+     "center": [
+      36.9283,
+      55.9902
+     ],
+     "widthKm": 666.7
+    },
+    {
+     "t": 4.83,
+     "center": [
+      36.3431,
+      56.1104
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      40.4,
+      56.13
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "VLADIMIR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      39.19019,
+      56.54054
+     ],
+     "text": "ACTIVATES IT",
+     "color": "#FF3B3B",
+     "t": 0.32
+    },
+    {
+     "at": [
+      39.23924,
+      54.95946
+     ],
+     "text": "REPORTEDLY A FIRST",
+     "color": "#FFD23F",
+     "t": 1.7
+    }
+   ]
+  },
+  {
+   "id": "c2-ten",
+   "type": "timeline",
+   "start": 25.231,
+   "end": 29.403,
+   "tag": "REAL HISTORY",
+   "title": "RUSSIA, 1995: TIME TO DECIDE",
+   "sub": "the process allowed about",
+   "total": 10,
+   "unit": "MIN",
+   "segments": [
+    {
+     "from": 0,
+     "to": 10,
+     "label": "ABOUT 10 MINUTES",
+     "color": "#F2B01E"
+    }
+   ],
+   "cursorTo": 10,
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine"
+  },
+  {
+   "id": "c2-spits",
+   "type": "region",
+   "start": 29.403,
+   "end": 31.651,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     15.6,
+     77.2991
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15.6,
+      77.2991
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 1.12,
+     "center": [
+      15.6,
+      77.7495
+     ],
+     "widthKm": 1200.0
+    },
+    {
+     "t": 2.25,
+     "center": [
+      15.6,
+      78.2
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "cities": [
+    {
+     "at": [
+      15.6,
+      78.2
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "SPITSBERGEN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      19.9928,
+      79.46126
+     ],
+     "text": "THE ROCKET FALLS HERE",
+     "color": "#FFFFFF",
+     "t": 0.34
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       2.42159,
+       75.4973
+      ],
+      [
+       15.6,
+       78.2
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.25,
+     "kind": "ally",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c2-noorder",
+   "type": "region",
+   "start": 31.651,
+   "end": 34.693,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     21.0827,
+     72.0027
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      21.0827,
+      72.0027
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 1.66,
+     "center": [
+      21.0827,
+      72.0027
+     ],
+     "widthKm": 2600.0
+    },
+    {
+     "t": 3.33,
+     "center": [
+      21.0827,
+      72.0027
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "source": "Wikipedia, Norwegian rocket incident; Smithsonian Magazine",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      23.62412,
+      73.8045
+     ],
+     "text": "NO ORDER WAS GIVEN",
+     "color": "#FFD23F",
+     "t": 0.19
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "ANDOYA"
+    },
+    {
+     "at": [
+      33.08,
+      68.97
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "MURMANSK"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE SCIENCE ROCKET",
+  "NEARLY STARTED WAR?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

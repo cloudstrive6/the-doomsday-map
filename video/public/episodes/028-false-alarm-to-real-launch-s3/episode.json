@@ -1,0 +1,1223 @@
+{
+ "subtitles": [
+  {
+   "start": 0.143,
+   "end": 3.041,
+   "text": "Minute 19.8. Bangor,"
+  },
+  {
+   "start": 3.219,
+   "end": 4.481,
+   "text": "on Puget Sound,"
+  },
+  {
+   "start": 4.653,
+   "end": 7.402,
+   "text": "the first impact: ground bursts,"
+  },
+  {
+   "start": 7.402,
+   "end": 9.121,
+   "text": "with heavy local fallout."
+  },
+  {
+   "start": 9.912,
+   "end": 13.081,
+   "text": "Minute 22.2. Washington."
+  },
+  {
+   "start": 13.853,
+   "end": 15.311,
+   "text": "Four warheads,"
+  },
+  {
+   "start": 15.311,
+   "end": 17.606,
+   "text": "150 kilotons each,"
+  },
+  {
+   "start": 17.606,
+   "end": 18.541,
+   "text": "in the air."
+  },
+  {
+   "start": 19.106,
+   "end": 22.261,
+   "text": "Minute 24.8, Kings Bay."
+  },
+  {
+   "start": 22.551,
+   "end": 24.801,
+   "text": "Then the ICBMs:"
+  },
+  {
+   "start": 25.092,
+   "end": 27.711,
+   "text": "Minot at 26, F.E."
+  },
+  {
+   "start": 27.711,
+   "end": 30.095,
+   "text": "Warren at 26 and a half,"
+  },
+  {
+   "start": 30.095,
+   "end": 32.261,
+   "text": "Offutt at 26.8,"
+  },
+  {
+   "start": 32.681,
+   "end": 35.221,
+   "text": "Malmstrom at 27.4."
+  },
+  {
+   "start": 35.471,
+   "end": 36.771,
+   "text": "The whole salvo lands"
+  },
+  {
+   "start": 36.771,
+   "end": 38.481,
+   "text": "inside 8 minutes."
+  }
+ ],
+ "slug": "028-false-alarm-to-real-launch-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 38.691,
+ "shots": [
+  {
+   "id": "c4-bangor-run",
+   "type": "region",
+   "start": 0.0,
+   "end": 6.042,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -124.0,
+     47.0
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -124.0,
+      47.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.01,
+     "center": [
+      -123.0576,
+      47.48
+     ],
+     "widthKm": 1033.3
+    },
+    {
+     "t": 4.03,
+     "center": [
+      -122.631,
+      47.72
+     ],
+     "widthKm": 666.7
+    },
+    {
+     "t": 6.04,
+     "center": [
+      -122.72,
+      47.72
+     ],
+     "widthKm": 400.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+19:42",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       -136.0,
+       53.0
+      ],
+      [
+       -122.72,
+       47.72
+      ]
+     ],
+     "t0": 0.3,
+     "t1": 6.04,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "BULAVA",
+     "t": 0.3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.72,
+      47.72
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "BANGOR, PUGET SOUND",
+     "t": 2.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -123.78822,
+      48.26054
+     ],
+     "text": "THE FIRST IMPACT",
+     "color": "#FFD23F",
+     "t": 4.6
+    }
+   ]
+  },
+  {
+   "id": "c4-bangor",
+   "type": "city",
+   "start": 6.042,
+   "end": 9.561,
+   "tag": "SIMULATION",
+   "city": "bangor",
+   "view": {
+    "center": [
+     -122.72,
+     47.711
+    ],
+    "widthKm": 20.8
+   },
+   "gz": [
+    -122.72,
+    47.72
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.72,
+      47.711
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 1.17,
+     "center": [
+      -122.72,
+      47.711
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 2.35,
+     "center": [
+      -122.72,
+      47.711
+     ],
+     "widthKm": 14.96
+    },
+    {
+     "t": 3.52,
+     "center": [
+      -122.72,
+      47.711
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.565,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.8,
+     "angle": 300
+    },
+    {
+     "km": 2.878,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+19:48",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -122.77322,
+      47.74262
+     ],
+     "text": "GROUND BURSTS",
+     "color": "#FF3B3B",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -122.6535,
+      47.74262
+     ],
+     "text": "HEAVY LOCAL FALLOUT",
+     "color": "#F2B01E",
+     "t": 1.34
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-dc-run",
+   "type": "region",
+   "start": 9.561,
+   "end": 13.703,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -74.1543,
+     39.9811
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -74.1543,
+      39.9811
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 2.07,
+     "center": [
+      -76.1166,
+      39.1703
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 4.14,
+     "center": [
+      -76.8091,
+      38.9451
+     ],
+     "widthKm": 220.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+22:08",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       -68.0,
+       42.0
+      ],
+      [
+       -73.0,
+       40.2
+      ],
+      [
+       -77.0558,
+       38.8719
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 4.14,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "BULAVA",
+     "t": 0.2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON",
+     "t": 2.6
+    },
+    {
+     "at": [
+      -77.0558,
+      38.8719
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "PENTAGON",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c4-dc-air",
+   "type": "city",
+   "start": 13.703,
+   "end": 19.065,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0558,
+     38.8611
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    -77.0558,
+    38.8719
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0558,
+      38.8611
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.79,
+     "center": [
+      -77.0558,
+      38.8611
+     ],
+     "widthKm": 28.24
+    },
+    {
+     "t": 3.58,
+     "center": [
+      -77.0558,
+      38.8611
+     ],
+     "widthKm": 32.56
+    },
+    {
+     "t": 5.36,
+     "center": [
+      -77.0558,
+      38.8611
+     ],
+     "widthKm": 36.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.452,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.8,
+     "angle": 300
+    },
+    {
+     "km": 3.598,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.8,
+     "angle": 80
+    }
+   ],
+   "clock": "T+22:12",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.12503,
+      38.90794
+     ],
+     "text": "FOUR WARHEADS",
+     "color": "#FF3B3B",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -76.95196,
+      38.81785
+     ],
+     "text": "150 KT EACH",
+     "color": "#FFFFFF",
+     "t": 1.62
+    },
+    {
+     "at": [
+      -77.0558,
+      38.92039
+     ],
+     "text": "IN THE AIR",
+     "color": "#FFD23F",
+     "t": 4.0
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-kings",
+   "type": "region",
+   "start": 19.065,
+   "end": 22.401,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -78.9055,
+     31.7009
+    ],
+    "widthKm": 1000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -78.9055,
+      31.7009
+     ],
+     "widthKm": 1000.0
+    },
+    {
+     "t": 1.67,
+     "center": [
+      -81.52,
+      30.8
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 3.34,
+     "center": [
+      -81.52,
+      30.8
+     ],
+     "widthKm": 280.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+24:46",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       -68.0,
+       36.0
+      ],
+      [
+       -81.52,
+       30.8
+      ]
+     ],
+     "t0": 0.1,
+     "t1": 2.22,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.1
+    }
+   ],
+   "burst": {
+    "at": [
+     -81.52,
+     30.8
+    ],
+    "t": 2.22,
+    "km": 12,
+    "fade": 4
+   },
+   "cities": [
+    {
+     "at": [
+      -81.52,
+      30.8
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KINGS BAY, GEORGIA"
+    }
+   ]
+  },
+  {
+   "id": "c4-icbms",
+   "type": "region",
+   "start": 22.401,
+   "end": 24.942,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -100.0,
+     44.0
+    ],
+    "widthKm": 5600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      44.0
+     ],
+     "widthKm": 5600.0
+    },
+    {
+     "t": 1.27,
+     "center": [
+      -99.0,
+      44.0
+     ],
+     "widthKm": 4900.0
+    },
+    {
+     "t": 2.54,
+     "center": [
+      -98.0,
+      44.0
+     ],
+     "widthKm": 4200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+25:18",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "ships": [
+    {
+     "path": [
+      [
+       -60.0,
+       66.0
+      ],
+      [
+       -101.36,
+       48.42
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.54,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "label": "ICBMS",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -70.0,
+       66.0
+      ],
+      [
+       -104.87,
+       41.15
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.54,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -80.0,
+       68.0
+      ],
+      [
+       -95.9145,
+       41.1183
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.54,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -90.0,
+       68.0
+      ],
+      [
+       -111.19,
+       47.5
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.54,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -104.87,
+      41.15
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -95.9145,
+      41.1183
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHICAGO"
+    },
+    {
+     "at": [
+      -83.05,
+      42.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "DETROIT"
+    }
+   ]
+  },
+  {
+   "id": "c4-minot",
+   "type": "region",
+   "start": 24.942,
+   "end": 27.561,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -100.5479,
+     48.6002
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.5479,
+      48.6002
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 1.31,
+     "center": [
+      -100.9539,
+      48.5101
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.62,
+     "center": [
+      -101.36,
+      48.42
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+26:00",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     -101.36,
+     48.42
+    ],
+    "t": 0.12,
+    "km": 14,
+    "fade": 3
+   },
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.61554,
+      48.76234
+     ],
+     "text": "MINOT AFB",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-warren",
+   "type": "region",
+   "start": 27.561,
+   "end": 29.945,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -104.1542,
+     41.3302
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -104.1542,
+      41.3302
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 1.19,
+     "center": [
+      -104.5121,
+      41.2401
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -104.87,
+      41.15
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+26:30",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     -104.87,
+     41.15
+    ],
+    "t": 0.12,
+    "km": 14,
+    "fade": 3
+   },
+   "cities": [
+    {
+     "at": [
+      -104.87,
+      41.15
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -104.21385,
+      41.49234
+     ],
+     "text": "F.E. WARREN AFB",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-offutt",
+   "type": "region",
+   "start": 29.945,
+   "end": 32.531,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -95.199,
+     41.2985
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -95.199,
+      41.2985
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 1.3,
+     "center": [
+      -95.5568,
+      41.2084
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.59,
+     "center": [
+      -95.9145,
+      41.1183
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+26:48",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     -95.9145,
+     41.1183
+    ],
+    "t": 0.12,
+    "km": 14,
+    "fade": 3
+   },
+   "cities": [
+    {
+     "at": [
+      -95.9145,
+      41.1183
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -95.25867,
+      41.46064
+     ],
+     "text": "OFFUTT AFB",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-malm",
+   "type": "region",
+   "start": 32.531,
+   "end": 35.481,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -110.3922,
+     47.6802
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -110.3922,
+      47.6802
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 1.48,
+     "center": [
+      -110.7911,
+      47.5901
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.95,
+     "center": [
+      -111.19,
+      47.5
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+27:24",
+   "clockLabel": "SINCE THE ORDER",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     -111.19,
+     47.5
+    ],
+    "t": 0.12,
+    "km": 14,
+    "fade": 3
+   },
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -110.45868,
+      47.84234
+     ],
+     "text": "MALMSTROM AFB",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-eight",
+   "type": "region",
+   "start": 35.481,
+   "end": 38.691,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -100.0,
+     42.0
+    ],
+    "widthKm": 4300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      42.0
+     ],
+     "widthKm": 4300.0
+    },
+    {
+     "t": 1.75,
+     "center": [
+      -99.0,
+      42.0
+     ],
+     "widthKm": 4950.0
+    },
+    {
+     "t": 3.5,
+     "center": [
+      -98.0,
+      42.0
+     ],
+     "widthKm": 5600.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+27:24",
+   "clockLabel": "LAST IMPACT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -122.72,
+      47.72
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -81.52,
+      30.8
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -104.87,
+      41.15
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -95.9145,
+      41.1183
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.0,
+      49.0
+     ],
+     "text": "ALL LAND INSIDE EIGHT MINUTES",
+     "color": "#FFD23F"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "124 WARHEADS",
+  "IN 8 MINUTES"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
