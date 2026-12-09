@@ -1,0 +1,19 @@
+{
+  "slug": "028-false-alarm-to-real-launch",
+  "title": "A false launch warning is believed: the minutes before a counterstrike, simulated",
+  "t0_utc": "2027-03-09T05:20:00Z",
+  "sources": [
+    {"claim": "Russian ICBM divisions and missile types", "url": "https://thebulletin.org/premium/2025-05/russian-nuclear-weapons-2025/", "publisher": "Bulletin of the Atomic Scientists", "date": "2025-05"},
+    {"claim": "US ICBM wings and silo counts", "url": "https://www.afgsc.af.mil/About/Fact-Sheets/Article/630719/lgm-30g-minuteman-iii", "publisher": "Air Force Global Strike Command"},
+    {"claim": "Blast scaling", "url": "https://nuclearsecrecy.com/nukemap/", "publisher": "NUKEMAP, Alex Wellerstein"}
+  ],
+  "strikes": [
+    {"id": "bar-dc", "launch_name": "Barents Sea (location simulated)", "launch_lat": 72.0, "launch_lon": 35.0, "target_name": "Washington DC and the Pentagon", "target_lat": 38.87, "target_lon": -77.06, "weapon": "R-30 Bulava", "weapon_class": "slbm", "yield_kt": 150, "burst": "air", "warheads": 4, "launch_offset_min": 1, "notes": "hero strike, city close-up; Bulava 150 kt as in 001, research.md A9 for SLBM flight being shorter than ICBM"},
+    {"id": "bar-kingsbay", "launch_name": "Barents Sea (location simulated)", "launch_lat": 72.0, "launch_lon": 35.0, "target_name": "Kings Bay submarine base", "target_lat": 30.8, "target_lon": -81.52, "weapon": "R-30 Bulava", "weapon_class": "slbm", "yield_kt": 150, "burst": "ground", "warheads": 4, "launch_offset_min": 1, "notes": "submarine base, counterforce"},
+    {"id": "okh-bangor", "launch_name": "Sea of Okhotsk (location simulated)", "launch_lat": 55.0, "launch_lon": 150.0, "target_name": "Naval Base Kitsap, Bangor", "target_lat": 47.72, "target_lon": -122.72, "weapon": "R-30 Bulava", "weapon_class": "slbm", "yield_kt": 150, "burst": "ground", "warheads": 4, "launch_offset_min": 1, "notes": "submarine base, counterforce"},
+    {"id": "tat-minot", "launch_name": "Tatishchevo", "launch_lat": 51.67, "launch_lon": 45.58, "target_name": "Minot AFB silo field", "target_lat": 48.42, "target_lon": -101.36, "weapon": "RS-24 Yars", "weapon_class": "icbm", "yield_kt": 300, "burst": "ground", "warheads": 40, "launch_offset_min": 0, "notes": "silo field, research.md A7 (Minuteman III wings)"},
+    {"id": "dom-malm", "launch_name": "Dombarovsky", "launch_lat": 51.09, "launch_lon": 59.84, "target_name": "Malmstrom AFB silo field", "target_lat": 47.5, "target_lon": -111.19, "weapon": "RS-28 Sarmat class", "weapon_class": "icbm", "yield_kt": 800, "burst": "ground", "warheads": 30, "launch_offset_min": 0, "notes": "silo field, research.md A7"},
+    {"id": "tey-warren", "launch_name": "Teykovo", "launch_lat": 56.85, "launch_lon": 40.55, "target_name": "F.E. Warren AFB silo field", "target_lat": 41.15, "target_lon": -104.87, "weapon": "RS-24 Yars", "weapon_class": "icbm", "yield_kt": 300, "burst": "ground", "warheads": 40, "launch_offset_min": 0, "notes": "silo field, research.md A7"},
+    {"id": "nt-offutt", "launch_name": "Nizhny Tagil", "launch_lat": 57.9, "launch_lon": 60.0, "target_name": "Offutt AFB, STRATCOM", "target_lat": 41.1183, "target_lon": -95.9145, "weapon": "RS-24 Yars", "weapon_class": "icbm", "yield_kt": 300, "burst": "ground", "warheads": 2, "launch_offset_min": 0, "notes": "command node"}
+  ]
+}

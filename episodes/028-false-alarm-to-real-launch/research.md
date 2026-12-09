@@ -58,17 +58,50 @@ Compiled 2026-12-09. Every claim the script uses is listed with its sources. Two
 
 ## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+All figures below are from `scenario.computed.json` (engine run 2026-12-09). Everything in this section is a simulation choice, not a prediction. It has not happened. No calendar date is used: the script says "minute zero" and elapsed minutes. `t0_utc` 2027-03-09T05:20Z is only the lighting anchor (00:20 in Washington, 08:20 in Moscow, sun over the Indian Ocean) and is never spoken.
 
-Suggestions from the research desk (suggestions only, not decisions):
+### Escalation logic
 
-- Give the spoofed or mistaken warning no calendar date: use "minute zero" and elapsed minutes, so it cannot read as a prediction or collide with the real dates in the framing check (Sarmat window to 2026-12-10, possible Russian satellite launch in December 2026).
-- Keep the cause generic and clearly invented: a sensor or software fault, or a spoofed feed, as in B3, B4, B5, B7. Do not blame a named real agency for a fictional fault, and do not say a real military warning system has been hacked (A29 was civil apps only).
-- Decision clock: use the engine's flight times for the chosen missile (A9 says about 30 minutes for an ICBM, about half for a submarine launch) and the CRS wording "some analysts estimate under ten minutes" for the leader's time (A11). Do not type the minutes by hand; they come from `scenario.computed.json`.
-- Options for the leader, all real categories: wait for confirmation (Kehler's "Wait. Stop.", A11), launch under attack (A12), or a limited response. Show who has authority (A10) and keep the leader unnamed, no AI likeness.
-- Hero strike: a counterstrike after the false warning is believed. Candidate targets should be real, high-recognition places; casualty figures only from the engine's blast and burn rings, and no death toll unless a published study supplies it.
-- The episode must end on the aftermath of the simulated strike, not on Petrov, Norway or Hawaii. Use the real history in the first three minutes (A14 to A24) and the 2026-11-01 hack (A29) as the bridge.
-- Use scale numbers only with their caveats: about 4,000 deployed warheads worldwide (A4), about 1,500 deployed strategic warheads each by the last treaty counts (A6), 400 US ICBMs (A7).
+- Cause (invented, generic): an early-warning feed on one side shows a few launches from the other side's submarine area and silo fields. It is a fault or a spoofed input; the script never names a real agency, system or country as the cause, and says no real military warning system has been hacked (A29 was civil alert apps only). The warned side is Russia, which the 2024 doctrine text ties to "verified information" on a large-scale launch (A27, interpretations differ, so the script says only that the doctrine allows an answer on warning). Russia is chosen because the history chapters (Petrov A21 to A24, Norway A18 to A20) are Russian-side, and the 2026-11-01 hack bridge (A29/B9) hit both countries. No leader is named, no likeness.
+- Decision clock (simulation choice): the leader has about six minutes from the first alert to the order, inside the CRS "some analysts estimate under 10 minutes" (A11). The six is ours, not a source figure; say "a simulation assumes six minutes". Options shown are the real categories: wait for confirmation (Kehler's "Wait. Stop.", A11), launch on warning (A12), or a limited response. The simulation has the leader believe it. The counter-case is shown honestly: Petrov's reasoning (five missiles is not a first strike, A22) is exactly what does not happen here; do not call that a prediction of how a real leader would act. Authority: one person (A10 for the US; for Russia say only "the leader", no source row).
+- Response: the warned side fires a limited counterforce and decapitation salvo, not a full-arsenal launch: seven groups, 124 warheads, 50.4 Mt in total. That is about a tenth of the deployed pool (A6, A4) and an assumption, not a doctrine. Launch offsets are 0 to 1 minute after minute zero (minute zero is the first launch).
+- The other side sees the launch on its own sensors and, under launch under attack (A12), answers; the script may say this is what the first hour looks like but shows no second-wave strikes (the engine has none; do not invent them).
+
+### Strike groups (engine impact minutes, minutes after minute zero)
+
+| Group | Weapon, yield, warheads | Target | Flight | Impact |
+|---|---|---|---|---|
+| okh-bangor | Bulava SLBM, 150 kt ground, 4 | Naval Base Kitsap, Bangor (submarine base) | 18.8 min | 19.8 |
+| bar-dc (hero) | Bulava SLBM, 150 kt air, 4 | Washington DC and the Pentagon | 21.2 min | 22.2 |
+| bar-kingsbay | Bulava SLBM, 150 kt ground, 4 | Kings Bay (submarine base) | 23.8 min | 24.8 |
+| tat-minot | Yars ICBM, 300 kt ground, 40 | Minot silo field | 26.0 min | 26.0 |
+| tey-warren | Yars ICBM, 300 kt ground, 40 | F.E. Warren silo field | 26.5 min | 26.5 |
+| nt-offutt | Yars ICBM, 300 kt ground, 2 | Offutt AFB (STRATCOM) | 26.8 min | 26.8 |
+| dom-malm | Sarmat class ICBM, 800 kt ground, 30 | Malmstrom silo field | 27.4 min | 27.4 |
+
+Sources for the weapon classes: Bulletin of the Atomic Scientists (Russian nuclear weapons 2025) and AFGSC Minuteman fact sheet, as listed in `scenario.json`; Bulava 150 kt and Yars 300 kt and Sarmat class 800 kt are the same simulation yield choices as episode 001 (not published as deployed values; say "simulated yield"). Launch sites are labelled "(location simulated)" for the submarine areas. The SLBMs fly 18.8 to 23.8 minutes here, not "half of 30" (A9 says sea-launched missiles reach in about half the time from closer to shore; the engine's range is 19 to 24 minutes from the Barents Sea and Okhotsk, so say "under twenty-five minutes" and let the engine numbers lead). ICBMs fly 26.0 to 27.4 minutes, consistent with "about 30 minutes" (A9). The first impact is minute 19.8 and the last 27.4, so the whole salvo lands inside about eight minutes.
+
+### Hero target: one 150-kiloton air burst over Washington (the Pentagon)
+
+Engine numbers for one warhead (the close-up is one warhead, ring by ring; the salvo is four): fireball 0.45 km radius, 20 psi 0.73 km, 5 psi 3.60 km (area 40.7 sq km), third-degree burns 4.91 km, 1 psi 9.74 km, little local fallout (air burst). Washington has `video/public/city/washington.json`. Time: 00:20 local, so the globe is night over the city; flight 21.2 minutes, impact at minute 22.2. Do not say how many people are inside the rings: no population-grid computation exists (D). The air burst is chosen because the target is a city and command nodes; burst height is an engine assumption.
+
+Other close-ups available from the same engine: Offutt 300 kt ground (fireball 0.75 km, 5 psi 3.63 km, burns 6.52 km, 1 psi 9.82 km, heavy local fallout; `omaha.json` exists) and Malmstrom 800 kt (fireball 1.10 km, 5 psi 5.03 km, burns 9.75 km, 1 psi 13.61 km). The ring-by-ring chapter stays on Washington.
+
+### The day after (simulation, only what published models and real data support)
+
+- Fallout: ground bursts at the silo fields, Offutt, Kings Bay and Bangor produce "heavy local fallout" in the engine; the Washington air burst "little local fallout". Direction: the simulation picks a westerly wind (west to east is the prevailing pattern at those latitudes; no wind data row is used, so the script says "if the wind blows from the west"). Fallout from Minot, Malmstrom, F.E. Warren and Offutt then drifts east across the Plains and Midwest; Kings Bay's drifts out over the Atlantic. Do not give plume dimensions or dose figures; the engine has none.
+- Response: the other side's arms (A12, A28) are the only response rows we have. Use them as a question, not a claim: the 1988 launch-notification agreement (A28) existed to prevent exactly this and its current operation is unconfirmed, so the script says only that the notice system "was built for this".
+- What stops working: strike on Washington and Offutt removes the national command locations by definition of the target list (say "the targets include"); alert phones and apps (A29, A14) would carry panic and further false alerts, as Hawaii showed (A15: a 38-minute correction with no cancel procedure). Do not claim EMP, satellite or grid effects: the strikes are surface and low-altitude bursts and the engine models none.
+- Nuclear winter: published studies exist for much larger exchanges; 50.4 Mt is far below them, so make no climate claim for this salvo. Cite a study only if the researcher adds a row.
+
+### What the script must not claim
+
+- That this could be predicted, or that any real warning system, real leader or real country has done or will do this.
+- Any death toll, injured count or population in the rings (D).
+- Six minutes as a source figure (it is a simulation choice inside CRS's under-10-minute analyst estimate, A11).
+- That the false alarm cannot be recalled or that a launch order cannot be cancelled (D, unconfirmed).
+- That the counterstrike is Russia's real plan, or that 124 warheads is a real force posture.
+- Any strike or events after minute 27.4 as engine output.
 
 ## D. Figures the script must NOT use
 
