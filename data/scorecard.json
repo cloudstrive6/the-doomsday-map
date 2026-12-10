@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-09",
-  "latest_snapshot": "2026-12-09",
+  "built": "2026-12-10",
+  "latest_snapshot": "2026-12-10",
   "subscribers": 34,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.041,
-      "n": 18,
+      "median": 0.0403,
+      "n": 19,
       "met": false
     },
     "C2@7d": {
@@ -38,23 +38,23 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 268,
-      "n": 45,
+      "median": 254,
+      "n": 47,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
       "median": 59.73,
-      "n": 45,
+      "n": 47,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0535,
-      "n": 1,
-      "met": true
+      "median": 0.0476,
+      "n": 2,
+      "met": false
     },
     "C2@28d": {
       "label": "Hold at 11%",
@@ -691,8 +691,15 @@
       "publish_at": "2026-11-12T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0156,
+      "impressions": 64
     },
     {
       "episode": "005-russia-one-tactical-nuke-ukraine",
@@ -722,8 +729,15 @@
       "publish_at": "2026-11-12T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0417,
+      "impressions": 408
     },
     {
       "episode": "005-russia-one-tactical-nuke-ukraine",
@@ -753,8 +767,15 @@
       "publish_at": "2026-11-12T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0161,
+      "impressions": 124
     },
     {
       "episode": "005-russia-one-tactical-nuke-ukraine",
@@ -784,8 +805,15 @@
       "publish_at": "2026-11-12T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0115,
+      "impressions": 174
     },
     {
       "episode": "005-russia-one-tactical-nuke-ukraine",
@@ -2890,8 +2918,15 @@
       "publish_at": "2026-12-03T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 13
     },
     {
       "episode": "023-seoul-artillery-shield-north-korea",
@@ -2914,8 +2949,15 @@
       "publish_at": "2026-12-03T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0175,
+      "impressions": 513
     },
     {
       "episode": "024-first-fifteen-minutes-nuclear-warning",
@@ -2938,8 +2980,15 @@
       "publish_at": "2026-12-03T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": 61,
+      "avp": 39.86,
+      "avd": 15,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0405,
+      "impressions": 173
     },
     {
       "episode": "024-first-fifteen-minutes-nuclear-warning",
@@ -2962,8 +3011,15 @@
       "publish_at": "2026-12-03T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-10",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-10",
+      "status": "measured",
+      "views": 114,
+      "avp": 60.35,
+      "avd": 23,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 62
     },
     {
       "episode": "024-first-fifteen-minutes-nuclear-warning",
