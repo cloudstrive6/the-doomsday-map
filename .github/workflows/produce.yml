@@ -51,7 +51,7 @@ jobs:
 
   create:
     needs: check
-    if: ${{ needs.check.outputs.need == 'true' || inputs.force }}
+    if: ${{ github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && (needs.check.outputs.need == 'true' || inputs.force) }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
     outputs:
@@ -103,22 +103,21 @@ jobs:
         run: |
           rm -f .current_episode
           bash pipeline/claude_run.sh claude_create.jsonl 700 "$(cat pipeline/prompts/produce_episode.md)"
-      - name: Install subscription CLI for editorial backup
-        if: steps.author.outputs.quota == 'true'
-        run: npm install --ignore-scripts --global @openai/codex
+      - name: Install relay encryption dependency
+        if: github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && steps.author.outputs.quota == 'true'
+        run: python -m pip install -q cryptography
       - name: Resume packaged work or prepare a reviewed civilian draft
-        if: steps.author.outputs.quota == 'true'
+        if: github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && steps.author.outputs.quota == 'true'
         env:
-          CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
-          CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
+          SUBSCRIPTION_DISPATCH_TOKEN: ${{ secrets.SUBSCRIPTION_DISPATCH_TOKEN }}
         run: |
-          python -m studio notify "Claude reached its limit. Codex editorial backup starting. $RUN_URL" || true
+          env -u SUBSCRIPTION_DISPATCH_TOKEN python -m studio notify "Claude reached its limit. Codex editorial backup starting. $RUN_URL" || true
           rc=0
           python -I pipeline/subscription.py research || rc=$?
           if [ "$rc" = 75 ]; then
-            python -m studio notify "Editorial progress saved. Production gates still pending. No upload. $RUN_URL" || true
+            env -u SUBSCRIPTION_DISPATCH_TOKEN python -m studio notify "Editorial progress saved. Production gates still pending. No upload. $RUN_URL" || true
           elif [ "$rc" != 0 ]; then
-            python -m studio notify "Claude capped and Codex did not finish. Check the backup session and checkpoint. $RUN_URL" || true
+            env -u SUBSCRIPTION_DISPATCH_TOKEN python -m studio notify "Claude capped and Codex did not finish. Check the backup session and checkpoint. $RUN_URL" || true
           fi
           exit "$rc"
       - name: Require completed episode
@@ -185,7 +184,7 @@ jobs:
 
   finish:
     needs: [create, render, shorts]
-    if: ${{ always() && needs.render.result == 'success' }}
+    if: ${{ always() && github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && needs.render.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -244,20 +243,19 @@ jobs:
           rm -f "episodes/$EP/review_final.md"   # never let the gate read a verdict from an earlier render
           echo "$EP" > .current_episode
           bash pipeline/claude_run.sh claude_review.jsonl 120 "$(cat pipeline/prompts/review_final.md)"
-      - name: Install subscription CLI for visual review
-        if: steps.screener.outputs.quota == 'true'
-        run: npm install --ignore-scripts --global @openai/codex
+      - name: Install relay encryption dependency
+        if: github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && steps.screener.outputs.quota == 'true'
+        run: python -m pip install -q cryptography
       - name: Independent read-only Codex review
         id: backup
-        if: steps.screener.outputs.quota == 'true'
+        if: github.repository == 'cloudstrive6/the-doomsday-map' && github.ref == 'refs/heads/master' && steps.screener.outputs.quota == 'true'
         env:
-          CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
-          CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
+          SUBSCRIPTION_DISPATCH_TOKEN: ${{ secrets.SUBSCRIPTION_DISPATCH_TOKEN }}
         run: |
           rm -f "episodes/$EP/review_final.md"
-          python -m studio notify "Claude capped. Independent Codex review starting. $RUN_URL" || true
+          env -u SUBSCRIPTION_DISPATCH_TOKEN python -m studio notify "Claude capped. Independent Codex review starting. $RUN_URL" || true
           python -I pipeline/subscription.py review || {
-            python -m studio notify "Backup review incomplete. Upload held. $RUN_URL" || true
+            env -u SUBSCRIPTION_DISPATCH_TOKEN python -m studio notify "Backup review incomplete. Upload held. $RUN_URL" || true
             exit 1
           }
       - name: Gate

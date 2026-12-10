@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import subscription as sub
@@ -50,7 +50,39 @@ class TestFallback(unittest.TestCase):
             build.assert_not_called()
         self.assertEqual(Path(".current_episode").read_text().strip(), self.ep.name)
 
-    def test_no_login(self):
+    def test_private_dispatch(self):
+        worker = Mock()
+        worker.ask.return_value = " acknowledgment \n"
+        with patch.dict(sys.modules, private_relay=worker), patch.dict(
+                os.environ, SUBSCRIPTION_DISPATCH_TOKEN="offline-test", clear=True):
+            self.assertEqual(sub.call("smoke"), "acknowledgment")
+            worker.ask.assert_called_once_with("smoke", images=(), search=False, timeout=360)
+            images = [Path("sheet_01.png")]
+            sub.call("review", images)
+            worker.ask.assert_called_with("review", images=images, search=False, timeout=360)
+            sub.call("verify facts", search=True)
+            worker.ask.assert_called_with("verify facts", images=(), search=True, timeout=360)
+
+    def test_relay_failure_is_closed(self):
+        worker = Mock()
+        worker.ask.side_effect = ["   ", RuntimeError("worker unavailable")]
+        with patch.dict(sys.modules, private_relay=worker), patch.dict(
+                os.environ, SUBSCRIPTION_DISPATCH_TOKEN="offline-test", clear=True):
+            for _ in range(2):
+                with self.assertRaises(RuntimeError):
+                    sub.call("review")
+        self.assertFalse((self.ep / "review_final.md").exists())
+
+    def test_growth_is_advisory(self):
+        Path("data").mkdir()
+        Path("data/scorecard.md").write_text("Example scorecard")
+        with patch.object(sub, "call", return_value="# Growth review\n" + "Example observations. " * 10) as relay:
+            self.assertEqual(sub.growth(), 0)
+            self.assertIn("Example scorecard", relay.call_args.args[0])
+        self.assertEqual(len(list(Path("data/insights").glob("*-subscription.md"))), 1)
+        self.assertFalse(Path("data/ideas.md").exists())
+
+    def test_missing_dispatch(self):
         with patch.dict(os.environ, {}, clear=True), self.assertRaises(RuntimeError):
             sub.call("test")
 
