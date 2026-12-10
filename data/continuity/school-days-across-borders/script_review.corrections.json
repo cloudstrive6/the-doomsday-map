@@ -1,11 +1,18 @@
 {
   "findings": [
-    "p03 makes a claim about the euro’s specific first use, while the sources establish its initial uses as categories. [Council of the EU](https://www.consilium.europa.eu/en/euro-at-25/)",
-    "The cited English translation of Latvia’s General Education Law was valid only through 8 September 2026, before the stated review date of 10 December 2026. The Latvian text and document regulation supplied updated evidence for the review. [English translation](https://likumi.lv/ta/en/id/20243-general-education-law), [Latvian text](https://m.likumi.lv/ta/id/20243)",
-    "The Latvian ministry report cited for A14 explicitly derives the 40-minute lesson from the same law cited alongside it, so the pair provides one underlying authority for that figure. [Latvian ministry report](https://www.izm.gov.lv/lv/media/23907/download?attachment=#page=27)",
-    "The SKVC page cited for A20 discusses programme evaluation and does not substantiate the practice of assessing individual primary pupils without marks. The Lithuanian education ministry directly supports that practice. [SKVC](https://skvc.lrv.lt/en/education-in-lithuania/general-education/), [Lithuanian education ministry](https://smsm.lrv.lt/en/sector-activities/education_1/primary/)",
-    "The exact cited Estonian law PDF returned a JavaScript access page on direct open, so verification of the Estonian school rules also used other versions in the official register. [Cited PDF](https://www.riigiteataja.ee/en/tolge/pdf/501092025002), [Official register text](https://www.riigiteataja.ee/en/akt/519012026006)"
+    "Some cited pages could be read only through hosted search extracts or companion sources. Full direct verification of every citation remains incomplete.",
+    "The source pairs do not uniformly provide independent corroboration. The Council’s cash-launch account cites the ECB, and the national portal and ministry summaries describe the same statutory rules.",
+    "p04 leaves the twelve-country scope of the 2002 cash launch unstated. In a Baltic documentary, that omission can blur the distinction between the initial launch and the three later Baltic changeovers.",
+    "p07 adds an unsupported generalization about when children encounter letters and numbers and includes a reference to songs outside the requested scope.",
+    "p08 and p09 add judgments about growing independence and a steady school path that the cited programme structures do not establish.",
+    "p10 and p12 present opening-day customs and bell practices as documented general routines, while the sources establish the calendar and time rules.",
+    "p17 calls the standard a single measure, and p26 gives it categorically. Latvian law also provides for a 30-minute lesson before national holidays.",
+    "p18 and p41 infer a policy purpose from workload limits. The cited provisions establish lesson counts and do not establish that purpose or the elapsed length of a school day.",
+    "p30 omits the lesson-duration references needed for its closing comparison.",
+    "p35 leaves the requirement to pass the examinations implicit.",
+    "p43 leaves the destination and basis of its primary-school comparison ambiguous, and p44 carries the fictional chronology into a real-data paragraph without restating its status.",
+    "p47 conflates three national comparisons into two classrooms and uses lengths of childhood for differences in school programme structure."
   ],
-  "rejected": "f47c1d1269af4344e828150d8b17b1da0cd942a4a943103bc1be7fd75989c93d",
-  "round": 1
+  "rejected": "1f84a91a0defbaa97d691ab6fb7c811d5a2b9317004becbaf7bde7862bdf50ac",
+  "round": 2
 }
