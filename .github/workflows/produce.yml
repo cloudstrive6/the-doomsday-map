@@ -60,7 +60,6 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      ANTHROPIC_API_KEY_BACKUP: ${{ secrets.ANTHROPIC_API_KEY }}
       GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -100,9 +99,21 @@ jobs:
           key: create-${{ github.run_id }}
           restore-keys: create-
       - name: "Agents: research, scenario, script, narration, shot list, packaging"
+        id: author
         run: |
           rm -f .current_episode
           bash pipeline/claude_run.sh claude_create.jsonl 700 "$(cat pipeline/prompts/produce_episode.md)"
+      - name: Install subscription CLI for background research
+        if: steps.author.outputs.quota == 'true'
+        run: npm install --ignore-scripts --global @openai/codex
+      - name: Resume packaged work or collect preliminary civilian background
+        if: steps.author.outputs.quota == 'true'
+        env:
+          CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
+          CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
+        run: python -I pipeline/subscription.py research
+      - name: Require completed episode
+        run: |
           test -s .current_episode || { python -m studio notify "Doomsday Map: the agents did not finish an episode. $RUN_URL"; exit 1; }
       - id: ep
         name: Episode id and final staging
@@ -172,7 +183,6 @@ jobs:
       EP: ${{ needs.create.outputs.ep }}
       GH_TOKEN: ${{ github.token }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      ANTHROPIC_API_KEY_BACKUP: ${{ secrets.ANTHROPIC_API_KEY }}
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
@@ -220,15 +230,27 @@ jobs:
           python -m studio review-frames "$EP"
           python -m studio stage "$EP" rendered --note "$RUN_URL"
       - name: Final screener
+        id: screener
         run: |
           rm -f "episodes/$EP/review_final.md"   # never let the gate read a verdict from an earlier render
           echo "$EP" > .current_episode
           bash pipeline/claude_run.sh claude_review.jsonl 120 "$(cat pipeline/prompts/review_final.md)"
+      - name: Install subscription CLI for visual review
+        if: steps.screener.outputs.quota == 'true'
+        run: npm install --ignore-scripts --global @openai/codex
+      - name: Independent read-only Codex review
+        id: backup
+        if: steps.screener.outputs.quota == 'true'
+        env:
+          CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
+          CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
+        run: |
+          rm -f "episodes/$EP/review_final.md"
+          python -I pipeline/subscription.py review
       - name: Gate
         id: gate
-        # Runs even if the final screener crashed (no review_final.md = a closed gate = a hold), so the episode can
-        # never sit at "rendered" and be handed back to CI forever.
-        if: ${{ !cancelled() && steps.join.outcome == 'success' }}
+        # Subscription outages must not use either editorial hold or authorize an upload.
+        if: ${{ !cancelled() && steps.join.outcome == 'success' && (steps.screener.outputs.quota != 'true' || steps.backup.outcome == 'success') }}
         run: |
           if python -m studio gate "$EP"; then
             python -m studio stage "$EP" qc_passed

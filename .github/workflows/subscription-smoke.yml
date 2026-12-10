@@ -1,0 +1,44 @@
+name: Subscription fallback smoke test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: produce
+  cancel-in-progress: false
+jobs:
+  smoke:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: pipeline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test subscription routing offline
+        run: python -I pipeline/test_subscription.py
+      - id: simulated
+        name: Simulate an explicit Claude subscription limit
+        run: |
+          printf '%s\n' '{"type":"result","is_error":true,"result":"Usage limit reached"}' > "$RUNNER_TEMP/quota.jsonl"
+          python -I pipeline/subscription.py classify "$RUNNER_TEMP/quota.jsonl" 1
+      - name: Install the same CLI as production
+        run: npm install --ignore-scripts --global @openai/codex
+      - name: Check dedicated subscription without research or publishing
+        env:
+          QUOTA: ${{ steps.simulated.outputs.quota }}
+          CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
+        run: |
+          test "$QUOTA" = true
+          python -I - <<'PY'
+          import sys
+          sys.path.insert(0, "pipeline")
+          import subscription
+          if subscription.call("Reply with exactly DOOMSDAY_SUBSCRIPTION_OK") != "DOOMSDAY_SUBSCRIPTION_OK":
+              raise SystemExit("Unexpected acknowledgment")
+          print("Confirmed quota routing and ChatGPT subscription login.")
+          PY
