@@ -74,13 +74,10 @@ def hold(ep: Path, run_url: str = "") -> str:
 
 
 def queue() -> dict:
-    from .youtube import _parse_utc, taken_slots
-    cfg = load_config()["schedule"]
-    now = dt.datetime.now(dt.timezone.utc)
-    queued = sum(1 for t in taken_slots() if _parse_utc(t) > now)
-    wip = [d.name for d in in_progress()]
-    target = int(cfg.get("episodes_ahead", 2))
-    return {"queued": queued, "target": target, "in_progress": wip, "need": bool(wip) or queued < target}
+    from .youtube import queue_status
+    result = queue_status()
+    result["need"] = result.pop("need_episode")
+    return result
 
 
 def slot() -> dt.datetime:
@@ -318,9 +315,19 @@ def gate(ep: Path) -> bool:
 
 def upload_all(ep: Path) -> dict:
     from .shorts import publish
-    from .youtube import upload_episode
-    when = slot()
-    meta = upload_episode(ep, publish_at_override=iso(when))
+    from .youtube import _live_times, _parse_utc, upload_episode
+    previous = json.loads((ep / "metadata.json").read_text(encoding="utf-8"))
+    if previous.get("youtube_id"):
+        # After an interrupted upload, keep the original long slot for all remaining Shorts.
+        meta = previous
+    else:
+        meta = upload_episode(ep, publish_at_override=iso(slot()))
+    when = _parse_utc(meta["publish_at"])
+    vid = meta["youtube_id"]
+    if when > dt.datetime.now(dt.timezone.utc):
+        actual = _live_times([vid]).get(vid)
+        if not actual or _parse_utc(actual) != when:
+            raise RuntimeError("YouTube did not confirm the long episode slot. Keep receipt and reconcile before Shorts.")
     out = {"long": {k: meta.get(k) for k in ("youtube_id", "publish_at", "url", "upload_warnings")}}
     if (ep / "shorts.json").exists():
         out["shorts"] = publish(ep, shorts_times(when))

@@ -73,11 +73,11 @@ schedule:
   publish_time: "19:00"          # New York; 13:00 NZDT next day
   publish_days: [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
   review_window_days: 0.25    # uploads go private with publishAt at least 6 h ahead (no human review since 2026-11-05)
-  episodes_ahead: 2
+  episodes_ahead: 7          # unique upcoming New York release dates
   launch:
     episodes: 2               # launch phase ended after episode 002
     publish_days: [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
-    queue_target: 1
+    queue_target: 7
   human_review: false         # Bryce, 2026-11-05: no approval step; review agents and QC gate quality, production runs in the cloud
 
 youtube:

@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q PyYAML tzdata
+      - run: pip install -q PyYAML tzdata google-api-python-client google-auth
       - id: q
         run: python -m studio queue --github-output
 
@@ -103,15 +103,24 @@ jobs:
         run: |
           rm -f .current_episode
           bash pipeline/claude_run.sh claude_create.jsonl 700 "$(cat pipeline/prompts/produce_episode.md)"
-      - name: Install subscription CLI for background research
+      - name: Install subscription CLI for editorial backup
         if: steps.author.outputs.quota == 'true'
         run: npm install --ignore-scripts --global @openai/codex
-      - name: Resume packaged work or collect preliminary civilian background
+      - name: Resume packaged work or prepare a reviewed civilian draft
         if: steps.author.outputs.quota == 'true'
         env:
           CODEX_AUTH_DOOMSDAY: ${{ secrets.CODEX_AUTH_DOOMSDAY }}
           CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
-        run: python -I pipeline/subscription.py research
+        run: |
+          python -m studio notify "Claude reached its limit. Codex editorial backup starting. $RUN_URL" || true
+          rc=0
+          python -I pipeline/subscription.py research || rc=$?
+          if [ "$rc" = 75 ]; then
+            python -m studio notify "Editorial progress saved. Production gates still pending. No upload. $RUN_URL" || true
+          elif [ "$rc" != 0 ]; then
+            python -m studio notify "Claude capped and Codex did not finish. Check the backup session and checkpoint. $RUN_URL" || true
+          fi
+          exit "$rc"
       - name: Require completed episode
         run: |
           test -s .current_episode || { python -m studio notify "Doomsday Map: the agents did not finish an episode. $RUN_URL"; exit 1; }
@@ -246,11 +255,15 @@ jobs:
           CODEX_AUTH_WRITE_TOKEN: ${{ secrets.CODEX_AUTH_WRITE_TOKEN }}
         run: |
           rm -f "episodes/$EP/review_final.md"
-          python -I pipeline/subscription.py review
+          python -m studio notify "Claude capped. Independent Codex review starting. $RUN_URL" || true
+          python -I pipeline/subscription.py review || {
+            python -m studio notify "Backup review incomplete. Upload held. $RUN_URL" || true
+            exit 1
+          }
       - name: Gate
         id: gate
         # Subscription outages must not use either editorial hold or authorize an upload.
-        if: ${{ !cancelled() && steps.join.outcome == 'success' && (steps.screener.outputs.quota != 'true' || steps.backup.outcome == 'success') }}
+        if: ${{ !cancelled() && steps.join.outcome == 'success' && steps.screener.outcome == 'success' && (steps.screener.outputs.quota != 'true' || steps.backup.outcome == 'success') }}
         run: |
           if python -m studio gate "$EP"; then
             python -m studio stage "$EP" qc_passed
@@ -268,6 +281,7 @@ jobs:
       - name: Upload and schedule (long video and Shorts)
         if: ${{ steps.gate.outputs.open == 'true' && !inputs.skip_upload }}
         run: |
+          set -o pipefail
           python -m studio upload-all "$EP" | tee upload.json
           python -m studio notify "Doomsday Map: $(python -c "import json;m=json.load(open('episodes/$EP/metadata.json',encoding='utf-8'));print(m['title'],'|',m.get('url'),'| public',m.get('publish_at'))")"
       - name: Save state

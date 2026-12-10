@@ -110,50 +110,113 @@ def in_launch_phase(uploaded_count: int | None = None) -> bool:
     return n < int(launch.get("episodes", 0))
 
 
-def next_publish_slot(taken: list[str] | None = None) -> dt.datetime:
-    """Next free publish slot >= review_window_days away. Launch phase (first N uploads): every launch day;
-    afterwards: the weekly publish_days."""
+def _calendar(now: dt.datetime, count: int):
     from zoneinfo import ZoneInfo
     cfg = load_config()["schedule"]
     tz = ZoneInfo(cfg["timezone"])
     days = {"Mon": 0, "Tue": 1, "Wed": 2, "Thu": 3, "Fri": 4, "Sat": 5, "Sun": 6}
-    taken = list(taken or [])
-    launch = in_launch_phase(len(taken))
-    wanted = {days[d] for d in (cfg["launch"]["publish_days"] if launch else cfg["publish_days"])}
+    phase = cfg["launch"] if in_launch_phase(count) else cfg
+    wanted = {days[d] for d in phase["publish_days"]}
     hh, mm = map(int, cfg["publish_time"].split(":"))
-    earliest = dt.datetime.now(tz) + dt.timedelta(days=cfg["review_window_days"])
-    used = {_parse_utc(t) for t in taken}
-    d = earliest.date()
-    for _ in range(400):
-        cand = dt.datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz)
-        if cand.weekday() in wanted and cand >= earliest and cand.astimezone(dt.timezone.utc) not in used:
-            return cand
-        d += dt.timedelta(days=1)
+    start = now.astimezone(tz).date()
+    for offset in range(400):
+        d = start + dt.timedelta(days=offset)
+        if d.weekday() in wanted:
+            yield dt.datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz)
+
+
+def _earliest(now):
+    return now.astimezone(dt.timezone.utc) + dt.timedelta(days=load_config()["schedule"]["review_window_days"])
+
+
+def next_publish_slot(taken: list[str] | None = None, *, now=None) -> dt.datetime:
+    """Reserve at most one long episode per channel-local date, even if a booking moved."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(load_config()["schedule"]["timezone"])
+    taken = taken_slots() if taken is None else taken
+    used = {_parse_utc(t).astimezone(tz).date() for t in taken}
+    now = now or dt.datetime.now(dt.timezone.utc)
+    earliest = _earliest(now)
+    for candidate in _calendar(now, len(taken)):
+        if candidate >= earliest and candidate.date() not in used:
+            return candidate
     raise RuntimeError("no publish slot found")
 
 
-def queue_status() -> dict:
-    """How many episodes are scheduled but not yet public, and whether production should make another."""
-    from .pipeline import DONE, get_stage
+def _live_times(ids):
+    """Only request status for known long-form uploads. An API error must halt the check."""
+    if not ids:
+        return {}
+    api = yt()
+    times = {}
+    for start in range(0, len(ids), 50):
+        batch = ids[start:start+50]
+        items = api.videos().list(part="status", id=",".join(batch)).execute()["items"]
+        for item in items:
+            state = item["status"]
+            if (state.get("privacyStatus") == "private" and state.get("publishAt")
+                    and state.get("uploadStatus") not in ("deleted", "failed", "rejected")):
+                times[item["id"]] = state["publishAt"]
+    return times
+
+
+def _bookings(now, live):
+    from .pipeline import get_stage
+    receipts = {}
+    for path in sorted((ROOT / "episodes").glob("*/metadata.json")):
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        vid = meta.get("youtube_id")
+        if not vid:
+            continue
+        if vid in receipts:
+            raise RuntimeError("One YouTube upload appears on multiple episode records. Reconcile before scheduling.")
+        if not meta.get("publish_at"):
+            raise RuntimeError("Upload missing its booking timestamp. Reconcile before scheduling.")
+        receipts[vid] = (meta["publish_at"], get_stage(path.parent) == "uploaded")
+    times = _live_times(list(receipts)) if live else {}
+    reserved, approved = [], []
+    for vid, (saved, done) in receipts.items():
+        if live and _parse_utc(saved) > now and vid not in times:
+            raise RuntimeError("A future booking was not confirmed by YouTube. Reconcile before scheduling.")
+        when = times.get(vid, saved)
+        reserved.append(when)
+        if done and _parse_utc(when) > now:
+            approved.append(when)
+    return reserved, approved
+
+
+def queue_status(*, now=None, live=None) -> dict:
+    """Cover consecutive daily release dates. Do not mask gaps with later bookings."""
+    from .pipeline import in_progress
+    from zoneinfo import ZoneInfo
     cfg = load_config()["schedule"]
-    now = dt.datetime.now(dt.timezone.utc)
-    taken = taken_slots()
-    queued = sum(1 for t in taken if _parse_utc(t) > now)
-    in_progress = [d.name for d in sorted((ROOT / "episodes").iterdir())
-                   if d.is_dir() and (d / "status.json").exists() and get_stage(d) not in DONE]
+    tz = ZoneInfo(cfg["timezone"])
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if live is None:
+        live = os.environ.get("GITHUB_ACTIONS") == "true"
+    taken, confirmed = _bookings(now, live)
+    dates = {_parse_utc(t).astimezone(tz).date() for t in confirmed}
     launch = in_launch_phase(len(taken))
-    target = int(cfg["launch"]["queue_target"]) if launch else int(cfg.get("episodes_ahead", 1))
-    return {"uploaded_total": len(taken), "queued": queued, "target": target, "phase": "launch" if launch else "weekly",
-            "in_progress": in_progress, "need_episode": bool(in_progress) or queued < target}
+    target = int(cfg["launch"]["queue_target"]) if launch else int(cfg["episodes_ahead"])
+    earliest = _earliest(now)
+    horizon = []
+    for candidate in _calendar(now, len(taken)):
+        if candidate >= earliest or candidate.date() in dates:
+            horizon.append(candidate.date())
+        if len(horizon) >= target:
+            break
+    if len(horizon) != target:
+        raise RuntimeError("Invalid queue horizon")
+    gaps = [str(d) for d in horizon if d not in dates]
+    wip = [ep.name for ep in in_progress()]
+    return {"uploaded_total": len(taken), "queued": target - len(gaps), "target": target,
+            "phase": "launch" if launch else "weekly", "in_progress": wip,
+            "need_episode": bool(wip or gaps), "missing_dates": gaps,
+            "verification": "youtube" if live else "local-ledger"}
 
 
 def taken_slots() -> list[str]:
-    out = []
-    for m in (ROOT / "episodes").glob("*/metadata.json"):
-        j = json.loads(m.read_text(encoding="utf-8"))
-        if j.get("publish_at") and j.get("youtube_id"):
-            out.append(j["publish_at"])
-    return out
+    return _bookings(dt.datetime.now(dt.timezone.utc), os.environ.get("GITHUB_ACTIONS") == "true")[0]
 
 
 # ------------------------------------------------------------------ upload

@@ -20,7 +20,9 @@ jobs:
         with:
           node-version: "22"
       - name: Test subscription routing offline
-        run: python -I pipeline/test_subscription.py
+        run: |
+          python -I pipeline/test_subscription.py
+          python -I pipeline/test_editorial.py
       - id: simulated
         name: Simulate an explicit Claude subscription limit
         run: |

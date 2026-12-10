@@ -35,32 +35,20 @@ class TestFallback(unittest.TestCase):
         self.ep = Path("episodes/031-sample")
         self.ep.mkdir(parents=True)
 
-    def stage(self, stage, note=""):
-        (self.ep / "status.json").write_text(json.dumps(dict(stage=stage, history=[dict(note=note)])))
-
-    def test_resume(self):
-        self.stage("packaged")
-        with self.assertRaises(FileNotFoundError):
-            sub.pending()
-        for filename in ("script_review.md", "visual_review.md", "thumb_review.md", "metadata.json"):
-            (self.ep / filename).write_text("ok")
-        self.assertEqual(sub.research(), 0)
-        self.assertEqual(Path(".current_episode").read_text().strip(), self.ep.name)
-
-    def test_held(self):
-        self.stage("shotlisted", "held back 1 of 2")
-        with self.assertRaises(RuntimeError):
-            sub.pending()
-
-    def test_background_is_idempotent(self):
-        self.stage("idea")
-        (self.ep / "brief.md").write_text("Example")
-        with patch.object(sub, "call", return_value="https://a.org https://b.org https://c.org") as call:
+    def test_editorial_is_held(self):
+        with patch("editorial.build") as build:
             self.assertEqual(sub.research(), 75)
-            self.assertEqual(sub.research(), 75)
-            call.assert_called_once()
-            self.assertTrue(call.call_args.kwargs["search"])
+            build.assert_called_once_with(sub.call)
         self.assertFalse(Path(".current_episode").exists())
+
+    def test_existing_package_keeps_its_place(self):
+        (self.ep / "status.json").write_text(json.dumps({"stage":"packaged","history":[{"note":"checked"}]}))
+        for f in ("script_review.md", "visual_review.md", "thumb_review.md", "metadata.json"):
+            (self.ep / f).write_text("PASS")
+        with patch("editorial.build") as build:
+            self.assertEqual(sub.research(), 0)
+            build.assert_not_called()
+        self.assertEqual(Path(".current_episode").read_text().strip(), self.ep.name)
 
     def test_no_login(self):
         with patch.dict(os.environ, {}, clear=True), self.assertRaises(RuntimeError):
