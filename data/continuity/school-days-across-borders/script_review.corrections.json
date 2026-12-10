@@ -1,0 +1,11 @@
+{
+  "findings": [
+    "p03 makes a claim about the euro’s specific first use, while the sources establish its initial uses as categories. [Council of the EU](https://www.consilium.europa.eu/en/euro-at-25/)",
+    "The cited English translation of Latvia’s General Education Law was valid only through 8 September 2026, before the stated review date of 10 December 2026. The Latvian text and document regulation supplied updated evidence for the review. [English translation](https://likumi.lv/ta/en/id/20243-general-education-law), [Latvian text](https://m.likumi.lv/ta/id/20243)",
+    "The Latvian ministry report cited for A14 explicitly derives the 40-minute lesson from the same law cited alongside it, so the pair provides one underlying authority for that figure. [Latvian ministry report](https://www.izm.gov.lv/lv/media/23907/download?attachment=#page=27)",
+    "The SKVC page cited for A20 discusses programme evaluation and does not substantiate the practice of assessing individual primary pupils without marks. The Lithuanian education ministry directly supports that practice. [SKVC](https://skvc.lrv.lt/en/education-in-lithuania/general-education/), [Lithuanian education ministry](https://smsm.lrv.lt/en/sector-activities/education_1/primary/)",
+    "The exact cited Estonian law PDF returned a JavaScript access page on direct open, so verification of the Estonian school rules also used other versions in the official register. [Cited PDF](https://www.riigiteataja.ee/en/tolge/pdf/501092025002), [Official register text](https://www.riigiteataja.ee/en/akt/519012026006)"
+  ],
+  "rejected": "f47c1d1269af4344e828150d8b17b1da0cd942a4a943103bc1be7fd75989c93d",
+  "round": 1
+}
