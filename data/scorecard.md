@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 34 (target 50 by 2026-12-10)
+Subscribers: 35 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -216,9 +216,9 @@ Subscribers: 34 (target 50 by 2026-12-10)
 | 023 | 6RpNieumRy4 | 28 | due 2026-12-30 | - | - | - |
 | 023 | YoJLw7YgO5s | 7 | measured | - | - | - |
 | 023 | YoJLw7YgO5s | 28 | due 2026-12-31 | - | - | - |
-| 024 | ZaN9cA2RaUM | 7 | measured | 61 | 40% | 15 |
+| 024 | ZaN9cA2RaUM | 7 | measured | 61 | 41% | 16 |
 | 024 | ZaN9cA2RaUM | 28 | due 2026-12-31 | - | - | - |
-| 024 | SFcVOoVj48s | 7 | measured | 114 | 60% | 23 |
+| 024 | SFcVOoVj48s | 7 | measured | 114 | 62% | 24 |
 | 024 | SFcVOoVj48s | 28 | due 2026-12-31 | - | - | - |
 | 024 | MgmNgFHroSQ | 7 | due 2026-12-11 | - | - | - |
 | 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
