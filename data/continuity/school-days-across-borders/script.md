@@ -1,153 +1,117 @@
-# A School Year With Two Doors
+# A School Year in Two Classrooms
 
-## Opening [SIMULATION]
+## A page in the notebook [SIMULATION]
 
-A lunchbox sits on a new desk. This is a simulation and it has not happened. [A5]
+A child smooths a folded page in a school notebook. This is a simulation and it has not happened. In our story, a crisis in the Baltic region splits one school year between Estonia and Latvia. We follow one family through that change. [A2, A12]
 
-In this imagined year an unnamed family carries unfinished notebooks from one Baltic classroom into another. No real household is named. No child is identified. The move is only a teaching device for looking at ordinary school rules. [A5]
+## A shared currency [REAL HISTORY]
 
-## Shared history [REAL HISTORY]
+Estonia, Latvia and Lithuania joined the European Union on the first of May, two thousand four. All three joined on the same date. Their adoption of the euro came later, and each country made that change in a different year. [B3, B4, B5, B6]
 
-Civilian money arrived in stages long before any invented schoolbag crossed a classroom door. The euro launched as a currency for accounting and for noncash payments on the first of January, nineteen ninety-nine. [B1]
+The euro had already been in use for several years by then. It launched on the first of January, nineteen ninety-nine, for accounting and noncash payments. That first date marks the beginning of the currency's use for those purposes. [B1, B2]
 
-Euro banknotes and coins first entered circulation on the first of January, two thousand two. Families met the new coins in shops, in coat pockets, and on kitchen tables, in ordinary daily life. [B2]
+Euro banknotes and coins entered circulation on the first of January, two thousand two. That initial cash launch covered twelve countries. Estonia, Latvia and Lithuania each changed over to the euro on its own later date. [B2, B4, B5, B6]
 
-Estonia, Latvia, and Lithuania joined the European Union on the first of May, two thousand four. That date belongs to public civic history, and it sits behind the fictional classroom that follows. [B3]
+Estonia adopted the euro on the first of January, two thousand eleven. Latvia followed on the first of January, two thousand fourteen. Lithuania adopted it on the first of January, two thousand fifteen. Each date belongs to a separate national changeover. [B4, B5, B6]
 
-Estonia adopted the euro on the first of January, two thousand eleven. Latvia adopted the euro on the first of January, two thousand fourteen. Lithuania adopted the euro on the first of January, two thousand fifteen. [B4, B5, B6]
+## Starting school [REAL DATA]
 
-## How school is built [REAL DATA]
+Estonia and Latvia both place the usual start of school around age seven. In Estonia, seven is the usual starting age for primary education. In Latvia, children normally begin basic education in the calendar year they turn seven. [A1, A10]
 
-School, too, is organised in public rules. In Estonia, the usual starting age for primary education is seven. A child meets letters, songs, and numbers after those early years at home or in pre-school care. [A1]
+Latvia also requires pre-primary education at ages five and six. That requirement comes before the usual entry into basic education. So the age for starting basic school tells us about one stage of the system. The pre-primary requirement tells us about an earlier one. [A10, A11]
 
-Estonia's standard basic school curriculum takes nine years. Estonia groups basic schooling into three stages covering grades one to three, four to six, and seven to nine. The stages mark growing independence inside one system. [A2, A3]
+Estonia's standard basic school curriculum lasts nine years. It groups those years into three stages. The first covers grades one through three, the second covers grades four through six, and the third covers grades seven through nine. [A2, A3]
 
-After those nine years, Estonia's standard period of general upper secondary study is three years. The path is long and steady, and it sits inside the public organisation of general education. [A4]
+Latvia's general basic education programme also runs from grade one through grade nine. A fourth-grade pupil is therefore within general basic education in Latvia, and within the second stage of basic school in Estonia. Those are descriptions of where the grade sits in each system. [A3, A12]
 
-In Estonia, the school year starts on the first of September. Flowers, new shoes, and a clean timetable belong to that opening day in the public school calendar, year after year. [A5]
+## The first classroom [REAL DATA]
 
-## A September morning [SIMULATION]
+The Estonian school year starts on the first of September. A school week has up to five school days. Those rules give the start of the school year and the maximum number of school days in a week. [A5, A7]
 
-Picture a first morning in this simulation. A coat hangs by a hook. The calendar still names September, because that is when the Estonian year begins. This scene is invented and it has not happened. [A5]
+## The first classroom [SIMULATION]
 
-## A September morning [REAL DATA]
+In our fictional classroom in Estonia, the child is in fourth grade. During a maths lesson, the class draws rectangles on squared paper. The child moves a pencil along the edges, then writes a small number beside each side. [A3, A6]
 
-Estonia uses forty-five minutes as the standard length of a school lesson. An Estonian school week has up to five school days. Time is measured in short bells and a weekday rhythm. [A6, A7]
+## The first classroom [REAL DATA]
 
-Estonia sets a maximum weekly workload of twenty lessons for first-grade pupils in basic school. The standard class-size limit in Estonian basic schools is twenty-four pupils, with exceptions permitted. [A8, A9]
+In Estonia, the standard length of a school lesson is forty-five minutes. Basic school also has a standard class-size limit of twenty-four pupils, with exceptions permitted. One rule describes the length of a lesson. The other concerns the size of a class. [A6, A9]
 
-## A September morning [SIMULATION]
+## The first classroom [SIMULATION]
 
-In the imagined room, twenty-four chairs would already feel complete. A first-grade week is built from at most twenty short lessons. The chairs are a picture. The workload comes from the public rules. [A8, A9]
+At home in the story, the rectangle comes out again. An adult sets a piece of toast on a plate, and the child traces its edges in the air. The example lasts just long enough for the toast to cool. [A3, A6]
 
-## Neighbour classrooms [REAL DATA]
+## The first classroom [REAL DATA]
 
-A short distance away, another public system begins at a similar age. Children in Latvia normally begin basic education in the calendar year they turn seven. Latvia requires children aged five and six to attend pre-primary education. [A10, A11]
+For first grade in Estonian basic school, the maximum weekly workload is twenty lessons. That is a weekly count for a particular grade. The child in our story is in fourth grade, which sits in the next stage of Estonia's basic school curriculum. [A3, A8]
 
-Latvia's general basic education programme covers grades one to nine. Latvia's general secondary education programme covers grades ten to twelve. Nine years of basic study, then three years of general secondary study, form the ordinary ladder. [A12, A13]
+## Between classrooms [SIMULATION]
 
-A standard lesson in Latvia's basic education programme lasts forty minutes. That length is described in school law and restated in ministry materials, a single public measure of class time. [A14]
+Partway through the fictional year, the family starts sorting the schoolwork already done in Estonia. Some pages are loose. Others are still in the notebook. The child keeps the rectangle because the little numbers make sense even when the page is upside down. [A3, A12]
 
-Latvia caps the first-grade basic education workload at twenty-two lessons per week. Latvia caps the ordinary school day at five lessons in grades one to three. Early days stay short by design. [A15, A16]
+In the story, the child continues fourth grade in Latvia. On the first afternoon in the new classroom, the notebook stays closed for a while. The child watches a classmate draw a rectangle, then opens the notebook to the page from Estonia. [A3, A12]
 
-Pupils who successfully complete Latvia's general basic education programme receive a certificate and a record of their marks. The paper is a civilian summary of years spent at a desk. [A17]
+## Time in class [REAL DATA]
 
-## A third pattern [REAL DATA]
+In Latvia's basic education programme, a standard lesson lasts forty minutes. The law also provides for a thirty-minute lesson before national holidays. The forty-minute figure describes the standard lesson, and the shorter provision applies in the circumstances set out in the law. [A14]
 
-In Lithuania, the usual starting age for primary education is seven. Across three neighbouring countries and three public systems, seven remains the usual age at the school gate. [A18, A1, A10]
+Latvia sets a maximum of twenty-two lessons per week for pupils in first grade. It also caps the ordinary school day at five lessons in grades one through three. The two limits count lessons over different periods, one across a week and the other across a day. [A15, A16]
 
-Lithuania's primary education curriculum lasts four years and covers grades one to four. Lithuanian primary schools assess pupils' progress without giving grades. Feedback can be a conversation about growth. [A19, A20]
+## Time in class [SIMULATION]
 
-Lithuania's standard lower secondary programme lasts six years. Lithuania divides lower secondary education into a first stage covering grades five to eight and a second stage covering grades nine and ten. [A21, A22]
+In the imagined Latvian classroom, the child writes the maths problem down slowly. A classmate points to a small mark on the board. The child adds the mark to the drawing and sees where a line on the page is meant to go. [A12, A14]
 
-Lithuania's general upper secondary curriculum normally lasts two years. After completing lower secondary education in Lithuania, pupils can pursue upper secondary education or vocational training as a next civilian step. [A23, A24]
+Over supper in the story, an adult asks about the work. The child lays the old drawing beside the new one. One rectangle has small numbers spaced neatly around it. The other has a faint hole where the paper gave way under the eraser. [A3, A12]
 
-Lithuania awards a Maturity Certificate to pupils who complete upper secondary education and pass the required examinations. It is a civilian credential at the close of general school, earned after those two upper years. [A25, A23]
+## Time in class [REAL DATA]
 
-## Two timetables [SIMULATION]
+The standard lesson lengths are forty-five minutes in Estonia and forty minutes in Latvia's basic education programme. The first-grade weekly limits are twenty lessons in Estonia and twenty-two in Latvia. Lesson duration and weekly lesson count describe different parts of the timetable. [A6, A8, A14, A15]
 
-Now return to the invented family. They leave an Estonian timetable of forty-five minute lessons and meet a Latvian timetable of forty minute lessons. The clocks do not match. This is a simulation and it has not happened. [A6, A14]
+## Work on paper [SIMULATION]
 
-## Two timetables [REAL DATA]
+The fictional teacher looks over the two drawings with the child. On the older one, the child has written a number beside every side. On the newer one, there is also a note in the margin showing how two of those numbers were worked out. [A3, A12]
 
-Those five minutes are a documented difference in ordinary school time. Estonia's lesson is forty-five minutes. Latvia's basic lesson is forty minutes, a length drawn from the same public education law that shapes the Latvian programme. [A6, A14]
+At the kitchen table that evening, the child tries the explanation again. This time an adult follows the pencil from one corner to the next. When the page turns over, there is another rectangle on the back, drawn around the corner of an envelope. [A3, A12]
 
-## Two timetables [SIMULATION]
+## Work on paper [REAL DATA]
 
-A first-grade child in the invented story would move from a weekly cap of twenty Estonian lessons toward a Latvian cap of twenty-two. The backpack does not know which rule applies. The year is not real. [A8, A15]
+Latvia awards pupils a certificate and a record of their marks when they successfully complete the general basic education programme. That programme covers grades one through nine. These documents mark completion of the programme, several grades beyond the classroom in our fictional story. [A12, A17]
 
-## Two timetables [REAL DATA]
+## Work on paper [SIMULATION]
 
-Both Estonia and Latvia usually start primary education at seven, and Lithuania does as well. Latvia also requires pre-primary attendance at ages five and six, a public duty before the first grade. [A1, A10, A11, A18]
+For this family, the paper they keep looking at is a piece of fourth-grade work. The child can point to the first attempt and remember exactly where the sums went wrong. An adult can look at the next attempt and follow the correction. [A3, A12]
 
-## Two timetables [SIMULATION]
+## A look at Lithuania [REAL DATA]
 
-In this fiction the unnamed parents pack a lunch for a school day that, in early Latvian grades, is capped at five lessons. The sandwich is ordinary. The split year has not happened. [A16]
+Lithuania offers a third comparison. The usual age for starting primary school is seven, as in Estonia. Lithuania's primary curriculum lasts four years and covers grades one through four. Fourth grade is therefore the final grade of the Lithuanian primary programme. [A1, A18, A19]
 
-## Two timetables [REAL DATA]
+Lithuanian primary schools assess pupils' progress without giving grades. Assessment of progress is part of primary schooling there, across all four years of the programme. This example concerns how progress is assessed within that particular stage of education. [A19, A20]
 
-Estonia's basic path is nine years in three stages. Latvia's general basic programme also covers grades one to nine. The years can look alike on a form while the lesson clock still differs. [A2, A3, A12]
+Lithuania's standard lower secondary programme lasts six years. It has two stages. The first runs from grade five through grade eight, and the second covers grades nine and ten. Together those stages follow the four years of primary school. [A19, A21, A22]
 
-## Marks and quiet progress [SIMULATION]
+After completing lower secondary education in Lithuania, pupils can pursue upper secondary education or vocational training. The general upper secondary curriculum normally lasts two years. Those choices come after the lower secondary stage that ends with grade ten. [A22, A23, A24]
 
-The classroom in this simulation is small enough to imagine twenty-four chairs as a full room under Estonian class-size rules. Exceptions are permitted in the records. No real school is named. [A9]
+Lithuania awards the Maturity Certificate to pupils who complete upper secondary education and pass the required examinations. Both conditions matter for the award. The certificate belongs at the end of upper secondary education, which normally takes two years in the general curriculum. [A23, A25]
 
-## Marks and quiet progress [REAL DATA]
+## How the years fit [REAL DATA]
 
-Lithuania's primary span is four years, unlike the three-year first stage of Estonian basic school. In those Lithuanian primary years, schools assess progress without giving grades, as the education ministry describes the practice. [A3, A19, A20]
+Estonia's standard period of general upper secondary study is three years. Latvia's general secondary programme covers grades ten through twelve. Both figures describe the general school programmes beyond the nine grades of basic education in those countries. [A2, A4, A12, A13]
 
-## Marks and quiet progress [SIMULATION]
+Take fourth grade as a point of comparison. In Estonia, it opens the second stage of basic school. In Latvia, it falls within the nine-grade general basic programme. In Lithuania, it completes the four-grade primary programme. The comparisons are about programme structure. [A3, A12, A19]
 
-If the invented family had continued in Lithuania instead, a primary report might arrive as a description of progress rather than as a column of marks. That scene is invented. [A20]
+## How the years fit [SIMULATION]
 
-## Marks and quiet progress [REAL DATA]
+Back in the fictional classroom in Latvia, the child hands in a fresh drawing. This one has a rectangle fitted inside a larger rectangle. The child has left enough room between them to write a few words about how the shapes fit together. [A12, A14]
 
-Later Lithuanian years split lower secondary into grades five to eight, then grades nine and ten. Upper secondary is normally two years, while Estonia's standard general upper secondary study is three. [A22, A23, A4]
-
-After Lithuanian lower secondary study, pupils can continue into upper secondary education or vocational training. A Maturity Certificate follows completed upper secondary study and the required examinations, a public end point of general schooling. [A24, A25]
-
-## Two calendars [SIMULATION]
-
-In the fiction a teacher holds two calendars. One still remembers the first of September as the Estonian opening day. The other counts Latvian lessons of forty minutes. Neither calendar belongs to a real school. [A5, A14]
-
-## Two calendars [REAL HISTORY]
-
-The three countries share a civilian money story as well as a school story. They joined the European Union on the first of May, two thousand four, then adopted the euro in three later Januarys. [B3, B4, B5, B6]
-
-## Two calendars [REAL DATA]
-
-Estonia's upper secondary study is three years. Latvia's general secondary programme covers grades ten to twelve. Lithuania's general upper secondary curriculum is normally two years. The last stretch of school is not the same length. [A4, A13, A23]
-
-## Two calendars [SIMULATION]
-
-Homework in this simulation is a worksheet about seasons. An unnamed child wonders which stamp belongs on a certificate at the end of basic school. The wonder is fictional. The certificate is a public document type. [A17]
-
-## Two calendars [REAL DATA]
-
-In Latvia, successful completion of general basic education brings a certificate and a record of marks. That paper is an ordinary school document, a summary of years already lived at a desk. [A17]
-
-A first-grade week in Estonia is capped at twenty lessons. A first-grade week in Latvia is capped at twenty-two. Both are public limits meant to keep early school days from growing too long. [A8, A15]
-
-## Two calendars [SIMULATION]
-
-In the simulation an unnamed adult compares those two limits at a kitchen table after supper. Twenty and twenty-two look close on paper. The child has already felt the length of the day. This has not happened. [A8, A15]
+At supper, the child spreads the pages from the two classrooms across the table. An adult notices that the newest page has more writing on it. The child turns it around, pushes it across the table, and follows the explanation with one finger. [A3, A12]
 
 ## The day after [SIMULATION]
 
-The day after the imagined move, the lunchbox is the same. The lesson bell is not. Forty-five minutes have become forty, or four primary years have become another shape of childhood. This remains a simulation. [A6, A14, A19]
+The day after that lesson, in our story, the child opens the notebook beside a classmate. They each sketch a rectangle. The classmate makes one tall and narrow. The child makes one low and wide. They slide the pages together and look at both. [A12, A14]
 
-## The day after [REAL DATA]
+At home, the adult has left a space on the table where the child usually puts the notebook. The child sets it down open. The old drawing from Estonia is still tucked inside, and its folded corner sticks out beyond the new page. [A3, A12]
 
-The day after, the documented facts are unchanged. Seven is still a usual starting age in Estonia, in Latvia, and in Lithuania. Public school still begins as a long, local habit. [A1, A10, A18]
+The child leaves both pages on the table while the family clears the plates. There is a smudge beside one of the numbers. Before closing the notebook, the child rubs it with a thumb, then draws the number again where there is room. [A3, A12]
 
-## The day after [SIMULATION]
+## End slate [SIMULATION]
 
-The unnamed family in this fiction unpacks pencils onto a borrowed desk. No timetable is promised for anyone listening. No real address is given. The split school year has not happened. [A7]
-
-## The day after [REAL DATA]
-
-An Estonian week still has up to five school days. A Latvian early-grade day is still capped at five lessons. These are rules of ordinary time, kept in public education records. [A7, A16]
-
-## End slate [REAL DATA]
-
-When two neighbouring classrooms keep different clocks, different report cards, and different lengths of childhood in the same region, what still makes a school day feel like an ordinary day to you? [A6, A14, A20]
+The family and its two classrooms are imagined. The school systems are real. If your family had to switch schools partway through the year, what small part of the old school day would you want to keep? [A3, A12]
