@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 38 (target 50 by 2026-12-10)
+Subscribers: 39 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -16,8 +16,8 @@ Subscribers: 38 (target 50 by 2026-12-10)
 | C5b Shorts avg % viewed | 7d | 80% | 60% | 47 | no |
 | C1 Long CTR | 28d | 5.0% | 4.5% | 3 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 45% | 2 | yes |
-| C4 Long views | 28d | 150 | 76.0 | 2 | no |
+| C3 Avg % viewed | 28d | 40% | 42% | 1 | yes |
+| C4 Long views | 28d | 150 | 91 | 1 | no |
 | C5a Shorts views | 28d | 300 | 195 | 5 | no |
 | C5b Shorts avg % viewed | 28d | 80% | 72% | 5 | no |
 
@@ -36,7 +36,7 @@ Subscribers: 38 (target 50 by 2026-12-10)
 | 005 | u1EWhaWRoyc | 7 | measured | 11 | 3.7% | 82 | - | 10% | 69 |
 | 005 | u1EWhaWRoyc | 28 | measured | - | 4.2% | 408 | - | - | - |
 | 006 | DK6UC3_BT6Q | 7 | measured | 27 | 4.0% | 149 | - | 33% | 217 |
-| 006 | DK6UC3_BT6Q | 28 | measured | 61 | 4.5% | 357 | - | 48% | 316 |
+| 006 | DK6UC3_BT6Q | 28 | measured | - | 4.5% | 357 | - | - | - |
 | 008 | -jPUfuzQF4g | 7 | measured | 14 | 5.6% | 90 | - | 51% | 349 |
 | 008 | -jPUfuzQF4g | 28 | due 2026-12-15 | - | - | - | - | - | - |
 | 009 | 32-u8DqpnJo | 7 | measured | 25 | 2.6% | 77 | - | 33% | 221 |
