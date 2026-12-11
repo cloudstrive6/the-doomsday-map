@@ -1,8 +1,8 @@
-# Scorecard (2026-12-10, latest snapshot 2026-12-10)
+# Scorecard (2026-12-11, latest snapshot 2026-12-11)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 35 (target 50 by 2026-12-10)
+Subscribers: 38 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -14,12 +14,12 @@ Subscribers: 35 (target 50 by 2026-12-10)
 | C4 Long views | 7d | 150 | 26.0 | 8 | no |
 | C5a Shorts views | 7d | 300 | 254 | 47 | no |
 | C5b Shorts avg % viewed | 7d | 80% | 60% | 47 | no |
-| C1 Long CTR | 28d | 5.0% | 4.8% | 2 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 3 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 42% | 1 | yes |
-| C4 Long views | 28d | 150 | 91 | 1 | no |
-| C5a Shorts views | 28d | 300 | 129.5 | 2 | no |
-| C5b Shorts avg % viewed | 28d | 80% | 58% | 2 | no |
+| C3 Avg % viewed | 28d | 40% | 45% | 2 | yes |
+| C4 Long views | 28d | 150 | 76.0 | 2 | no |
+| C5a Shorts views | 28d | 300 | 195 | 5 | no |
+| C5b Shorts avg % viewed | 28d | 80% | 72% | 5 | no |
 
 ## Long videos
 
@@ -36,7 +36,7 @@ Subscribers: 35 (target 50 by 2026-12-10)
 | 005 | u1EWhaWRoyc | 7 | measured | 11 | 3.7% | 82 | - | 10% | 69 |
 | 005 | u1EWhaWRoyc | 28 | measured | - | 4.2% | 408 | - | - | - |
 | 006 | DK6UC3_BT6Q | 7 | measured | 27 | 4.0% | 149 | - | 33% | 217 |
-| 006 | DK6UC3_BT6Q | 28 | due 2026-12-11 | - | - | - | - | - | - |
+| 006 | DK6UC3_BT6Q | 28 | measured | 61 | 4.5% | 357 | - | 48% | 316 |
 | 008 | -jPUfuzQF4g | 7 | measured | 14 | 5.6% | 90 | - | 51% | 349 |
 | 008 | -jPUfuzQF4g | 28 | due 2026-12-15 | - | - | - | - | - | - |
 | 009 | 32-u8DqpnJo | 7 | measured | 25 | 2.6% | 77 | - | 33% | 221 |
@@ -113,11 +113,11 @@ Subscribers: 35 (target 50 by 2026-12-10)
 | 005 | 77M-y-VaweA | 7 | measured | 9 | 28% | 14 |
 | 005 | 77M-y-VaweA | 28 | measured | - | - | - |
 | 005 | CswtYFhvZkE | 7 | measured | 1,055 | 72% | 39 |
-| 005 | CswtYFhvZkE | 28 | due 2026-12-11 | - | - | - |
+| 005 | CswtYFhvZkE | 28 | measured | 1,056 | 72% | 38 |
 | 006 | huHH9VFS5aI | 7 | measured | 427 | 76% | 32 |
-| 006 | huHH9VFS5aI | 28 | due 2026-12-11 | - | - | - |
+| 006 | huHH9VFS5aI | 28 | measured | 433 | 79% | 33 |
 | 006 | K67FRJT0Za4 | 7 | measured | 77 | 75% | 24 |
-| 006 | K67FRJT0Za4 | 28 | due 2026-12-11 | - | - | - |
+| 006 | K67FRJT0Za4 | 28 | measured | 80 | 75% | 24 |
 | 006 | rVHj7z8O65Q | 7 | measured | 421 | 119% | 57 |
 | 006 | rVHj7z8O65Q | 28 | due 2026-12-12 | - | - | - |
 | 008 | IiMf6VMQD6M | 7 | measured | 1,004 | 93% | 28 |
@@ -220,7 +220,7 @@ Subscribers: 35 (target 50 by 2026-12-10)
 | 024 | ZaN9cA2RaUM | 28 | due 2026-12-31 | - | - | - |
 | 024 | SFcVOoVj48s | 7 | measured | 114 | 62% | 24 |
 | 024 | SFcVOoVj48s | 28 | due 2026-12-31 | - | - | - |
-| 024 | MgmNgFHroSQ | 7 | due 2026-12-11 | - | - | - |
+| 024 | MgmNgFHroSQ | 7 | measured | - | - | - |
 | 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
 | 025 | fub963G0nq0 | 7 | due 2026-12-15 | - | - | - |
 | 025 | fub963G0nq0 | 28 | due 2027-01-05 | - | - | - |

@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-10",
-  "latest_snapshot": "2026-12-10",
-  "subscribers": 35,
+  "built": "2026-12-11",
+  "latest_snapshot": "2026-12-11",
+  "subscribers": 38,
   "subs_target": [
     50,
     "2026-12-10"
@@ -52,8 +52,8 @@
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0476,
-      "n": 2,
+      "median": 0.0448,
+      "n": 3,
       "met": false
     },
     "C2@28d": {
@@ -66,29 +66,29 @@
     "C3@28d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 42.44,
-      "n": 1,
+      "median": 45.459999999999994,
+      "n": 2,
       "met": true
     },
     "C4@28d": {
       "label": "Long views",
       "target": 150,
-      "median": 91,
-      "n": 1,
+      "median": 76.0,
+      "n": 2,
       "met": false
     },
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 129.5,
-      "n": 2,
+      "median": 195,
+      "n": 5,
       "met": false
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 58.36,
-      "n": 2,
+      "median": 71.55,
+      "n": 5,
       "met": false
     }
   },
@@ -843,8 +843,15 @@
       "publish_at": "2026-11-13T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-11",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-11",
+      "status": "measured",
+      "views": 1056,
+      "avp": 71.55,
+      "avd": 38,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0333,
+      "impressions": 60
     },
     {
       "episode": "006-iran-tests-bomb-israel-answers",
@@ -874,8 +881,15 @@
       "publish_at": "2026-11-13T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-11",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-11",
+      "status": "measured",
+      "views": 61,
+      "avp": 48.48,
+      "avd": 316,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0448,
+      "impressions": 357
     },
     {
       "episode": "006-iran-tests-bomb-israel-answers",
@@ -905,8 +919,15 @@
       "publish_at": "2026-11-13T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-11",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-11",
+      "status": "measured",
+      "views": 433,
+      "avp": 79.01,
+      "avd": 33,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 101
     },
     {
       "episode": "006-iran-tests-bomb-israel-answers",
@@ -936,8 +957,15 @@
       "publish_at": "2026-11-13T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-11",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-11",
+      "status": "measured",
+      "views": 80,
+      "avp": 74.9,
+      "avd": 24,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0124,
+      "impressions": 161
     },
     {
       "episode": "006-iran-tests-bomb-israel-answers",
@@ -3042,8 +3070,15 @@
       "publish_at": "2026-12-04T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-11",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-11",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0149,
+      "impressions": 67
     },
     {
       "episode": "024-first-fifteen-minutes-nuclear-warning",
