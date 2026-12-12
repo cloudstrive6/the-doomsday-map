@@ -1,8 +1,8 @@
-# Scorecard (2026-12-11, latest snapshot 2026-12-11)
+# Scorecard (2026-12-12, latest snapshot 2026-12-12)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 39 (target 50 by 2026-12-10)
+Subscribers: 41 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -119,7 +119,7 @@ Subscribers: 39 (target 50 by 2026-12-10)
 | 006 | K67FRJT0Za4 | 7 | measured | 77 | 75% | 24 |
 | 006 | K67FRJT0Za4 | 28 | measured | 80 | 75% | 24 |
 | 006 | rVHj7z8O65Q | 7 | measured | 421 | 119% | 57 |
-| 006 | rVHj7z8O65Q | 28 | due 2026-12-12 | - | - | - |
+| 006 | rVHj7z8O65Q | 28 | measured | - | - | - |
 | 008 | IiMf6VMQD6M | 7 | measured | 1,004 | 93% | 28 |
 | 008 | IiMf6VMQD6M | 28 | due 2026-12-15 | - | - | - |
 | 008 | iqCileJm1CI | 7 | measured | 1,281 | 90% | 30 |

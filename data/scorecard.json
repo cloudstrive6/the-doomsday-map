@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-11",
-  "latest_snapshot": "2026-12-11",
-  "subscribers": 39,
+  "built": "2026-12-12",
+  "latest_snapshot": "2026-12-12",
+  "subscribers": 41,
   "subs_target": [
     50,
     "2026-12-10"
@@ -995,8 +995,15 @@
       "publish_at": "2026-11-14T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-12",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-12",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0235,
+      "impressions": 170
     },
     {
       "episode": "008-full-nuclear-war-minute-by-minute",
