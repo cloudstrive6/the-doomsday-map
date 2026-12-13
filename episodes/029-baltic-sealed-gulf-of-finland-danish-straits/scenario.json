@@ -1,0 +1,16 @@
+{
+  "slug": "029-baltic-sealed-gulf-of-finland-danish-straits",
+  "title": "Russia seals the Baltic, and a nuclear warning shot is fired over the Gulf of Finland",
+  "t0_utc": "2027-10-12T09:40:00Z",
+  "strikes": [
+    {"id": "bastion-bornholm", "launch_name": "Bastion-P coastal missile battery, Kaliningrad Oblast (location simulated)", "launch_lat": 54.75, "launch_lon": 20.0,
+     "target_name": "NATO escort group, southern Baltic east of Bornholm (position simulated)", "target_lat": 55.0, "target_lon": 17.0, "weapon": "Bastion-P / P-800 Oniks", "weapon_class": "cruise",
+     "yield_kt": 0, "burst": "conventional", "warheads": 1, "launch_offset_min": -4320, "notes": "Day 3, conventional anti-ship strike on the Danish-approach side. Bastion launcher in Kaliningrad and Russia-stated 350 km anti-ship range from A17; the target is placed inside that range (engine distance below). Position of the ships is simulated, not a real deployment."},
+    {"id": "kalibr-gulf", "launch_name": "Baltic Fleet corvette, eastern Gulf of Finland (location simulated)", "launch_lat": 59.95, "launch_lon": 28.2,
+     "target_name": "NATO mine-countermeasures group, western Gulf of Finland (position simulated)", "target_lat": 59.75, "target_lon": 24.2, "weapon": "Kalibr (3M14 family) ship-launched", "weapon_class": "cruise",
+     "yield_kt": 0, "burst": "conventional", "warheads": 1, "launch_offset_min": -1440, "notes": "Day 5, conventional. Kalibr is on Baltic Fleet ships (A16, Russia-stated range over 1,500 km, so well inside range). A mined lane and a clearance group are simulation choices; mine density and clearance times are not sourced (research gap)."},
+    {"id": "iskander-gulf", "launch_name": "Iskander-M brigade, Leningrad Oblast near Kingisepp (location simulated)", "launch_lat": 59.4, "launch_lon": 28.6,
+     "target_name": "International-water strip, Gulf of Finland between Finnish and Estonian territorial seas (open water, no target ship)", "target_lat": 59.9, "target_lon": 26.0, "weapon": "Iskander-M (nuclear warhead, low yield)", "weapon_class": "srbm",
+     "yield_kt": 10, "burst": "air", "warheads": 1, "launch_offset_min": 0, "notes": "Day 6, minute zero. Iskander-M nuclear-capable, range 400 to 500 km (A18); yield 10 kt is a simulation choice inside the 5 to 50 kt estimate in A18 (an estimate, not a Russian statement), about half of Nagasaki. Airburst over water in the international-water strip (A7, single source). The warning shot is the simulation's choice; A20 says doctrine allows nuclear use but nothing says Russia would fire one at sea."}
+  ]
+}
