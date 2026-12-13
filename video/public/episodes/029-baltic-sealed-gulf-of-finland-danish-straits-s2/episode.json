@@ -1,0 +1,830 @@
+{
+ "subtitles": [
+  {
+   "start": 0.002,
+   "end": 0.993,
+   "text": "Day 5."
+  },
+  {
+   "start": 0.993,
+   "end": 2.988,
+   "text": "A Kalibr cruise missile is fired"
+  },
+  {
+   "start": 2.988,
+   "end": 4.808,
+   "text": "from a Russian corvette in the"
+  },
+  {
+   "start": 4.808,
+   "end": 7.348,
+   "text": "eastern gulf at a NATO mine-clearance"
+  },
+  {
+   "start": 7.348,
+   "end": 8.768,
+   "text": "group in the west."
+  },
+  {
+   "start": 8.768,
+   "end": 11.184,
+   "text": "225 km,"
+  },
+  {
+   "start": 11.184,
+   "end": 12.758,
+   "text": "about 16 minutes."
+  },
+  {
+   "start": 13.331,
+   "end": 15.058,
+   "text": "Each strike is conventional."
+  },
+  {
+   "start": 15.318,
+   "end": 16.71,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 16.71,
+   "end": 18.128,
+   "text": "each one shows Russia that the"
+  },
+  {
+   "start": 18.128,
+   "end": 20.173,
+   "text": "lane can be closed by force,"
+  },
+  {
+   "start": 20.173,
+   "end": 21.628,
+   "text": "and shows NATO that clearance"
+  },
+  {
+   "start": 21.628,
+   "end": 23.498,
+   "text": "ships cannot work under fire."
+  },
+  {
+   "start": 23.77,
+   "end": 25.008,
+   "text": "The escort group east"
+  },
+  {
+   "start": 25.008,
+   "end": 26.858,
+   "text": "of Bornholm turns back."
+  },
+  {
+   "start": 27.075,
+   "end": 28.768,
+   "text": "The mine-clearance group in the western"
+  },
+  {
+   "start": 28.768,
+   "end": 30.798,
+   "text": "gulf pulls out of range."
+  },
+  {
+   "start": 31.23,
+   "end": 32.808,
+   "text": "By the end of Day 5,"
+  },
+  {
+   "start": 32.808,
+   "end": 34.758,
+   "text": "the lane is closed in practice,"
+  },
+  {
+   "start": 35.032,
+   "end": 34.768,
+   "text": "and the only question left is"
+  },
+  {
+   "start": 36.828,
+   "end": 34.768,
+   "text": "what Russia does with that."
+  }
+ ],
+ "slug": "029-baltic-sealed-gulf-of-finland-danish-straits-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.768,
+ "shots": [
+  {
+   "id": "c4-kalibr",
+   "type": "region",
+   "start": 0.0,
+   "end": 8.618,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.2267,
+     59.8599
+    ],
+    "widthKm": 380.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.2267,
+      59.8599
+     ],
+     "widthKm": 380.0
+    },
+    {
+     "t": 2.87,
+     "center": [
+      26.3463,
+      59.92
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 5.75,
+     "center": [
+      26.3463,
+      59.98
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 8.62,
+     "center": [
+      26.2267,
+      60.0401
+     ],
+     "widthKm": 380.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 72.66,
+   "ships": [
+    {
+     "path": [
+      [
+       28.2,
+       59.95
+      ],
+      [
+       25.5577,
+       59.81788
+      ]
+     ],
+     "t0": 2.4,
+     "t1": 8.62,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "KALIBR",
+     "t": 2.42
+    },
+    {
+     "path": [
+      [
+       28.2,
+       59.95
+      ],
+      [
+       28.2,
+       59.95
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.62,
+     "kind": "coastguard",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": false,
+     "label": "CORVETTE",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      28.2,
+      59.95
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TALLINN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      27.12365,
+      60.4455
+     ],
+     "text": "DAY FIVE",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-kflight",
+   "type": "region",
+   "start": 8.618,
+   "end": 13.313,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     25.6265,
+     59.75
+    ],
+    "widthKm": 420.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      25.6265,
+      59.75
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 2.35,
+     "center": [
+      25.0916,
+      59.75
+     ],
+     "widthKm": 350.0
+    },
+    {
+     "t": 4.69,
+     "center": [
+      24.5566,
+      59.75
+     ],
+     "widthKm": 280.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "clock": "T+10:26",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 68.54,
+   "ships": [
+    {
+     "path": [
+      [
+       25.5577,
+       59.81788
+      ],
+      [
+       24.2,
+       59.75
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.19,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "KALIBR",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.2,
+      59.75
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "NATO MINE-CLEARANCE GROUP"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      22.95,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HANKO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.44821,
+      59.38964
+     ],
+     "text": "225 KM · ABOUT 16 MIN",
+     "color": "#FF3B3B",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4-conv+turn+pull",
+   "type": "region",
+   "start": 13.313,
+   "end": 31.08,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     57.5
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      57.5
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 2.62,
+     "center": [
+      21.5,
+      57.65
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 5.22,
+     "center": [
+      21.0,
+      57.8
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 7.84,
+     "center": [
+      21.75,
+      57.9
+     ],
+     "widthKm": 1600.0
+    },
+    {
+     "t": 10.46,
+     "center": [
+      17.9397,
+      55.0
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 12.09,
+     "center": [
+      18.1746,
+      55.0
+     ],
+     "widthKm": 630.0
+    },
+    {
+     "t": 13.71,
+     "center": [
+      25.6265,
+      59.75
+     ],
+     "widthKm": 420.0
+    },
+    {
+     "t": 15.73,
+     "center": [
+      25.2699,
+      59.75
+     ],
+     "widthKm": 470.0
+    },
+    {
+     "t": 17.77,
+     "center": [
+      24.9133,
+      59.75
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "208",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "752",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "DAY 05",
+   "clockLabel": "SIMULATED CRISIS",
+   "cities": [
+    {
+     "at": [
+      17.0,
+      55.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "STRIKE 1"
+    },
+    {
+     "at": [
+      24.2,
+      59.75
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "STRIKE 2"
+    },
+    {
+     "at": [
+      14.9,
+      55.1
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "BORNHOLM",
+     "t": 10.51
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TALLINN",
+     "t": 13.76
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.70568,
+      58.91993
+     ],
+     "text": "BOTH CONVENTIONAL",
+     "color": "#FFD23F",
+     "t": 0.62
+    },
+    {
+     "at": [
+      22.70568,
+      58.91993
+     ],
+     "text": "LANE CLOSED BY FORCE",
+     "color": "#F2B01E",
+     "t": 3.62
+    },
+    {
+     "at": [
+      22.70568,
+      58.91993
+     ],
+     "text": "NO CLEARING UNDER FIRE",
+     "color": "#6EA8FF",
+     "t": 7.78
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       17.0,
+       55.0
+      ],
+      [
+       13.0,
+       55.2
+      ]
+     ],
+     "t0": 11.96,
+     "t1": 13.71,
+     "kind": "ally",
+     "color": "#6EA8FF",
+     "size": 24,
+     "wake": true,
+     "label": "ESCORT GROUP TURNS BACK",
+     "t": 10.51
+    },
+    {
+     "path": [
+      [
+       24.2,
+       59.75
+      ],
+      [
+       21.70357,
+       59.75
+      ]
+     ],
+     "t0": 14.3,
+     "t1": 17.77,
+     "kind": "ally",
+     "color": "#6EA8FF",
+     "size": 24,
+     "wake": true,
+     "label": "CLEARANCE GROUP PULLS OUT",
+     "t": 13.76
+    }
+   ]
+  },
+  {
+   "id": "c4-closed",
+   "type": "region",
+   "start": 31.08,
+   "end": 34.768,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     25.5,
+     59.9
+    ],
+    "widthKm": 560.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      25.5,
+      59.9
+     ],
+     "widthKm": 560.0
+    },
+    {
+     "t": 2.67,
+     "center": [
+      25.5,
+      59.9
+     ],
+     "widthKm": 506.7
+    },
+    {
+     "t": 5.35,
+     "center": [
+      25.5,
+      59.9
+     ],
+     "widthKm": 453.3
+    },
+    {
+     "t": 8.02,
+     "center": [
+      25.5,
+      59.9
+     ],
+     "widthKm": 400.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "clock": "DAY 05",
+   "clockLabel": "SIMULATED CRISIS",
+   "zones": [
+    {
+     "points": [
+      [
+       23.2,
+       59.88
+      ],
+      [
+       25.3,
+       59.98
+      ],
+      [
+       27.2,
+       59.95
+      ],
+      [
+       28.6,
+       60.12
+      ],
+      [
+       28.5,
+       59.88
+      ],
+      [
+       27.0,
+       59.76
+      ],
+      [
+       25.2,
+       59.8
+      ],
+      [
+       23.3,
+       59.7
+      ]
+     ],
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "fillOpacity": 0.18,
+     "strokeWidth": 2.4,
+     "solid": false,
+     "label": "LANE CLOSED IN PRACTICE",
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.5,
+      60.6
+     ],
+     "text": "WHAT DOES RUSSIA DO WITH THAT?",
+     "color": "#FFD23F",
+     "t": 4.2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      22.95,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HANKO"
+    },
+    {
+     "at": [
+      26.95,
+      60.47
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KOTKA"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "KALIBR, 16 MINUTES",
+  "225 KM ACROSS THE GULF"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

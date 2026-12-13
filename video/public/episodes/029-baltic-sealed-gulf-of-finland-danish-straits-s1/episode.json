@@ -1,0 +1,725 @@
+{
+ "subtitles": [
+  {
+   "start": 0.678,
+   "end": 1.711,
+   "text": "On Day 6,"
+  },
+  {
+   "start": 1.711,
+   "end": 2.961,
+   "text": "at minute 0,"
+  },
+  {
+   "start": 3.206,
+   "end": 4.651,
+   "text": "an Iskander-M brigade near"
+  },
+  {
+   "start": 4.651,
+   "end": 6.521,
+   "text": "Kingisepp receives an order."
+  },
+  {
+   "start": 7.064,
+   "end": 8.941,
+   "text": "This site is simulated."
+  },
+  {
+   "start": 9.7,
+   "end": 11.981,
+   "text": "The warhead is 10 kilotons,"
+  },
+  {
+   "start": 12.146,
+   "end": 14.351,
+   "text": "a choice inside one published estimate"
+  },
+  {
+   "start": 14.351,
+   "end": 16.701,
+   "text": "of 5 to 50 kilotons."
+  },
+  {
+   "start": 17.883,
+   "end": 18.871,
+   "text": "The target is a point"
+  },
+  {
+   "start": 18.871,
+   "end": 20.929,
+   "text": "in open water between Finnish"
+  },
+  {
+   "start": 20.929,
+   "end": 23.021,
+   "text": "and Estonian territorial seas."
+  },
+  {
+   "start": 23.941,
+   "end": 25.481,
+   "text": "No ship is the target."
+  },
+  {
+   "start": 25.765,
+   "end": 27.002,
+   "text": "It is a message,"
+  },
+  {
+   "start": 27.002,
+   "end": 28.001,
+   "text": "not a strike."
+  },
+  {
+   "start": 28.471,
+   "end": 30.571,
+   "text": "3 minutes. One missile,"
+  },
+  {
+   "start": 30.571,
+   "end": 32.761,
+   "text": "156 km."
+  },
+  {
+   "start": 34.159,
+   "end": 35.301,
+   "text": "At minute 3,"
+  },
+  {
+   "start": 35.464,
+   "end": 37.031,
+   "text": "the warhead bursts in the"
+  },
+  {
+   "start": 37.031,
+   "end": 38.701,
+   "text": "air above the water."
+  },
+  {
+   "start": 39.047,
+   "end": 40.371,
+   "text": "The fireball is about"
+  },
+  {
+   "start": 40.371,
+   "end": 42.721,
+   "text": "150 m in radius,"
+  },
+  {
+   "start": 42.964,
+   "end": 45.021,
+   "text": "about 300 m across."
+  },
+  {
+   "start": 45.833,
+   "end": 45.671,
+   "text": "Out to 300 m,"
+  },
+  {
+   "start": 47.567,
+   "end": 45.671,
+   "text": "the overpressure is 20"
+  },
+  {
+   "start": 48.991,
+   "end": 45.671,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 50.855,
+   "end": 45.671,
+   "text": "On land, nothing built survives that."
+  },
+  {
+   "start": 54.438,
+   "end": 45.671,
+   "text": "Here, it is sea."
+  }
+ ],
+ "slug": "029-baltic-sealed-gulf-of-finland-danish-straits-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 45.671,
+ "shots": [
+  {
+   "id": "c4-brigade+sim",
+   "type": "region",
+   "start": 0.0,
+   "end": 12.081,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     28.2471,
+     59.4
+    ],
+    "widthKm": 360.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      28.2471,
+      59.4
+     ],
+     "widthKm": 360.0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      28.3647,
+      59.4
+     ],
+     "widthKm": 313.3
+    },
+    {
+     "t": 4.61,
+     "center": [
+      28.4824,
+      59.4
+     ],
+     "widthKm": 266.7
+    },
+    {
+     "t": 6.91,
+     "center": [
+      28.6,
+      59.4
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 9.5,
+     "center": [
+      27.8059,
+      59.4
+     ],
+     "widthKm": 370.0
+    },
+    {
+     "t": 12.08,
+     "center": [
+      27.0118,
+      59.4
+     ],
+     "widthKm": 520.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "clock": "DAY 06",
+   "clockLabel": "DAY SIX, MINUTE ZERO",
+   "cities": [
+    {
+     "at": [
+      28.6,
+      59.4
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "ISKANDER-M BRIGADE"
+    },
+    {
+     "at": [
+      28.2,
+      59.38
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "NARVA"
+    },
+    {
+     "at": [
+      28.6,
+      59.4
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "THIS SITE IS SIMULATED",
+     "t": 6.96
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      29.30588,
+      59.76036
+     ],
+     "text": "RECEIVES AN ORDER",
+     "color": "#FF3B3B",
+     "t": 5.1
+    }
+   ]
+  },
+  {
+   "id": "c4-yield",
+   "type": "bars",
+   "start": 12.081,
+   "end": 17.177,
+   "tag": "SIMULATION",
+   "title": "WARHEAD YIELD, KILOTONS",
+   "sub": "our choice sits inside one published estimate",
+   "bars": [
+    {
+     "label": "LOW ESTIMATE",
+     "value": 5,
+     "display": "5 KT",
+     "color": "#8FA0B5"
+    },
+    {
+     "label": "OUR SIMULATION",
+     "value": 10,
+     "display": "10 KT",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "HIGH ESTIMATE",
+     "value": 50,
+     "display": "50 KT",
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c4-strip+message",
+   "type": "region",
+   "start": 17.177,
+   "end": 28.417,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     59.9
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.2,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 4.41,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 220.0
+    },
+    {
+     "t": 6.61,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 200.0
+    },
+    {
+     "t": 8.92,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 310.0
+    },
+    {
+     "t": 11.24,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "DAY 06",
+   "clockLabel": "DAY SIX, MINUTE ZERO",
+   "cities": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "THE POINT"
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "NO SHIP IS THE TARGET",
+     "t": 6.66
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.0,
+      60.29527
+     ],
+     "text": "FINNISH TERRITORIAL SEA",
+     "color": "#6EA8FF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      26.0,
+      59.50473
+     ],
+     "text": "ESTONIAN TERRITORIAL SEA",
+     "color": "#6EA8FF",
+     "t": 4.2
+    },
+    {
+     "at": [
+      26.53736,
+      60.00811
+     ],
+     "text": "INTERNATIONAL WATERS",
+     "color": "#FFFFFF",
+     "t": 1.72
+    },
+    {
+     "at": [
+      26.0,
+      59.53964
+     ],
+     "text": "A MESSAGE, NOT A STRIKE",
+     "color": "#FFD23F",
+     "t": 8.74
+    }
+   ]
+  },
+  {
+   "id": "c4-flight",
+   "type": "region",
+   "start": 28.417,
+   "end": 33.879,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.9852,
+     59.9
+    ],
+    "widthKm": 400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.9852,
+      59.9
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 1.82,
+     "center": [
+      26.806,
+      59.9
+     ],
+     "widthKm": 346.7
+    },
+    {
+     "t": 3.64,
+     "center": [
+      26.6269,
+      59.9
+     ],
+     "widthKm": 293.3
+    },
+    {
+     "t": 5.46,
+     "center": [
+      26.4478,
+      59.9
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 32.95,
+   "ships": [
+    {
+     "path": [
+      [
+       28.6,
+       59.4
+      ],
+      [
+       26.0,
+       59.9
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.26,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "ISKANDER-M",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      28.6,
+      59.4
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "LAUNCHER (SIMULATED)"
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "THE POINT"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HELSINKI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.89561,
+      60.26036
+     ],
+     "text": "156 KM · 3 MIN",
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "c5-flash+fire+20",
+   "type": "city",
+   "start": 36.279,
+   "end": 45.671,
+   "tag": "SIMULATION",
+   "city": "open-baltic-sim",
+   "view": {
+    "center": [
+     26.0,
+     59.8892
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    26.0,
+    59.9
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.8892
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.38,
+     "center": [
+      26.0,
+      59.8892
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 2.76,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 4.94,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 7.11,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 9.29,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 2.88
+    },
+    {
+     "t": 11.07,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 2.48
+    },
+    {
+     "t": 12.86,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 2.16
+    },
+    {
+     "t": 14.64,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 1.76
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "",
+     "color": "#FFFFFF",
+     "t": 1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "",
+     "color": "#FF7A1A",
+     "t": 12.2,
+     "angle": 20
+    }
+   ],
+   "clock": "T+03:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "text": "GROUND ZERO: OPEN WATER",
+     "color": "#FFFFFF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      26.00896,
+      59.9027
+     ],
+     "text": "FIREBALL: ABOUT 150 M RADIUS",
+     "color": "#FFFFFF",
+     "t": 3.06
+    },
+    {
+     "at": [
+      26.00985,
+      59.9027
+     ],
+     "text": "20 PSI: 300 M",
+     "color": "#FF7A1A",
+     "t": 9.74
+    }
+   ],
+   "flashT": 0.1
+  }
+ ],
+ "shortTitle": [
+  "ONE ISKANDER, 3 MINUTES",
+  "OVER THE GULF OF FINLAND"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

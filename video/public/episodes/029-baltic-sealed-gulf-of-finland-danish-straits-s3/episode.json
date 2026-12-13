@@ -1,0 +1,823 @@
+{
+ "subtitles": [
+  {
+   "start": 0.349,
+   "end": 2.755,
+   "text": "At 1.46 km"
+  },
+  {
+   "start": 2.755,
+   "end": 4.495,
+   "text": "the pressure is 5 psi,"
+  },
+  {
+   "start": 4.495,
+   "end": 5.555,
+   "text": "enough to wreck ordinary"
+  },
+  {
+   "start": 5.555,
+   "end": 7.072,
+   "text": "buildings on land."
+  },
+  {
+   "start": 7.072,
+   "end": 8.095,
+   "text": "That ring covers"
+  },
+  {
+   "start": 8.095,
+   "end": 10.622,
+   "text": "6.7 square kilometres."
+  },
+  {
+   "start": 11.231,
+   "end": 12.555,
+   "text": "Third-degree burns reach"
+  },
+  {
+   "start": 12.555,
+   "end": 14.705,
+   "text": "1.62 km."
+  },
+  {
+   "start": 15.701,
+   "end": 17.885,
+   "text": "The outer ring, 1 psi,"
+  },
+  {
+   "start": 18.048,
+   "end": 18.995,
+   "text": "breaks windows at"
+  },
+  {
+   "start": 18.995,
+   "end": 21.145,
+   "text": "3.95 km."
+  },
+  {
+   "start": 22.417,
+   "end": 23.695,
+   "text": "Everything inside those rings"
+  },
+  {
+   "start": 23.695,
+   "end": 25.145,
+   "text": "is open water."
+  },
+  {
+   "start": 25.434,
+   "end": 27.904,
+   "text": "The nearest land is Vaindloo island,"
+  },
+  {
+   "start": 27.904,
+   "end": 29.925,
+   "text": "about 22 km away."
+  },
+  {
+   "start": 30.188,
+   "end": 31.985,
+   "text": "The Finnish coast is 34,"
+  },
+  {
+   "start": 32.385,
+   "end": 34.205,
+   "text": "the Estonian coast 48,"
+  },
+  {
+   "start": 34.647,
+   "end": 36.365,
+   "text": "and Helsinki 66."
+  },
+  {
+   "start": 36.768,
+   "end": 38.505,
+   "text": "None is inside any ring."
+  }
+ ],
+ "slug": "029-baltic-sealed-gulf-of-finland-danish-straits-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 38.875,
+ "shots": [
+  {
+   "id": "c5-5+area+burn",
+   "type": "region",
+   "start": 0.0,
+   "end": 15.44,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     59.9
+    ],
+    "widthKm": 150.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 150.0
+    },
+    {
+     "t": 2.31,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 156.7
+    },
+    {
+     "t": 4.62,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 163.3
+    },
+    {
+     "t": 6.92,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 170.0
+    },
+    {
+     "t": 9.0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 11.08,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 190.0
+    },
+    {
+     "t": 13.26,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 175.0
+    },
+    {
+     "t": 15.44,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 160.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+03:20",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "rings": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 0.153,
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 0.297,
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 1.459,
+     "color": "#FF3B3B",
+     "t": 3.31,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 1.617,
+     "color": "#F2B01E",
+     "t": 11.38,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      26.37,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "VAINDLOO"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TALLINN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.19396,
+      60.0982
+     ],
+     "text": "5 PSI: 1.46 KM",
+     "color": "#FF3B3B",
+     "t": 3.31
+    },
+    {
+     "at": [
+      25.10439,
+      60.15225
+     ],
+     "text": "6.7 SQ KM INSIDE 5 PSI",
+     "color": "#FF3B3B",
+     "t": 8.98
+    },
+    {
+     "at": [
+      25.10439,
+      60.17027
+     ],
+     "text": "THIRD-DEGREE BURNS: 1.62 KM",
+     "color": "#F2B01E",
+     "t": 11.68
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       25.46264,
+       59.79189
+      ],
+      [
+       25.46264,
+       59.79189
+      ]
+     ],
+     "t0": 6.92,
+     "t1": 11.08,
+     "kind": "cargo",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": false,
+     "label": "A SHIP",
+     "t": 7.32
+    }
+   ]
+  },
+  {
+   "id": "c5-1+inside+dist",
+   "type": "region",
+   "start": 15.44,
+   "end": 32.325,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     59.9
+    ],
+    "widthKm": 160.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 3.19,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 180.0
+    },
+    {
+     "t": 6.37,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 150.0
+    },
+    {
+     "t": 8.15,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 9.93,
+     "center": [
+      26.0,
+      59.9901
+     ],
+     "widthKm": 190.0
+    },
+    {
+     "t": 12.25,
+     "center": [
+      26.0597,
+      59.9901
+     ],
+     "widthKm": 206.7
+    },
+    {
+     "t": 14.57,
+     "center": [
+      26.1194,
+      59.9901
+     ],
+     "widthKm": 223.3
+    },
+    {
+     "t": 16.89,
+     "center": [
+      26.1791,
+      59.9901
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+03:36",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "rings": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 0.153,
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 0.297,
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 1.459,
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 1.617,
+     "color": "#F2B01E",
+     "t": 0.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 3.949,
+     "color": "#3ED6C8",
+     "t": 1.24,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 3.95,
+     "color": "#3ED6C8",
+     "t": 6.42,
+     "dashed": false
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 1.46,
+     "color": "#FF3B3B",
+     "t": 6.42,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      26.37,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "VAINDLOO"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "EVERYTHING INSIDE: OPEN WATER",
+     "t": 6.42
+    },
+    {
+     "at": [
+      26.37,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "VAINDLOO 22 KM",
+     "t": 9.98
+    },
+    {
+     "at": [
+      26.0,
+      60.20631
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FINNISH COAST 34 KM",
+     "t": 14.69
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.01483,
+      60.18829
+     ],
+     "text": "1 PSI: WINDOWS, 3.95 KM",
+     "color": "#3ED6C8",
+     "t": 2.73
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      26.0,
+      59.9
+     ],
+     "to": [
+      26.37,
+      59.82
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 10.12,
+     "t1": 11.12,
+     "width": 2
+    },
+    {
+     "from": [
+      26.0,
+      59.9
+     ],
+     "to": [
+      26.0,
+      60.20631
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 14.69,
+     "t1": 15.69,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "id": "c5-far+none",
+   "type": "region",
+   "start": 32.325,
+   "end": 38.875,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     59.9
+    ],
+    "widthKm": 240.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 240.0
+    },
+    {
+     "t": 2.15,
+     "center": [
+      25.9104,
+      59.9
+     ],
+     "widthKm": 270.0
+    },
+    {
+     "t": 4.29,
+     "center": [
+      25.9104,
+      59.9
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 6.71,
+     "center": [
+      25.9104,
+      59.9
+     ],
+     "widthKm": 190.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+03:53",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "rings": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 3.95,
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      26.0,
+      59.46757
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ESTONIAN COAST 48 KM",
+     "t": 0.2
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "HELSINKI 66 KM",
+     "t": 2.28
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "NONE INSIDE ANY RING",
+     "t": 4.34
+    },
+    {
+     "at": [
+      26.37,
+      59.82
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "VAINDLOO",
+     "t": 4.34
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "HELSINKI",
+     "t": 4.34
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TALLINN",
+     "t": 4.34
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      26.0,
+      59.9
+     ],
+     "to": [
+      26.0,
+      59.46757
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.2,
+     "width": 2
+    },
+    {
+     "from": [
+      26.0,
+      59.9
+     ],
+     "to": [
+      24.94,
+      60.17
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 2.28,
+     "t1": 3.28,
+     "width": 2
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "WHAT 10 KILOTONS DOES",
+  "RING BY RING"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
