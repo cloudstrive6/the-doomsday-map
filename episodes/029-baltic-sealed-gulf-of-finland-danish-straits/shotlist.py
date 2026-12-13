@@ -248,9 +248,9 @@ def fl(c, fx, fy, w, text, t, color=WHITE):
 
 def rk(key, t, F=None):
     F = F or FX
-    d = {"fire": {"km": F["fireball_km"], "label": "FIREBALL", "color": WHITE}, "p20": {"km": F["psi20_km"], "label": "20 PSI", "color": ORANGE},
-         "p5": {"km": F["psi5_km"], "label": "5 PSI", "color": RED}, "b": {"km": F["thermal3_km"], "label": "BURNS", "color": AMBER},
-         "p1": {"km": F["psi1_km"], "label": "1 PSI", "color": TEAL}}[key]
+    d = {"fire": {"km": F["fireball_km"], "label": "", "color": WHITE}, "p20": {"km": F["psi20_km"], "label": "", "color": ORANGE},
+         "p5": {"km": F["psi5_km"], "label": "", "color": RED}, "b": {"km": F["thermal3_km"], "label": "", "color": AMBER},
+         "p1": {"km": F["psi1_km"], "label": "", "color": TEAL}}[key]
     d = dict(d)
     d["t"] = t
     d["angle"] = {"fire": 300, "p20": 20, "p5": 80, "b": 150, "p1": 200}[key]
@@ -359,7 +359,7 @@ KAL, BORN, KALB = [20.5, 54.71], [14.9, 55.1], [20.0, 54.75]
 COPH, HELSB, MALMO = [12.57, 55.68], [12.62, 56.0], [13.0, 55.6]
 BORNT = [17.0, 55.0]
 KLB, KLT = [28.2, 59.95], [24.2, 59.75]
-SPARTA, EAGLE = [26.6, 60.1], [25.2, 59.85]
+SPARTA, EAGLE = [26.6, 60.1], [24.6, 59.85]
 PORV, ANIJA = [25.65, 60.35], [25.3, 59.45]
 STOCK, GDAN, MOUTH = [18.07, 59.33], [18.65, 54.35], [23.45, 59.28]
 GBELT, DROG = [11.0, 55.3], [12.72, 55.55]
@@ -376,8 +376,8 @@ SRC_G = "Wikipedia, Gulf of Finland; Natural Earth"
 SRC_P = "OSW, 2026-04-01; Moscow Times"
 SRC_E = "Bloomberg, 2026-12; Euronews, 2026-12-04"
 SRC_D = "Danish Maritime Authority via Euronews, 2026-02-11"
-SRC_C = "Wikipedia, Baltic Sea infrastructure incidents; Carnegie (positions approximate)"
-SRC_J = "Wikipedia incidents list; Euronews (positions approximate)"
+SRC_C = "Carnegie; Baltic Sea incident records (approx. positions)"
+SRC_J = "Euronews; Baltic Sea incident records (approx. positions)"
 SRC_V = "Euronews, 2026-04; Moscow Times, 2026-04-14"
 SRC_K = "Euronews, 2026-11-23; Moscow Times"
 GULF = [[22.9, 59.85], [24.3, 60.2], [26.8, 60.25], [28.8, 60.3], [29.9, 60.0], [28.6, 59.62], [26.0, 59.62], [24.0, 59.55]]
@@ -399,12 +399,20 @@ RG("open-run", a, b, [(offp(GZ, 50, 0), 440), (offp(GZ, 15, 0), 210)], step=3.2,
    ships=[fly(a, b, KING, GZ, 0.0, FLT, "MISSILE", 26, RED, "pla")],
    cities=[mk(HELS, "HELSINKI", 0.0, BLUE, "dot", 8), mk(TALL, "TALLINN", 0.0, BLUE, "dot", 8), mk(KING, "LAUNCHER (SIMULATED)", 0.0, AMBER, "base", 8), mk(GZ, "TARGET: OPEN WATER", 0.6, RED, "target", 8)],
    labels=[lb(VAIN, "VAINDLOO ISLAND", 1.6, WHITE)])
+def CKO(a):
+    return {"clock": "T+" + mmss(180 + (a - FLT)), "clockLabel": "SINCE LAUNCH", "clockRate": 1}
+
+
+def CK5(a):
+    return {"clock": "T+" + mmss(180 + (a - C5)), "clockLabel": "SINCE LAUNCH", "clockRate": 1}
+
+
 a, b = FLT, S2
-R("open-flash", a, b, [("s", GZ, 170), ("e", GZ, 140)], burst={"at": GZ, "t": a + 0.08, "km": 9, "fade": 5}, highlight=HLNATO + HLRU, **FIX("T+03:00", "SINCE LAUNCH"),
+R("open-flash", a, b, [("s", GZ, 170), ("e", GZ, 140)], burst={"at": GZ, "t": a + 0.08, "km": 9, "fade": 5}, highlight=HLNATO + HLRU, **CKO(a),
    cities=[mk(HELS, "HELSINKI", a, BLUE, "dot", 8), mk(TALL, "TALLINN", a, BLUE, "dot", 8), mk(VAIN, "VAINDLOO", a + 0.5, WHITE, "dot", 7)],
    labels=[lb(offp(GZ, 0, -14), "AIRBURST, 10 KT", a + 0.6, RED)])
 a, b = S2, S3
-CT("open-notreal", a, b, CITY, GZ, [(offp(GZ, 0, -1.5), 26), (offp(GZ, 0, -1.5), 34), (offp(GZ, 0, -1.5), 42)], step=2.6, **FIX("T+03:00", "SINCE LAUNCH"),
+CT("open-notreal", a, b, CITY, GZ, [(offp(GZ, 0, -1.5), 26), (offp(GZ, 0, -1.5), 34), (offp(GZ, 0, -1.5), 42)], step=2.6, **CKO(a),
    rings=[rk("fire", a - 1), rk("p20", a + 0.4), rk("p5", a + 1.8)],
    labels=[lb(offp(GZ, -9, 3), "IT HAS NOT HAPPENED", W("p02", "not"), YELLOW), lb(offp(GZ, 11, -6), "SIMULATION", W("p02", "simulation"), RED)])
 a, b = S3, W("p03", "five")
@@ -524,7 +532,7 @@ RG("c2-patience", a, b, [(offp(SPARTA, 0, 0), 200), ([25.8, 59.9], 560), ([25.8,
    ships=[ship([[29.0, 60.0], [27.5, 60.0]], a, b, "coastguard", AMBER, "RUSSIAN", 20, t=a), ship([[23.5, 59.8], [25.0, 59.9]], a, b, "ally", BLUE, "FINNISH", 20, t=a), ship([[24.0, 59.55], [25.4, 59.7]], a, b, "ally", BLUE, "ESTONIAN", 20, t=a)],
    labels=[lb([25.8, 60.5], "WHERE RUSSIA'S PATIENCE ENDS", W("p15", "patience"), YELLOW)])
 a, b = S("p16"), W("p16", "iskander")
-RG("c2-clock", a, b, [([26.5, 59.7], 520), ([26.8, 59.7], 360)], step=3.0, highlight=HLNATO + HLRU, **FIX("T+03:00", "FLIGHT TIME"),
+RG("c2-clock", a, b, [([26.5, 59.7], 520), ([26.8, 59.7], 360)], step=3.0, highlight=HLNATO + HLRU, **FIX("ABOUT 3 MIN", "FLIGHT TIME"),
    cities=[mk(KING, "ISKANDER (SIMULATED)", a, AMBER, "base", 9), mk(GZ, "TARGET", a, RED, "target", 8)], labels=[lb(offp(GZ, 10, 30), "THE CLOCK IS SHORT", a + 0.4, YELLOW)])
 a, b = b, S("p17")
 RG("c2-156", a, b, [(offp(GZ, 70, 0), 520), (offp(GZ, 70, 0), 400)], step=3.0, highlight=HLNATO + HLRU, **cd(a, b, a, b, 180, "FLIGHT TIME"),
@@ -633,19 +641,19 @@ a, b = b, S("p29")
 RG("c4-closed", a, b, [([25.5, 59.9], 560), ([25.5, 59.9], 400)], step=2.8, highlight=HLRU + HLNATO, **DAY(5),
    zones=[zn(LANEZ, a + 0.3, RED, "LANE CLOSED IN PRACTICE", 0.18, True)], labels=[lb([25.5, 60.6], "WHAT DOES RUSSIA DO WITH THAT?", W("p28", "question"), YELLOW)])
 a, b = S("p29"), W("p29", "this")
-RG("c4-brigade", a, b, [(offp(KING, -20, 0), 360), (KING, 220)], step=2.8, highlight=HLRU + HLNATO, **FIX("T+00:00", "DAY SIX, MINUTE ZERO"),
+RG("c4-brigade", a, b, [(offp(KING, -20, 0), 360), (KING, 220)], step=2.8, highlight=HLRU + HLNATO, **DAY(6, "DAY SIX, MINUTE ZERO"),
    cities=[mk(KING, "ISKANDER-M BRIGADE", a, AMBER, "base", 9), mk(NARVA := [28.2, 59.38], "NARVA", a, WHITE, "dot", 6)], labels=[lb(offp(KING, 40, 40), "RECEIVES AN ORDER", W("p29", "receives"), RED)])
 a, b = b, W("p29", "choice")
-RG("c4-sim", a, b, [(KING, 220), (offp(KING, -90, 0), 520)], step=3.0, highlight=HLRU + HLNATO, **FIX("T+00:00", "DAY SIX, MINUTE ZERO"),
+RG("c4-sim", a, b, [(KING, 220), (offp(KING, -90, 0), 520)], step=3.0, highlight=HLRU + HLNATO, **DAY(6, "DAY SIX, MINUTE ZERO"),
    cities=[mk(KING, "THIS SITE IS SIMULATED", a, AMBER, "base", 9)])
 a, b = b, S("p30")
 add(id="c4-yield", type="bars", start=round(a, 3), end=round(b, 3), tag="SIMULATION", title="WARHEAD YIELD, KILOTONS", sub="our choice sits inside one published estimate",
     bars=[{"label": "LOW ESTIMATE", "value": 5, "display": "5 KT", "color": MUTED}, {"label": "OUR SIMULATION", "value": 10, "display": "10 KT", "color": RED}, {"label": "HIGH ESTIMATE", "value": 50, "display": "50 KT", "color": MUTED}])
 a, b = S("p30"), W("p30", "no")
-RG("c4-strip", a, b, [(offp(GZ, 0, 0), 300), (offp(GZ, 0, 0), 180)], step=3.0, highlight=HLNATO + HLRU, **FIX("T+00:00", "DAY SIX, MINUTE ZERO"),
+RG("c4-strip", a, b, [(offp(GZ, 0, 0), 300), (offp(GZ, 0, 0), 180)], step=3.0, highlight=HLNATO + HLRU, **DAY(6, "DAY SIX, MINUTE ZERO"),
    cities=[mk(GZ, "THE POINT", a, RED, "target", 9)], labels=[lb(offp(GZ, 0, 60), "FINNISH TERRITORIAL SEA", a + 0.5, BLUE), lb(offp(GZ, 0, -60), "ESTONIAN TERRITORIAL SEA", W("p30", "territorial"), BLUE), lb(offp(GZ, 30, 12), "INTERNATIONAL WATERS", W("p30", "open"), WHITE)])
 a, b = b, S("p31")
-RG("c4-message", a, b, [(offp(GZ, 0, 0), 200), (offp(GZ, 0, 0), 420)], step=2.8, highlight=HLNATO + HLRU, **FIX("T+00:00", "DAY SIX, MINUTE ZERO"),
+RG("c4-message", a, b, [(offp(GZ, 0, 0), 200), (offp(GZ, 0, 0), 420)], step=2.8, highlight=HLNATO + HLRU, **DAY(6, "DAY SIX, MINUTE ZERO"),
    cities=[mk(GZ, "NO SHIP IS THE TARGET", a, RED, "target", 9)], labels=[lb(offp(GZ, 0, -40), "A MESSAGE, NOT A STRIKE", W("p30", "message"), YELLOW)])
 a, b = S("p31"), S("p32")
 RG("c4-flight", a, b, [(offp(GZ, 55, 0), 400), (offp(GZ, 25, 0), 240)], step=2.2, highlight=HLNATO + HLRU, **cd(a, b, a, b - 0.3, 180, "SINCE LAUNCH"),
@@ -654,54 +662,68 @@ RG("c4-flight", a, b, [(offp(GZ, 55, 0), 400), (offp(GZ, 25, 0), 240)], step=2.2
 
 # ================================================================== Chapter 05 [SIMULATION]
 cdur = round(max(2.4, min(3.6, W("p32", "bursts") - S("p32") + 0.05)), 2)
+C5 = S("p32") + cdur + 0.1
 a = chapter("c5-card", S("p32"), cdur, "CHAPTER 05", "One warhead, ring by ring", "SIMULATION")
 b = W("p32", "fireball")
-CT("c5-flash", a, b, CITY, GZ, [(offp(GZ, 0, -1.2), 30), (offp(GZ, 0, -1.2), 22), (offp(GZ, 0, -1.2), 14)], step=2.4, flash=a + 0.1, **FIX("T+03:00", "AFTER LAUNCH"),
+CT("c5-flash", a, b, CITY, GZ, [(offp(GZ, 0, -1.2), 30), (offp(GZ, 0, -1.2), 22), (offp(GZ, 0, -1.2), 14)], step=2.4, flash=a + 0.1, **CK5(a),
    rings=[rk("fire", a + 1.0)], labels=[lb(GZ, "GROUND ZERO: OPEN WATER", a + 0.5, WHITE)])
 a, b = b, S("p33")
-CT("c5-fire", a, b, CITY, GZ, [(GZ, 8), (GZ, 5), (GZ, 3.4)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1)],
+CT("c5-fire", a, b, CITY, GZ, [(GZ, 8), (GZ, 5), (GZ, 3.4)], step=2.4, **CK5(a), rings=[rk("fire", a - 1)],
    labels=[lb(offp(GZ, 0.5, 0.3), "FIREBALL: ABOUT 150 M RADIUS", a + 0.3, WHITE)])
 a, b = S("p33"), W("p33", "land")
-CT("c5-20", a, b, CITY, GZ, [(GZ, 3.6), (GZ, 2.2)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", W("p33", "twenty"))],
+CT("c5-20", a, b, CITY, GZ, [(GZ, 3.6), (GZ, 2.2)], step=2.4, **CK5(a), rings=[rk("fire", a - 1), rk("p20", W("p33", "twenty"))],
    labels=[lb(offp(GZ, 0.55, 0.3), "20 PSI: 300 M", W("p33", "three"), ORANGE)])
 a, b = b, S("p34")
-CT("c5-sea", a, b, CITY, GZ, [(GZ, 2.2), (GZ, 3.8), (GZ, 6.5)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", a - 1)],
-   labels=[lb(offp(GZ, 0.9, 0.5), "NOTHING BUILT HERE: IT IS SEA", W("p33", "sea"), YELLOW)])
+CT("c5-sea", a, b, CITY, GZ, [(GZ, 2.2), (GZ, 5), (GZ, 30)], step=2.4, **CK5(a), rings=[rk("fire", a - 1), rk("p20", a - 1)],
+   labels=[lb(offp(GZ, 3, 1.5), "NOTHING BUILT HERE: IT IS SEA", W("p33", "sea"), YELLOW)])
+def rgs(*keys):
+    r = []
+    for k in keys:
+        d = {"fire": (FX["fireball_km"], WHITE), "p20": (FX["psi20_km"], ORANGE), "p5": (FX["psi5_km"], RED), "b": (FX["thermal3_km"], AMBER), "p1": (FX["psi1_km"], TEAL)}[k]
+        r.append(rg(GZ, d[0], 0.0, d[1], None, False))
+    return r
+
+
 a, b = S("p34"), W("p34", "that")
-CT("c5-5", a, b, CITY, GZ, [(GZ, 6.5), (GZ, 6.0)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", W("p34", "five"))],
-   labels=[lb(offp(GZ, 1.8, 1.0), "5 PSI: 1.46 KM", W("p34", "five"), RED)])
+RG("c5-5", a, b, [(GZ, 150), (GZ, 170)], step=3.2, highlight=HLNATO + HLRU, **CK5(a), rings=rgs("fire", "p20") + [rg(GZ, FX["psi5_km"], W("p34", "five"), RED, None, False)],
+   cities=[mk(GZ, None, a, RED, "target", 8), mk(VAIN, "VAINDLOO", a, WHITE, "dot", 7), mk(HELS, "HELSINKI", a, BLUE, "dot", 7), mk(TALL, "TALLINN", a, BLUE, "dot", 7)],
+   labels=[lb(offp(GZ, -45, 22), "5 PSI: 1.46 KM", W("p34", "five"), RED)])
 a, b = b, W("p34", "third-degree")
-CT("c5-area", a, b, CITY, GZ, [(GZ, 6.0), (GZ, 7.5)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1)],
-   labels=[lb(offp(GZ, 2.2, -1.2), "6.7 SQ KM INSIDE 5 PSI", W("p34", "square"), RED)])
+RG("c5-area", a, b, [(GZ, 170), (GZ, 190)], step=3.2, highlight=HLNATO + HLRU, **CK5(a), rings=rgs("fire", "p20", "p5"),
+   cities=[mk(GZ, None, a, RED, "target", 8), mk(VAIN, "VAINDLOO", a, WHITE, "dot", 7), mk(HELS, "HELSINKI", a, BLUE, "dot", 7), mk(TALL, "TALLINN", a, BLUE, "dot", 7)],
+   ships=[ship([offp(GZ, -30, -12)] * 2, a, b, "cargo", WHITE, "A SHIP", 22, t=a + 0.4, wake=False)],
+   labels=[lb(offp(GZ, -50, 28), "6.7 SQ KM INSIDE 5 PSI", W("p34", "square"), RED)])
 a, b = b, S("p35")
-CT("c5-burn", a, b, CITY, GZ, [(GZ, 7.5), (GZ, 9.0)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", a + 0.3)],
-   labels=[lb(offp(GZ, 2.6, 1.3), "THIRD-DEGREE BURNS: 1.62 KM", a + 0.6, AMBER)])
+RG("c5-burn", a, b, [(GZ, 190), (GZ, 160)], step=3.2, highlight=HLNATO + HLRU, **CK5(a), rings=rgs("fire", "p20", "p5") + [rg(GZ, FX["thermal3_km"], a + 0.3, AMBER, None, False)],
+   cities=[mk(GZ, None, a, RED, "target", 8), mk(VAIN, "VAINDLOO", a, WHITE, "dot", 7), mk(HELS, "HELSINKI", a, BLUE, "dot", 7)],
+   labels=[lb(offp(GZ, -50, 30), "THIRD-DEGREE BURNS: 1.62 KM", a + 0.6, AMBER)])
 a, b = S("p35"), S("p36")
-CT("c5-1", a, b, CITY, GZ, [(GZ, 9.0), (GZ, 14.0)], step=2.4, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", a - 1), rk("p1", W("p35", "one"))],
-   labels=[lb(offp(GZ, 3.8, 2.2), "1 PSI: WINDOWS, 3.95 KM", W("p35", "windows"), TEAL)])
+RG("c5-1", a, b, [(GZ, 160), (GZ, 200)], step=3.2, highlight=HLNATO + HLRU, **CK5(a), rings=rgs("fire", "p20", "p5", "b") + [rg(GZ, FX["psi1_km"], W("p35", "one"), TEAL, None, False)],
+   cities=[mk(GZ, None, a, RED, "target", 8), mk(VAIN, "VAINDLOO", a, WHITE, "dot", 7), mk(HELS, "HELSINKI", a, BLUE, "dot", 7), mk(TALL, "TALLINN", a, BLUE, "dot", 7)],
+   labels=[lb(offp(GZ, -55, 32), "1 PSI: WINDOWS, 3.95 KM", W("p35", "windows"), TEAL)])
 a, b = S("p36"), W("p36", "nearest")
-RG("c5-inside", a, b, [(GZ, 150), (GZ, 170)], step=3.0, highlight=HLNATO + HLRU, **FIX("T+03:00", "AFTER LAUNCH"),
+RG("c5-inside", a, b, [(GZ, 150), (GZ, 170)], step=3.0, highlight=HLNATO + HLRU, **CK5(a),
    rings=[rg(GZ, 3.95, a - 1, TEAL, None, False), rg(GZ, 1.46, a - 1, RED, None, False)], cities=[mk(GZ, "EVERYTHING INSIDE: OPEN WATER", a, RED, "target", 9)])
 a, b = b, W("p36", "estonian")
-RG("c5-dist", a, b, [(offp(GZ, 0, 10), 190), (offp(GZ, 10, 10), 240)], step=3.0, highlight=HLNATO + HLRU, **FIX("T+03:00", "AFTER LAUNCH"),
+RG("c5-dist", a, b, [(offp(GZ, 0, 10), 190), (offp(GZ, 10, 10), 240)], step=3.0, highlight=HLNATO + HLRU, **CK5(a),
    rings=[rg(GZ, 3.95, a - 1, TEAL, None, False)], cities=[mk(GZ, None, a, RED, "target", 8), mk(VAIN, "VAINDLOO 22 KM", W("p36", "nearest"), WHITE, "dot", 8), mk(offp(GZ, 0, 34), "FINNISH COAST 34 KM", W("p36", "finnish"), BLUE, "dot", 8)],
    lines=[ln(GZ, VAIN, a + 0.2, a + 1.2, WHITE, None, True, 2), ln(GZ, offp(GZ, 0, 34), W("p36", "finnish"), W("p36", "finnish") + 1, BLUE, None, True, 2)])
 a, b = b, W("p36", "none")
-RG("c5-far", a, b, [(offp(GZ, 0, 0), 240), (offp(GZ, -10, 0), 300)], step=3.0, highlight=HLNATO + HLRU, **FIX("T+03:00", "AFTER LAUNCH"),
+RG("c5-far", a, b, [(offp(GZ, 0, 0), 240), (offp(GZ, -10, 0), 300)], step=3.0, highlight=HLNATO + HLRU, **CK5(a),
    rings=[rg(GZ, 3.95, a - 1, TEAL, None, False)], cities=[mk(GZ, None, a, RED, "target", 8), mk(offp(GZ, 0, -48), "ESTONIAN COAST 48 KM", a + 0.2, BLUE, "dot", 8), mk(HELS, "HELSINKI 66 KM", W("p36", "helsinki"), BLUE, "dot", 8)],
    lines=[ln(GZ, offp(GZ, 0, -48), a + 0.2, a + 1.2, BLUE, None, True, 2), ln(GZ, HELS, W("p36", "helsinki"), W("p36", "helsinki") + 1, BLUE, None, True, 2)])
 a, b = b, S("p37")
-RG("c5-none", a, b, [(offp(GZ, -5, 0), 300), (offp(GZ, -5, 0), 190)], step=2.6, highlight=HLNATO + HLRU, **FIX("T+03:00", "AFTER LAUNCH"),
+RG("c5-none", a, b, [(offp(GZ, -5, 0), 300), (offp(GZ, -5, 0), 190)], step=2.6, highlight=HLNATO + HLRU, **CK5(a),
    rings=[rg(GZ, 3.95, a - 1, TEAL, None, False)], cities=[mk(GZ, "NONE INSIDE ANY RING", a, RED, "target", 9), mk(VAIN, "VAINDLOO", a, WHITE, "dot", 7), mk(HELS, "HELSINKI", a, BLUE, "dot", 7), mk(TALL, "TALLINN", a, BLUE, "dot", 7)])
 a, b = S("p37"), W("p37", "ship")
-CT("c5-nostudy", a, b, CITY, GZ, [(GZ, 12), (GZ, 18)], step=3.0, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
+CT("c5-nostudy", a, b, CITY, GZ, [(GZ, 12), (GZ, 18)], step=3.0, **CK5(a), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
    labels=[lb(offp(GZ, 3.0, 2.5), "NO PUBLISHED STUDY OF THIS", a + 0.4, YELLOW), lb(offp(GZ, -3.5, -2.8), "NO WAVES OR SHIP DAMAGE", W("p37", "waves"), WHITE)])
 a, b = b, W("p37", "beyond")
-CT("c5-dist2", a, b, CITY, GZ, [(GZ, 12), (GZ, 10)], step=3.0, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
+CT("c5-dist2", a, b, CITY, GZ, [(GZ, 12), (GZ, 10)], step=3.0, **CK5(a), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
    ships=[ship([offp(GZ, 4.5, 3.0), offp(GZ, 4.5, 3.0)], a, b, "cargo", WHITE, "A SHIP, 5.4 KM OUT", 22, t=a + 0.3, wake=False)],
    labels=[lb(offp(GZ, -3.0, 3.0), "WE DRAW ONLY DISTANCE", W("p37", "draw"), YELLOW)])
 a, b = b, S("p38")
-CT("c5-faded", a, b, CITY, GZ, [(GZ, 10), (GZ, 14)], step=3.0, **FIX("T+03:00", "AFTER LAUNCH"), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
+CT("c5-faded", a, b, CITY, GZ, [(GZ, 10), (GZ, 14)], step=3.0, **CK5(a), rings=[rk("fire", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
    labels=[lb(offp(GZ, 4.4, 2.6), "BEYOND 4 KM: FADED", a + 0.3, TEAL)])
 a, b = S("p38"), W("p38", "least")
 RG("c5-why", a, b, [(offp(GZ, 20, 10), 360), (offp(GZ, 30, 10), 560)], step=3.2, highlight=HLNATO + HLRU, **FIX("SIMULATION", "OUR CHOICE"),
@@ -789,9 +811,9 @@ def can_merge(x, y):
     if y.get("flashT") is not None or "burst" in y or "burst" in x and False:
         return False
     for f in ("clock", "clockLabel", "clockRate"):
-        if x.get(f) != y.get(f) and not (f == "clock" and not x.get("clockRate") and not y.get("clockRate") and x.get("clockLabel") == y.get("clockLabel")):
+        if x.get(f) != y.get(f) and not (f == "clock" and x.get("clockLabel") == y.get("clockLabel") and (x.get("clockRate") == y.get("clockRate") == 1 or not x.get("clockRate") and not y.get("clockRate"))):
             return False
-    if x.get("source") != y.get("source") and len((x.get("source") or "") + (y.get("source") or "")) > 110:
+    if x.get("source") != y.get("source") and len((x.get("source") or "") + (y.get("source") or "")) > 70:
         return False
     return True
 
