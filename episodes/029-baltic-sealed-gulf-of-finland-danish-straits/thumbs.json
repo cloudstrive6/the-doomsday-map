@@ -1,0 +1,91 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "ash",
+  "line1": "THE LANE",
+  "line2": "GOES DARK",
+  "tag": "TANKERS WAIT",
+  "align": "left",
+  "image_prompt": "Low aerial photo just above a calm sea in strong golden sunset light under a deep blue sky with bright orange clouds: a huge oil tanker with a bright red hull and sunlit deck in the foreground filling the right half of the frame, more tankers lined up behind it toward the horizon, a distant oil terminal with a flare stack glowing orange on the far right horizon and one thin orange-lit plume of smoke. Everything bright, saturated, no haze, no grey, no dark areas. The top-left 45 percent is plain bright blue sky and water, empty. Bottom-right corner is open water. No people, no text, no markers.",
+  "image": "thumbs/029-c.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "ONE MISSILE",
+  "line2": "156 KM",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Photoreal low-angle close shot of exactly one Iskander-M road-mobile ballistic missile launcher: a green eight-wheeled military truck with one long grey-white missile raised at about 60 degrees on its launcher, on a wet forest clearing at sunrise, golden sunlight flooding the whole scene, bright vapour and a glow at the base of the missile as it prepares to fire, deep blue sky with bright orange clouds. The truck and missile fill the left 60 percent of the frame; the right 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no ring.",
+  "image": "thumbs/029-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "22 KM",
+  "line2": "FROM LAND",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     23.6,
+     59.9
+    ],
+    "widthKm": 520
+   },
+   "highlight": [
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.22)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.22)"
+    },
+    {
+     "iso": "643",
+     "color": "#FFB020",
+     "fill": "rgba(255,176,32,0.18)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      28.6,
+      59.4
+     ],
+     "to": [
+      26.0,
+      59.9
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 18
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "km": 22,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ }
+]
