@@ -1,96 +1,107 @@
 {
  "date": "2026-12-13",
- "at": "2026-12-13T10:18:38Z",
+ "at": "2026-12-13T20:01:48Z",
  "channels": [
   {
    "handle": "@hindcast26",
    "title": "Hindcast",
-   "subs": "4230",
-   "median_long_views_last50": 2824,
+   "subs": "4260",
+   "median_long_views_last50": 2105.5,
    "videos": [
+    {
+     "id": "Ya81Fj_FGRY",
+     "title": "Could Europe Survive a Nuclear War Without America? Every Strike Mapped",
+     "published": "2026-12-13T13:00:04Z",
+     "views": 780,
+     "seconds": 1402,
+     "short": false,
+     "outlier_x": 0.37,
+     "age_days": 0.3,
+     "vph_lifetime": 111.0
+    },
     {
      "id": "uOM6schrgE4",
      "title": "What If Russia Nuked the Baltic States? NATO's First 24 Hours",
      "published": "2026-12-11T13:00:28Z",
-     "views": 5256,
+     "views": 6188,
      "seconds": 1429,
      "short": false,
-     "outlier_x": 1.86,
-     "age_days": 1.9,
-     "vph_lifetime": 116.0,
-     "vph_recent": 84.7
+     "outlier_x": 2.94,
+     "age_days": 2.3,
+     "vph_lifetime": 112.5,
+     "vph_recent": 90.0
     },
     {
      "id": "fnH1GobOn-I",
      "title": "What If North Korea Nuked Seoul and Tokyo? We Mapped the Chain Reaction",
      "published": "2026-12-09T14:46:45Z",
-     "views": 10537,
+     "views": 10812,
      "seconds": 1330,
      "short": false,
-     "outlier_x": 3.73,
-     "age_days": 3.8,
-     "vph_lifetime": 115.1,
-     "vph_recent": 100.0
+     "outlier_x": 5.14,
+     "age_days": 4.2,
+     "vph_lifetime": 106.8,
+     "vph_recent": 66.0
     },
     {
      "id": "EGSROvTJZt4",
      "title": "The First 60 Minutes of a Nuclear War. Mapped Minute by Minute",
      "published": "2026-12-06T16:10:08Z",
-     "views": 8231,
+     "views": 8519,
      "seconds": 1507,
      "short": false,
-     "outlier_x": 2.91,
-     "age_days": 6.8,
-     "vph_lifetime": 50.8,
-     "vph_recent": 53.4
+     "outlier_x": 4.05,
+     "age_days": 7.2,
+     "vph_lifetime": 49.6,
+     "vph_recent": 42.1
     },
     {
      "id": "CYeSlgysHOg",
      "title": "What If China Nuked Taiwan and the US?We Mapped All 13 Days",
      "published": "2026-12-05T20:55:30Z",
-     "views": 6704,
+     "views": 6749,
      "seconds": 1373,
      "short": false,
-     "outlier_x": 2.37,
-     "age_days": 7.6,
-     "vph_lifetime": 37.0,
-     "vph_recent": 24.6
+     "outlier_x": 3.21,
+     "age_days": 8.0,
+     "vph_lifetime": 35.3,
+     "vph_recent": 15.1
     },
     {
      "id": "dbswUkMlprM",
      "title": "What If the US and Russia Formed a Nuclear Alliance? We Simulated Next 5 Years",
      "published": "2026-12-03T14:59:51Z",
-     "views": 356,
+     "views": 358,
      "seconds": 1271,
      "short": false,
-     "outlier_x": 0.13,
-     "age_days": 9.8,
+     "outlier_x": 0.17,
+     "age_days": 10.2,
      "vph_lifetime": 1.5,
-     "vph_recent": 0.3
+     "vph_recent": 0.2
     },
     {
      "id": "b_vmS0-zMzg",
      "title": "What If Chernobyl Is Nuked? We Followed the Cloud Hour by Hour",
      "published": "2026-12-01T18:12:59Z",
-     "views": 522,
+     "views": 531,
      "seconds": 1263,
      "short": false,
-     "outlier_x": 0.18,
-     "age_days": 11.7,
-     "vph_lifetime": 1.9,
-     "vph_recent": 0.6
+     "outlier_x": 0.25,
+     "age_days": 12.1,
+     "vph_lifetime": 1.8,
+     "vph_recent": 0.7
     },
     {
      "id": "xsW6Tbonz8Y",
      "title": "What If Russia Nuked Poland? NATO's First 60 Minutes Simulated",
      "published": "2026-11-29T16:27:39Z",
-     "views": 25852,
+     "views": 26410,
      "seconds": 1432,
      "short": false,
-     "outlier_x": 9.15,
-     "age_days": 13.7,
-     "vph_lifetime": 78.4,
-     "vph_recent": 31.8
+     "outlier_x": 12.54,
+     "age_days": 14.1,
+     "vph_lifetime": 77.8,
+     "vph_recent": 43.9
     },
     {
      "id": "ZgucBpweoms",
@@ -99,20 +110,20 @@
      "views": 308,
      "seconds": 1582,
      "short": false,
-     "outlier_x": 0.11,
-     "age_days": 16.7,
+     "outlier_x": 0.15,
+     "age_days": 17.1,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "w1jpo8fkVXY",
      "title": "What If Ukraine Never Gave Up Its Nukes? The Day It Used Them",
      "published": "2026-11-24T16:43:18Z",
-     "views": 1040,
+     "views": 1048,
      "seconds": 932,
      "short": false,
-     "outlier_x": 0.37,
-     "age_days": 18.7,
+     "outlier_x": 0.5,
+     "age_days": 19.1,
      "vph_lifetime": 2.3,
      "vph_recent": 0.9
     },
@@ -120,13 +131,13 @@
      "id": "Fpg52TnCvlA",
      "title": "What If America Shot Down the 9/11 Planes?",
      "published": "2026-11-22T16:04:46Z",
-     "views": 579,
+     "views": 583,
      "seconds": 839,
      "short": false,
-     "outlier_x": 0.21,
-     "age_days": 20.8,
-     "vph_lifetime": 1.2,
-     "vph_recent": 0.1
+     "outlier_x": 0.28,
+     "age_days": 21.2,
+     "vph_lifetime": 1.1,
+     "vph_recent": 0.2
     },
     {
      "id": "8A8bHmvNkt4",
@@ -135,10 +146,10 @@
      "views": 416,
      "seconds": 924,
      "short": false,
-     "outlier_x": 0.15,
-     "age_days": 21.8,
+     "outlier_x": 0.2,
+     "age_days": 22.2,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "AcYgxOJbgOg",
@@ -147,34 +158,34 @@
      "views": 2824,
      "seconds": 1053,
      "short": false,
-     "outlier_x": 1.0,
-     "age_days": 23.9,
-     "vph_lifetime": 4.9,
-     "vph_recent": 0.1
+     "outlier_x": 1.34,
+     "age_days": 24.3,
+     "vph_lifetime": 4.8,
+     "vph_recent": 0.0
     },
     {
      "id": "xZRnuKFpUbk",
      "title": "What If Hitler and Mussolini Shared the Atomic Bomb? 24 Nuclear Explosions Follow",
      "published": "2026-11-16T18:01:26Z",
-     "views": 818,
+     "views": 817,
      "seconds": 1009,
      "short": false,
-     "outlier_x": 0.29,
-     "age_days": 26.7,
+     "outlier_x": 0.39,
+     "age_days": 27.1,
      "vph_lifetime": 1.3,
-     "vph_recent": 0.2
+     "vph_recent": 0.0
     },
     {
      "id": "7syPVwklNt0",
      "title": "What If America Dropped 10 Atomic Bombs on Japan Instead of 2?",
      "published": "2026-11-13T13:14:35Z",
-     "views": 891,
+     "views": 900,
      "seconds": 1117,
      "short": false,
-     "outlier_x": 0.32,
-     "age_days": 29.9,
+     "outlier_x": 0.43,
+     "age_days": 30.3,
      "vph_lifetime": 1.2,
-     "vph_recent": 0.1
+     "vph_recent": 0.5
     },
     {
      "id": "csd0Q5HhEEs",
@@ -183,106 +194,106 @@
      "views": 283,
      "seconds": 907,
      "short": false,
-     "outlier_x": 0.1,
-     "age_days": 30.8,
+     "outlier_x": 0.13,
+     "age_days": 31.2,
      "vph_lifetime": 0.4,
-     "vph_recent": 0.6
+     "vph_recent": 0.3
     },
     {
      "id": "LwddBFIlIVE",
      "title": "What If Hitler Had the Atomic Bomb? We Simulated Every Strike That Follows",
      "published": "2026-11-10T16:01:20Z",
-     "views": 42300,
+     "views": 42304,
      "seconds": 1019,
      "short": false,
-     "outlier_x": 14.98,
-     "age_days": 32.8,
-     "vph_lifetime": 53.8,
-     "vph_recent": 0.5
+     "outlier_x": 20.09,
+     "age_days": 33.2,
+     "vph_lifetime": 53.1,
+     "vph_recent": 0.4
     },
     {
      "id": "wSqBTop2VZ4",
      "title": "What If It Never Stopped Raining? Country by Country, Day by Day",
      "published": "2026-11-09T10:49:29Z",
-     "views": 492,
+     "views": 493,
      "seconds": 502,
      "short": false,
-     "outlier_x": 0.17,
-     "age_days": 34.0,
+     "outlier_x": 0.23,
+     "age_days": 34.4,
      "vph_lifetime": 0.6,
-     "vph_recent": 0.4
+     "vph_recent": 0.2
     },
     {
      "id": "0xzp8pIXd9w",
      "title": "Israel’s Secret That Was Kept Away From America. Are They Digging Next Secret Reactor?",
      "published": "2026-11-07T21:11:41Z",
-     "views": 1389,
+     "views": 1387,
      "seconds": 1016,
      "short": false,
-     "outlier_x": 0.49,
-     "age_days": 35.5,
+     "outlier_x": 0.66,
+     "age_days": 36.0,
      "vph_lifetime": 1.6,
-     "vph_recent": 0.3
+     "vph_recent": 0.0
     },
     {
      "id": "_VD62kyoxvI",
      "title": "The Last Two Minutes of the Florida Learjet Reconstructed",
      "published": "2026-11-06T11:22:23Z",
-     "views": 6524,
+     "views": 6523,
      "seconds": 627,
      "short": false,
-     "outlier_x": 2.31,
-     "age_days": 37.0,
-     "vph_lifetime": 7.4,
-     "vph_recent": 0.2
+     "outlier_x": 3.1,
+     "age_days": 37.4,
+     "vph_lifetime": 7.3,
+     "vph_recent": 0.0
     },
     {
      "id": "aiWYxUBRiBw",
      "title": "What If the US Used a Nuke Agains Iran? We Followed It to the Last Country Standing",
      "published": "2026-11-05T14:13:40Z",
-     "views": 76355,
+     "views": 76442,
      "seconds": 805,
      "short": false,
-     "outlier_x": 27.04,
-     "age_days": 37.8,
-     "vph_lifetime": 84.1,
-     "vph_recent": 13.8
+     "outlier_x": 36.31,
+     "age_days": 38.2,
+     "vph_lifetime": 83.3,
+     "vph_recent": 11.5
     },
     {
      "id": "0ibaATM6xjo",
      "title": "The Solar Storm That Missed Earth by 9 Days. What If It Hadn’t?",
      "published": "2026-11-02T13:39:18Z",
-     "views": 7112,
+     "views": 7114,
      "seconds": 683,
      "short": false,
-     "outlier_x": 2.52,
-     "age_days": 40.9,
-     "vph_lifetime": 7.3,
-     "vph_recent": 0.3
+     "outlier_x": 3.38,
+     "age_days": 41.3,
+     "vph_lifetime": 7.2,
+     "vph_recent": 0.2
     },
     {
      "id": "iX7s3G8jjFU",
      "title": "What If Israel Nuked Iran? The Bomb Hits the Mountain and Misses the Uranium",
      "published": "2026-10-29T14:36:51Z",
-     "views": 208334,
+     "views": 208355,
      "seconds": 677,
      "short": false,
-     "outlier_x": 73.77,
-     "age_days": 44.8,
-     "vph_lifetime": 193.7,
-     "vph_recent": 4.4
+     "outlier_x": 98.96,
+     "age_days": 45.2,
+     "vph_lifetime": 192.0,
+     "vph_recent": 3.3
     },
     {
      "id": "y99SjQLmxmI",
      "title": "What If Russia Used a Nuke Agains Ukraine? We Mapped Every Strike That Follows",
      "published": "2026-10-21T13:13:18Z",
-     "views": 2284562,
+     "views": 2286849,
      "seconds": 1013,
      "short": false,
-     "outlier_x": 808.98,
-     "age_days": 52.9,
-     "vph_lifetime": 1800.2,
-     "vph_recent": 234.7
+     "outlier_x": 1086.13,
+     "age_days": 53.3,
+     "vph_lifetime": 1788.3,
+     "vph_recent": 235.0
     }
    ]
   },
@@ -290,7 +301,7 @@
    "handle": "@thenuclearclocks",
    "title": "The Nuclear Clock",
    "subs": "2440",
-   "median_long_views_last50": 1411,
+   "median_long_views_last50": 1414,
    "videos": [
     {
      "id": "EP9Cknl3sQI",
@@ -300,9 +311,9 @@
      "seconds": 774,
      "short": false,
      "outlier_x": 0.36,
-     "age_days": 25.5,
+     "age_days": 25.9,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.5
+     "vph_recent": 0.2
     },
     {
      "id": "uqeR_aKKDOg",
@@ -312,7 +323,7 @@
      "seconds": 801,
      "short": false,
      "outlier_x": 0.22,
-     "age_days": 26.6,
+     "age_days": 27.0,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -324,21 +335,21 @@
      "seconds": 756,
      "short": false,
      "outlier_x": 0.15,
-     "age_days": 28.6,
+     "age_days": 29.0,
      "vph_lifetime": 0.3,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "-5na5vKWqKg",
      "title": "What If Russia Nuked The UK First? We Mapped Every Strike That Follows",
      "published": "2026-11-13T19:25:42Z",
-     "views": 9269,
+     "views": 9293,
      "seconds": 786,
      "short": false,
      "outlier_x": 6.57,
-     "age_days": 29.6,
-     "vph_lifetime": 13.0,
-     "vph_recent": 4.7
+     "age_days": 30.0,
+     "vph_lifetime": 12.9,
+     "vph_recent": 3.7
     },
     {
      "id": "TA3apPwW5ic",
@@ -348,7 +359,7 @@
      "seconds": 853,
      "short": false,
      "outlier_x": 0.14,
-     "age_days": 30.6,
+     "age_days": 31.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -360,21 +371,21 @@
      "seconds": 530,
      "short": false,
      "outlier_x": 0.19,
-     "age_days": 31.6,
+     "age_days": 32.0,
      "vph_lifetime": 0.3,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "xkKOSsxTC58",
      "title": "What If The North Korea Launched Its Entire Nuclear Arsenal",
      "published": "2026-11-10T19:42:05Z",
-     "views": 1411,
+     "views": 1414,
      "seconds": 585,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 32.6,
+     "age_days": 33.0,
      "vph_lifetime": 1.8,
-     "vph_recent": 0.5
+     "vph_recent": 0.4
     },
     {
      "id": "GosHwf4jeX8",
@@ -384,21 +395,21 @@
      "seconds": 571,
      "short": false,
      "outlier_x": 0.33,
-     "age_days": 33.5,
+     "age_days": 33.9,
      "vph_lifetime": 0.6,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "qwJfQxYwYYc",
      "title": "What If Germany Used a Nuke Against Poland? We Mapped Every Strike That Follows",
      "published": "2026-11-08T19:47:20Z",
-     "views": 1006,
+     "views": 1007,
      "seconds": 721,
      "short": false,
      "outlier_x": 0.71,
-     "age_days": 34.6,
+     "age_days": 35.0,
      "vph_lifetime": 1.2,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "PDOTj67Vk5A",
@@ -408,20 +419,20 @@
      "seconds": 721,
      "short": false,
      "outlier_x": 0.97,
-     "age_days": 36.5,
+     "age_days": 36.9,
      "vph_lifetime": 1.6,
-     "vph_recent": 0.4
+     "vph_recent": 0.2
     },
     {
      "id": "JW9-TNNlfvE",
      "title": "What If Iran Launched Its Entire Nuclear Arsenal",
      "published": "2026-11-05T19:28:10Z",
-     "views": 30253,
+     "views": 30255,
      "seconds": 721,
      "short": false,
-     "outlier_x": 21.44,
-     "age_days": 37.6,
-     "vph_lifetime": 33.5,
+     "outlier_x": 21.4,
+     "age_days": 38.0,
+     "vph_lifetime": 33.2,
      "vph_recent": 0.1
     },
     {
@@ -431,94 +442,94 @@
      "views": 5511,
      "seconds": 721,
      "short": false,
-     "outlier_x": 3.91,
-     "age_days": 38.6,
+     "outlier_x": 3.9,
+     "age_days": 39.0,
      "vph_lifetime": 5.9,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "afuAXkWNXRE",
      "title": "Is Russia About to Nuke Europe? Here's What You'd See",
      "published": "2026-11-03T20:05:50Z",
-     "views": 245335,
+     "views": 245388,
      "seconds": 776,
      "short": false,
-     "outlier_x": 173.87,
-     "age_days": 39.6,
-     "vph_lifetime": 258.2,
-     "vph_recent": 22.8
+     "outlier_x": 173.54,
+     "age_days": 40.0,
+     "vph_lifetime": 255.6,
+     "vph_recent": 14.6
     },
     {
      "id": "ZcyuzY8jWy4",
      "title": "North Korea Launches a Nuclear Strike on The US... What Happens Next?",
      "published": "2026-11-02T20:43:18Z",
-     "views": 175889,
+     "views": 175943,
      "seconds": 729,
      "short": false,
-     "outlier_x": 124.66,
-     "age_days": 40.6,
-     "vph_lifetime": 180.7,
-     "vph_recent": 8.9
+     "outlier_x": 124.43,
+     "age_days": 41.0,
+     "vph_lifetime": 178.9,
+     "vph_recent": 7.3
     },
     {
      "id": "wfrvdX0oOKY",
      "title": "Russia Launches a Nuclear Strike on Europe... What Happens Next?",
      "published": "2026-11-01T19:50:56Z",
-     "views": 290480,
+     "views": 291060,
      "seconds": 729,
      "short": false,
-     "outlier_x": 205.87,
-     "age_days": 41.6,
-     "vph_lifetime": 290.9,
-     "vph_recent": 64.3
+     "outlier_x": 205.84,
+     "age_days": 42.0,
+     "vph_lifetime": 288.7,
+     "vph_recent": 62.1
     },
     {
      "id": "Vw6UAmoDeHI",
      "title": "What If The US Nuked Iran? The Bomb Hits the Mountain and Misses the Uranium",
      "published": "2026-10-31T20:22:36Z",
-     "views": 130657,
+     "views": 130695,
      "seconds": 509,
      "short": false,
-     "outlier_x": 92.6,
-     "age_days": 42.6,
-     "vph_lifetime": 127.9,
-     "vph_recent": 5.8
+     "outlier_x": 92.43,
+     "age_days": 43.0,
+     "vph_lifetime": 126.7,
+     "vph_recent": 4.9
     },
     {
      "id": "poIPU-XNlW4",
      "title": "What If Russia Launched Its Entire Nuclear Arsenal",
      "published": "2026-10-30T21:28:49Z",
-     "views": 30288,
+     "views": 30295,
      "seconds": 558,
      "short": false,
-     "outlier_x": 21.47,
-     "age_days": 43.5,
-     "vph_lifetime": 29.0,
-     "vph_recent": 1.4
+     "outlier_x": 21.43,
+     "age_days": 43.9,
+     "vph_lifetime": 28.7,
+     "vph_recent": 1.1
     },
     {
      "id": "59YG9ddt-Uk",
      "title": "What If America Used a Nuke Against Iran? We Mapped Every Strike That Follows",
      "published": "2026-10-29T19:46:18Z",
-     "views": 8992,
+     "views": 8998,
      "seconds": 493,
      "short": false,
-     "outlier_x": 6.37,
-     "age_days": 44.6,
-     "vph_lifetime": 8.4,
-     "vph_recent": 1.3
+     "outlier_x": 6.36,
+     "age_days": 45.0,
+     "vph_lifetime": 8.3,
+     "vph_recent": 1.0
     },
     {
      "id": "ExdG5DwMCiw",
      "title": "What If The US Launched Its Entire Nuclear Arsenal",
      "published": "2026-10-27T10:35:23Z",
-     "views": 296544,
+     "views": 296810,
      "seconds": 556,
      "short": false,
-     "outlier_x": 210.17,
-     "age_days": 47.0,
-     "vph_lifetime": 263.0,
-     "vph_recent": 58.9
+     "outlier_x": 209.91,
+     "age_days": 47.4,
+     "vph_lifetime": 260.9,
+     "vph_recent": 43.9
     },
     {
      "id": "a8Psz-Rr4Pw",
@@ -528,9 +539,9 @@
      "seconds": 546,
      "short": false,
      "outlier_x": 0.18,
-     "age_days": 50.6,
+     "age_days": 51.0,
      "vph_lifetime": 0.2,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "lcverz2ipZM",
@@ -540,65 +551,65 @@
      "seconds": 268,
      "short": false,
      "outlier_x": 0.11,
-     "age_days": 56.3,
+     "age_days": 56.7,
      "vph_lifetime": 0.1,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     }
    ]
   },
   {
    "handle": "@knowbetter.studio",
    "title": "Know Better",
-   "subs": "962",
-   "median_long_views_last50": 270.0,
+   "subs": "965",
+   "median_long_views_last50": 270.5,
    "videos": [
     {
      "id": "4qnIGwbXcEw",
      "title": "WW1 Part 1 of 6: How WW1 Started",
      "published": "2026-12-06T05:26:53Z",
-     "views": 85,
+     "views": 86,
      "seconds": 1638,
      "short": false,
-     "outlier_x": 0.31,
-     "age_days": 7.2,
+     "outlier_x": 0.32,
+     "age_days": 7.6,
      "vph_lifetime": 0.5,
-     "vph_recent": 0.5
+     "vph_recent": 0.3
     },
     {
      "id": "6tCCZB11poY",
      "title": "What If Everyone Got Universal Basic Income?",
      "published": "2026-11-27T03:20:36Z",
-     "views": 157,
+     "views": 158,
      "seconds": 792,
      "short": false,
      "outlier_x": 0.58,
-     "age_days": 16.3,
+     "age_days": 16.7,
      "vph_lifetime": 0.4,
-     "vph_recent": 0.3
+     "vph_recent": 0.2
     },
     {
      "id": "9JfFBfjcoxU",
      "title": "What Happens to Humanity After a Full-Scale Nuclear War?",
      "published": "2026-11-22T02:34:32Z",
-     "views": 371,
+     "views": 372,
      "seconds": 1275,
      "short": false,
-     "outlier_x": 1.37,
-     "age_days": 21.3,
+     "outlier_x": 1.38,
+     "age_days": 21.7,
      "vph_lifetime": 0.7,
-     "vph_recent": 0.4
+     "vph_recent": 0.2
     },
     {
      "id": "nIGts4424VY",
      "title": "What If China Replaced the USA as the World's Superpower?",
      "published": "2026-11-19T14:59:18Z",
-     "views": 443,
+     "views": 446,
      "seconds": 1664,
      "short": false,
-     "outlier_x": 1.64,
-     "age_days": 23.8,
+     "outlier_x": 1.65,
+     "age_days": 24.2,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.5
+     "vph_recent": 0.4
     },
     {
      "id": "sIP767sRyOI",
@@ -608,7 +619,7 @@
      "seconds": 973,
      "short": false,
      "outlier_x": 0.42,
-     "age_days": 26.0,
+     "age_days": 26.4,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -620,9 +631,9 @@
      "seconds": 745,
      "short": false,
      "outlier_x": 0.34,
-     "age_days": 27.8,
+     "age_days": 28.2,
      "vph_lifetime": 0.1,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "IDTina7PDSE",
@@ -632,21 +643,21 @@
      "seconds": 1165,
      "short": false,
      "outlier_x": 0.37,
-     "age_days": 29.9,
+     "age_days": 30.3,
      "vph_lifetime": 0.1,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "HzHxxyRsPKE",
      "title": "What If a Full-Scale War Between the USA and China Happened?",
      "published": "2026-11-09T14:00:05Z",
-     "views": 46553,
+     "views": 46560,
      "seconds": 1140,
      "short": false,
-     "outlier_x": 172.42,
-     "age_days": 33.8,
-     "vph_lifetime": 57.3,
-     "vph_recent": 2.4
+     "outlier_x": 172.13,
+     "age_days": 34.3,
+     "vph_lifetime": 56.6,
+     "vph_recent": 1.6
     },
     {
      "id": "WL59By8kBrg",
@@ -655,20 +666,20 @@
      "views": 2429,
      "seconds": 1252,
      "short": false,
-     "outlier_x": 9.0,
-     "age_days": 37.8,
-     "vph_lifetime": 2.7,
-     "vph_recent": 0.1
+     "outlier_x": 8.98,
+     "age_days": 38.3,
+     "vph_lifetime": 2.6,
+     "vph_recent": 0.0
     },
     {
      "id": "RjQ-Q9lMywU",
      "title": "What If AI Took Over the World? Month by Month",
      "published": "2026-11-03T14:00:20Z",
-     "views": 1174,
+     "views": 1183,
      "seconds": 1173,
      "short": false,
-     "outlier_x": 4.35,
-     "age_days": 39.8,
+     "outlier_x": 4.37,
+     "age_days": 40.3,
      "vph_lifetime": 1.2,
      "vph_recent": 0.9
     },
@@ -676,13 +687,13 @@
      "id": "WG9zGhQuSjU",
      "title": "What If Full Nuclear War Happened? Minute by Minute",
      "published": "2026-11-02T09:43:00Z",
-     "views": 201636,
+     "views": 201720,
      "seconds": 1271,
      "short": false,
-     "outlier_x": 746.8,
-     "age_days": 41.0,
-     "vph_lifetime": 204.8,
-     "vph_recent": 14.3
+     "outlier_x": 745.73,
+     "age_days": 41.4,
+     "vph_lifetime": 202.9,
+     "vph_recent": 11.6
     },
     {
      "id": "F-jJfHS9xPY",
@@ -691,8 +702,8 @@
      "views": 169,
      "seconds": 844,
      "short": false,
-     "outlier_x": 0.63,
-     "age_days": 44.1,
+     "outlier_x": 0.62,
+     "age_days": 44.5,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -703,8 +714,8 @@
      "views": 996,
      "seconds": 788,
      "short": false,
-     "outlier_x": 3.69,
-     "age_days": 44.7,
+     "outlier_x": 3.68,
+     "age_days": 45.1,
      "vph_lifetime": 0.9,
      "vph_recent": 0.0
     },
@@ -716,8 +727,8 @@
      "seconds": 957,
      "short": false,
      "outlier_x": 3.43,
-     "age_days": 45.1,
-     "vph_lifetime": 0.9,
+     "age_days": 45.5,
+     "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
     {
@@ -728,9 +739,9 @@
      "seconds": 465,
      "short": false,
      "outlier_x": 0.55,
-     "age_days": 46.3,
+     "age_days": 46.7,
      "vph_lifetime": 0.1,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "vf6w7ZeBDms",
@@ -740,7 +751,7 @@
      "seconds": 380,
      "short": false,
      "outlier_x": 0.27,
-     "age_days": 47.0,
+     "age_days": 47.4,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     }
@@ -750,43 +761,43 @@
    "handle": "@spotlight9864",
    "title": "SPOTLIGHT",
    "subs": "272000",
-   "median_long_views_last50": 19441,
+   "median_long_views_last50": 19445,
    "videos": [
     {
      "id": "4YXoA5Vx2OY",
      "title": "Nuclear War Simulation: How To Survive",
      "published": "2026-11-25T18:16:18Z",
-     "views": 56854,
+     "views": 57185,
      "seconds": 571,
      "short": false,
-     "outlier_x": 2.92,
-     "age_days": 17.7,
-     "vph_lifetime": 134.1,
-     "vph_recent": 77.0
+     "outlier_x": 2.94,
+     "age_days": 18.1,
+     "vph_lifetime": 131.8,
+     "vph_recent": 56.7
     },
     {
      "id": "XaOINPIB5gM",
      "title": "We Simulated Nuclear War",
      "published": "2026-11-13T13:41:53Z",
-     "views": 28821,
+     "views": 28856,
      "seconds": 672,
      "short": false,
      "outlier_x": 1.48,
-     "age_days": 29.9,
-     "vph_lifetime": 40.2,
-     "vph_recent": 6.8
+     "age_days": 30.3,
+     "vph_lifetime": 39.7,
+     "vph_recent": 5.3
     },
     {
      "id": "dHbBf8oi0UE",
      "title": "The First 60 Minutes of Nuclear War",
      "published": "2026-10-22T14:51:17Z",
-     "views": 178468,
+     "views": 178894,
      "seconds": 13217,
      "short": false,
-     "outlier_x": 9.18,
-     "age_days": 51.8,
-     "vph_lifetime": 143.5,
-     "vph_recent": 80.8
+     "outlier_x": 9.2,
+     "age_days": 52.2,
+     "vph_lifetime": 142.8,
+     "vph_recent": 63.3
     },
     {
      "id": "SWRDWmiWly0",
@@ -796,7 +807,7 @@
      "seconds": 0,
      "short": true,
      "outlier_x": 0.0,
-     "age_days": 52.2,
+     "age_days": 52.6,
      "vph_lifetime": 0.0,
      "vph_recent": 0.0
     },
@@ -808,19 +819,19 @@
      "seconds": 539,
      "short": false,
      "outlier_x": 0.28,
-     "age_days": 57.8,
+     "age_days": 58.2,
      "vph_lifetime": 3.9,
-     "vph_recent": 0.4
+     "vph_recent": 0.2
     },
     {
      "id": "s4gs5KUOIhw",
      "title": "The True Scale of a Modern Nuclear Weapon",
      "published": "2026-09-29T15:52:16Z",
-     "views": 19441,
+     "views": 19445,
      "seconds": 1829,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 74.8,
+     "age_days": 75.2,
      "vph_lifetime": 10.8,
      "vph_recent": 0.3
     },
@@ -832,9 +843,9 @@
      "seconds": 355,
      "short": false,
      "outlier_x": 0.11,
-     "age_days": 75.9,
+     "age_days": 76.3,
      "vph_lifetime": 1.2,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "J4H2kppqj-0",
@@ -844,8 +855,8 @@
      "seconds": 488,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 87.8,
-     "vph_lifetime": 0.9,
+     "age_days": 88.2,
+     "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
     {
@@ -856,19 +867,19 @@
      "seconds": 1022,
      "short": false,
      "outlier_x": 0.36,
-     "age_days": 124.0,
+     "age_days": 124.4,
      "vph_lifetime": 2.3,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "uojZqT18oDs",
      "title": "The US Tells The Enemy Exactly Where Its Nukes Are. On Purpose",
      "published": "2026-08-02T07:56:11Z",
-     "views": 7277,
+     "views": 7278,
      "seconds": 447,
      "short": false,
      "outlier_x": 0.37,
-     "age_days": 133.1,
+     "age_days": 133.5,
      "vph_lifetime": 2.3,
      "vph_recent": 0.0
     },
@@ -876,35 +887,35 @@
      "id": "mGD5Bu8-SQ4",
      "title": "The Nuclear Weapon America Hopes It Never Has to Use",
      "published": "2026-07-10T18:55:02Z",
-     "views": 187634,
+     "views": 187639,
      "seconds": 490,
      "short": false,
      "outlier_x": 9.65,
-     "age_days": 155.6,
-     "vph_lifetime": 50.2,
-     "vph_recent": 0.1
+     "age_days": 156.0,
+     "vph_lifetime": 50.1,
+     "vph_recent": 0.3
     },
     {
      "id": "r_mkJpXNbQM",
      "title": "Nuclear Explosion Is Much Scarier Than You Think",
      "published": "2026-06-18T19:58:16Z",
-     "views": 18083,
+     "views": 18084,
      "seconds": 497,
      "short": false,
      "outlier_x": 0.93,
-     "age_days": 177.6,
+     "age_days": 178.0,
      "vph_lifetime": 4.2,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "fR6hLTSm2Uw",
      "title": "Before Any Missiles Launch, America Does This!",
      "published": "2026-05-24T18:48:33Z",
-     "views": 10043,
+     "views": 10044,
      "seconds": 541,
      "short": false,
      "outlier_x": 0.52,
-     "age_days": 202.6,
+     "age_days": 203.1,
      "vph_lifetime": 2.1,
      "vph_recent": 0.0
     },
@@ -916,7 +927,7 @@
      "seconds": 509,
      "short": false,
      "outlier_x": 0.07,
-     "age_days": 226.9,
+     "age_days": 227.3,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -928,21 +939,21 @@
      "seconds": 488,
      "short": false,
      "outlier_x": 0.15,
-     "age_days": 242.8,
+     "age_days": 243.2,
      "vph_lifetime": 0.5,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "DdpR85Dmk40",
      "title": "Nuclear War’s Aftermath Is Not What You Think",
      "published": "2026-03-24T13:16:20Z",
-     "views": 68524,
+     "views": 68533,
      "seconds": 1298,
      "short": false,
      "outlier_x": 3.52,
-     "age_days": 263.9,
+     "age_days": 264.3,
      "vph_lifetime": 10.8,
-     "vph_recent": 2.4
+     "vph_recent": 1.7
     },
     {
      "id": "BKp7o75VyZs",
@@ -952,7 +963,7 @@
      "seconds": 483,
      "short": false,
      "outlier_x": 0.34,
-     "age_days": 269.0,
+     "age_days": 269.4,
      "vph_lifetime": 1.0,
      "vph_recent": 0.0
     },
@@ -964,7 +975,7 @@
      "seconds": 507,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 274.6,
+     "age_days": 275.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -972,23 +983,23 @@
      "id": "xKQZvWcxNQQ",
      "title": "The World After Nuclear War Isn’t What You Think",
      "published": "2026-02-20T11:04:11Z",
-     "views": 59827,
+     "views": 59847,
      "seconds": 493,
      "short": false,
      "outlier_x": 3.08,
-     "age_days": 296.0,
+     "age_days": 296.4,
      "vph_lifetime": 8.4,
-     "vph_recent": 4.4
+     "vph_recent": 3.3
     },
     {
      "id": "dVBJ2iXKLJk",
      "title": "The World After World War 3 — What Happens Next?",
      "published": "2026-01-02T14:02:41Z",
-     "views": 28750,
+     "views": 28756,
      "seconds": 488,
      "short": false,
      "outlier_x": 1.48,
-     "age_days": 344.8,
+     "age_days": 345.2,
      "vph_lifetime": 3.5,
      "vph_recent": 0.5
     },
@@ -996,11 +1007,11 @@
      "id": "AfmmmM15c0U",
      "title": "The World After World War 3 — Who Survives?",
      "published": "2025-12-12T21:10:52Z",
-     "views": 33659,
+     "views": 33665,
      "seconds": 546,
      "short": false,
      "outlier_x": 1.73,
-     "age_days": 365.5,
+     "age_days": 366.0,
      "vph_lifetime": 3.8,
      "vph_recent": 0.6
     },
@@ -1008,47 +1019,47 @@
      "id": "mhKaZPVjU8o",
      "title": "This Is What a Nuclear Explosion REALLY Looks Like — The Scale Is Unbelievable",
      "published": "2025-11-28T19:35:33Z",
-     "views": 517417,
+     "views": 517522,
      "seconds": 892,
      "short": false,
      "outlier_x": 26.61,
-     "age_days": 379.6,
-     "vph_lifetime": 56.8,
-     "vph_recent": 10.6
+     "age_days": 380.0,
+     "vph_lifetime": 56.7,
+     "vph_recent": 10.7
     },
     {
      "id": "UN-Cri-UEJo",
      "title": "WW3 Simulation: What Would Really Happen If World War 3 Started",
      "published": "2025-11-13T15:23:38Z",
-     "views": 756562,
+     "views": 756842,
      "seconds": 1594,
      "short": false,
      "outlier_x": 38.92,
-     "age_days": 394.8,
+     "age_days": 395.2,
      "vph_lifetime": 79.8,
-     "vph_recent": 34.5
+     "vph_recent": 31.8
     },
     {
      "id": "W79T4QclMlo",
      "title": "The First Hour of Nuclear War — What You’d See Before the World Ends",
      "published": "2025-10-31T12:34:08Z",
-     "views": 1294617,
+     "views": 1294636,
      "seconds": 519,
      "short": false,
-     "outlier_x": 66.59,
-     "age_days": 407.9,
-     "vph_lifetime": 132.2,
-     "vph_recent": 3.4
+     "outlier_x": 66.58,
+     "age_days": 408.3,
+     "vph_lifetime": 132.1,
+     "vph_recent": 2.7
     },
     {
      "id": "EyOsoasb9gw",
      "title": "The First 24 Hours of World War 3",
      "published": "2025-10-17T17:52:31Z",
-     "views": 147074,
+     "views": 147085,
      "seconds": 516,
      "short": false,
-     "outlier_x": 7.57,
-     "age_days": 421.7,
+     "outlier_x": 7.56,
+     "age_days": 422.1,
      "vph_lifetime": 14.5,
      "vph_recent": 1.1
     },
@@ -1059,10 +1070,10 @@
      "views": 24595,
      "seconds": 514,
      "short": false,
-     "outlier_x": 1.27,
-     "age_days": 429.9,
+     "outlier_x": 1.26,
+     "age_days": 430.3,
      "vph_lifetime": 2.4,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "InvWLmQzxLg",
@@ -1072,7 +1083,7 @@
      "seconds": 502,
      "short": false,
      "outlier_x": 0.08,
-     "age_days": 435.7,
+     "age_days": 436.1,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -1084,7 +1095,7 @@
      "seconds": 484,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 441.6,
+     "age_days": 442.0,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -1096,7 +1107,7 @@
      "seconds": 482,
      "short": false,
      "outlier_x": 0.13,
-     "age_days": 450.0,
+     "age_days": 450.4,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -1104,13 +1115,13 @@
      "id": "--TKZiD0zfY",
      "title": "The Terrifying Scale of a Nuclear Blast… Explained",
      "published": "2025-09-11T14:59:23Z",
-     "views": 54713,
+     "views": 54714,
      "seconds": 1915,
      "short": false,
      "outlier_x": 2.81,
-     "age_days": 457.8,
+     "age_days": 458.2,
      "vph_lifetime": 5.0,
-     "vph_recent": 0.3
+     "vph_recent": 0.2
     },
     {
      "id": "un2pKJbsGt4",
@@ -1120,7 +1131,7 @@
      "seconds": 506,
      "short": false,
      "outlier_x": 1.84,
-     "age_days": 463.1,
+     "age_days": 463.5,
      "vph_lifetime": 3.2,
      "vph_recent": 0.0
     },
@@ -1132,9 +1143,9 @@
      "seconds": 485,
      "short": false,
      "outlier_x": 0.35,
-     "age_days": 469.8,
+     "age_days": 470.2,
      "vph_lifetime": 0.6,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "fJ3UfhiJLDw",
@@ -1144,7 +1155,7 @@
      "seconds": 502,
      "short": false,
      "outlier_x": 0.67,
-     "age_days": 490.7,
+     "age_days": 491.1,
      "vph_lifetime": 1.1,
      "vph_recent": 0.0
     },
@@ -1156,7 +1167,7 @@
      "seconds": 556,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 540.7,
+     "age_days": 541.2,
      "vph_lifetime": 1.5,
      "vph_recent": 0.0
     },
@@ -1168,19 +1179,19 @@
      "seconds": 2171,
      "short": false,
      "outlier_x": 11.0,
-     "age_days": 547.9,
+     "age_days": 548.3,
      "vph_lifetime": 16.3,
-     "vph_recent": 0.6
+     "vph_recent": 0.3
     },
     {
      "id": "zwXXaR1KlHw",
      "title": "This Is How Many Nukes It Takes to Destroy Earth",
      "published": "2025-06-05T09:34:33Z",
-     "views": 64375,
+     "views": 64376,
      "seconds": 503,
      "short": false,
      "outlier_x": 3.31,
-     "age_days": 556.0,
+     "age_days": 556.4,
      "vph_lifetime": 4.8,
      "vph_recent": 0.1
     },
@@ -1188,13 +1199,13 @@
      "id": "ct_XGllL_KQ",
      "title": "What If Nuclear War Broke Out in 2025? The First Hour of the End",
      "published": "2025-05-23T15:18:35Z",
-     "views": 450207,
+     "views": 450213,
      "seconds": 547,
      "short": false,
-     "outlier_x": 23.16,
-     "age_days": 568.8,
+     "outlier_x": 23.15,
+     "age_days": 569.2,
      "vph_lifetime": 33.0,
-     "vph_recent": 1.4
+     "vph_recent": 1.0
     },
     {
      "id": "_E6z8zc0C4g",
@@ -1203,8 +1214,8 @@
      "views": 28289,
      "seconds": 502,
      "short": false,
-     "outlier_x": 1.46,
-     "age_days": 577.8,
+     "outlier_x": 1.45,
+     "age_days": 578.2,
      "vph_lifetime": 2.0,
      "vph_recent": 0.0
     },
@@ -1216,21 +1227,21 @@
      "seconds": 719,
      "short": false,
      "outlier_x": 8.06,
-     "age_days": 597.0,
+     "age_days": 597.4,
      "vph_lifetime": 10.9,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "AH5iW5I2Gwk",
      "title": "This Narco Submarine Is Impossible To Intercept",
      "published": "2025-04-04T15:23:51Z",
-     "views": 7353,
+     "views": 7356,
      "seconds": 506,
      "short": false,
      "outlier_x": 0.38,
-     "age_days": 617.8,
+     "age_days": 618.2,
      "vph_lifetime": 0.5,
-     "vph_recent": 0.1
+     "vph_recent": 0.2
     },
     {
      "id": "NIanpB7gA_c",
@@ -1240,7 +1251,7 @@
      "seconds": 488,
      "short": false,
      "outlier_x": 0.31,
-     "age_days": 675.8,
+     "age_days": 676.2,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -1248,11 +1259,11 @@
      "id": "3V-8e1hVb6c",
      "title": "This Newest ICBM Is The Most Powerful Nuclear Weapon Ever Created",
      "published": "2025-01-30T11:09:38Z",
-     "views": 12218,
+     "views": 12219,
      "seconds": 519,
      "short": false,
      "outlier_x": 0.63,
-     "age_days": 682.0,
+     "age_days": 682.4,
      "vph_lifetime": 0.7,
      "vph_recent": 0.0
     },
@@ -1264,7 +1275,7 @@
      "seconds": 489,
      "short": false,
      "outlier_x": 0.4,
-     "age_days": 697.8,
+     "age_days": 698.2,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -1276,7 +1287,7 @@
      "seconds": 483,
      "short": false,
      "outlier_x": 0.19,
-     "age_days": 697.9,
+     "age_days": 698.3,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -1288,19 +1299,19 @@
      "seconds": 1025,
      "short": false,
      "outlier_x": 0.97,
-     "age_days": 701.8,
+     "age_days": 702.2,
      "vph_lifetime": 1.1,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "DKV1eaAfQ-s",
      "title": "How the US Would Defend Against a Nuclear Attack",
      "published": "2025-01-09T12:32:42Z",
-     "views": 41093,
+     "views": 41094,
      "seconds": 759,
      "short": false,
      "outlier_x": 2.11,
-     "age_days": 702.9,
+     "age_days": 703.3,
      "vph_lifetime": 2.4,
      "vph_recent": 0.0
     },
@@ -1308,13 +1319,13 @@
      "id": "agMsMbXRENQ",
      "title": "This Is What Nuclear Strike Actually Looks Like",
      "published": "2024-12-21T19:07:13Z",
-     "views": 1369645,
+     "views": 1369660,
      "seconds": 690,
      "short": false,
-     "outlier_x": 70.45,
-     "age_days": 721.6,
-     "vph_lifetime": 79.1,
-     "vph_recent": 4.0
+     "outlier_x": 70.44,
+     "age_days": 722.0,
+     "vph_lifetime": 79.0,
+     "vph_recent": 2.8
     },
     {
      "id": "BOTlKLf4SHM",
@@ -1324,7 +1335,7 @@
      "seconds": 656,
      "short": false,
      "outlier_x": 0.3,
-     "age_days": 732.6,
+     "age_days": 733.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -1336,9 +1347,9 @@
      "seconds": 566,
      "short": false,
      "outlier_x": 10.56,
-     "age_days": 745.8,
+     "age_days": 746.2,
      "vph_lifetime": 11.5,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "mHfyu_t_kIQ",
@@ -1348,7 +1359,7 @@
      "seconds": 484,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 752.9,
+     "age_days": 753.3,
      "vph_lifetime": 1.0,
      "vph_recent": 0.0
     }
@@ -1358,29 +1369,29 @@
    "handle": "@modernmuscle213",
    "title": "Modern Muscle",
    "subs": "364000",
-   "median_long_views_last50": 233894.0,
+   "median_long_views_last50": 233899.0,
    "videos": [
     {
      "id": "rCYJlAVOoqU",
      "title": "How the Hellcat Engine Works!",
      "published": "2026-06-15T22:00:24Z",
-     "views": 2713,
+     "views": 2722,
      "seconds": 1550,
      "short": false,
      "outlier_x": 0.01,
-     "age_days": 180.5,
+     "age_days": 180.9,
      "vph_lifetime": 0.6,
-     "vph_recent": 0.8
+     "vph_recent": 0.9
     },
     {
      "id": "pmSf_-l3iD0",
      "title": "The True EPIC Scale of Russian Nuclear Weapons!",
      "published": "2026-02-25T02:59:52Z",
-     "views": 21244,
+     "views": 21250,
      "seconds": 1021,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 291.3,
+     "age_days": 291.7,
      "vph_lifetime": 3.0,
      "vph_recent": 0.5
     },
@@ -1388,205 +1399,205 @@
      "id": "nc8olJ_yBlQ",
      "title": "America's Response: What Happens After a US Nuclear Strike?",
      "published": "2025-12-31T17:01:34Z",
-     "views": 154063,
+     "views": 154064,
      "seconds": 538,
      "short": false,
      "outlier_x": 0.66,
-     "age_days": 346.7,
+     "age_days": 347.1,
      "vph_lifetime": 18.5,
-     "vph_recent": 0.3
+     "vph_recent": 0.2
     },
     {
      "id": "q6bh7NMEk50",
      "title": "The True Scale of America's Nuclear Weapons!",
      "published": "2025-10-30T16:01:27Z",
-     "views": 224254,
+     "views": 224263,
      "seconds": 1136,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 408.8,
-     "vph_lifetime": 22.9,
-     "vph_recent": 0.6
+     "age_days": 409.2,
+     "vph_lifetime": 22.8,
+     "vph_recent": 0.8
     },
     {
      "id": "5cpDMuyE0Vc",
      "title": "Inside the Glock 19!",
      "published": "2025-10-10T19:00:10Z",
-     "views": 28703,
+     "views": 28737,
      "seconds": 246,
      "short": false,
      "outlier_x": 0.12,
-     "age_days": 428.6,
+     "age_days": 429.0,
      "vph_lifetime": 2.8,
-     "vph_recent": 5.5
+     "vph_recent": 4.5
     },
     {
      "id": "FJqOiPqtAqM",
      "title": "How a Mauser M98 Rifle Works!",
      "published": "2025-10-01T16:00:21Z",
-     "views": 10239,
+     "views": 10259,
      "seconds": 376,
      "short": false,
      "outlier_x": 0.04,
-     "age_days": 437.8,
+     "age_days": 438.2,
      "vph_lifetime": 1.0,
-     "vph_recent": 3.6
+     "vph_recent": 2.9
     },
     {
      "id": "J_lzACyCQWs",
      "title": "The ATOMIC Bombing of Hiroshima & Nagasaki   Detailed 3D Model Breakdown!",
      "published": "2025-07-12T01:00:17Z",
-     "views": 510171,
+     "views": 510300,
      "seconds": 1635,
      "short": false,
      "outlier_x": 2.18,
-     "age_days": 519.4,
+     "age_days": 519.8,
      "vph_lifetime": 40.9,
-     "vph_recent": 12.4
+     "vph_recent": 12.8
     },
     {
      "id": "TWTNbKEPyI0",
      "title": "The ATOMIC Bombing of Nagasaki - Detailed 3D Model Breakdown!",
      "published": "2025-06-04T16:00:47Z",
-     "views": 2539247,
+     "views": 2539491,
      "seconds": 869,
      "short": false,
      "outlier_x": 10.86,
-     "age_days": 556.8,
-     "vph_lifetime": 190.0,
-     "vph_recent": 21.7
+     "age_days": 557.2,
+     "vph_lifetime": 189.9,
+     "vph_recent": 23.3
     },
     {
      "id": "VZnjOnvbvjc",
      "title": "The ATOMIC Bombing of Hiroshima - Detailed 3D Model Breakdown!",
      "published": "2025-04-06T13:00:53Z",
-     "views": 2007631,
+     "views": 2007792,
      "seconds": 583,
      "short": false,
      "outlier_x": 8.58,
-     "age_days": 615.9,
-     "vph_lifetime": 135.8,
-     "vph_recent": 23.8
+     "age_days": 616.3,
+     "vph_lifetime": 135.7,
+     "vph_recent": 20.4
     },
     {
      "id": "hH-K7X5n-vM",
      "title": "US Nuclear War Simulation in REALTIME!!!",
      "published": "2024-07-24T23:00:31Z",
-     "views": 2009143,
+     "views": 2009424,
      "seconds": 646,
      "short": false,
      "outlier_x": 8.59,
-     "age_days": 871.5,
-     "vph_lifetime": 96.1,
-     "vph_recent": 34.5
+     "age_days": 871.9,
+     "vph_lifetime": 96.0,
+     "vph_recent": 31.8
     },
     {
      "id": "PxcYvNbg_RE",
      "title": "How would ISRAEL Fight a Nuclear War?",
      "published": "2024-07-10T17:40:14Z",
-     "views": 703273,
+     "views": 703309,
      "seconds": 699,
      "short": false,
      "outlier_x": 3.01,
-     "age_days": 885.7,
+     "age_days": 886.1,
      "vph_lifetime": 33.1,
-     "vph_recent": 3.1
+     "vph_recent": 3.4
     },
     {
      "id": "cbOmOQAPyzM",
      "title": "America's SECRET Nuclear War Plan!!",
      "published": "2024-05-18T16:00:35Z",
-     "views": 64291,
+     "views": 64296,
      "seconds": 670,
      "short": false,
      "outlier_x": 0.27,
-     "age_days": 938.8,
+     "age_days": 939.2,
      "vph_lifetime": 2.9,
-     "vph_recent": 0.6
+     "vph_recent": 0.5
     },
     {
      "id": "uc7Z1A3VP2U",
      "title": "How Would the US & NATO Fight a Nuclear War?",
      "published": "2024-05-03T22:52:06Z",
-     "views": 1238539,
+     "views": 1238562,
      "seconds": 797,
      "short": false,
      "outlier_x": 5.3,
-     "age_days": 953.5,
+     "age_days": 953.9,
      "vph_lifetime": 54.1,
-     "vph_recent": 2.9
+     "vph_recent": 2.6
     },
     {
      "id": "fSEdaef-52A",
      "title": "7 Cars that FAIL the Moose Test!",
      "published": "2024-01-24T20:41:30Z",
-     "views": 297813,
+     "views": 297871,
      "seconds": 530,
      "short": false,
      "outlier_x": 1.27,
-     "age_days": 1053.6,
+     "age_days": 1054.0,
      "vph_lifetime": 11.8,
-     "vph_recent": 4.4
+     "vph_recent": 5.1
     },
     {
      "id": "Yj03k0tUuEk",
      "title": "How would the United States Launch a Nuclear Strike?",
      "published": "2023-09-16T05:15:03Z",
-     "views": 194472,
+     "views": 194475,
      "seconds": 664,
      "short": false,
      "outlier_x": 0.83,
-     "age_days": 1184.2,
+     "age_days": 1184.6,
      "vph_lifetime": 6.8,
-     "vph_recent": 1.0
+     "vph_recent": 0.7
     },
     {
      "id": "Q7A9b4EEGfQ",
      "title": "How Would the United States Fight a Nuclear War?",
      "published": "2023-07-16T19:12:42Z",
-     "views": 4331361,
+     "views": 4331388,
      "seconds": 3102,
      "short": false,
      "outlier_x": 18.52,
-     "age_days": 1245.6,
-     "vph_lifetime": 144.9,
-     "vph_recent": 5.6
+     "age_days": 1246.0,
+     "vph_lifetime": 144.8,
+     "vph_recent": 4.2
     },
     {
      "id": "rzcob1TjZbM",
      "title": "Which Cities Would the US Target in a Nuclear War?",
      "published": "2023-06-08T19:00:31Z",
-     "views": 1618392,
+     "views": 1618428,
      "seconds": 684,
      "short": false,
      "outlier_x": 6.92,
-     "age_days": 1283.6,
+     "age_days": 1284.0,
      "vph_lifetime": 52.5,
-     "vph_recent": 5.7
+     "vph_recent": 4.8
     },
     {
      "id": "IuxfFFmSZC4",
      "title": "What's America's Russian Nuclear War Plan?",
      "published": "2023-01-02T23:56:14Z",
-     "views": 3987617,
+     "views": 3987639,
      "seconds": 1775,
      "short": false,
      "outlier_x": 17.05,
-     "age_days": 1440.4,
+     "age_days": 1440.8,
      "vph_lifetime": 115.3,
-     "vph_recent": 2.9
+     "vph_recent": 2.6
     },
     {
      "id": "Z1fvMmkIfSM",
      "title": "How would the United States Fight a Nuclear War?",
      "published": "2022-06-27T23:43:39Z",
-     "views": 8398891,
+     "views": 8398990,
      "seconds": 672,
      "short": false,
      "outlier_x": 35.91,
-     "age_days": 1629.4,
-     "vph_lifetime": 214.8,
-     "vph_recent": 11.2
+     "age_days": 1629.8,
+     "vph_lifetime": 214.7,
+     "vph_recent": 10.7
     },
     {
      "id": "w770GzwKoKc",
@@ -1596,7 +1607,7 @@
      "seconds": 656,
      "short": false,
      "outlier_x": 0.14,
-     "age_days": 1747.6,
+     "age_days": 1748.0,
      "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
@@ -1604,13 +1615,13 @@
      "id": "-og8j5_cmcc",
      "title": "7 Things You Should NEVER Do In AWD & 4WD Cars!",
      "published": "2022-02-22T21:50:25Z",
-     "views": 31525,
+     "views": 31526,
      "seconds": 705,
      "short": false,
      "outlier_x": 0.13,
-     "age_days": 1754.5,
+     "age_days": 1754.9,
      "vph_lifetime": 0.7,
-     "vph_recent": 0.3
+     "vph_recent": 0.2
     },
     {
      "id": "580p6DhfIqE",
@@ -1620,7 +1631,7 @@
      "seconds": 589,
      "short": false,
      "outlier_x": 0.14,
-     "age_days": 1767.4,
+     "age_days": 1767.8,
      "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
@@ -1632,7 +1643,7 @@
      "seconds": 758,
      "short": false,
      "outlier_x": 0.08,
-     "age_days": 1772.7,
+     "age_days": 1773.1,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -1640,13 +1651,13 @@
      "id": "UeyWRx6QVTU",
      "title": "7 Cars Only Stupid People Buy",
      "published": "2022-01-22T17:00:31Z",
-     "views": 34454,
+     "views": 34455,
      "seconds": 682,
      "short": false,
      "outlier_x": 0.15,
-     "age_days": 1785.7,
+     "age_days": 1786.1,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "6Q6emhyCCak",
@@ -1656,7 +1667,7 @@
      "seconds": 529,
      "short": false,
      "outlier_x": 0.1,
-     "age_days": 1792.8,
+     "age_days": 1793.2,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -1668,7 +1679,7 @@
      "seconds": 709,
      "short": false,
      "outlier_x": 4.14,
-     "age_days": 1907.6,
+     "age_days": 1908.0,
      "vph_lifetime": 21.1,
      "vph_recent": 0.0
     },
@@ -1680,7 +1691,7 @@
      "seconds": 932,
      "short": false,
      "outlier_x": 0.21,
-     "age_days": 1918.4,
+     "age_days": 1918.8,
      "vph_lifetime": 1.1,
      "vph_recent": 0.0
     },
@@ -1688,11 +1699,11 @@
      "id": "EeP18iYVTfE",
      "title": "7 Sports Cars Only SMART People BUY!",
      "published": "2021-09-05T00:24:36Z",
-     "views": 333367,
+     "views": 333368,
      "seconds": 836,
      "short": false,
      "outlier_x": 1.43,
-     "age_days": 1925.4,
+     "age_days": 1925.8,
      "vph_lifetime": 7.2,
      "vph_recent": 0.0
     },
@@ -1704,7 +1715,7 @@
      "seconds": 679,
      "short": false,
      "outlier_x": 1.59,
-     "age_days": 1949.7,
+     "age_days": 1950.1,
      "vph_lifetime": 7.9,
      "vph_recent": 0.0
     },
@@ -1712,11 +1723,11 @@
      "id": "51pH3c_rlq8",
      "title": "7 Sleeper Cars Only STUPID People Race!!",
      "published": "2021-08-02T19:53:33Z",
-     "views": 222640,
+     "views": 222641,
      "seconds": 845,
      "short": false,
      "outlier_x": 0.95,
-     "age_days": 1958.6,
+     "age_days": 1959.0,
      "vph_lifetime": 4.7,
      "vph_recent": 0.0
     },
@@ -1728,7 +1739,7 @@
      "seconds": 751,
      "short": false,
      "outlier_x": 0.2,
-     "age_days": 2009.8,
+     "age_days": 2010.2,
      "vph_lifetime": 1.0,
      "vph_recent": 0.0
     },
@@ -1740,7 +1751,7 @@
      "seconds": 727,
      "short": false,
      "outlier_x": 0.07,
-     "age_days": 2021.6,
+     "age_days": 2022.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -1752,7 +1763,7 @@
      "seconds": 688,
      "short": false,
      "outlier_x": 1.73,
-     "age_days": 2031.5,
+     "age_days": 2031.9,
      "vph_lifetime": 8.3,
      "vph_recent": 0.0
     },
@@ -1764,7 +1775,7 @@
      "seconds": 756,
      "short": false,
      "outlier_x": 2.06,
-     "age_days": 2045.5,
+     "age_days": 2045.9,
      "vph_lifetime": 9.8,
      "vph_recent": 0.0
     },
@@ -1776,7 +1787,7 @@
      "seconds": 767,
      "short": false,
      "outlier_x": 1.14,
-     "age_days": 2052.6,
+     "age_days": 2053.0,
      "vph_lifetime": 5.4,
      "vph_recent": 0.0
     },
@@ -1788,7 +1799,7 @@
      "seconds": 675,
      "short": false,
      "outlier_x": 0.32,
-     "age_days": 2059.5,
+     "age_days": 2059.9,
      "vph_lifetime": 1.5,
      "vph_recent": 0.0
     },
@@ -1800,7 +1811,7 @@
      "seconds": 713,
      "short": false,
      "outlier_x": 0.35,
-     "age_days": 2066.4,
+     "age_days": 2066.8,
      "vph_lifetime": 1.6,
      "vph_recent": 0.0
     },
@@ -1812,7 +1823,7 @@
      "seconds": 481,
      "short": false,
      "outlier_x": 0.07,
-     "age_days": 2073.8,
+     "age_days": 2074.3,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -1824,7 +1835,7 @@
      "seconds": 725,
      "short": false,
      "outlier_x": 3.28,
-     "age_days": 2080.7,
+     "age_days": 2081.1,
      "vph_lifetime": 15.4,
      "vph_recent": 0.0
     },
@@ -1836,7 +1847,7 @@
      "seconds": 609,
      "short": false,
      "outlier_x": 4.23,
-     "age_days": 2091.5,
+     "age_days": 2091.9,
      "vph_lifetime": 19.7,
      "vph_recent": 0.0
     },
@@ -1844,11 +1855,11 @@
      "id": "vCv2Vpr6vcQ",
      "title": "7 Worst Sports Cars Only Stupid People Buy",
      "published": "2021-03-14T14:00:31Z",
-     "views": 1999821,
+     "views": 1999822,
      "seconds": 829,
      "short": false,
      "outlier_x": 8.55,
-     "age_days": 2099.8,
+     "age_days": 2100.3,
      "vph_lifetime": 39.7,
      "vph_recent": 0.1
     },
@@ -1860,7 +1871,7 @@
      "seconds": 617,
      "short": false,
      "outlier_x": 1.23,
-     "age_days": 2106.4,
+     "age_days": 2106.8,
      "vph_lifetime": 5.7,
      "vph_recent": 0.0
     },
@@ -1872,7 +1883,7 @@
      "seconds": 657,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 2192.5,
+     "age_days": 2192.9,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -1884,7 +1895,7 @@
      "seconds": 711,
      "short": false,
      "outlier_x": 5.04,
-     "age_days": 2344.7,
+     "age_days": 2345.1,
      "vph_lifetime": 20.9,
      "vph_recent": 0.0
     },
@@ -1892,13 +1903,13 @@
      "id": "4u_LBoLpJuY",
      "title": "7 Things You Should NEVER Do In a Manual Transmission Car!",
      "published": "2020-06-29T21:00:01Z",
-     "views": 6857126,
+     "views": 6857165,
      "seconds": 625,
      "short": false,
      "outlier_x": 29.32,
-     "age_days": 2357.6,
+     "age_days": 2358.0,
      "vph_lifetime": 121.2,
-     "vph_recent": 3.4
+     "vph_recent": 3.7
     },
     {
      "id": "yoEFlIw5Yno",
@@ -1908,7 +1919,7 @@
      "seconds": 585,
      "short": false,
      "outlier_x": 0.12,
-     "age_days": 2362.6,
+     "age_days": 2363.0,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -1920,7 +1931,7 @@
      "seconds": 621,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 2367.5,
+     "age_days": 2367.9,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -1928,11 +1939,11 @@
      "id": "f3-4x6EZoLI",
      "title": "7 Cars That Were Sales Flops!! (No One Bought Them)",
      "published": "2020-06-16T21:55:33Z",
-     "views": 243534,
+     "views": 243535,
      "seconds": 602,
      "short": false,
      "outlier_x": 1.04,
-     "age_days": 2370.5,
+     "age_days": 2370.9,
      "vph_lifetime": 4.3,
      "vph_recent": 0.1
     },
@@ -1940,11 +1951,11 @@
      "id": "FyXI6m5Ds9A",
      "title": "The Deadliest Car Modification on Earth!!",
      "published": "2020-06-08T22:00:06Z",
-     "views": 263851,
+     "views": 263856,
      "seconds": 602,
      "short": false,
      "outlier_x": 1.13,
-     "age_days": 2378.5,
+     "age_days": 2378.9,
      "vph_lifetime": 4.6,
      "vph_recent": 0.4
     },
@@ -1956,7 +1967,7 @@
      "seconds": 622,
      "short": false,
      "outlier_x": 0.17,
-     "age_days": 2392.3,
+     "age_days": 2392.7,
      "vph_lifetime": 0.7,
      "vph_recent": 0.0
     }
@@ -1966,163 +1977,163 @@
    "handle": "@sciencetime24",
    "title": "Science Time",
    "subs": "1180000",
-   "median_long_views_last50": 615512.5,
+   "median_long_views_last50": 615581.0,
    "videos": [
     {
      "id": "M2r0RHXOPBo",
      "title": "The True Scale of a 100 Megaton Nuke on New York in 3D",
      "published": "2026-10-09T19:00:17Z",
-     "views": 3840001,
+     "views": 3841241,
      "seconds": 904,
      "short": false,
      "outlier_x": 6.24,
-     "age_days": 64.6,
-     "vph_lifetime": 2475.3,
-     "vph_recent": 169.5
+     "age_days": 65.0,
+     "vph_lifetime": 2460.7,
+     "vph_recent": 149.6
     },
     {
      "id": "bo-C0d73HQw",
      "title": "The True Scale Of The Solar System",
      "published": "2026-09-09T19:00:30Z",
-     "views": 81492,
+     "views": 81999,
      "seconds": 1265,
      "short": false,
      "outlier_x": 0.13,
-     "age_days": 94.6,
+     "age_days": 95.0,
      "vph_lifetime": 35.9,
-     "vph_recent": 18.2
+     "vph_recent": 34.3
     },
     {
      "id": "cwrKZ1X9xrA",
      "title": "Brian Cox Talks About Alien Life - A 2026 Special",
      "published": "2025-12-27T20:00:26Z",
-     "views": 1202170,
+     "views": 1202719,
      "seconds": 2135,
      "short": false,
      "outlier_x": 1.95,
-     "age_days": 350.6,
-     "vph_lifetime": 142.9,
-     "vph_recent": 90.8
+     "age_days": 351.0,
+     "vph_lifetime": 142.8,
+     "vph_recent": 74.5
     },
     {
      "id": "YiHrDjFKM5s",
      "title": "80 Years Since The Atomic Bombing Of Hiroshima & Nagasaki",
      "published": "2025-08-09T19:00:35Z",
-     "views": 13731381,
+     "views": 13733020,
      "seconds": 1062,
      "short": false,
      "outlier_x": 22.31,
-     "age_days": 490.6,
-     "vph_lifetime": 1166.1,
-     "vph_recent": 130.4
+     "age_days": 491.0,
+     "vph_lifetime": 1165.3,
+     "vph_recent": 148.5
     },
     {
      "id": "qr3e8aJwhxE",
      "title": "What If Iran Attacks Israel With A Nuclear Weapon?",
      "published": "2025-06-27T19:00:51Z",
-     "views": 517361,
+     "views": 517410,
      "seconds": 775,
      "short": false,
      "outlier_x": 0.84,
-     "age_days": 533.6,
+     "age_days": 534.0,
      "vph_lifetime": 40.4,
-     "vph_recent": 8.3
+     "vph_recent": 6.7
     },
     {
      "id": "88Q8-pOM9Ss",
      "title": "Brian Cox Explains Black Holes - From Birth to Death",
      "published": "2025-05-17T19:00:07Z",
-     "views": 339060,
+     "views": 339128,
      "seconds": 1040,
      "short": false,
      "outlier_x": 0.55,
-     "age_days": 574.6,
+     "age_days": 575.0,
      "vph_lifetime": 24.6,
-     "vph_recent": 17.2
+     "vph_recent": 12.4
     },
     {
      "id": "zS7fDY2jY44",
      "title": "Brian Cox - Are Intelligent Aliens Out There?",
      "published": "2025-03-27T00:01:00Z",
-     "views": 1292805,
+     "views": 1292945,
      "seconds": 1372,
      "short": false,
      "outlier_x": 2.1,
-     "age_days": 626.4,
-     "vph_lifetime": 86.0,
-     "vph_recent": 28.6
+     "age_days": 626.8,
+     "vph_lifetime": 85.9,
+     "vph_recent": 21.9
     },
     {
      "id": "NbNPBcUgDTs",
      "title": "Brian Cox Explains The Fermi Paradox",
      "published": "2025-03-08T20:00:12Z",
-     "views": 4329130,
+     "views": 4329426,
      "seconds": 802,
      "short": false,
      "outlier_x": 7.03,
-     "age_days": 644.6,
-     "vph_lifetime": 279.8,
-     "vph_recent": 59.2
+     "age_days": 645.0,
+     "vph_lifetime": 279.7,
+     "vph_recent": 45.6
     },
     {
      "id": "_aX0LWRIeN8",
      "title": "The True Speed Of Modern Nuclear Weapons",
      "published": "2024-12-28T20:00:14Z",
-     "views": 4539847,
+     "views": 4540237,
      "seconds": 3602,
      "short": false,
      "outlier_x": 7.38,
-     "age_days": 714.6,
-     "vph_lifetime": 264.7,
-     "vph_recent": 59.9
+     "age_days": 715.0,
+     "vph_lifetime": 264.6,
+     "vph_recent": 50.5
     },
     {
      "id": "ujfC0NgdU48",
      "title": "The True Scale Of Modern Nuclear Weapons",
      "published": "2024-10-26T19:00:26Z",
-     "views": 27968627,
+     "views": 27969985,
      "seconds": 1081,
      "short": false,
      "outlier_x": 45.44,
-     "age_days": 777.6,
-     "vph_lifetime": 1498.6,
-     "vph_recent": 142.3
+     "age_days": 778.0,
+     "vph_lifetime": 1497.9,
+     "vph_recent": 141.1
     },
     {
      "id": "Ve_ikA6tH88",
      "title": "How Would The United States Fight A Nuclear War?",
      "published": "2024-09-22T19:00:14Z",
-     "views": 1785309,
+     "views": 1785350,
      "seconds": 767,
      "short": false,
      "outlier_x": 2.9,
-     "age_days": 811.6,
-     "vph_lifetime": 91.7,
-     "vph_recent": 4.9
+     "age_days": 812.0,
+     "vph_lifetime": 91.6,
+     "vph_recent": 4.6
     },
     {
      "id": "L_tqRbnLFlw",
      "title": "What If A Nuclear Weapon Hits New York Tomorrow?",
      "published": "2024-08-17T19:00:14Z",
-     "views": 2740102,
+     "views": 2740211,
      "seconds": 872,
      "short": false,
      "outlier_x": 4.45,
-     "age_days": 847.6,
-     "vph_lifetime": 134.7,
-     "vph_recent": 15.4
+     "age_days": 848.0,
+     "vph_lifetime": 134.6,
+     "vph_recent": 13.4
     },
     {
      "id": "hT9DwqpMgWI",
      "title": "The Evolution & Scale of Nuclear Weapons",
      "published": "2024-07-13T19:00:17Z",
-     "views": 640114,
+     "views": 640187,
      "seconds": 1112,
      "short": false,
      "outlier_x": 1.04,
-     "age_days": 882.6,
+     "age_days": 883.0,
      "vph_lifetime": 30.2,
-     "vph_recent": 8.9
+     "vph_recent": 8.2
     },
     {
      "id": "lbAas7fPeHQ",
@@ -2132,93 +2143,93 @@
      "seconds": 725,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 903.6,
+     "age_days": 904.0,
      "vph_lifetime": 2.6,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "cMs--K8QJVw",
      "title": "These Are The Events That Will Happen Before 2045 (Singularity)",
      "published": "2024-06-08T19:00:17Z",
-     "views": 55736,
+     "views": 55743,
      "seconds": 704,
      "short": false,
      "outlier_x": 0.09,
-     "age_days": 917.6,
+     "age_days": 918.0,
      "vph_lifetime": 2.5,
-     "vph_recent": 0.5
+     "vph_recent": 0.6
     },
     {
      "id": "-FF9Gh-mdAk",
      "title": "The Atomic Bombings of Hiroshima And Nagasaki - Part 2",
      "published": "2024-06-01T19:00:00Z",
-     "views": 5939040,
+     "views": 5940427,
      "seconds": 810,
      "short": false,
      "outlier_x": 9.65,
-     "age_days": 924.6,
+     "age_days": 925.0,
      "vph_lifetime": 267.6,
-     "vph_recent": 133.9
+     "vph_recent": 138.1
     },
     {
      "id": "eGl7HQ3PmN4",
      "title": "The Atomic Bombings of Hiroshima And Nagasaki - Part 1",
      "published": "2024-05-18T19:00:25Z",
-     "views": 1678947,
+     "views": 1678968,
      "seconds": 1031,
      "short": false,
      "outlier_x": 2.73,
-     "age_days": 938.6,
+     "age_days": 939.0,
      "vph_lifetime": 74.5,
-     "vph_recent": 4.0
+     "vph_recent": 3.1
     },
     {
      "id": "SKusWmJngOw",
      "title": "The Devastating True Scale of Nuclear Weapons",
      "published": "2024-05-04T19:00:11Z",
-     "views": 3202931,
+     "views": 3203013,
      "seconds": 917,
      "short": false,
      "outlier_x": 5.2,
-     "age_days": 952.6,
-     "vph_lifetime": 140.1,
-     "vph_recent": 9.8
+     "age_days": 953.0,
+     "vph_lifetime": 140.0,
+     "vph_recent": 9.2
     },
     {
      "id": "c53yK1MJOYI",
      "title": "Are We Alone In The Galaxy?",
      "published": "2024-04-27T19:00:14Z",
-     "views": 590911,
+     "views": 590975,
      "seconds": 655,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 959.6,
-     "vph_lifetime": 25.7,
-     "vph_recent": 11.0
+     "age_days": 960.0,
+     "vph_lifetime": 25.6,
+     "vph_recent": 8.9
     },
     {
      "id": "JHAxzG2dHM0",
      "title": "Scientists Find The Most Massive Stellar Black Hole Ever Detected in The Milky Way Galaxy",
      "published": "2024-04-20T19:00:11Z",
-     "views": 93923,
+     "views": 93925,
      "seconds": 650,
      "short": false,
      "outlier_x": 0.15,
-     "age_days": 966.6,
+     "age_days": 967.0,
      "vph_lifetime": 4.0,
-     "vph_recent": 0.5
+     "vph_recent": 0.3
     },
     {
      "id": "NaERbyZ9FhA",
      "title": "Five Biggest Mysteries in The Universe",
      "published": "2024-04-13T19:00:09Z",
-     "views": 97541,
+     "views": 97546,
      "seconds": 780,
      "short": false,
      "outlier_x": 0.16,
-     "age_days": 973.6,
+     "age_days": 974.0,
      "vph_lifetime": 4.2,
-     "vph_recent": 0.7
+     "vph_recent": 0.6
     },
     {
      "id": "Yo673NZU_eI",
@@ -2228,9 +2239,9 @@
      "seconds": 51,
      "short": true,
      "outlier_x": 0.05,
-     "age_days": 976.6,
+     "age_days": 977.0,
      "vph_lifetime": 1.2,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "_s0f8yQL7uE",
@@ -2240,19 +2251,19 @@
      "seconds": 46,
      "short": true,
      "outlier_x": 0.05,
-     "age_days": 978.6,
+     "age_days": 979.0,
      "vph_lifetime": 1.3,
-     "vph_recent": 0.6
+     "vph_recent": 0.3
     },
     {
      "id": "cFX3MPo3nP4",
      "title": "What is The Three Body Problem?",
      "published": "2024-04-06T19:00:13Z",
-     "views": 108797,
+     "views": 108800,
      "seconds": 610,
      "short": false,
      "outlier_x": 0.18,
-     "age_days": 980.6,
+     "age_days": 981.0,
      "vph_lifetime": 4.6,
      "vph_recent": 0.3
     },
@@ -2264,9 +2275,9 @@
      "seconds": 42,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 981.6,
+     "age_days": 982.0,
      "vph_lifetime": 0.9,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "Shlvujwy4JI",
@@ -2276,21 +2287,21 @@
      "seconds": 50,
      "short": true,
      "outlier_x": 0.07,
-     "age_days": 983.6,
+     "age_days": 984.0,
      "vph_lifetime": 1.8,
-     "vph_recent": 0.3
+     "vph_recent": 0.1
     },
     {
      "id": "1lbooQjdgDQ",
      "title": "How Big Is Our Galaxy?",
      "published": "2024-03-31T19:05:03Z",
-     "views": 925385,
+     "views": 925499,
      "seconds": 622,
      "short": false,
      "outlier_x": 1.5,
-     "age_days": 986.6,
+     "age_days": 987.0,
      "vph_lifetime": 39.1,
-     "vph_recent": 8.7
+     "vph_recent": 10.1
     },
     {
      "id": "IjdPhj9HkhU",
@@ -2300,21 +2311,21 @@
      "seconds": 50,
      "short": true,
      "outlier_x": 0.11,
-     "age_days": 988.6,
+     "age_days": 989.0,
      "vph_lifetime": 3.0,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "tycPtqNX_KE",
      "title": "Mysterious 'Unparticles' May be Pushing The Universe Apart #space #physics #universe",
      "published": "2024-03-27T20:00:30Z",
-     "views": 48397,
+     "views": 48398,
      "seconds": 58,
      "short": true,
      "outlier_x": 0.08,
-     "age_days": 990.6,
+     "age_days": 991.0,
      "vph_lifetime": 2.0,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "XKa6HCXQ5ng",
@@ -2324,7 +2335,7 @@
      "seconds": 40,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 992.6,
+     "age_days": 993.0,
      "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
@@ -2332,13 +2343,13 @@
      "id": "WvnIXeAz1mk",
      "title": "The Simulation Hypothesis Explained by Nick Bostrom",
      "published": "2024-03-23T20:00:21Z",
-     "views": 203358,
+     "views": 203390,
      "seconds": 634,
      "short": false,
      "outlier_x": 0.33,
-     "age_days": 994.6,
+     "age_days": 995.0,
      "vph_lifetime": 8.5,
-     "vph_recent": 4.4
+     "vph_recent": 3.9
     },
     {
      "id": "OhbJmM_KzHs",
@@ -2348,9 +2359,9 @@
      "seconds": 47,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 995.6,
+     "age_days": 996.0,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "QqgM-BqGCvo",
@@ -2360,7 +2371,7 @@
      "seconds": 52,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 997.6,
+     "age_days": 998.0,
      "vph_lifetime": 0.6,
      "vph_recent": 0.0
     },
@@ -2372,19 +2383,19 @@
      "seconds": 49,
      "short": true,
      "outlier_x": 0.04,
-     "age_days": 999.6,
+     "age_days": 1000.0,
      "vph_lifetime": 1.1,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "v9kLfTiasYw",
      "title": "Can You Survive Nuclear Winter?",
      "published": "2024-03-16T20:00:21Z",
-     "views": 569457,
+     "views": 569461,
      "seconds": 867,
      "short": false,
      "outlier_x": 0.93,
-     "age_days": 1001.6,
+     "age_days": 1002.0,
      "vph_lifetime": 23.7,
      "vph_recent": 0.4
     },
@@ -2396,7 +2407,7 @@
      "seconds": 57,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 1002.6,
+     "age_days": 1003.0,
      "vph_lifetime": 0.6,
      "vph_recent": 0.0
     },
@@ -2408,7 +2419,7 @@
      "seconds": 54,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1004.6,
+     "age_days": 1005.0,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -2420,7 +2431,7 @@
      "seconds": 49,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 1006.6,
+     "age_days": 1007.0,
      "vph_lifetime": 0.6,
      "vph_recent": 0.0
     },
@@ -2428,13 +2439,13 @@
      "id": "XLFvC7EJfQk",
      "title": "What if Hostile Aliens Find Voyagers' Golden Records?",
      "published": "2024-03-09T20:00:18Z",
-     "views": 65274,
+     "views": 65280,
      "seconds": 601,
      "short": false,
      "outlier_x": 0.11,
-     "age_days": 1008.6,
+     "age_days": 1009.0,
      "vph_lifetime": 2.7,
-     "vph_recent": 0.4
+     "vph_recent": 0.5
     },
     {
      "id": "PJBd0jdJE64",
@@ -2444,7 +2455,7 @@
      "seconds": 54,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 1009.6,
+     "age_days": 1010.0,
      "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
@@ -2456,7 +2467,7 @@
      "seconds": 47,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1011.6,
+     "age_days": 1012.0,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -2468,7 +2479,7 @@
      "seconds": 55,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1013.6,
+     "age_days": 1014.0,
      "vph_lifetime": 0.6,
      "vph_recent": 0.0
     },
@@ -2480,9 +2491,9 @@
      "seconds": 661,
      "short": false,
      "outlier_x": 0.55,
-     "age_days": 1015.6,
+     "age_days": 1016.0,
      "vph_lifetime": 14.0,
-     "vph_recent": 0.6
+     "vph_recent": 0.3
     },
     {
      "id": "_siY7AelrWI",
@@ -2492,7 +2503,7 @@
      "seconds": 54,
      "short": true,
      "outlier_x": 0.06,
-     "age_days": 1016.6,
+     "age_days": 1017.0,
      "vph_lifetime": 1.4,
      "vph_recent": 0.0
     },
@@ -2504,7 +2515,7 @@
      "seconds": 57,
      "short": true,
      "outlier_x": 0.65,
-     "age_days": 1018.6,
+     "age_days": 1019.0,
      "vph_lifetime": 16.4,
      "vph_recent": 0.0
     },
@@ -2516,7 +2527,7 @@
      "seconds": 49,
      "short": true,
      "outlier_x": 0.03,
-     "age_days": 1020.6,
+     "age_days": 1021.0,
      "vph_lifetime": 0.7,
      "vph_recent": 0.0
     },
@@ -2528,7 +2539,7 @@
      "seconds": 610,
      "short": false,
      "outlier_x": 0.19,
-     "age_days": 1022.6,
+     "age_days": 1023.0,
      "vph_lifetime": 4.8,
      "vph_recent": 0.0
     },
@@ -2540,7 +2551,7 @@
      "seconds": 42,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1023.6,
+     "age_days": 1024.0,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -2552,7 +2563,7 @@
      "seconds": 48,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1025.6,
+     "age_days": 1026.0,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     },
@@ -2564,7 +2575,7 @@
      "seconds": 44,
      "short": true,
      "outlier_x": 0.02,
-     "age_days": 1027.6,
+     "age_days": 1028.0,
      "vph_lifetime": 0.4,
      "vph_recent": 0.0
     }
@@ -2574,19 +2585,19 @@
    "handle": "@visualiser3d",
    "title": "Visualiser 3D",
    "subs": "23200",
-   "median_long_views_last50": 5893,
+   "median_long_views_last50": 5894,
    "videos": [
     {
      "id": "w5rzQQXVjwk",
      "title": "How It Works: Perimeter – Russia’s Automatic Nuclear AI System",
      "published": "2025-11-07T17:01:43Z",
-     "views": 7292,
+     "views": 7297,
      "seconds": 273,
      "short": false,
      "outlier_x": 1.24,
-     "age_days": 400.7,
+     "age_days": 401.1,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.9
+     "vph_recent": 0.7
     },
     {
      "id": "Kh_HfyHprGE",
@@ -2596,7 +2607,7 @@
      "seconds": 24,
      "short": true,
      "outlier_x": 3.65,
-     "age_days": 462.8,
+     "age_days": 463.2,
      "vph_lifetime": 1.9,
      "vph_recent": 0.0
     },
@@ -2608,7 +2619,7 @@
      "seconds": 48,
      "short": true,
      "outlier_x": 1.35,
-     "age_days": 469.8,
+     "age_days": 470.2,
      "vph_lifetime": 0.7,
      "vph_recent": 0.0
     },
@@ -2616,47 +2627,47 @@
      "id": "bidgFxfXI8g",
      "title": "What’s Inside the White House? Two Secret Bunkers!",
      "published": "2025-08-23T22:37:05Z",
-     "views": 2355,
+     "views": 2357,
      "seconds": 382,
      "short": false,
      "outlier_x": 0.4,
-     "age_days": 476.5,
+     "age_days": 476.9,
      "vph_lifetime": 0.2,
-     "vph_recent": 0.4
+     "vph_recent": 0.3
     },
     {
      "id": "KxqycqJElAE",
      "title": "Nanobots Already Inside You?!",
      "published": "2025-08-17T14:07:45Z",
-     "views": 12835,
+     "views": 12844,
      "seconds": 22,
      "short": true,
      "outlier_x": 2.18,
-     "age_days": 482.8,
+     "age_days": 483.2,
      "vph_lifetime": 1.1,
-     "vph_recent": 0.5
+     "vph_recent": 0.7
     },
     {
      "id": "EV8KDbARsDg",
      "title": "How Did a Nuclear Bomb Disappear Near Japan?",
      "published": "2025-08-06T22:09:56Z",
-     "views": 2718231,
+     "views": 2718232,
      "seconds": 21,
      "short": true,
-     "outlier_x": 461.26,
-     "age_days": 493.5,
-     "vph_lifetime": 229.5,
+     "outlier_x": 461.19,
+     "age_days": 493.9,
+     "vph_lifetime": 229.3,
      "vph_recent": 0.0
     },
     {
      "id": "x1jjOv07UlA",
      "title": "Simulation of a Nuclear Explosion in AMSTERDAM",
      "published": "2025-08-03T16:54:09Z",
-     "views": 2761,
+     "views": 2764,
      "seconds": 236,
      "short": false,
      "outlier_x": 0.47,
-     "age_days": 496.7,
+     "age_days": 497.1,
      "vph_lifetime": 0.2,
      "vph_recent": 0.3
     },
@@ -2668,21 +2679,21 @@
      "seconds": 163,
      "short": true,
      "outlier_x": 0.38,
-     "age_days": 511.8,
+     "age_days": 512.2,
      "vph_lifetime": 0.2,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "PRyQblS7Y38",
      "title": "Nuclear War AI Simulation - IRAN vs. Israel",
      "published": "2025-06-28T10:49:00Z",
-     "views": 9259,
+     "views": 9267,
      "seconds": 125,
      "short": true,
      "outlier_x": 1.57,
-     "age_days": 533.0,
+     "age_days": 533.4,
      "vph_lifetime": 0.7,
-     "vph_recent": 1.2
+     "vph_recent": 1.0
     },
     {
      "id": "o_6dJrGbYOE",
@@ -2692,7 +2703,7 @@
      "seconds": 236,
      "short": false,
      "outlier_x": 0.31,
-     "age_days": 544.7,
+     "age_days": 545.1,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -2700,11 +2711,11 @@
      "id": "HeziVYzQyys",
      "title": "Realistic Nuclear Explosion Simulation On The Earth",
      "published": "2025-06-07T21:24:51Z",
-     "views": 3569,
+     "views": 3570,
      "seconds": 222,
      "short": false,
      "outlier_x": 0.61,
-     "age_days": 553.5,
+     "age_days": 553.9,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -2716,7 +2727,7 @@
      "seconds": 290,
      "short": false,
      "outlier_x": 0.44,
-     "age_days": 561.5,
+     "age_days": 561.9,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -2728,7 +2739,7 @@
      "seconds": 245,
      "short": false,
      "outlier_x": 0.26,
-     "age_days": 589.7,
+     "age_days": 590.1,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -2740,7 +2751,7 @@
      "seconds": 260,
      "short": false,
      "outlier_x": 2.48,
-     "age_days": 596.8,
+     "age_days": 597.2,
      "vph_lifetime": 1.0,
      "vph_recent": 0.0
     },
@@ -2748,13 +2759,13 @@
      "id": "5jh1zvPW00s",
      "title": "Nuclear War AI Simulation - European Union vs. Russia",
      "published": "2025-04-19T12:45:24Z",
-     "views": 219738,
+     "views": 219761,
      "seconds": 428,
      "short": false,
      "outlier_x": 37.29,
-     "age_days": 602.9,
+     "age_days": 603.3,
      "vph_lifetime": 15.2,
-     "vph_recent": 2.5
+     "vph_recent": 2.4
     },
     {
      "id": "7MbgvXSuNO8",
@@ -2763,20 +2774,20 @@
      "views": 74940,
      "seconds": 238,
      "short": false,
-     "outlier_x": 12.72,
-     "age_days": 609.0,
+     "outlier_x": 12.71,
+     "age_days": 609.4,
      "vph_lifetime": 5.1,
-     "vph_recent": 0.1
+     "vph_recent": 0.0
     },
     {
      "id": "cOtKsdp-A5Q",
      "title": "AI Simulation of a Nuclear Explosion in PARIS",
      "published": "2025-04-11T11:24:22Z",
-     "views": 9310,
+     "views": 9314,
      "seconds": 250,
      "short": false,
      "outlier_x": 1.58,
-     "age_days": 611.0,
+     "age_days": 611.4,
      "vph_lifetime": 0.6,
      "vph_recent": 0.3
     },
@@ -2788,7 +2799,7 @@
      "seconds": 19,
      "short": true,
      "outlier_x": 0.64,
-     "age_days": 617.6,
+     "age_days": 618.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -2800,7 +2811,7 @@
      "seconds": 19,
      "short": true,
      "outlier_x": 1.28,
-     "age_days": 619.6,
+     "age_days": 620.0,
      "vph_lifetime": 0.5,
      "vph_recent": 0.0
     },
@@ -2808,23 +2819,23 @@
      "id": "4IS0yCRiqyo",
      "title": "NUCLEAR AI SIMULATION: New York, Moscow, Los Angeles, San Francisco",
      "published": "2025-03-30T14:45:21Z",
-     "views": 11635,
+     "views": 11639,
      "seconds": 241,
      "short": false,
      "outlier_x": 1.97,
-     "age_days": 622.8,
+     "age_days": 623.2,
      "vph_lifetime": 0.8,
-     "vph_recent": 0.1
+     "vph_recent": 0.2
     },
     {
      "id": "OBJuP6DEFQE",
      "title": "This is the peak of human intelligence.",
      "published": "2025-03-30T13:29:12Z",
-     "views": 12493,
+     "views": 12494,
      "seconds": 15,
      "short": true,
      "outlier_x": 2.12,
-     "age_days": 622.9,
+     "age_days": 623.3,
      "vph_lifetime": 0.8,
      "vph_recent": 0.0
     },
@@ -2832,23 +2843,23 @@
      "id": "1rDbaz-N8mE",
      "title": "How does Russia's nuclear missile work? Kh22,  AS-4, X22",
      "published": "2025-03-23T20:24:47Z",
-     "views": 3732,
+     "views": 3749,
      "seconds": 237,
      "short": false,
-     "outlier_x": 0.63,
-     "age_days": 629.6,
+     "outlier_x": 0.64,
+     "age_days": 630.0,
      "vph_lifetime": 0.2,
-     "vph_recent": 0.3
+     "vph_recent": 1.0
     },
     {
      "id": "0Sk_8AqwNF8",
      "title": "How does Russia's unstoppable nuclear missile work? KINZHAL - Kh-47M2 AS-24 Killjoy",
      "published": "2025-03-15T17:34:44Z",
-     "views": 5893,
+     "views": 5894,
      "seconds": 208,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 637.7,
+     "age_days": 638.1,
      "vph_lifetime": 0.4,
      "vph_recent": 0.1
     },
@@ -2860,7 +2871,7 @@
      "seconds": 213,
      "short": false,
      "outlier_x": 0.9,
-     "age_days": 650.8,
+     "age_days": 651.2,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -2868,13 +2879,13 @@
      "id": "uYL4VUdQ_Uw",
      "title": "How does Russia's most accurate nuclear missile work? ISKANDER SS-26 Stone",
      "published": "2025-02-16T13:48:15Z",
-     "views": 4268,
+     "views": 4269,
      "seconds": 241,
      "short": false,
      "outlier_x": 0.72,
-     "age_days": 664.9,
+     "age_days": 665.3,
      "vph_lifetime": 0.3,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "t_nM431n3vE",
@@ -2884,7 +2895,7 @@
      "seconds": 248,
      "short": false,
      "outlier_x": 0.49,
-     "age_days": 693.5,
+     "age_days": 693.9,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -2892,13 +2903,13 @@
      "id": "pYBnQhfn86Y",
      "title": "Simulation of a Nuclear Explosion in NEW YORK",
      "published": "2024-12-27T20:37:24Z",
-     "views": 17744,
+     "views": 17767,
      "seconds": 216,
      "short": false,
      "outlier_x": 3.01,
-     "age_days": 715.6,
+     "age_days": 716.0,
      "vph_lifetime": 1.0,
-     "vph_recent": 2.2
+     "vph_recent": 2.3
     },
     {
      "id": "8jV9vTqNHcw",
@@ -2908,7 +2919,7 @@
      "seconds": 231,
      "short": false,
      "outlier_x": 0.1,
-     "age_days": 727.6,
+     "age_days": 728.0,
      "vph_lifetime": 0.0,
      "vph_recent": 0.0
     },
@@ -2916,13 +2927,13 @@
      "id": "j65X53aXiKk",
      "title": "How does the Russian nuclear missile ORESHNIK work?",
      "published": "2024-12-08T18:08:51Z",
-     "views": 305873,
+     "views": 305905,
      "seconds": 207,
      "short": false,
      "outlier_x": 51.9,
-     "age_days": 734.7,
+     "age_days": 735.1,
      "vph_lifetime": 17.3,
-     "vph_recent": 2.0
+     "vph_recent": 2.6
     },
     {
      "id": "1CNpwo-YkPk",
@@ -2932,7 +2943,7 @@
      "seconds": 183,
      "short": false,
      "outlier_x": 0.27,
-     "age_days": 742.7,
+     "age_days": 743.1,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -2940,25 +2951,25 @@
      "id": "AaDTmNQbXVE",
      "title": "Simulation of a Nuclear Explosion in LOS ANGELES",
      "published": "2024-11-17T17:13:15Z",
-     "views": 217572,
+     "views": 217593,
      "seconds": 198,
      "short": false,
      "outlier_x": 36.92,
-     "age_days": 755.7,
+     "age_days": 756.1,
      "vph_lifetime": 12.0,
-     "vph_recent": 2.8
+     "vph_recent": 2.5
     },
     {
      "id": "yciN80vAgTY",
      "title": "UK Nuclear War Target List",
      "published": "2024-11-11T16:46:23Z",
-     "views": 169320,
+     "views": 169328,
      "seconds": 287,
      "short": false,
      "outlier_x": 28.73,
-     "age_days": 761.7,
+     "age_days": 762.1,
      "vph_lifetime": 9.3,
-     "vph_recent": 1.1
+     "vph_recent": 1.0
     },
     {
      "id": "TqI8FDksH44",
@@ -2968,7 +2979,7 @@
      "seconds": 194,
      "short": false,
      "outlier_x": 0.42,
-     "age_days": 771.8,
+     "age_days": 772.2,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -2980,7 +2991,7 @@
      "seconds": 207,
      "short": false,
      "outlier_x": 0.92,
-     "age_days": 790.6,
+     "age_days": 791.0,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -2988,13 +2999,13 @@
      "id": "1skgi9uu0Z8",
      "title": "Full Nuclear War AI Simulation  - Russia vs NATO vs China",
      "published": "2024-10-04T13:30:02Z",
-     "views": 98620,
+     "views": 98637,
      "seconds": 598,
      "short": false,
      "outlier_x": 16.74,
-     "age_days": 799.9,
+     "age_days": 800.3,
      "vph_lifetime": 5.1,
-     "vph_recent": 0.9
+     "vph_recent": 1.3
     },
     {
      "id": "_WiTxQYzrZI",
@@ -3004,7 +3015,7 @@
      "seconds": 206,
      "short": false,
      "outlier_x": 6.81,
-     "age_days": 825.9,
+     "age_days": 826.3,
      "vph_lifetime": 2.0,
      "vph_recent": 0.0
     },
@@ -3016,7 +3027,7 @@
      "seconds": 448,
      "short": false,
      "outlier_x": 0.56,
-     "age_days": 833.9,
+     "age_days": 834.3,
      "vph_lifetime": 0.2,
      "vph_recent": 0.0
     },
@@ -3028,7 +3039,7 @@
      "seconds": 674,
      "short": false,
      "outlier_x": 0.32,
-     "age_days": 841.9,
+     "age_days": 842.3,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -3036,11 +3047,11 @@
      "id": "OPUx6EB3YZM",
      "title": "The Safest Places in Your Home - Nuclear War simulation",
      "published": "2024-08-04T15:36:26Z",
-     "views": 9137,
+     "views": 9141,
      "seconds": 226,
      "short": false,
      "outlier_x": 1.55,
-     "age_days": 860.8,
+     "age_days": 861.2,
      "vph_lifetime": 0.4,
      "vph_recent": 0.3
     },
@@ -3048,23 +3059,23 @@
      "id": "cqzU8RrVdAo",
      "title": "Simulation of a Nuclear Explosion in SAN FRANCISCO - USA",
      "published": "2024-07-27T22:06:53Z",
-     "views": 14692,
+     "views": 14699,
      "seconds": 220,
      "short": false,
      "outlier_x": 2.49,
-     "age_days": 868.5,
+     "age_days": 868.9,
      "vph_lifetime": 0.7,
-     "vph_recent": 0.0
+     "vph_recent": 0.3
     },
     {
      "id": "MpuDi9eREdg",
      "title": "“Minuteman\": the U.S.'s most feared nuclear missile",
      "published": "2024-07-23T22:03:40Z",
-     "views": 2677,
+     "views": 2678,
      "seconds": 24,
      "short": true,
      "outlier_x": 0.45,
-     "age_days": 872.5,
+     "age_days": 872.9,
      "vph_lifetime": 0.1,
      "vph_recent": 0.1
     },
@@ -3072,11 +3083,11 @@
      "id": "kCVXajMT-kQ",
      "title": "How does a Russian nuclear missile work?",
      "published": "2024-07-21T15:52:49Z",
-     "views": 14421,
+     "views": 14422,
      "seconds": 19,
      "short": true,
      "outlier_x": 2.45,
-     "age_days": 874.8,
+     "age_days": 875.2,
      "vph_lifetime": 0.7,
      "vph_recent": 0.0
     },
@@ -3088,7 +3099,7 @@
      "seconds": 331,
      "short": false,
      "outlier_x": 0.43,
-     "age_days": 875.5,
+     "age_days": 875.9,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -3100,7 +3111,7 @@
      "seconds": 21,
      "short": true,
      "outlier_x": 0.25,
-     "age_days": 877.6,
+     "age_days": 878.0,
      "vph_lifetime": 0.1,
      "vph_recent": 0.0
     },
@@ -3112,19 +3123,19 @@
      "seconds": 276,
      "short": false,
      "outlier_x": 1.7,
-     "age_days": 885.6,
+     "age_days": 886.0,
      "vph_lifetime": 0.5,
-     "vph_recent": 0.2
+     "vph_recent": 0.1
     },
     {
      "id": "yp7LU7pN52w",
      "title": "How does the main American nuclear missile work? Nuclear bomb LGM-30 Minuteman 3",
      "published": "2024-06-17T22:04:57Z",
-     "views": 5662,
+     "views": 5663,
      "seconds": 215,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 908.5,
+     "age_days": 908.9,
      "vph_lifetime": 0.3,
      "vph_recent": 0.0
     },
@@ -3132,25 +3143,25 @@
      "id": "QAKgtO3Sl5k",
      "title": "Inside the World’s Most Powerful Building - Pentagon",
      "published": "2024-06-09T16:59:53Z",
-     "views": 24353,
+     "views": 24356,
      "seconds": 217,
      "short": false,
      "outlier_x": 4.13,
-     "age_days": 916.7,
+     "age_days": 917.1,
      "vph_lifetime": 1.1,
-     "vph_recent": 0.5
+     "vph_recent": 0.4
     },
     {
      "id": "2_UMKcnuYt0",
      "title": "Simulation of a Nuclear Explosion in LONDON",
      "published": "2024-06-01T16:21:04Z",
-     "views": 884458,
+     "views": 884532,
      "seconds": 251,
      "short": false,
-     "outlier_x": 150.09,
-     "age_days": 924.7,
-     "vph_lifetime": 39.9,
-     "vph_recent": 8.4
+     "outlier_x": 150.07,
+     "age_days": 925.2,
+     "vph_lifetime": 39.8,
+     "vph_recent": 8.0
     },
     {
      "id": "ZrBxH-mmSBw",
@@ -3160,7 +3171,7 @@
      "seconds": 25,
      "short": true,
      "outlier_x": 2.2,
-     "age_days": 933.6,
+     "age_days": 934.0,
      "vph_lifetime": 0.6,
      "vph_recent": 0.0
     },
@@ -3168,13 +3179,13 @@
      "id": "wxEcWBjkez0",
      "title": "Nuclear War AI Simulation - Russia vs UK",
      "published": "2024-05-19T20:03:28Z",
-     "views": 280963,
+     "views": 280977,
      "seconds": 225,
      "short": false,
-     "outlier_x": 47.68,
-     "age_days": 937.6,
+     "outlier_x": 47.67,
+     "age_days": 938.0,
      "vph_lifetime": 12.5,
-     "vph_recent": 2.8
+     "vph_recent": 2.1
     }
    ]
   },
@@ -3182,233 +3193,233 @@
    "handle": "@mappack",
    "title": "Map Pack",
    "subs": "447000",
-   "median_long_views_last50": 31511.5,
+   "median_long_views_last50": 31588.0,
    "videos": [
     {
      "id": "NBnd1f4qZ0w",
      "title": "The Sea Russia Needs for Its War Is Drying Up",
      "published": "2026-12-12T16:41:27Z",
-     "views": 26203,
+     "views": 29388,
      "seconds": 1893,
      "short": false,
-     "outlier_x": 0.83,
-     "age_days": 0.7,
-     "vph_lifetime": 1487.1,
-     "vph_recent": 1124.1
+     "outlier_x": 0.93,
+     "age_days": 1.1,
+     "vph_lifetime": 1074.9,
+     "vph_recent": 746.6
     },
     {
      "id": "C_mZ6lM55dQ",
      "title": "Why This Island Will Trigger World War 3",
      "published": "2026-11-28T14:11:17Z",
-     "views": 15311,
+     "views": 15350,
      "seconds": 2327,
      "short": false,
      "outlier_x": 0.49,
-     "age_days": 14.8,
-     "vph_lifetime": 43.0,
-     "vph_recent": 4.4
+     "age_days": 15.2,
+     "vph_lifetime": 42.0,
+     "vph_recent": 4.2
     },
     {
      "id": "VHulM3SCuXU",
      "title": "This Has Never Happened Before…",
      "published": "2026-11-24T22:11:24Z",
-     "views": 60661,
+     "views": 60752,
      "seconds": 2148,
      "short": false,
-     "outlier_x": 1.93,
-     "age_days": 18.5,
-     "vph_lifetime": 136.6,
-     "vph_recent": 22.2
+     "outlier_x": 1.92,
+     "age_days": 18.9,
+     "vph_lifetime": 133.9,
+     "vph_recent": 16.1
     },
     {
      "id": "E4nNKuiNatE",
      "title": "Finland and Sweden Turned Baltic Sea Into a NATO Lake",
      "published": "2026-11-21T14:11:36Z",
-     "views": 792456,
+     "views": 795910,
      "seconds": 2207,
      "short": false,
-     "outlier_x": 25.15,
-     "age_days": 21.8,
-     "vph_lifetime": 1512.0,
-     "vph_recent": 339.8
+     "outlier_x": 25.2,
+     "age_days": 22.2,
+     "vph_lifetime": 1490.9,
+     "vph_recent": 347.2
     },
     {
      "id": "-_cyj4W_2XQ",
      "title": "The Geographic TRAP Putin and Xi Can Never Escape",
      "published": "2026-11-14T13:11:31Z",
-     "views": 145674,
+     "views": 145700,
      "seconds": 1682,
      "short": false,
-     "outlier_x": 4.62,
-     "age_days": 28.9,
-     "vph_lifetime": 210.2,
-     "vph_recent": 4.5
+     "outlier_x": 4.61,
+     "age_days": 29.3,
+     "vph_lifetime": 207.3,
+     "vph_recent": 3.6
     },
     {
      "id": "rwpnYjcCAfE",
      "title": "The Invisible Military Network",
      "published": "2026-11-10T22:11:12Z",
-     "views": 117620,
+     "views": 117724,
      "seconds": 2040,
      "short": false,
      "outlier_x": 3.73,
-     "age_days": 32.5,
-     "vph_lifetime": 150.8,
-     "vph_recent": 35.0
+     "age_days": 32.9,
+     "vph_lifetime": 149.0,
+     "vph_recent": 23.5
     },
     {
      "id": "5LrdTcUtuH0",
      "title": "This Could Trigger a War Between Russia and Japan",
      "published": "2026-11-05T20:11:00Z",
-     "views": 207232,
+     "views": 207465,
      "seconds": 1861,
      "short": false,
-     "outlier_x": 6.58,
-     "age_days": 37.6,
-     "vph_lifetime": 229.7,
-     "vph_recent": 21.0
+     "outlier_x": 6.57,
+     "age_days": 38.0,
+     "vph_lifetime": 227.5,
+     "vph_recent": 22.4
     },
     {
      "id": "u9BmjynsfSA",
      "title": "Why Is Alaska’s Coast So Empty?",
      "published": "2026-10-29T22:11:35Z",
-     "views": 21108,
+     "views": 21137,
      "seconds": 2173,
      "short": false,
      "outlier_x": 0.67,
-     "age_days": 44.5,
-     "vph_lifetime": 19.8,
-     "vph_recent": 3.2
+     "age_days": 44.9,
+     "vph_lifetime": 19.6,
+     "vph_recent": 3.1
     },
     {
      "id": "Xs7PZf2pmcE",
      "title": "Why the NEXT World War Could Start in the Most UNEXPECTED Place on Earth",
      "published": "2026-10-26T22:17:09Z",
-     "views": 19082,
+     "views": 19086,
      "seconds": 1765,
      "short": false,
-     "outlier_x": 0.61,
-     "age_days": 47.5,
-     "vph_lifetime": 16.7,
-     "vph_recent": 0.5
+     "outlier_x": 0.6,
+     "age_days": 47.9,
+     "vph_lifetime": 16.6,
+     "vph_recent": 0.4
     },
     {
      "id": "uSgE21gA7rA",
      "title": "This Tiny Island Gives the US an UNFAIR Advantage in Every War",
      "published": "2026-10-19T22:11:15Z",
-     "views": 444582,
+     "views": 445066,
      "seconds": 2085,
      "short": false,
-     "outlier_x": 14.11,
-     "age_days": 54.5,
-     "vph_lifetime": 339.9,
-     "vph_recent": 74.1
+     "outlier_x": 14.09,
+     "age_days": 54.9,
+     "vph_lifetime": 337.7,
+     "vph_recent": 62.6
     },
     {
      "id": "lh6HDYq_508",
      "title": "The Curse of Crimea",
      "published": "2026-09-16T21:11:21Z",
-     "views": 290608,
+     "views": 290828,
      "seconds": 2571,
      "short": false,
-     "outlier_x": 9.22,
-     "age_days": 87.5,
-     "vph_lifetime": 138.3,
-     "vph_recent": 12.1
+     "outlier_x": 9.21,
+     "age_days": 88.0,
+     "vph_lifetime": 137.8,
+     "vph_recent": 17.1
     },
     {
      "id": "etFwWL7HCfU",
      "title": "This Desert Is America's Greatest Asset. Here's Why",
      "published": "2026-08-12T21:00:07Z",
-     "views": 161910,
+     "views": 161996,
      "seconds": 2027,
      "short": false,
-     "outlier_x": 5.14,
-     "age_days": 122.6,
-     "vph_lifetime": 55.0,
-     "vph_recent": 27.8
+     "outlier_x": 5.13,
+     "age_days": 123.0,
+     "vph_lifetime": 54.9,
+     "vph_recent": 18.8
     },
     {
      "id": "N8GNkKwSWoo",
      "title": "America’s Two Day War Plan That Terrifies China",
      "published": "2026-08-08T21:00:06Z",
-     "views": 189533,
+     "views": 189728,
      "seconds": 2040,
      "short": false,
      "outlier_x": 6.01,
-     "age_days": 126.6,
-     "vph_lifetime": 62.4,
-     "vph_recent": 47.1
+     "age_days": 127.0,
+     "vph_lifetime": 62.3,
+     "vph_recent": 34.3
     },
     {
      "id": "jvZdM-uyeCE",
      "title": "2 Hours Of Geography's Secret Passageways",
      "published": "2026-08-05T21:00:00Z",
-     "views": 36626,
+     "views": 36719,
      "seconds": 15820,
      "short": false,
      "outlier_x": 1.16,
-     "age_days": 129.6,
+     "age_days": 130.0,
      "vph_lifetime": 11.8,
-     "vph_recent": 12.7
+     "vph_recent": 11.2
     },
     {
      "id": "M4cUVHNixn4",
      "title": "Why These 13 Countries Won't Exist By 2050 (It's NOT War )",
      "published": "2026-08-02T21:00:15Z",
-     "views": 571190,
+     "views": 573723,
      "seconds": 2429,
      "short": false,
-     "outlier_x": 18.13,
-     "age_days": 132.6,
-     "vph_lifetime": 179.5,
-     "vph_recent": 285.4
+     "outlier_x": 18.16,
+     "age_days": 133.0,
+     "vph_lifetime": 179.8,
+     "vph_recent": 273.6
     },
     {
      "id": "komPOUO6YSs",
      "title": "Why THIS Island Will Trigger World War lll",
      "published": "2026-07-28T21:30:37Z",
-     "views": 12883,
+     "views": 12886,
      "seconds": 2327,
      "short": false,
      "outlier_x": 0.41,
-     "age_days": 137.5,
+     "age_days": 137.9,
      "vph_lifetime": 3.9,
-     "vph_recent": 0.8
+     "vph_recent": 0.6
     },
     {
      "id": "HtAcAwgVSVc",
      "title": "Why The US CAN'T Use Its Oil",
      "published": "2026-07-25T21:00:06Z",
-     "views": 2325790,
+     "views": 2326897,
      "seconds": 1988,
      "short": false,
-     "outlier_x": 73.81,
-     "age_days": 140.6,
-     "vph_lifetime": 689.5,
-     "vph_recent": 151.9
+     "outlier_x": 73.66,
+     "age_days": 141.0,
+     "vph_lifetime": 687.8,
+     "vph_recent": 133.9
     },
     {
      "id": "Uatv5zYJkDQ",
      "title": "2 Hours of the World's Most Expensive Engineering Disasters",
      "published": "2026-07-24T21:00:32Z",
-     "views": 13316,
+     "views": 13358,
      "seconds": 7323,
      "short": false,
      "outlier_x": 0.42,
-     "age_days": 141.6,
+     "age_days": 142.0,
      "vph_lifetime": 3.9,
-     "vph_recent": 3.4
+     "vph_recent": 3.9
     },
     {
      "id": "cqFKvTLve7o",
      "title": "The Invisible Network That Has The US Winning",
      "published": "2026-07-22T21:00:00Z",
-     "views": 36108,
+     "views": 36111,
      "seconds": 1956,
      "short": false,
-     "outlier_x": 1.15,
-     "age_days": 143.6,
+     "outlier_x": 1.14,
+     "age_days": 144.0,
      "vph_lifetime": 10.5,
      "vph_recent": 0.2
     },
@@ -3416,37 +3427,37 @@
      "id": "0zaUfwGtzgk",
      "title": "3 Hidden Systems That Give the US an Unfair Advantage",
      "published": "2026-07-20T21:00:05Z",
-     "views": 18506,
+     "views": 18537,
      "seconds": 6975,
      "short": false,
      "outlier_x": 0.59,
-     "age_days": 145.6,
+     "age_days": 146.0,
      "vph_lifetime": 5.3,
-     "vph_recent": 2.7
+     "vph_recent": 2.9
     },
     {
      "id": "cwgZpr-tvTg",
      "title": "2 Hours of Places The World Doesn't Want You to See",
      "published": "2026-07-17T21:00:05Z",
-     "views": 31542,
+     "views": 31669,
      "seconds": 6394,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 148.6,
-     "vph_lifetime": 8.8,
-     "vph_recent": 16.9
+     "age_days": 149.0,
+     "vph_lifetime": 8.9,
+     "vph_recent": 15.1
     },
     {
      "id": "wK8Kvvad5QQ",
      "title": "This Deadly Sea Has Something America Wants (It's NOT Oil)",
      "published": "2026-07-16T21:00:03Z",
-     "views": 17555,
+     "views": 17572,
      "seconds": 2027,
      "short": false,
      "outlier_x": 0.56,
-     "age_days": 149.6,
+     "age_days": 150.0,
      "vph_lifetime": 4.9,
-     "vph_recent": 2.8
+     "vph_recent": 2.3
     },
     {
      "id": "t08F08mz-88",
@@ -3456,91 +3467,91 @@
      "seconds": 2032,
      "short": false,
      "outlier_x": 0.34,
-     "age_days": 151.6,
+     "age_days": 152.0,
      "vph_lifetime": 2.9,
-     "vph_recent": 0.5
+     "vph_recent": 0.2
     },
     {
      "id": "sl7LrMuYnBA",
      "title": "2 Hours of US Places That Don't Play By The Rules",
      "published": "2026-07-13T21:00:08Z",
-     "views": 16141,
+     "views": 16177,
      "seconds": 5143,
      "short": false,
      "outlier_x": 0.51,
-     "age_days": 152.6,
+     "age_days": 153.0,
      "vph_lifetime": 4.4,
-     "vph_recent": 3.6
+     "vph_recent": 3.7
     },
     {
      "id": "h4N8OoHWm1k",
      "title": "The SECRET US War Happening At The Bottom Of The Ocean",
      "published": "2026-07-09T21:00:24Z",
-     "views": 8662,
+     "views": 8666,
      "seconds": 2064,
      "short": false,
      "outlier_x": 0.27,
-     "age_days": 156.6,
+     "age_days": 157.0,
      "vph_lifetime": 2.3,
-     "vph_recent": 0.0
+     "vph_recent": 0.2
     },
     {
      "id": "sy3iXjblxy4",
      "title": "2 Hours US Map Secrets NOBODY Is Talking About",
      "published": "2026-07-08T21:00:34Z",
-     "views": 45351,
+     "views": 45494,
      "seconds": 7422,
      "short": false,
      "outlier_x": 1.44,
-     "age_days": 157.6,
+     "age_days": 158.0,
      "vph_lifetime": 12.0,
-     "vph_recent": 8.3
+     "vph_recent": 11.3
     },
     {
      "id": "w3SrMxKy2GY",
      "title": "Why NOBODY Has A Plan B For When America's Water Runs Out",
      "published": "2026-07-07T21:00:33Z",
-     "views": 5899,
+     "views": 5900,
      "seconds": 1858,
      "short": false,
      "outlier_x": 0.19,
-     "age_days": 158.6,
-     "vph_lifetime": 1.6,
+     "age_days": 159.0,
+     "vph_lifetime": 1.5,
      "vph_recent": 0.1
     },
     {
      "id": "g6rLnATbVXU",
      "title": "100+ Places You Are BANNED From Visiting",
      "published": "2026-07-06T21:00:18Z",
-     "views": 39073,
+     "views": 39130,
      "seconds": 7214,
      "short": false,
      "outlier_x": 1.24,
-     "age_days": 159.6,
+     "age_days": 160.0,
      "vph_lifetime": 10.2,
-     "vph_recent": 6.0
+     "vph_recent": 5.9
     },
     {
      "id": "uTqwP4CmkA0",
      "title": "2 Hours Of Places That Will SOON Vanish From the Map",
      "published": "2026-07-03T21:00:14Z",
-     "views": 16252,
+     "views": 16283,
      "seconds": 7233,
      "short": false,
      "outlier_x": 0.52,
-     "age_days": 162.6,
+     "age_days": 163.0,
      "vph_lifetime": 4.2,
-     "vph_recent": 2.8
+     "vph_recent": 3.0
     },
     {
      "id": "QuGoF3rFK0A",
      "title": "US Geography Is Hiding Secrets NOBODY Talks About",
      "published": "2026-07-02T21:00:34Z",
-     "views": 37763,
+     "views": 37783,
      "seconds": 2032,
      "short": false,
      "outlier_x": 1.2,
-     "age_days": 163.6,
+     "age_days": 164.0,
      "vph_lifetime": 9.6,
      "vph_recent": 2.1
     },
@@ -3548,47 +3559,47 @@
      "id": "8dEPrwH00Kw",
      "title": "The Drying Sea That Could Crash the Entire US Economy",
      "published": "2026-06-30T21:00:21Z",
-     "views": 4998,
+     "views": 4999,
      "seconds": 1925,
      "short": false,
      "outlier_x": 0.16,
-     "age_days": 165.6,
+     "age_days": 166.0,
      "vph_lifetime": 1.3,
-     "vph_recent": 0.5
+     "vph_recent": 0.3
     },
     {
      "id": "bKiQdLn4mIM",
      "title": "2 Hours Geography Exploration of MISSING Lands",
      "published": "2026-06-29T21:00:15Z",
-     "views": 31481,
+     "views": 31507,
      "seconds": 7508,
      "short": false,
      "outlier_x": 1.0,
-     "age_days": 166.6,
+     "age_days": 167.0,
      "vph_lifetime": 7.9,
-     "vph_recent": 3.5
+     "vph_recent": 3.1
     },
     {
      "id": "aFBJkcf-2_4",
      "title": "2 Hours Of America’s (and Russia’s) Best Kept Geography Secrets",
      "published": "2026-06-27T21:00:40Z",
-     "views": 23712,
+     "views": 23734,
      "seconds": 6601,
      "short": false,
      "outlier_x": 0.75,
-     "age_days": 168.6,
+     "age_days": 169.0,
      "vph_lifetime": 5.9,
-     "vph_recent": 3.2
+     "vph_recent": 2.7
     },
     {
      "id": "1CmFDILpxLk",
      "title": "AI is Breaking the Power Grid. This State Fixed It.",
      "published": "2026-06-25T16:30:10Z",
-     "views": 4417,
+     "views": 4418,
      "seconds": 1672,
      "short": false,
      "outlier_x": 0.14,
-     "age_days": 170.7,
+     "age_days": 171.1,
      "vph_lifetime": 1.1,
      "vph_recent": 0.1
     },
@@ -3596,59 +3607,59 @@
      "id": "JYMIpZm606E",
      "title": "Why A US Invasion Would Be Over In 72 Hours",
      "published": "2026-06-23T16:30:14Z",
-     "views": 38769,
+     "views": 38777,
      "seconds": 2242,
      "short": false,
      "outlier_x": 1.23,
-     "age_days": 172.7,
-     "vph_lifetime": 9.4,
-     "vph_recent": 1.2
+     "age_days": 173.1,
+     "vph_lifetime": 9.3,
+     "vph_recent": 1.0
     },
     {
      "id": "sxpMMRlC57s",
      "title": "2 Hours Of HIDDEN Geography Secrets",
      "published": "2026-06-22T16:30:02Z",
-     "views": 22136,
+     "views": 22171,
      "seconds": 7624,
      "short": false,
      "outlier_x": 0.7,
-     "age_days": 173.7,
+     "age_days": 174.1,
      "vph_lifetime": 5.3,
-     "vph_recent": 2.6
+     "vph_recent": 3.1
     },
     {
      "id": "Q9IvYlwf-mo",
      "title": "2 Hours of Geography Disasters and Dangerous Places",
      "published": "2026-06-19T16:00:31Z",
-     "views": 90079,
+     "views": 90478,
      "seconds": 7145,
      "short": false,
      "outlier_x": 2.86,
-     "age_days": 176.8,
-     "vph_lifetime": 21.2,
-     "vph_recent": 40.4
+     "age_days": 177.2,
+     "vph_lifetime": 21.3,
+     "vph_recent": 40.7
     },
     {
      "id": "vLTvdQ-xKDY",
      "title": "The NEW US Military Branch It s Not What You Think",
      "published": "2026-06-18T16:30:22Z",
-     "views": 71074,
+     "views": 71079,
      "seconds": 1423,
      "short": false,
-     "outlier_x": 2.26,
-     "age_days": 177.7,
-     "vph_lifetime": 16.7,
-     "vph_recent": 0.6
+     "outlier_x": 2.25,
+     "age_days": 178.1,
+     "vph_lifetime": 16.6,
+     "vph_recent": 0.5
     },
     {
      "id": "SUGAZ8AK4VY",
      "title": "Real Reason The US Left 100 Nukes In Empty Fields (It is NOT A Mistake)",
      "published": "2026-06-16T16:30:30Z",
-     "views": 5708,
+     "views": 5709,
      "seconds": 1446,
      "short": false,
      "outlier_x": 0.18,
-     "age_days": 179.7,
+     "age_days": 180.1,
      "vph_lifetime": 1.3,
      "vph_recent": 0.1
     },
@@ -3656,61 +3667,61 @@
      "id": "q9PzOXOimKg",
      "title": "100 HIDDEN Locations That Are Off Limits Forever. Here's Why",
      "published": "2026-06-15T16:00:24Z",
-     "views": 400662,
+     "views": 400937,
      "seconds": 7750,
      "short": false,
-     "outlier_x": 12.71,
-     "age_days": 180.8,
-     "vph_lifetime": 92.4,
-     "vph_recent": 29.3
+     "outlier_x": 12.69,
+     "age_days": 181.2,
+     "vph_lifetime": 92.2,
+     "vph_recent": 28.8
     },
     {
      "id": "3iSAu9_OCeA",
      "title": "China VS...",
      "published": "2026-06-14T16:00:27Z",
-     "views": 15514,
+     "views": 15522,
      "seconds": 18,
      "short": true,
      "outlier_x": 0.49,
-     "age_days": 181.8,
+     "age_days": 182.2,
      "vph_lifetime": 3.6,
-     "vph_recent": 0.6
+     "vph_recent": 0.7
     },
     {
      "id": "-KWtSZCRWpM",
      "title": "EVERYONE Saw It Coming...",
      "published": "2026-06-13T16:00:29Z",
-     "views": 17216,
+     "views": 17222,
      "seconds": 22,
      "short": true,
      "outlier_x": 0.55,
-     "age_days": 182.8,
+     "age_days": 183.2,
      "vph_lifetime": 3.9,
-     "vph_recent": 0.1
+     "vph_recent": 0.3
     },
     {
      "id": "GF1hmAyjLXU",
      "title": "America's Dirty Secret About Mexico...",
      "published": "2026-06-12T16:00:23Z",
-     "views": 13465,
+     "views": 13466,
      "seconds": 27,
      "short": true,
      "outlier_x": 0.43,
-     "age_days": 183.8,
-     "vph_lifetime": 3.1,
-     "vph_recent": -0.2
+     "age_days": 184.2,
+     "vph_lifetime": 3.0,
+     "vph_recent": -0.0
     },
     {
      "id": "S6mp7wQR51I",
      "title": "2 Hours of High-Stakes Geopolitics",
      "published": "2026-06-12T16:00:15Z",
-     "views": 16634,
+     "views": 16650,
      "seconds": 6924,
      "short": false,
      "outlier_x": 0.53,
-     "age_days": 183.8,
+     "age_days": 184.2,
      "vph_lifetime": 3.8,
-     "vph_recent": 1.2
+     "vph_recent": 1.4
     },
     {
      "id": "Xl5XAo5-rHY",
@@ -3720,7 +3731,7 @@
      "seconds": 1360,
      "short": false,
      "outlier_x": 0.2,
-     "age_days": 184.7,
+     "age_days": 185.1,
      "vph_lifetime": 1.4,
      "vph_recent": 0.0
     },
@@ -3732,7 +3743,7 @@
      "seconds": 26,
      "short": true,
      "outlier_x": 0.21,
-     "age_days": 185.8,
+     "age_days": 186.2,
      "vph_lifetime": 1.5,
      "vph_recent": 0.0
     },
@@ -3740,49 +3751,49 @@
      "id": "OZn3kge28e4",
      "title": "Why NOBODY Talks About The Real UFO Geography",
      "published": "2026-06-09T16:00:14Z",
-     "views": 6232,
+     "views": 6236,
      "seconds": 2060,
      "short": false,
      "outlier_x": 0.2,
-     "age_days": 186.8,
+     "age_days": 187.2,
      "vph_lifetime": 1.4,
-     "vph_recent": 0.0
+     "vph_recent": 0.2
     },
     {
      "id": "LLXv1A6ADTc",
      "title": "2 Hours Of The Geopolitical Geography NOBODY Explains",
      "published": "2026-06-08T16:00:19Z",
-     "views": 24807,
+     "views": 24878,
      "seconds": 8411,
      "short": false,
      "outlier_x": 0.79,
-     "age_days": 187.8,
+     "age_days": 188.2,
      "vph_lifetime": 5.5,
-     "vph_recent": 4.2
+     "vph_recent": 5.7
     },
     {
      "id": "wv3r6lDWQ8w",
      "title": "The Data Centers That Will Be America's DOOM. Here's Why",
      "published": "2026-06-04T16:00:29Z",
-     "views": 92084,
+     "views": 92090,
      "seconds": 1620,
      "short": false,
      "outlier_x": 2.92,
-     "age_days": 191.8,
+     "age_days": 192.2,
      "vph_lifetime": 20.0,
-     "vph_recent": 1.8
+     "vph_recent": 1.2
     },
     {
      "id": "Bm-X7fKcDv0",
      "title": "2 Hours Of Wars Nobody Is Explaining Correctly (NOT What You Think)",
      "published": "2026-06-03T16:00:24Z",
-     "views": 63872,
+     "views": 63950,
      "seconds": 7652,
      "short": false,
-     "outlier_x": 2.03,
-     "age_days": 192.8,
+     "outlier_x": 2.02,
+     "age_days": 193.2,
      "vph_lifetime": 13.8,
-     "vph_recent": 4.6
+     "vph_recent": 6.2
     }
    ]
   },
@@ -3790,437 +3801,437 @@
    "handle": "@reallifelore",
    "title": "RealLifeLore",
    "subs": "7930000",
-   "median_long_views_last50": 1191466.5,
+   "median_long_views_last50": 1191618.5,
    "videos": [
     {
      "id": "Wt1upLNFeDg",
      "title": "The El Salvador-Haiti Situation is INSANE",
      "published": "2026-12-05T17:58:21Z",
-     "views": 1509626,
+     "views": 1518272,
      "seconds": 2117,
      "short": false,
      "outlier_x": 1.27,
-     "age_days": 7.7,
-     "vph_lifetime": 8189.4,
-     "vph_recent": 921.5
+     "age_days": 8.1,
+     "vph_lifetime": 7823.8,
+     "vph_recent": 906.4
     },
     {
      "id": "OshGmNgfoIs",
      "title": "Why You Can't Drive Anywhere In This Part of Alaska",
      "published": "2026-11-21T18:45:01Z",
-     "views": 824999,
+     "views": 826943,
      "seconds": 1901,
      "short": false,
      "outlier_x": 0.69,
-     "age_days": 21.6,
-     "vph_lifetime": 1587.9,
-     "vph_recent": 237.2
+     "age_days": 22.1,
+     "vph_lifetime": 1562.4,
+     "vph_recent": 219.6
     },
     {
      "id": "NcsU6Z8J8lw",
      "title": "How the Cascadia Megaquake Will Change America Forever",
      "published": "2026-11-14T15:35:10Z",
-     "views": 2203309,
+     "views": 2207351,
      "seconds": 2508,
      "short": false,
      "outlier_x": 1.85,
-     "age_days": 28.8,
-     "vph_lifetime": 3189.9,
-     "vph_recent": 726.0
+     "age_days": 29.2,
+     "vph_lifetime": 3151.4,
+     "vph_recent": 579.0
     },
     {
      "id": "3IVbe0xrRt8",
      "title": "Why \"Nobody\" Lives on the Pacific Northwest Coast",
      "published": "2026-10-31T17:30:32Z",
-     "views": 1488538,
+     "views": 1490906,
      "seconds": 2466,
      "short": false,
      "outlier_x": 1.25,
-     "age_days": 42.7,
-     "vph_lifetime": 1452.5,
-     "vph_recent": 431.6
+     "age_days": 43.1,
+     "vph_lifetime": 1441.2,
+     "vph_recent": 342.5
     },
     {
      "id": "40LcIZKsp18",
      "title": "How To Save a Child's Life From Gaza",
      "published": "2026-10-29T18:25:34Z",
-     "views": 191956,
+     "views": 192021,
      "seconds": 2271,
      "short": false,
      "outlier_x": 0.16,
-     "age_days": 44.7,
-     "vph_lifetime": 179.1,
-     "vph_recent": 6.5
+     "age_days": 45.1,
+     "vph_lifetime": 177.5,
+     "vph_recent": 6.6
     },
     {
      "id": "FA-oEtccS_k",
      "title": "Why Russia Thinks It Can Attack Europe and WIN",
      "published": "2026-10-23T17:06:11Z",
-     "views": 1755013,
+     "views": 1757405,
      "seconds": 2623,
      "short": false,
      "outlier_x": 1.47,
-     "age_days": 50.7,
-     "vph_lifetime": 1441.8,
-     "vph_recent": 227.0
+     "age_days": 51.1,
+     "vph_lifetime": 1432.4,
+     "vph_recent": 236.0
     },
     {
      "id": "R60ZGwd3n9E",
      "title": "Why The US Is Suddenly Attacking Canada",
      "published": "2026-10-15T16:12:47Z",
-     "views": 1274744,
+     "views": 1275669,
      "seconds": 3183,
      "short": false,
      "outlier_x": 1.07,
-     "age_days": 58.8,
-     "vph_lifetime": 904.0,
-     "vph_recent": 77.0
+     "age_days": 59.2,
+     "vph_lifetime": 898.5,
+     "vph_recent": 85.6
     },
     {
      "id": "U_UoAZrOTNU",
      "title": "Why Everything is Going Wrong for Saudi Arabia",
      "published": "2026-09-30T16:51:41Z",
-     "views": 1906751,
+     "views": 1907255,
      "seconds": 1521,
      "short": false,
      "outlier_x": 1.6,
-     "age_days": 73.7,
-     "vph_lifetime": 1077.6,
-     "vph_recent": 56.4
+     "age_days": 74.1,
+     "vph_lifetime": 1072.0,
+     "vph_recent": 54.2
     },
     {
      "id": "WiRLNEl-4bk",
      "title": "Why The Nepal Flood Was WAY Scarier Than You Think",
      "published": "2026-09-19T14:41:39Z",
-     "views": 2397656,
+     "views": 2398491,
      "seconds": 1811,
      "short": false,
      "outlier_x": 2.01,
-     "age_days": 84.8,
-     "vph_lifetime": 1177.9,
-     "vph_recent": 114.6
+     "age_days": 85.2,
+     "vph_lifetime": 1172.7,
+     "vph_recent": 101.0
     },
     {
      "id": "NQSndaDIvcs",
      "title": "Why The Taliban Are Begging The US To Come Back",
      "published": "2026-09-11T12:43:43Z",
-     "views": 3884177,
+     "views": 3885329,
      "seconds": 2331,
      "short": false,
      "outlier_x": 3.26,
-     "age_days": 92.9,
-     "vph_lifetime": 1742.1,
-     "vph_recent": 95.4
+     "age_days": 93.3,
+     "vph_lifetime": 1735.1,
+     "vph_recent": 106.4
     },
     {
      "id": "YSBh_TPIwHY",
      "title": "Why 600,000 People Live On This Rock With No Resources",
      "published": "2026-08-31T15:32:43Z",
-     "views": 1346417,
+     "views": 1346641,
      "seconds": 1901,
      "short": false,
      "outlier_x": 1.13,
-     "age_days": 103.8,
-     "vph_lifetime": 540.6,
-     "vph_recent": 36.6
+     "age_days": 104.2,
+     "vph_lifetime": 538.6,
+     "vph_recent": 30.2
     },
     {
      "id": "UHsSZ7lUvKM",
      "title": "New Somali Piracy Situation is Insane",
      "published": "2026-08-21T17:39:04Z",
-     "views": 1305247,
+     "views": 1305525,
      "seconds": 2676,
      "short": false,
      "outlier_x": 1.1,
-     "age_days": 113.7,
-     "vph_lifetime": 478.3,
-     "vph_recent": 68.6
+     "age_days": 114.1,
+     "vph_lifetime": 476.8,
+     "vph_recent": 49.6
     },
     {
      "id": "JjhyYOKmFGM",
      "title": "How China Keeps Winning by Doing Nothing",
      "published": "2026-08-12T17:27:43Z",
-     "views": 1441190,
+     "views": 1441896,
      "seconds": 1753,
      "short": false,
      "outlier_x": 1.21,
-     "age_days": 122.7,
-     "vph_lifetime": 489.4,
-     "vph_recent": 56.9
+     "age_days": 123.1,
+     "vph_lifetime": 488.0,
+     "vph_recent": 64.4
     },
     {
      "id": "zkbgLhBmzGo",
      "title": "What's Hidden Under the Sands of the Sahara Desert?",
      "published": "2026-07-30T14:17:48Z",
-     "views": 1356850,
+     "views": 1357298,
      "seconds": 2888,
      "short": false,
      "outlier_x": 1.14,
-     "age_days": 135.8,
-     "vph_lifetime": 416.2,
-     "vph_recent": 102.3
+     "age_days": 136.2,
+     "vph_lifetime": 415.1,
+     "vph_recent": 75.6
     },
     {
      "id": "ZPu3kezlC08",
      "title": "The Hormuz Situation Keeps Getting More Insane",
      "published": "2026-07-22T16:44:25Z",
-     "views": 836162,
+     "views": 836215,
      "seconds": 1843,
      "short": false,
      "outlier_x": 0.7,
-     "age_days": 143.7,
-     "vph_lifetime": 242.4,
-     "vph_recent": 2.8
+     "age_days": 144.1,
+     "vph_lifetime": 241.7,
+     "vph_recent": 4.0
     },
     {
      "id": "QjhqB3tC1Ko",
      "title": "Crimea Situation Is Insane",
      "published": "2026-07-09T17:22:11Z",
-     "views": 2035469,
+     "views": 2035850,
      "seconds": 1288,
      "short": false,
      "outlier_x": 1.71,
-     "age_days": 156.7,
-     "vph_lifetime": 541.2,
-     "vph_recent": 31.6
+     "age_days": 157.1,
+     "vph_lifetime": 539.9,
+     "vph_recent": 35.2
     },
     {
      "id": "nEBcD6sFDpY",
      "title": "Caspian Sea Situation Is Insane",
      "published": "2026-06-30T16:29:45Z",
-     "views": 684111,
+     "views": 684327,
      "seconds": 1153,
      "short": false,
      "outlier_x": 0.57,
-     "age_days": 165.7,
-     "vph_lifetime": 172.0,
-     "vph_recent": 35.9
+     "age_days": 166.1,
+     "vph_lifetime": 171.6,
+     "vph_recent": 29.4
     },
     {
      "id": "V14RCK_QiG0",
      "title": "The Incredible Logistics Behind the World's Longest Flight",
      "published": "2026-06-19T17:17:13Z",
-     "views": 713301,
+     "views": 713349,
      "seconds": 1636,
      "short": false,
      "outlier_x": 0.6,
-     "age_days": 176.7,
-     "vph_lifetime": 168.2,
-     "vph_recent": 5.9
+     "age_days": 177.1,
+     "vph_lifetime": 167.8,
+     "vph_recent": 5.5
     },
     {
      "id": "T8y7ZIq4jXY",
      "title": "Why Russia is Suddenly Losing in Ukraine",
      "published": "2026-06-12T16:55:44Z",
-     "views": 2219906,
+     "views": 2220669,
      "seconds": 1565,
      "short": false,
      "outlier_x": 1.86,
-     "age_days": 183.7,
-     "vph_lifetime": 503.5,
-     "vph_recent": 69.6
+     "age_days": 184.1,
+     "vph_lifetime": 502.5,
+     "vph_recent": 73.8
     },
     {
      "id": "VkYWW95eSLs",
      "title": "A European Ice Age is Coming Sooner Than We Thought...",
      "published": "2026-05-29T17:14:35Z",
-     "views": 1272207,
+     "views": 1272270,
      "seconds": 1451,
      "short": false,
      "outlier_x": 1.07,
-     "age_days": 197.7,
-     "vph_lifetime": 268.1,
-     "vph_recent": 8.3
+     "age_days": 198.1,
+     "vph_lifetime": 267.6,
+     "vph_recent": 7.5
     },
     {
      "id": "O3dSjY4j7Ak",
      "title": "Why Life in Louisiana has Become Impossible",
      "published": "2026-05-22T16:23:15Z",
-     "views": 1074984,
+     "views": 1075382,
      "seconds": 2438,
      "short": false,
      "outlier_x": 0.9,
-     "age_days": 204.7,
-     "vph_lifetime": 218.8,
-     "vph_recent": 46.5
+     "age_days": 205.2,
+     "vph_lifetime": 218.4,
+     "vph_recent": 43.9
     },
     {
      "id": "Km2A-9DwzeM",
      "title": "Why Britain Pays So Much to Defend the Falklands",
      "published": "2026-05-16T16:28:27Z",
-     "views": 629267,
+     "views": 629615,
      "seconds": 3190,
      "short": false,
      "outlier_x": 0.53,
-     "age_days": 210.7,
-     "vph_lifetime": 124.4,
-     "vph_recent": 50.7
+     "age_days": 211.1,
+     "vph_lifetime": 124.2,
+     "vph_recent": 43.6
     },
     {
      "id": "To8rpgqvtSc",
      "title": "What's Hidden Under the World's Most Mysterious Places?",
      "published": "2026-04-30T21:46:55Z",
-     "views": 456340,
+     "views": 456700,
      "seconds": 8843,
      "short": false,
      "outlier_x": 0.38,
-     "age_days": 226.5,
+     "age_days": 226.9,
      "vph_lifetime": 83.9,
-     "vph_recent": 36.7
+     "vph_recent": 36.9
     },
     {
      "id": "2o4IUPNYAK0",
      "title": "How Iran Will Kill 80+ Years of US Global Hegemony",
      "published": "2026-04-24T16:56:18Z",
-     "views": 976411,
+     "views": 976448,
      "seconds": 1804,
      "short": false,
      "outlier_x": 0.82,
-     "age_days": 232.7,
-     "vph_lifetime": 174.8,
-     "vph_recent": 3.4
+     "age_days": 233.1,
+     "vph_lifetime": 174.5,
+     "vph_recent": 3.6
     },
     {
      "id": "LwdSfdEkXPA",
      "title": "Why Israel is Trying to Conquer 10% of Lebanon",
      "published": "2026-04-15T17:36:28Z",
-     "views": 1042886,
+     "views": 1043010,
      "seconds": 1633,
      "short": false,
      "outlier_x": 0.88,
-     "age_days": 241.7,
-     "vph_lifetime": 179.8,
-     "vph_recent": 17.9
+     "age_days": 242.1,
+     "vph_lifetime": 179.5,
+     "vph_recent": 15.5
     },
     {
      "id": "-QoNbWhZClM",
      "title": "The Dumbest Decision in American History",
      "published": "2026-04-08T17:43:29Z",
-     "views": 1748460,
+     "views": 1748497,
      "seconds": 1905,
      "short": false,
      "outlier_x": 1.47,
-     "age_days": 248.7,
-     "vph_lifetime": 292.9,
+     "age_days": 249.1,
+     "vph_lifetime": 292.5,
      "vph_recent": 3.8
     },
     {
      "id": "UCpEozv3pRY",
      "title": "The Making of the Modern Middle East",
      "published": "2026-04-01T16:49:16Z",
-     "views": 672326,
+     "views": 672671,
      "seconds": 16168,
      "short": false,
      "outlier_x": 0.56,
-     "age_days": 255.7,
-     "vph_lifetime": 109.5,
-     "vph_recent": 32.1
+     "age_days": 256.1,
+     "vph_lifetime": 109.4,
+     "vph_recent": 33.7
     },
     {
      "id": "eX0WfHpKmqY",
      "title": "Why 400,000 People Live in Earth's Coldest City",
      "published": "2026-03-27T16:58:08Z",
-     "views": 1025907,
+     "views": 1026681,
      "seconds": 1708,
      "short": false,
      "outlier_x": 0.86,
-     "age_days": 260.7,
-     "vph_lifetime": 164.0,
-     "vph_recent": 143.5
+     "age_days": 261.1,
+     "vph_lifetime": 163.8,
+     "vph_recent": 113.2
     },
     {
      "id": "Kp4eLkofznA",
      "title": "How The Iran War is Becoming a World War",
      "published": "2026-03-18T18:05:42Z",
-     "views": 2113084,
+     "views": 2113156,
      "seconds": 2090,
      "short": false,
      "outlier_x": 1.77,
-     "age_days": 269.7,
-     "vph_lifetime": 326.5,
-     "vph_recent": 7.8
+     "age_days": 270.1,
+     "vph_lifetime": 326.0,
+     "vph_recent": 7.6
     },
     {
      "id": "qZXpB0lHmd8",
      "title": "The Middle East's Next War After Iran",
      "published": "2026-03-13T16:12:00Z",
-     "views": 1531531,
+     "views": 1531650,
      "seconds": 2172,
      "short": false,
      "outlier_x": 1.29,
-     "age_days": 274.8,
-     "vph_lifetime": 232.3,
-     "vph_recent": 9.0
+     "age_days": 275.2,
+     "vph_lifetime": 231.9,
+     "vph_recent": 10.5
     },
     {
      "id": "TBHryws39sc",
      "title": "The Nightmare Geography Glitch Hiding in New Hampshire",
      "published": "2026-02-26T15:56:14Z",
-     "views": 1081569,
+     "views": 1081788,
      "seconds": 1384,
      "short": false,
      "outlier_x": 0.91,
-     "age_days": 289.8,
-     "vph_lifetime": 155.5,
-     "vph_recent": 14.9
+     "age_days": 290.2,
+     "vph_lifetime": 155.3,
+     "vph_recent": 18.5
     },
     {
      "id": "c3C9gxWwzTg",
      "title": "Why Cuba is the Fastest Dying Country on Earth",
      "published": "2026-02-20T16:30:22Z",
-     "views": 1640171,
+     "views": 1641007,
      "seconds": 3400,
      "short": false,
      "outlier_x": 1.38,
-     "age_days": 295.7,
-     "vph_lifetime": 231.1,
-     "vph_recent": 100.0
+     "age_days": 296.1,
+     "vph_lifetime": 230.9,
+     "vph_recent": 93.3
     },
     {
      "id": "5iy1qcy6XkY",
      "title": "The Ceuta Situation is Insane",
      "published": "2026-02-18T14:32:47Z",
-     "views": 479175,
+     "views": 480210,
      "seconds": 1973,
      "short": false,
      "outlier_x": 0.4,
-     "age_days": 297.8,
-     "vph_lifetime": 67.0,
-     "vph_recent": 98.7
+     "age_days": 298.2,
+     "vph_lifetime": 67.1,
+     "vph_recent": 102.4
     },
     {
      "id": "e8RFxahD7hQ",
      "title": "What a US Invasion of Greenland Would Actually Look Like",
      "published": "2026-01-30T16:22:35Z",
-     "views": 467418,
+     "views": 467468,
      "seconds": 2458,
      "short": false,
      "outlier_x": 0.39,
-     "age_days": 316.7,
-     "vph_lifetime": 61.5,
-     "vph_recent": 3.8
+     "age_days": 317.2,
+     "vph_lifetime": 61.4,
+     "vph_recent": 4.4
     },
     {
      "id": "z-qp5Z7F4XQ",
      "title": "Why NOTHING About Maduro's Kidnapping Makes Sense",
      "published": "2026-01-24T17:29:19Z",
-     "views": 884755,
+     "views": 884788,
      "seconds": 2759,
      "short": false,
      "outlier_x": 0.74,
-     "age_days": 322.7,
-     "vph_lifetime": 114.2,
-     "vph_recent": 1.6
+     "age_days": 323.1,
+     "vph_lifetime": 114.1,
+     "vph_recent": 2.4
     },
     {
      "id": "IgD7zmJN3_A",
      "title": "How The UAE Just Got Wrecked In Yemen",
      "published": "2026-01-14T18:16:10Z",
-     "views": 539181,
+     "views": 539237,
      "seconds": 1921,
      "short": false,
      "outlier_x": 0.45,
-     "age_days": 332.7,
+     "age_days": 333.1,
      "vph_lifetime": 67.5,
      "vph_recent": 5.7
     },
@@ -4228,169 +4239,169 @@
      "id": "r_RnzEDln8w",
      "title": "What's Hidden Under the Jungles of New Guinea?",
      "published": "2025-12-24T16:48:31Z",
-     "views": 2674415,
+     "views": 2675222,
      "seconds": 2540,
      "short": false,
-     "outlier_x": 2.24,
-     "age_days": 353.7,
-     "vph_lifetime": 315.0,
-     "vph_recent": 106.3
+     "outlier_x": 2.25,
+     "age_days": 354.1,
+     "vph_lifetime": 314.8,
+     "vph_recent": 95.2
     },
     {
      "id": "RACRUkkdJgQ",
      "title": "Why The Worst Border Gore on Earth Exists",
      "published": "2025-12-19T18:53:04Z",
-     "views": 709406,
+     "views": 709544,
      "seconds": 1982,
      "short": false,
      "outlier_x": 0.6,
-     "age_days": 358.6,
-     "vph_lifetime": 82.4,
-     "vph_recent": 15.7
+     "age_days": 359.0,
+     "vph_lifetime": 82.3,
+     "vph_recent": 15.0
     },
     {
      "id": "QOUBqb1jHsA",
      "title": "How Japan is Preparing for War With China",
      "published": "2025-12-12T20:51:55Z",
-     "views": 1716871,
+     "views": 1716944,
      "seconds": 2973,
      "short": false,
      "outlier_x": 1.44,
-     "age_days": 365.6,
-     "vph_lifetime": 195.7,
-     "vph_recent": 9.3
+     "age_days": 366.0,
+     "vph_lifetime": 195.5,
+     "vph_recent": 8.4
     },
     {
      "id": "iMVGVJFyggY",
      "title": "The Worst Horror On Earth You Aren't Being Told About",
      "published": "2025-11-28T20:07:59Z",
-     "views": 2288278,
+     "views": 2288897,
      "seconds": 2796,
      "short": false,
      "outlier_x": 1.92,
-     "age_days": 379.6,
-     "vph_lifetime": 251.2,
-     "vph_recent": 92.1
+     "age_days": 380.0,
+     "vph_lifetime": 251.0,
+     "vph_recent": 78.6
     },
     {
      "id": "pGKyL7YPnSQ",
      "title": "Why 90% of Japan is \"Empty\"",
      "published": "2025-11-19T16:59:31Z",
-     "views": 755208,
+     "views": 755398,
      "seconds": 1427,
      "short": false,
      "outlier_x": 0.63,
-     "age_days": 388.7,
+     "age_days": 389.1,
      "vph_lifetime": 80.9,
-     "vph_recent": 22.6
+     "vph_recent": 21.2
     },
     {
      "id": "n8kSGH4I8Ps",
      "title": "Why the Iranian Regime is Failing",
      "published": "2025-11-11T15:41:17Z",
-     "views": 1624199,
+     "views": 1624258,
      "seconds": 2345,
      "short": false,
      "outlier_x": 1.36,
-     "age_days": 396.8,
-     "vph_lifetime": 170.6,
-     "vph_recent": 13.9
+     "age_days": 397.2,
+     "vph_lifetime": 170.4,
+     "vph_recent": 10.2
     },
     {
      "id": "A-2bCKakP7c",
      "title": "Why The 2-State Solution Has Become Impossible Now",
      "published": "2025-10-31T16:38:50Z",
-     "views": 595336,
+     "views": 595351,
      "seconds": 2372,
      "short": false,
      "outlier_x": 0.5,
-     "age_days": 407.7,
+     "age_days": 408.1,
      "vph_lifetime": 60.8,
-     "vph_recent": 2.8
+     "vph_recent": 2.2
     },
     {
      "id": "jq0FhcfAbG0",
      "title": "Why Utah’s Great Salt Lake is Dying",
      "published": "2025-10-17T18:28:19Z",
-     "views": 851493,
+     "views": 851627,
      "seconds": 1806,
      "short": false,
      "outlier_x": 0.71,
-     "age_days": 421.7,
+     "age_days": 422.1,
      "vph_lifetime": 84.1,
-     "vph_recent": 9.7
+     "vph_recent": 11.7
     },
     {
      "id": "O-9SE9mf2Rc",
      "title": "Why Israel & Turkey Are Heading To War Over Syria",
      "published": "2025-10-11T16:17:57Z",
-     "views": 901038,
+     "views": 901070,
      "seconds": 2447,
      "short": false,
      "outlier_x": 0.76,
-     "age_days": 427.8,
-     "vph_lifetime": 87.8,
-     "vph_recent": 3.2
+     "age_days": 428.2,
+     "vph_lifetime": 87.7,
+     "vph_recent": 3.3
     },
     {
      "id": "sgQesoA7rcU",
      "title": "Every Time The World Map Has Changed Since 2000",
      "published": "2025-09-30T17:53:51Z",
-     "views": 1110726,
+     "views": 1110967,
      "seconds": 3235,
      "short": false,
      "outlier_x": 0.93,
-     "age_days": 438.7,
-     "vph_lifetime": 105.5,
-     "vph_recent": 31.1
+     "age_days": 439.1,
+     "vph_lifetime": 105.4,
+     "vph_recent": 28.1
     },
     {
      "id": "d-Mh-ndtqAY",
      "title": "Why The US & Venezuela Are On The Brink of War",
      "published": "2025-09-22T14:50:02Z",
-     "views": 3890104,
+     "views": 3890146,
      "seconds": 2345,
      "short": false,
      "outlier_x": 3.26,
-     "age_days": 446.8,
-     "vph_lifetime": 362.8,
-     "vph_recent": 3.9
+     "age_days": 447.2,
+     "vph_lifetime": 362.4,
+     "vph_recent": 4.1
     },
     {
      "id": "NVxI4nlRDBQ",
      "title": "Why Tourists Are Flocking to Afghanistan Now",
      "published": "2025-09-11T16:33:52Z",
-     "views": 781841,
+     "views": 781861,
      "seconds": 1452,
      "short": false,
      "outlier_x": 0.66,
-     "age_days": 457.7,
-     "vph_lifetime": 71.2,
-     "vph_recent": 1.6
+     "age_days": 458.1,
+     "vph_lifetime": 71.1,
+     "vph_recent": 1.8
     },
     {
      "id": "iVx_bvyBhDM",
      "title": "Why The US Southeast Coast is Absurdly Empty",
      "published": "2025-08-29T16:29:59Z",
-     "views": 2164678,
+     "views": 2165137,
      "seconds": 2054,
      "short": false,
      "outlier_x": 1.82,
-     "age_days": 470.7,
-     "vph_lifetime": 191.6,
-     "vph_recent": 59.6
+     "age_days": 471.1,
+     "vph_lifetime": 191.5,
+     "vph_recent": 53.7
     },
     {
      "id": "RdNQWHc5a4E",
      "title": "Why The ICC Is The World’s Biggest Joke",
      "published": "2025-08-22T15:50:33Z",
-     "views": 975478,
+     "views": 975573,
      "seconds": 2928,
      "short": false,
      "outlier_x": 0.82,
-     "age_days": 477.8,
-     "vph_lifetime": 85.1,
-     "vph_recent": 6.9
+     "age_days": 478.2,
+     "vph_lifetime": 85.0,
+     "vph_recent": 8.2
     }
    ]
   },
@@ -4398,606 +4409,605 @@
    "handle": "@theinfographicsshow",
    "title": "The Infographics Show",
    "subs": "15500000",
-   "median_long_views_last50": 314136.5,
+   "median_long_views_last50": 315982.0,
    "videos": [
+    {
+     "id": "q97ehzCq4l0",
+     "title": "How AI Chat Bots are Killing People",
+     "published": "2026-12-13T15:11:28Z",
+     "views": 40592,
+     "seconds": 1002,
+     "short": false,
+     "outlier_x": 0.13,
+     "age_days": 0.2,
+     "vph_lifetime": 8388.6
+    },
     {
      "id": "FBNhqWj7XwQ",
      "title": "Europe is SCREWED",
      "published": "2026-12-13T00:11:26Z",
-     "views": 104651,
+     "views": 167707,
      "seconds": 915,
      "short": false,
-     "outlier_x": 0.33,
-     "age_days": 0.4,
-     "vph_lifetime": 10340.9
+     "outlier_x": 0.53,
+     "age_days": 0.8,
+     "vph_lifetime": 8453.2
     },
     {
      "id": "oJtSdi8uWpQ",
      "title": "She Smelled Something on Her Husband. Years Later, She Smelled It Again.",
      "published": "2026-12-12T15:11:18Z",
-     "views": 203658,
+     "views": 271873,
      "seconds": 1100,
      "short": false,
-     "outlier_x": 0.65,
-     "age_days": 0.8,
-     "vph_lifetime": 10650.3,
-     "vph_recent": 7949.4
+     "outlier_x": 0.86,
+     "age_days": 1.2,
+     "vph_lifetime": 9426.4,
+     "vph_recent": 7508.1
     },
     {
      "id": "8Nt-kV1bhog",
      "title": "Most Unsettling Fact About Alien Invasions Right Now",
      "published": "2026-12-11T21:11:35Z",
-     "views": 228323,
+     "views": 245395,
      "seconds": 796,
      "short": false,
-     "outlier_x": 0.73,
-     "age_days": 1.5,
-     "vph_lifetime": 6151.3,
-     "vph_recent": 3439.3
+     "outlier_x": 0.78,
+     "age_days": 2.0,
+     "vph_lifetime": 5239.3,
+     "vph_recent": 2641.6
     },
     {
      "id": "iVV3K4Kckdc",
      "title": "The internet is torturing a fly brain now...",
      "published": "2026-12-10T21:11:34Z",
-     "views": 170214,
+     "views": 174725,
      "seconds": 1094,
      "short": false,
-     "outlier_x": 0.54,
-     "age_days": 2.5,
-     "vph_lifetime": 2785.0,
-     "vph_recent": 724.2
+     "outlier_x": 0.55,
+     "age_days": 3.0,
+     "vph_lifetime": 2466.6,
+     "vph_recent": 600.9
     },
     {
      "id": "3-vlrFJx1Jw",
      "title": "CJC-1295 is a Biohacking Minefield",
      "published": "2026-12-10T02:11:24Z",
-     "views": 122073,
+     "views": 124372,
      "seconds": 946,
      "short": false,
      "outlier_x": 0.39,
-     "age_days": 3.3,
-     "vph_lifetime": 1523.6,
-     "vph_recent": 349.5
+     "age_days": 3.7,
+     "vph_lifetime": 1384.4,
+     "vph_recent": 295.9
     },
     {
      "id": "vY6W3wUdN6Y",
      "title": "If US yields hit eight f***ing percent...",
      "published": "2026-12-09T21:11:00Z",
-     "views": 601503,
+     "views": 610960,
      "seconds": 1330,
      "short": false,
-     "outlier_x": 1.91,
-     "age_days": 3.5,
-     "vph_lifetime": 7065.9,
-     "vph_recent": 770.8
+     "outlier_x": 1.93,
+     "age_days": 4.0,
+     "vph_lifetime": 6441.5,
+     "vph_recent": 866.6
     },
     {
      "id": "YzIRxXtv7-Y",
      "title": "A Hospital Hack Became a National Blood Emergency",
      "published": "2026-12-08T21:11:05Z",
-     "views": 78558,
+     "views": 79533,
      "seconds": 805,
      "short": false,
      "outlier_x": 0.25,
-     "age_days": 4.5,
-     "vph_lifetime": 719.9,
-     "vph_recent": 82.1
+     "age_days": 5.0,
+     "vph_lifetime": 669.2,
+     "vph_recent": 90.8
     },
     {
      "id": "WOpK_64llWM",
      "title": "The Big Bang Theory Is Wrong, This New Theory Is Even Stranger (Compilation)",
      "published": "2026-12-08T02:11:17Z",
-     "views": 119857,
+     "views": 121614,
      "seconds": 10074,
      "short": false,
      "outlier_x": 0.38,
-     "age_days": 5.3,
-     "vph_lifetime": 935.5,
-     "vph_recent": 218.4
+     "age_days": 5.7,
+     "vph_lifetime": 882.3,
+     "vph_recent": 200.6
     },
     {
      "id": "qfpfvHW5iDo",
      "title": "The Sex Scandal Hitler Used to Start a War",
      "published": "2026-12-07T21:11:40Z",
-     "views": 96715,
+     "views": 97094,
      "seconds": 1714,
      "short": false,
      "outlier_x": 0.31,
-     "age_days": 5.5,
-     "vph_lifetime": 726.5,
-     "vph_recent": 56.0
+     "age_days": 6.0,
+     "vph_lifetime": 679.8,
+     "vph_recent": 47.9
     },
     {
      "id": "l7hl9Rvedg8",
      "title": "What Happened in Japan is Now Happening in America",
      "published": "2026-12-06T15:11:18Z",
-     "views": 300715,
+     "views": 303521,
      "seconds": 1042,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 6.8,
-     "vph_lifetime": 1843.5,
-     "vph_recent": 213.4
+     "age_days": 7.2,
+     "vph_lifetime": 1756.1,
+     "vph_recent": 249.1
     },
     {
      "id": "kA-gs5v9q_A",
      "title": "The Distance Between Galaxies Is Worse Than You Think",
      "published": "2026-12-05T21:11:07Z",
-     "views": 481724,
+     "views": 488187,
      "seconds": 988,
      "short": false,
-     "outlier_x": 1.53,
-     "age_days": 7.5,
-     "vph_lifetime": 2659.6,
-     "vph_recent": 1169.6
+     "outlier_x": 1.54,
+     "age_days": 8.0,
+     "vph_lifetime": 2558.0,
+     "vph_recent": 930.4
     },
     {
      "id": "r19os_UkWKE",
      "title": "This is real life Black Mirror...",
      "published": "2026-12-05T15:11:14Z",
-     "views": 336044,
+     "views": 337502,
      "seconds": 1408,
      "short": false,
      "outlier_x": 1.07,
-     "age_days": 7.8,
-     "vph_lifetime": 1795.8,
-     "vph_recent": 186.0
+     "age_days": 8.2,
+     "vph_lifetime": 1714.6,
+     "vph_recent": 168.9
     },
     {
      "id": "-ckvD0-R0mY",
      "title": "Insane Declassified Government Secrets You Can't Believe Are True",
      "published": "2026-12-05T02:11:19Z",
-     "views": 539981,
+     "views": 549943,
      "seconds": 12615,
      "short": false,
-     "outlier_x": 1.72,
-     "age_days": 8.3,
-     "vph_lifetime": 2698.3,
-     "vph_recent": 1485.9
+     "outlier_x": 1.74,
+     "age_days": 8.7,
+     "vph_lifetime": 2620.8,
+     "vph_recent": 1267.4
     },
     {
      "id": "kC9QN-9591w",
      "title": "Adobe Is (Finally) Paying for Its Subscription Traps...",
      "published": "2026-12-04T21:11:28Z",
-     "views": 2493122,
+     "views": 2506977,
      "seconds": 859,
      "short": false,
-     "outlier_x": 7.94,
-     "age_days": 8.5,
-     "vph_lifetime": 12154.5,
-     "vph_recent": 1569.9
+     "outlier_x": 7.93,
+     "age_days": 9.0,
+     "vph_lifetime": 11669.1,
+     "vph_recent": 1501.5
     },
     {
      "id": "EdCCpofS4F0",
      "title": "This copyright law is f***ing absurd...",
      "published": "2026-12-03T21:11:33Z",
-     "views": 301688,
+     "views": 304193,
      "seconds": 893,
      "short": false,
      "outlier_x": 0.96,
-     "age_days": 9.5,
-     "vph_lifetime": 1316.7,
-     "vph_recent": 242.0
+     "age_days": 10.0,
+     "vph_lifetime": 1273.6,
+     "vph_recent": 249.5
     },
     {
      "id": "2r8f1tp3_w4",
      "title": "How Nazi Gas Chambers Actually Worked and More Nazi Tortures Exposed",
      "published": "2026-12-03T02:11:24Z",
-     "views": 90338,
+     "views": 90521,
      "seconds": 10375,
      "short": false,
      "outlier_x": 0.29,
-     "age_days": 10.3,
-     "vph_lifetime": 364.1,
-     "vph_recent": 35.1
+     "age_days": 10.7,
+     "vph_lifetime": 351.1,
+     "vph_recent": 27.4
     },
     {
      "id": "8zEGNmuE4rA",
      "title": "This is How The AI Bubble Will Pop",
      "published": "2026-12-02T21:11:14Z",
-     "views": 326585,
+     "views": 327771,
      "seconds": 962,
      "short": false,
      "outlier_x": 1.04,
-     "age_days": 10.5,
-     "vph_lifetime": 1290.2,
-     "vph_recent": 150.7
+     "age_days": 11.0,
+     "vph_lifetime": 1247.0,
+     "vph_recent": 137.1
     },
     {
      "id": "DGPt7QEc0lc",
      "title": "Real Reason War in Ukraine is Still Not Over",
      "published": "2026-12-01T21:11:09Z",
-     "views": 782538,
+     "views": 786975,
      "seconds": 1178,
      "short": false,
      "outlier_x": 2.49,
-     "age_days": 11.5,
-     "vph_lifetime": 2823.8,
-     "vph_recent": 372.8
+     "age_days": 12.0,
+     "vph_lifetime": 2743.6,
+     "vph_recent": 412.5
     },
     {
      "id": "Fmu9mVd03os",
      "title": "How World War 3 Would Actually Start (And Who Would Win)",
      "published": "2026-12-01T02:11:21Z",
-     "views": 161960,
+     "views": 163010,
      "seconds": 14460,
      "short": false,
      "outlier_x": 0.52,
-     "age_days": 12.3,
-     "vph_lifetime": 546.9,
-     "vph_recent": 152.0
+     "age_days": 12.7,
+     "vph_lifetime": 533.0,
+     "vph_recent": 131.1
     },
     {
      "id": "pRUIdAWFPU0",
      "title": "Myths That Turned Out to Be 100% Real",
      "published": "2026-11-30T21:11:15Z",
-     "views": 412260,
+     "views": 415513,
      "seconds": 2016,
      "short": false,
      "outlier_x": 1.31,
-     "age_days": 12.5,
-     "vph_lifetime": 1369.1,
-     "vph_recent": 378.8
+     "age_days": 13.0,
+     "vph_lifetime": 1336.7,
+     "vph_recent": 357.9
     },
     {
      "id": "IaXKgPdoZwQ",
      "title": "People are reporting Ozempic babies now...",
      "published": "2026-11-29T15:11:02Z",
-     "views": 914251,
+     "views": 914506,
      "seconds": 888,
      "short": false,
-     "outlier_x": 2.91,
-     "age_days": 13.8,
-     "vph_lifetime": 2761.0,
-     "vph_recent": 30.8
+     "outlier_x": 2.89,
+     "age_days": 14.2,
+     "vph_lifetime": 2683.0,
+     "vph_recent": 28.6
     },
     {
      "id": "2VM5i0JiFuI",
      "title": "China is Using AI Open Weights to Crash the US Market",
      "published": "2026-11-28T15:11:14Z",
-     "views": 449618,
+     "views": 449705,
      "seconds": 844,
      "short": false,
-     "outlier_x": 1.43,
-     "age_days": 14.8,
-     "vph_lifetime": 1266.1,
-     "vph_recent": 14.6
+     "outlier_x": 1.42,
+     "age_days": 15.2,
+     "vph_lifetime": 1232.6,
+     "vph_recent": 11.9
     },
     {
      "id": "xH8z2UwBTT4",
      "title": "The Real Reason Nobody Can Find a Good Job Anymore",
      "published": "2026-11-28T02:11:22Z",
-     "views": 240314,
+     "views": 240928,
      "seconds": 10928,
      "short": false,
      "outlier_x": 0.76,
-     "age_days": 15.3,
-     "vph_lifetime": 652.8,
-     "vph_recent": 75.0
+     "age_days": 15.7,
+     "vph_lifetime": 637.6,
+     "vph_recent": 69.4
     },
     {
      "id": "DYPZYS6vhHk",
      "title": "Holy sh*t, anxious-avoidant love is a mess...",
      "published": "2026-11-27T21:11:25Z",
-     "views": 297290,
+     "views": 297733,
      "seconds": 1106,
      "short": false,
-     "outlier_x": 0.95,
-     "age_days": 15.5,
-     "vph_lifetime": 796.8,
-     "vph_recent": 32.6
+     "outlier_x": 0.94,
+     "age_days": 16.0,
+     "vph_lifetime": 777.7,
+     "vph_recent": 38.8
     },
     {
      "id": "QR4y7_N2Jkw",
      "title": "Most Ironic Dating Trap on the Internet Right Now",
      "published": "2026-11-26T21:11:15Z",
-     "views": 221393,
+     "views": 221663,
      "seconds": 1244,
      "short": false,
      "outlier_x": 0.7,
-     "age_days": 16.5,
-     "vph_lifetime": 557.5,
-     "vph_recent": 36.7
+     "age_days": 17.0,
+     "vph_lifetime": 544.8,
+     "vph_recent": 32.5
     },
     {
      "id": "bbzK8QpdMsk",
      "title": "History Is Repeating. This Is Where It Goes Wrong. (Compilation)",
      "published": "2026-11-26T02:11:23Z",
-     "views": 165430,
+     "views": 165660,
      "seconds": 10555,
      "short": false,
-     "outlier_x": 0.53,
-     "age_days": 17.3,
-     "vph_lifetime": 397.6,
-     "vph_recent": 26.2
+     "outlier_x": 0.52,
+     "age_days": 17.7,
+     "vph_lifetime": 389.0,
+     "vph_recent": 25.0
     },
     {
      "id": "FJRToEUu838",
      "title": "Office lenders are feeling the heat now...",
      "published": "2026-11-25T21:11:19Z",
-     "views": 405213,
+     "views": 405455,
      "seconds": 964,
      "short": false,
-     "outlier_x": 1.29,
-     "age_days": 17.5,
-     "vph_lifetime": 962.2,
-     "vph_recent": 25.9
+     "outlier_x": 1.28,
+     "age_days": 18.0,
+     "vph_lifetime": 941.1,
+     "vph_recent": 25.4
     },
     {
      "id": "mYfm059EHHU",
      "title": "Boeing and Airbus Are Facing a Windowless Challenger",
      "published": "2026-11-24T21:11:13Z",
-     "views": 1007593,
+     "views": 1008725,
      "seconds": 912,
      "short": false,
-     "outlier_x": 3.21,
-     "age_days": 18.5,
-     "vph_lifetime": 2263.6,
-     "vph_recent": 153.6
+     "outlier_x": 3.19,
+     "age_days": 19.0,
+     "vph_lifetime": 2217.7,
+     "vph_recent": 136.0
     },
     {
      "id": "Xt9j9Kk06Mc",
      "title": "Why Did The 100 Million Search For MH370 Just End (Aviation Disaster Compilation)",
      "published": "2026-11-24T02:11:11Z",
-     "views": 133483,
+     "views": 133599,
      "seconds": 11825,
      "short": false,
      "outlier_x": 0.42,
-     "age_days": 19.3,
-     "vph_lifetime": 287.6,
-     "vph_recent": 14.9
+     "age_days": 19.7,
+     "vph_lifetime": 281.9,
+     "vph_recent": 13.5
     },
     {
      "id": "IgWZXOQV7Ys",
      "title": "Cosmologists are rethinking the Big Bang now...",
      "published": "2026-11-23T21:11:15Z",
-     "views": 886792,
+     "views": 888674,
      "seconds": 967,
      "short": false,
-     "outlier_x": 2.82,
-     "age_days": 19.5,
-     "vph_lifetime": 1890.3,
-     "vph_recent": 187.7
+     "outlier_x": 2.81,
+     "age_days": 20.0,
+     "vph_lifetime": 1855.9,
+     "vph_recent": 190.5
     },
     {
      "id": "JnP0pahxRt8",
      "title": "Karma Just Hit HP Printers. Hard.",
      "published": "2026-11-22T15:11:09Z",
-     "views": 1494745,
+     "views": 1495955,
      "seconds": 802,
      "short": false,
-     "outlier_x": 4.76,
-     "age_days": 20.8,
-     "vph_lifetime": 2994.7,
-     "vph_recent": 111.5
+     "outlier_x": 4.73,
+     "age_days": 21.2,
+     "vph_lifetime": 2939.9,
+     "vph_recent": 117.7
     },
     {
      "id": "Df0v8WoVscI",
      "title": "AI researchers are freaking out now...",
      "published": "2026-11-21T15:11:39Z",
-     "views": 422616,
+     "views": 422665,
      "seconds": 864,
      "short": false,
-     "outlier_x": 1.35,
-     "age_days": 21.8,
-     "vph_lifetime": 807.9,
-     "vph_recent": 9.2
+     "outlier_x": 1.34,
+     "age_days": 22.2,
+     "vph_lifetime": 793.2,
+     "vph_recent": 7.2
     },
     {
      "id": "dfELHX3VuJc",
      "title": "You NEED to STOP Using Windows 11 Right Now. Microsoft is OVER",
      "published": "2026-11-21T02:11:01Z",
-     "views": 803090,
+     "views": 803356,
      "seconds": 10209,
      "short": false,
-     "outlier_x": 2.56,
-     "age_days": 22.3,
-     "vph_lifetime": 1497.9,
-     "vph_recent": 29.4
+     "outlier_x": 2.54,
+     "age_days": 22.7,
+     "vph_lifetime": 1471.8,
+     "vph_recent": 28.4
     },
     {
      "id": "6A5dqQdGK6Q",
      "title": "The Solar Storm That Could Shut Down the AI Economy",
      "published": "2026-11-20T21:11:24Z",
-     "views": 159531,
+     "views": 159580,
      "seconds": 917,
      "short": false,
      "outlier_x": 0.51,
-     "age_days": 22.5,
-     "vph_lifetime": 294.8,
-     "vph_recent": 5.8
+     "age_days": 23.0,
+     "vph_lifetime": 289.7,
+     "vph_recent": 5.5
     },
     {
      "id": "r8mu868qqBA",
      "title": "Ancient Drugs Were 10x More Lethal Than Today's...",
      "published": "2026-11-19T21:11:19Z",
-     "views": 184608,
+     "views": 184760,
      "seconds": 875,
      "short": false,
-     "outlier_x": 0.59,
-     "age_days": 23.5,
-     "vph_lifetime": 326.7,
-     "vph_recent": 14.6
+     "outlier_x": 0.58,
+     "age_days": 24.0,
+     "vph_lifetime": 321.4,
+     "vph_recent": 15.1
     },
     {
      "id": "f39h7wgh2rQ",
      "title": "When the AI Bubble Bursts: A Financial Collapse Has Already Begun",
      "published": "2026-11-19T02:11:15Z",
-     "views": 211421,
+     "views": 211469,
      "seconds": 11491,
      "short": false,
      "outlier_x": 0.67,
-     "age_days": 24.3,
-     "vph_lifetime": 361.9,
-     "vph_recent": 9.8
+     "age_days": 24.7,
+     "vph_lifetime": 356.1,
+     "vph_recent": 7.5
     },
     {
      "id": "baO2fIL4coI",
      "title": "The US Dollar Collapse in Real Time (Day by Day)",
      "published": "2026-11-18T21:11:05Z",
-     "views": 269017,
+     "views": 269078,
      "seconds": 1272,
      "short": false,
-     "outlier_x": 0.86,
-     "age_days": 24.5,
-     "vph_lifetime": 456.6,
-     "vph_recent": 8.9
+     "outlier_x": 0.85,
+     "age_days": 25.0,
+     "vph_lifetime": 449.3,
+     "vph_recent": 7.7
     },
     {
      "id": "QHjI2Hb2xEw",
      "title": "Why is the UK telling people to stockpile?",
      "published": "2026-11-18T02:11:10Z",
-     "views": 514604,
+     "views": 514726,
      "seconds": 701,
      "short": false,
-     "outlier_x": 1.64,
-     "age_days": 25.3,
-     "vph_lifetime": 846.2,
-     "vph_recent": 8.4
+     "outlier_x": 1.63,
+     "age_days": 25.7,
+     "vph_lifetime": 833.1,
+     "vph_recent": 10.4
     },
     {
      "id": "j16_OPRTT4g",
      "title": "Why Phone Scammers Wait Exactly 3 Seconds Before Speaking",
      "published": "2026-11-17T21:11:15Z",
-     "views": 815304,
+     "views": 816373,
      "seconds": 1155,
      "short": false,
-     "outlier_x": 2.6,
-     "age_days": 25.5,
-     "vph_lifetime": 1329.8,
-     "vph_recent": 109.0
+     "outlier_x": 2.58,
+     "age_days": 26.0,
+     "vph_lifetime": 1310.7,
+     "vph_recent": 109.5
     },
     {
      "id": "Ou_ZjQLUPoo",
      "title": "Everything You Need to Know About the Coming US-China War",
      "published": "2026-11-17T02:11:00Z",
-     "views": 283165,
+     "views": 283268,
      "seconds": 11084,
      "short": false,
      "outlier_x": 0.9,
-     "age_days": 26.3,
-     "vph_lifetime": 448.0,
-     "vph_recent": 16.4
+     "age_days": 26.7,
+     "vph_lifetime": 441.3,
+     "vph_recent": 13.7
     },
     {
      "id": "gKF7NMxZ754",
      "title": "Why is War in Ukraine Still Happening?",
      "published": "2026-11-16T21:11:26Z",
-     "views": 819426,
+     "views": 819704,
      "seconds": 1194,
      "short": false,
-     "outlier_x": 2.61,
-     "age_days": 26.5,
-     "vph_lifetime": 1286.1,
-     "vph_recent": 39.6
+     "outlier_x": 2.59,
+     "age_days": 27.0,
+     "vph_lifetime": 1267.2,
+     "vph_recent": 34.4
     },
     {
      "id": "_huy9jU9UAA",
      "title": "The Internet JUST Went Dark. The COLLAPSE Is Happening.",
      "published": "2026-11-15T21:11:34Z",
-     "views": 600394,
+     "views": 600512,
      "seconds": 2162,
      "short": false,
-     "outlier_x": 1.91,
-     "age_days": 27.5,
-     "vph_lifetime": 908.1,
-     "vph_recent": 24.2
+     "outlier_x": 1.9,
+     "age_days": 28.0,
+     "vph_lifetime": 895.2,
+     "vph_recent": 18.5
     },
     {
      "id": "Y2JYWeB2w50",
      "title": "Military Conspiracies That Sound 100% Fake but Were True",
      "published": "2026-11-15T15:11:13Z",
-     "views": 600592,
+     "views": 600967,
      "seconds": 1660,
      "short": false,
-     "outlier_x": 1.91,
-     "age_days": 27.8,
-     "vph_lifetime": 900.3,
-     "vph_recent": 43.3
+     "outlier_x": 1.9,
+     "age_days": 28.2,
+     "vph_lifetime": 887.9,
+     "vph_recent": 41.1
     },
     {
      "id": "of8B3F59iFs",
      "title": "Bond markets are falling apart now...",
      "published": "2026-11-14T21:11:36Z",
-     "views": 493780,
+     "views": 493851,
      "seconds": 1439,
      "short": false,
-     "outlier_x": 1.57,
-     "age_days": 28.5,
-     "vph_lifetime": 720.7,
-     "vph_recent": 12.2
+     "outlier_x": 1.56,
+     "age_days": 29.0,
+     "vph_lifetime": 710.7,
+     "vph_recent": 9.9
     },
     {
      "id": "eOZblHcqkvo",
      "title": "The Big Bang Theory Is Wrong, This New Theory Is Even Stranger",
      "published": "2026-11-14T15:11:10Z",
-     "views": 1066616,
+     "views": 1066869,
      "seconds": 967,
      "short": false,
-     "outlier_x": 3.4,
-     "age_days": 28.8,
-     "vph_lifetime": 1543.3,
-     "vph_recent": 33.8
+     "outlier_x": 3.38,
+     "age_days": 29.2,
+     "vph_lifetime": 1522.3,
+     "vph_recent": 30.1
     },
     {
      "id": "L-gAoGQrvp0",
      "title": "California Ran Out of Water, So They Re-Engineered the Entire State.",
      "published": "2026-11-14T02:11:06Z",
-     "views": 118914,
+     "views": 119006,
      "seconds": 1070,
      "short": false,
      "outlier_x": 0.38,
-     "age_days": 29.3,
-     "vph_lifetime": 168.9,
-     "vph_recent": 5.2
+     "age_days": 29.7,
+     "vph_lifetime": 166.7,
+     "vph_recent": 7.2
     },
     {
      "id": "Jq-aPTb4gb4",
      "title": "Windows users are freaking out now...",
      "published": "2026-11-13T21:11:27Z",
-     "views": 468160,
+     "views": 468357,
      "seconds": 847,
      "short": false,
-     "outlier_x": 1.49,
-     "age_days": 29.5,
-     "vph_lifetime": 660.2,
-     "vph_recent": 14.1
+     "outlier_x": 1.48,
+     "age_days": 30.0,
+     "vph_lifetime": 651.5,
+     "vph_recent": 17.0
     },
     {
      "id": "NATQAFAFZ6I",
      "title": "United States Starts to Crack. Economy and Military Collapse Coming",
      "published": "2026-11-13T02:11:03Z",
-     "views": 116610,
+     "views": 116724,
      "seconds": 10536,
      "short": false,
      "outlier_x": 0.37,
-     "age_days": 30.3,
-     "vph_lifetime": 160.2,
-     "vph_recent": 13.7
+     "age_days": 30.7,
+     "vph_lifetime": 158.2,
+     "vph_recent": 12.8
     },
     {
      "id": "nniss6cDLAE",
      "title": "70 Cents of Every Dollar Is Over: The Collapse of American Defense Dominance",
      "published": "2026-11-12T21:11:07Z",
-     "views": 355045,
+     "views": 355133,
      "seconds": 992,
      "short": false,
-     "outlier_x": 1.13,
-     "age_days": 30.5,
-     "vph_lifetime": 484.3,
-     "vph_recent": 7.9
-    },
-    {
-     "id": "L4Bobswuv8k",
-     "title": "The Fat-Cure Hype Faces COLLAPSE. Tesamorelin Peptide Has a Cancer Warning.",
-     "published": "2026-11-12T02:11:03Z",
-     "views": 290592,
-     "seconds": 983,
-     "short": false,
-     "outlier_x": 0.93,
-     "age_days": 31.3,
-     "vph_lifetime": 386.4,
-     "vph_recent": 24.8
+     "outlier_x": 1.12,
+     "age_days": 31.0,
+     "vph_lifetime": 478.1,
+     "vph_recent": 8.4
     }
    ]
   }
