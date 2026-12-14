@@ -34,3 +34,19 @@ Checked: shorts.json, staged video/public/episodes/033-*-s1/s2/s3/episode.json (
 7. Pill: present by config on all three (default bridge). Confirm on the rendered Short that it does not sit over the subtitle at the bottom or in the YouTube bottom overlay; I could not see it in a still.
 
 Send to packager: items 2, 3, 6 (shorts.json `end` for s1 and s2, title for s3). Send to director: items 1, 4, 5 (shotlist.py, then re-stage the Shorts).
+
+
+## Shorts round 2
+
+PASS
+
+Checked: every PNG in build/stills (f00072, f00180, f00480, f22080, f22800, f23700, f24720, f25080, f25500, f26400, contact.png) and build/validate.txt ("ok", no retention: or pace: lines). Opening rules still hold: f00072 (1.2 s) Germany map, red arrow to RAMSTEIN AIR BASE, label clear; f00180 (3 s) Ramstein city shot with the flash glow and the "SIMULATION · NOT REAL EVENTS" banner over it, clear of the SIMULATION tag and the T+08:12 clock; no disclaimer card.
+
+1. s1 glider opening (f22080, 368 s): now a subject. Globe with a red launch stub and "URALS (SIM)" plate, tag and clock "T+00:54" clear. f22800 (380 s, T+14:13) shows the globe turned to North America with NORFOLK targeted, a red line coming in and subtitle "A CRS report: one intercept attempt."; f23700 (395 s, T+37:39) shows the full red arc and NORFOLK. Moving, labelled, inside the frame. Not blocking: at 368 s the arc is only a short stub and the globe is small on a black field (about 600 px of 1080); in the 9:16 crop the globe still fits. Optional fix: draw the arc to Norfolk already at the first shot.
+2. s3 (f25080, 413.5 s; f25500, 420 s; f26400, 432 s): the Short starts on the city shot, not the chapter card (f24720 is a long-video-only card, 3.7 s, tag only, fine). Rings arrive with the words: "FIREBALL: 150 M", then "FIREBALL · 0.153 KM" and "EVERYTHING INSIDE: GONE", then at f26400 an orange fireball ring, the 20 PSI ring and the red 5 PSI disc with labels, all inside the frame and clear of tag and clock. No P0.
+3. Fireball ring on the white runway map: NOT a P0. In f26400 the orange ring (about 100 px across) is visible and labelled "FIREBALL · 0.153 KM"; in f25500 the label carries the meaning with no visible ring yet. Subject, labels and who-hits-what read. Optional polish: raise the fireball ring stroke width to about 4 px and add a light fill, so the ring holds on the bright runway lines.
+4. f25080 shows ghost labels mid-crossfade ("FIREBALL: 150 M" faint at bottom-right, a faint fireball label over the runway). Transient, over 2 frames; ignore.
+5. f00480 (8 s, MINUTE EIGHT): still sparse (Germany, BERLIN, RAMSTEIN low-left, no attacker). Carried over from round 1, not blocking; if cheap, add the arrow or a RUSSIA label.
+6. Not seen in stills (stills are 16:9): the 9:16 title band and pill placement; judge on the rendered Shorts.
+
+No fixes required to proceed. Items 1, 3 and 5 are optional polish for the director.
