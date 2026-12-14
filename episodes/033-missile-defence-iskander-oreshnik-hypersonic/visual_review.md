@@ -1,9 +1,19 @@
-FAIL
+PASS
 
-Checked: validate.txt ("ok", no retention or pace lines), episode.json (banner 1.9 to 4.9 = 3.0 s, OK; end slate 657.505 to 672.6, last word ends 662.6, so exactly 10 s after, OK; music plan runs to 672.6, OK), contact.png and the three stills (f00072 = 1.2 s open-run, f28080 = 468 s, f29820 = 497 s). Corner tag SIMULATION and clock are present, correct and clear of labels in all three. No text is clipped.
+Round 3. All 20 stills viewed individually. build/validate.txt: "ok" (no retention or pace lines). No P0 remains; round 1 items resolved. Minor notes below.
 
-1. f00072.png (open-run, 0 to 2.2 s, shot "open-run", Shorts/long first frame): near-empty, no who-against-whom. Visible: a dark map, one red arrow in the middle, RAMSTEIN AIR BASE and FRANKFURT labels, no country names, no attacker origin, no line or ring. A phone viewer cannot tell who is firing at whom. Fix: add countryLabels (RUSSIA / BELARUS side vs GERMANY / NATO) or widen to show the launch side, and give the arrow a visible trail or line from its origin.
-2. f00072.png: label defect. KAISERSLAUTERN label floats about 200 px from its own dot, and that grey dot (cities mk([7.77,49.44]) at shotlist.py line 552) sits hidden under the start of the RAMSTEIN AIR BASE plate. Fix: drop the dot or put it at its real position with the label adjacent (offp offset 95,-70 is wrong; use a small offset), and move the Ramstein label to the opposite side of its marker.
-3. f28080.png (468 s, "ONE OF FOUR", T+08:12): near-empty. Visible: one red marker, a yellow "LITTLE LOCAL FALLOUT" plate sitting on the border line with nothing to point at (no plume, no zone). Fix: add a small plume or zone at Ramstein and anchor the label to it, or cut to the city shot with the fallout footprint.
-4. f29820.png (497 s, "THE DAY AFTER / MORNING"): near-empty. Visible: one red marker "RAMSTEIN: DARK", Frankfurt, and an unrelated coastline fragment at right edge. Nothing shows the day after. Fix: widen or switch to a city shot with the burn zone ring plus an effects label from FX, or add a legend; remove the stray stub at the right edge by shifting the camera.
-5. Coverage gap: only 3 of 90 shots have stills, and none show the banner (1.9 to 4.9 s), the flash at 2.2 s, the chapter cards or the end slate. I cannot confirm the banner is readable and clear of the tag and clock, or that the end slate layout is intact. Fix: run `python -m studio stills 033-missile-defence-iskander-oreshnik-hypersonic 3s 4s 8s 15s 25s 40s 658s 665s` plus one frame per chapter, and resubmit with all frames.
+Round 1 status
+- Open-run / banner / flash / chapter / end slate evidence: now present and fine. f00150 (2.5 s) and f00180 (3 s): "SIMULATION · NOT REAL EVENTS" banner centred over a moving Ramstein city shot with flash, clear of the SIMULATION tag and T+08:12 clock, readable.
+- f00072 (1.2 s): Germany map, red arrow heading to RAMSTEIN AIR BASE, label plate to the right of the marker, nothing clipped. Resolved.
+- f29820 (497 s, THE DAY AFTER): now full rings, RAMSTEIN: DARK, BURNS and PSI labels, nothing clipped, tag and clock clear. Resolved.
+- f28440 (474 s): plume visible, plate "NO DEATH TOLL: NO STUDY" sits next to the marker. Resolved.
+- f28080 (468 s, rings + LITTLE LOCAL FALLOUT): labels stacked, no overlap, clear of tag and clock.
+- f16800 chapter 04 card, f39480/f39900 end slate (half-empty layout, NEXT SCENARIO box, line "The Cuban Missile Crisis, hour by hour..." appears by 665 s): fine.
+
+Minor notes (not blocking)
+1. f00480 (8 s, MINUTE EIGHT): still sparse. Dark Germany map, GERMANY, BERLIN, RAMSTEIN marker low-left; no attacker shown. Fix if cheap: add a RUSSIA / "FROM RUSSIA" label or the arrow, and move Ramstein toward centre (camera centre ~49.4 N, 7.6 E).
+2. f00900 (15 s) and f13200: globe with three tiny red markers, no labels. Add RUSSIA and NATO labels or zoom toward Europe so attacker and target read on a phone.
+3. f20400 (T+07:33): fine, but the incoming red arrow is small; ok.
+4. f24000 (Norfolk, T+40:18): a faint ghost "FIREBALL 0.153 KM" label mid-fade sits over the flash; transient, acceptable.
+5. f28440: plume is still faint; raise opacity.
+6. STRUCTURE FLAG for showrunner (not a visual P0, script was already approved): f32400 (540 s) is tagged REAL DATA with the clock label "BEFORE THE SIMULATION 2026" and f36000 (600 s) is a "3 YEARS AT LEAST, TO REBUILD" stat card, both after the simulation chapters and in the final ~160 s before the end slate. CLAUDE.md says the episode must end on the simulation's aftermath, not a statistics chapter. The clock label "BEFORE THE SIMULATION" contradicts its position near the end. Minimum fix: change the clock sub-label to e.g. "STOCKS, 2026". Better: re-tag or reorder so the last scene before the end slate is the SIMULATION aftermath.
