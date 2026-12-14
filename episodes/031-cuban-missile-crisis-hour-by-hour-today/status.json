@@ -14,7 +14,22 @@
       "stage": "researched",
       "note": "scenario done",
       "at": "2026-12-14T07:13:15+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script.md draft 1",
+      "at": "2026-12-14T07:15:27+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script.md draft 2, review round 2 fixes",
+      "at": "2026-12-14T07:17:51+00:00"
+    },
+    {
+      "stage": "script_approved",
+      "note": "script review round 2 PASS",
+      "at": "2026-12-14T07:19:02+00:00"
     }
   ],
-  "stage": "researched"
+  "stage": "script_approved"
 }
