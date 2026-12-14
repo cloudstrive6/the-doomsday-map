@@ -71,14 +71,11 @@ def test_a_run_that_never_started_create_does_not_block_the_backup(earlier_run, 
     assert slot_guard.earlier_attempt([earlier_run, run(101, t(5, 15))], lambda i: earlier_jobs, 101, t(5)) is None
 
 
-def test_decide_cooldown_skips_every_run_and_slot_guard_only_when_asked(tmp_path):
+def test_open_cooldown_never_skips_create(tmp_path):
     cf = tmp_path / "c.json"
     boom = lambda *a: (_ for _ in ()).throw(AssertionError("no API call expected"))  # noqa: E731
     cooldown.start("You've hit your limit", now=t(5), path=cf)
-    skip, why = slot_guard.decide(t(6), 5, False, boom, boom, cf)
-    assert skip and "cooldown" in why
-    skip, _ = slot_guard.decide(t(11), 5, False, boom, boom, cf)          # 6 h later: window reopened
-    assert not skip
+    assert slot_guard.decide(t(6), 5, False, boom, boom, cf) == (False, "")   # claude_run.sh routes to the backup path
 
 
 def test_decide_guard_off_makes_no_api_call(tmp_path):

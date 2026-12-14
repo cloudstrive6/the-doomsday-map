@@ -3,7 +3,7 @@ name: Produce episode
 # Fully unattended (no human review since 2026-11-05). Dispatched by tick.yml at 05:00 and 17:00 UTC; the queue check
 # decides whether another episode is needed. The cron below (05:15 and 17:15) is only a backup timer for a missed
 # tick: pipeline/slot_guard.py lets one run per slot start the AI and skips a later one before any AI, and skips every
-# run while a Claude usage-limit cooldown is open (data/claude_cooldown.json). Jobs:
+# run is not skipped by a cooldown: create still runs and claude_run.sh routes to the backup path. Jobs:
 #   check  -> create (agents: research, scenario, script + fact screen, narration, shot list + visual screen, package)
 #          -> render (16 chunks, reusable render.yml) and shorts (3 Shorts, 4 chunks each)
 #          -> finish (join, mix, QC, final screener, gate, upload + schedule, release files for cross-posting)
@@ -54,7 +54,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -q PyYAML tzdata google-api-python-client google-auth
       - id: g
-        name: Cooldown and one attempt per slot (before any AI)
+        name: One attempt per slot (before any AI)
         if: ${{ !inputs.force }}
         run: python -I pipeline/slot_guard.py --run-id ${{ github.run_id }} ${{ (github.event_name == 'schedule' || inputs.from_tick) && '--guard-slot' || '' }}
       - id: q

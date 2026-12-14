@@ -1,4 +1,4 @@
-"""One produce attempt per slot, and none during a Claude cooldown. Runs in the produce `check` job, before any AI.
+"""One produce attempt per slot. Runs in the produce `check` job, before any AI.
 
 produce.yml has two timers for the same slot: tick.yml's dispatch (05:00 and 17:00 UTC, from cron-job.org) and the
 workflow's own cron at 05:15 and 17:15 as a backup. Without this guard both start Claude, so a limit hit is repeated
@@ -17,8 +17,6 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import cooldown
 
 SLOT_HOURS = (5, 17)               # UTC; the tick dispatches then and the backup cron follows at :15
 
@@ -57,11 +55,8 @@ def _gh(path):
     return json.loads(out)
 
 
-def decide(now, this_id, guard_slot, runs_of, jobs_of, cooldown_path=None):
+def decide(now, this_id, guard_slot, runs_of, jobs_of, cooldown_path=None):   # cooldown_path unused: a cooldown never skips create
     """Returns (skip, reason)."""
-    until = cooldown.until_active(now, cooldown_path)
-    if until:
-        return True, f"Claude usage limit cooldown until {until.isoformat()}"
     if guard_slot:
         start = slot_start(now)
         try:
