@@ -2,26 +2,26 @@
  {
   "id": "a",
   "variant": "image",
-  "concept": "weapon",
-  "palette": "dawn-gold",
-  "line1": "8 MIN",
-  "line2": "RAMSTEIN",
-  "tag": "",
-  "align": "left",
-  "image_prompt": "Photoreal low-angle close shot of one NATO Patriot air-defence launcher: a large olive-green military truck with a box of missile canisters raised at about 60 degrees, one interceptor missile just leaving the box with a bright orange flame and white smoke trail, on a flat airfield in Europe at sunrise, golden sunlight flooding the scene, pale blue sky with bright orange clouds. The truck and rising missile fill the right 60 percent of the frame; the left 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no flags, no ring, no halo.",
-  "image": "thumbs/033-a.jpg"
- },
- {
-  "id": "b",
-  "variant": "image",
   "concept": "witness",
   "palette": "fire-night",
   "line1": "1 TRY",
   "line2": "GLIDER",
   "tag": "",
   "align": "left",
-  "image_prompt": "Photoreal view from behind of one small distant figure in a dark jacket standing on a grassy hill at dusk beside a parked car, looking up at one single long bright orange and white streak of a hypersonic glider falling at a steep angle through a vivid orange and deep blue sky above a coastline with a naval harbour with grey ships in the distance. The streak ends in a glowing orange point and is the brightest thing in the frame; the figure and hill sit in the right 40 percent of the frame, small; the left 60 percent is open glowing sky. The glow lights the whole scene, no dark areas. No face, no text, no flags, no ring, no halo.",
+  "image_prompt": "Photoreal view from behind of one small distant figure in a dark jacket standing on a grassy hill at dusk beside a parked car, looking up at one single long bright orange and white streak of a hypersonic glider falling at a steep angle through a vivid orange and deep blue sky above a coastline with a naval harbour with grey ships in the distance. The streak ends in a glowing orange point and is the brightest thing in the frame; the figure and hill sit in the right 40 percent of the frame, small; the left 60 percent is open glowing sky. The glow lights the whole scene, no dark areas. The sky is one smooth continuous gradient with no rectangles, no boxes, no frames, no panels, no borders, no watermark anywhere. The streak is thick and fills a third of the frame height. No face, no text, no flags, no ring, no halo.",
   "image": "thumbs/033-b.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "8 MIN",
+  "line2": "RAMSTEIN",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal low-angle close shot of one NATO Patriot air-defence launcher: a large olive-green military truck with a box of missile canisters raised at about 60 degrees, one interceptor missile just leaving the box on a huge, very bright orange and yellow flame and thick glowing white-orange smoke plume filling much of the sky, on a flat airfield in Europe at sunrise, golden sunlight flooding the scene, pale blue sky with bright orange clouds. The truck and rising missile fill the right 60 percent of the frame; the left 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no flags, no ring, no halo.",
+  "image": "thumbs/033-a.jpg"
  },
  {
   "id": "c",
@@ -37,10 +37,10 @@
    "t": 30,
    "view": {
     "center": [
-     -22,
-     48
+     -14,
+     68
     ],
-    "widthKm": 11500
+    "widthKm": 10500
    },
    "lines": [
     {
