@@ -1,0 +1,1048 @@
+{
+ "subtitles": [
+  {
+   "start": 0.343,
+   "end": 2.466,
+   "text": "Minute 12, 3:32."
+  },
+  {
+   "start": 3.057,
+   "end": 4.636,
+   "text": "An American reply leaves a"
+  },
+  {
+   "start": 4.636,
+   "end": 6.834,
+   "text": "Minuteman missile wing in Montana,"
+  },
+  {
+   "start": 6.834,
+   "end": 8.326,
+   "text": "location simulated,"
+  },
+  {
+   "start": 8.527,
+   "end": 9.316,
+   "text": "aimed at the missile"
+  },
+  {
+   "start": 9.316,
+   "end": 10.786,
+   "text": "site area in Cuba."
+  },
+  {
+   "start": 11.227,
+   "end": 12.816,
+   "text": "The simulation does not say"
+  },
+  {
+   "start": 12.816,
+   "end": 14.126,
+   "text": "who gave the order,"
+  },
+  {
+   "start": 14.405,
+   "end": 15.536,
+   "text": "or whether anyone in the"
+  },
+  {
+   "start": 15.536,
+   "end": 17.806,
+   "text": "capital survives to give another."
+  },
+  {
+   "start": 18.934,
+   "end": 21.386,
+   "text": "The reply flies for 18 minutes,"
+  },
+  {
+   "start": 21.681,
+   "end": 22.576,
+   "text": "longer than the whole"
+  },
+  {
+   "start": 22.576,
+   "end": 24.066,
+   "text": "exchange before it."
+  },
+  {
+   "start": 24.393,
+   "end": 25.496,
+   "text": "It is aimed at the same"
+  },
+  {
+   "start": 25.496,
+   "end": 27.496,
+   "text": "site area that the carrier aircraft"
+  },
+  {
+   "start": 27.496,
+   "end": 29.486,
+   "text": "struck 3 hours earlier."
+  },
+  {
+   "start": 29.929,
+   "end": 32.046,
+   "text": "At minute 30, 3:50,"
+  },
+  {
+   "start": 32.464,
+   "end": 33.366,
+   "text": "it lands."
+  },
+  {
+   "start": 33.861,
+   "end": 35.296,
+   "text": "That is the answer to"
+  },
+  {
+   "start": 35.296,
+   "end": 37.236,
+   "text": "the question we opened with."
+  },
+  {
+   "start": 37.236,
+   "end": 40.236,
+   "text": "13 days became 9 minutes because,"
+  },
+  {
+   "start": 40.236,
+   "end": 42.206,
+   "text": "in this simulation,"
+  },
+  {
+   "start": 42.414,
+   "end": 44.706,
+   "text": "the pause for talking is gone."
+  },
+  {
+   "start": 44.864,
+   "end": 44.796,
+   "text": "The gap between the first"
+  },
+  {
+   "start": 46.256,
+   "end": 44.796,
+   "text": "warning and the American reply"
+  },
+  {
+   "start": 47.816,
+   "end": 44.796,
+   "text": "is 12 minutes."
+  }
+ ],
+ "slug": "034-cuban-missile-crisis-hour-by-hour-today-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 44.796,
+ "shots": [
+  {
+   "id": "c4-m12+reply",
+   "type": "region",
+   "start": 0.0,
+   "end": 8.377,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -97.0,
+     35.0
+    ],
+    "widthKm": 6944.5
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      35.0
+     ],
+     "widthKm": 6944.5
+    },
+    {
+     "t": 1.95,
+     "center": [
+      -97.0,
+      35.0
+     ],
+     "widthKm": 6944.5
+    },
+    {
+     "t": 3.89,
+     "center": [
+      -97.0,
+      35.0
+     ],
+     "widthKm": 6944.5
+    },
+    {
+     "t": 6.14,
+     "center": [
+      -96.0,
+      34.0
+     ],
+     "widthKm": 6379.9
+    },
+    {
+     "t": 8.38,
+     "center": [
+      -95.0,
+      33.0
+     ],
+     "widthKm": 5815.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+11:19",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 25.17,
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NEW ORLEANS"
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    },
+    {
+     "at": [
+      -82.46,
+      27.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TAMPA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.0,
+      28.0
+     ],
+     "text": "MINUTE 12: 03:32",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -83.05,
+      22.7
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 4.09,
+     "t1": 5.49,
+     "width": 3,
+     "label": "3,722 KM"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -111.19,
+       47.5
+      ],
+      [
+       -106.76504,
+       43.60025
+      ]
+     ],
+     "t0": 3.89,
+     "t1": 8.38,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "AMERICAN REPLY",
+     "t": 3.94
+    }
+   ]
+  },
+  {
+   "id": "c4-order",
+   "type": "region",
+   "start": 8.377,
+   "end": 15.726,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -83.0,
+     29.5
+    ],
+    "widthKm": 5305.9
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -83.0,
+      29.5
+     ],
+     "widthKm": 5305.9
+    },
+    {
+     "t": 2.45,
+     "center": [
+      -83.6667,
+      29.8333
+     ],
+     "widthKm": 5117.7
+    },
+    {
+     "t": 4.9,
+     "center": [
+      -84.3333,
+      30.1667
+     ],
+     "widthKm": 4929.5
+    },
+    {
+     "t": 7.35,
+     "center": [
+      -85.0,
+      30.5
+     ],
+     "widthKm": 4741.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "840",
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+14:50",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 37.82,
+   "ships": [
+    {
+     "path": [
+      [
+       -106.76504,
+       43.60025
+      ],
+      [
+       -99.52412,
+       37.21877
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.35,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "AMERICAN REPLY",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "HAVANA"
+    },
+    {
+     "at": [
+      -81.66,
+      30.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "JACKSONVILLE"
+    },
+    {
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NEW ORLEANS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0,
+      34.5
+     ],
+     "text": "WHO GAVE THE ORDER?",
+     "color": "#FFD23F",
+     "t": 4.29
+    }
+   ]
+  },
+  {
+   "id": "c4-order2+18",
+   "type": "region",
+   "start": 15.726,
+   "end": 24.486,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -85.0,
+     30.5
+    ],
+    "widthKm": 4741.3
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -85.0,
+      30.5
+     ],
+     "widthKm": 4741.3
+    },
+    {
+     "t": 2.68,
+     "center": [
+      -96.0,
+      34.5
+     ],
+     "widthKm": 6662.2
+    },
+    {
+     "t": 4.71,
+     "center": [
+      -95.0,
+      33.6667
+     ],
+     "widthKm": 6191.7
+    },
+    {
+     "t": 6.73,
+     "center": [
+      -94.0,
+      32.8333
+     ],
+     "widthKm": 5721.2
+    },
+    {
+     "t": 8.76,
+     "center": [
+      -93.0,
+      32.0
+     ],
+     "widthKm": 5250.7
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "840",
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+19:28",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 37.82,
+   "ships": [
+    {
+     "path": [
+      [
+       -99.52412,
+       37.21877
+      ],
+      [
+       -96.88156,
+       34.88986
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.68,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "AMERICAN REPLY",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -96.88156,
+       34.88986
+      ],
+      [
+       -90.89294,
+       29.61204
+      ]
+     ],
+     "t0": 2.68,
+     "t1": 8.76,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "REPLY",
+     "t": 2.73
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "HAVANA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -79.78032,
+      36.5
+     ],
+     "text": "ANYONE LEFT TO GIVE ANOTHER?",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -102.0,
+      29.0
+     ],
+     "text": "18 MIN IN FLIGHT",
+     "color": "#FFD23F",
+     "t": 4.2
+    }
+   ]
+  },
+  {
+   "id": "c4-same",
+   "type": "region",
+   "start": 24.486,
+   "end": 32.446,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -88.0,
+     28.5
+    ],
+    "widthKm": 3274.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -88.0,
+      28.5
+     ],
+     "widthKm": 3274.6
+    },
+    {
+     "t": 1.99,
+     "center": [
+      -87.0,
+      27.5
+     ],
+     "widthKm": 2710.0
+    },
+    {
+     "t": 3.98,
+     "center": [
+      -86.0,
+      26.5
+     ],
+     "widthKm": 2145.5
+    },
+    {
+     "t": 5.97,
+     "center": [
+      -85.0,
+      25.5
+     ],
+     "widthKm": 1580.9
+    },
+    {
+     "t": 7.96,
+     "center": [
+      -84.0,
+      24.5
+     ],
+     "widthKm": 1016.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+24:59",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 37.82,
+   "ships": [
+    {
+     "path": [
+      [
+       -90.89294,
+       29.61204
+      ],
+      [
+       -83.05,
+       22.7
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.96,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "REPLY",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "SAME SITE AS THE 00:32 STRIKE"
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "HAVANA"
+    }
+   ]
+  },
+  {
+   "id": "c4-impact",
+   "type": "region",
+   "start": 32.446,
+   "end": 37.086,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -83.0,
+     23.0
+    ],
+    "widthKm": 432.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -83.0,
+      23.0
+     ],
+     "widthKm": 432.6
+    },
+    {
+     "t": 2.32,
+     "center": [
+      -83.0,
+      23.0
+     ],
+     "widthKm": 504.7
+    },
+    {
+     "t": 4.64,
+     "center": [
+      -83.0,
+      23.0
+     ],
+     "widthKm": 576.8
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+30:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 1.0,
+   "burst": {
+    "at": [
+     -83.05,
+     22.7
+    ],
+    "t": 0.1,
+    "km": 0.75
+   },
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HAVANA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -81.40149,
+      22.2
+     ],
+     "text": "MINUTE 30: 03:50",
+     "color": "#FF3B3B",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4-13",
+   "type": "region",
+   "start": 37.086,
+   "end": 44.714,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -78.0,
+     30.0
+    ],
+    "widthKm": 4121.5
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -78.0,
+      30.0
+     ],
+     "widthKm": 4121.5
+    },
+    {
+     "t": 2.54,
+     "center": [
+      -78.3333,
+      29.6667
+     ],
+     "widthKm": 3933.3
+    },
+    {
+     "t": 5.09,
+     "center": [
+      -78.6667,
+      29.3333
+     ],
+     "widthKm": 3745.1
+    },
+    {
+     "t": 7.63,
+     "center": [
+      -79.0,
+      29.0
+     ],
+     "widthKm": 3556.9
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+30:05",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 1.0,
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -80.19,
+      25.76
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "MIAMI"
+    },
+    {
+     "at": [
+      -79.93,
+      32.78
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHARLESTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -70.0,
+      27.0
+     ],
+     "text": "1962: 13 DAYS",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -70.0,
+      24.5
+     ],
+     "text": "NOW: 9 MINUTES",
+     "color": "#FF3B3B",
+     "t": 1.62
+    }
+   ]
+  },
+  {
+   "id": "c4-12",
+   "type": "timeline",
+   "start": 44.714,
+   "end": 44.796,
+   "tag": "SIMULATION",
+   "title": "FIRST WARNING TO AMERICAN REPLY",
+   "sub": "twelve minutes, no pause for talking",
+   "total": 12,
+   "unit": "min",
+   "segments": [
+    {
+     "from": 0,
+     "to": 12,
+     "label": "12 MIN",
+     "color": "#FF3B3B"
+    }
+   ],
+   "highlight": {
+    "from": 0,
+    "to": 12,
+    "label": "THE GAP"
+   },
+   "cursorTo": 12
+  }
+ ],
+ "shortTitle": [
+  "13 DAYS BECAME",
+  "9 MINUTES"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

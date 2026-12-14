@@ -1,0 +1,737 @@
+{
+ "subtitles": [
+  {
+   "start": 0.018,
+   "end": 2.353,
+   "text": "The fireball reaches 600 m"
+  },
+  {
+   "start": 2.353,
+   "end": 4.303,
+   "text": "from the point under the burst."
+  },
+  {
+   "start": 4.904,
+   "end": 7.223,
+   "text": "These are overpressure figures:"
+  },
+  {
+   "start": 7.653,
+   "end": 8.753,
+   "text": "the extra push of the"
+  },
+  {
+   "start": 8.753,
+   "end": 11.2,
+   "text": "blast wave above normal air."
+  },
+  {
+   "start": 11.2,
+   "end": 12.983,
+   "text": "Out to 900 m,"
+  },
+  {
+   "start": 13.203,
+   "end": 14.413,
+   "text": "the blast reaches 20"
+  },
+  {
+   "start": 14.413,
+   "end": 16.183,
+   "text": "pounds per square inch."
+  },
+  {
+   "start": 16.748,
+   "end": 18.673,
+   "text": "Heavily built concrete buildings"
+  },
+  {
+   "start": 18.673,
+   "end": 20.343,
+   "text": "are badly damaged."
+  },
+  {
+   "start": 21.419,
+   "end": 22.253,
+   "text": "Out to four and"
+  },
+  {
+   "start": 22.253,
+   "end": 23.603,
+   "text": "a half kilometres,"
+  },
+  {
+   "start": 23.603,
+   "end": 25.743,
+   "text": "five pounds per square inch."
+  },
+  {
+   "start": 26.293,
+   "end": 27.743,
+   "text": "Houses collapse."
+  },
+  {
+   "start": 28.152,
+   "end": 29.293,
+   "text": "That is an area of"
+  },
+  {
+   "start": 29.293,
+   "end": 31.963,
+   "text": "about 65 square kilometres."
+  },
+  {
+   "start": 33.564,
+   "end": 34.216,
+   "text": "Out to six and"
+  },
+  {
+   "start": 34.216,
+   "end": 35.423,
+   "text": "a half kilometres,"
+  },
+  {
+   "start": 35.828,
+   "end": 37.293,
+   "text": "the flash is strong enough to"
+  },
+  {
+   "start": 37.293,
+   "end": 39.863,
+   "text": "cause third-degree burns on bare skin."
+  }
+ ],
+ "slug": "034-cuban-missile-crisis-hour-by-hour-today-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 40.093,
+ "shots": [
+  {
+   "id": "c5-fire+centre",
+   "type": "city",
+   "start": 0.0,
+   "end": 4.521,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 2.56
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.56
+    },
+    {
+     "t": 1.81,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 1.6
+    },
+    {
+     "t": 3.17,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.0
+    },
+    {
+     "t": 4.52,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.78,
+     "angle": 300
+    }
+   ],
+   "clock": "T+09:14",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.02842,
+      38.90165
+     ],
+     "text": "FIREBALL: 600 M",
+     "color": "#FFFFFF",
+     "t": 1.14
+    },
+    {
+     "at": [
+      -77.03073,
+      38.9004
+     ],
+     "text": "NOTHING AT THE CENTRE SURVIVES",
+     "color": "#FFD23F",
+     "t": 2.11
+    }
+   ]
+  },
+  {
+   "id": "c5-psi",
+   "type": "city",
+   "start": 4.521,
+   "end": 11.05,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 2.4
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 2.17,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.48
+    },
+    {
+     "t": 4.35,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.64
+    },
+    {
+     "t": 6.53,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.72
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+09:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.02727,
+      38.9022
+     ],
+     "text": "OVERPRESSURE: BLAST PUSH",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c5-20",
+   "type": "city",
+   "start": 11.05,
+   "end": 16.598,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 2.72
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.72
+    },
+    {
+     "t": 1.85,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.8
+    },
+    {
+     "t": 3.7,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 2.96
+    },
+    {
+     "t": 5.55,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 3.04
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.43,
+     "angle": 20
+    }
+   ],
+   "clock": "T+09:25",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.02727,
+      38.9022
+     ],
+     "text": "20 PSI: 900 M",
+     "color": "#FF7A1A",
+     "t": 0.43
+    }
+   ]
+  },
+  {
+   "id": "c5-concrete",
+   "type": "city",
+   "start": 16.598,
+   "end": 20.913,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 3.04
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 3.04
+    },
+    {
+     "t": 2.16,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 3.68
+    },
+    {
+     "t": 4.31,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 4.32
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    }
+   ],
+   "clock": "T+09:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.02496,
+      38.90401
+     ],
+     "text": "CONCRETE BADLY DAMAGED",
+     "color": "#FF7A1A",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c5-5",
+   "type": "city",
+   "start": 20.913,
+   "end": 28.002,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.36,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 4.73,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 7.09,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 9.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.73,
+     "angle": 80
+    }
+   ],
+   "clock": "T+09:34",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.01342,
+      38.90956
+     ],
+     "text": "5 PSI: 4.5 KM",
+     "color": "#FF3B3B",
+     "t": 0.73
+    },
+    {
+     "at": [
+      -77.0619,
+      38.88584
+     ],
+     "text": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 5.23
+    }
+   ]
+  },
+  {
+   "id": "c5-65+burn",
+   "type": "city",
+   "start": 28.002,
+   "end": 35.678,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 10.4
+    },
+    {
+     "t": 4.77,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 6.22,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 7.68,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 14.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 5.72,
+     "angle": 150
+    }
+   ],
+   "clock": "T+09:42",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.00187,
+      38.91752
+     ],
+     "text": "ABOUT 65 SQ KM",
+     "color": "#FF3B3B",
+     "t": 1.4
+    },
+    {
+     "at": [
+      -76.99041,
+      38.92142
+     ],
+     "text": "BURNS: 6.5 KM",
+     "color": "#F2B01E",
+     "t": 5.72
+    }
+   ]
+  },
+  {
+   "id": "c5-skin",
+   "type": "city",
+   "start": 35.678,
+   "end": 40.093,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 14.4
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 14.4
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 16.8
+    },
+    {
+     "t": 4.75,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 150
+    }
+   ],
+   "clock": "T+09:49",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -76.98456,
+      38.92743
+     ],
+     "text": "THIRD-DEGREE BURNS, BARE SKIN",
+     "color": "#F2B01E",
+     "t": 0.2
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 300 KT NUKE",
+  "ON THE WHITE HOUSE"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

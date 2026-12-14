@@ -1,0 +1,1072 @@
+{
+ "subtitles": [
+  {
+   "start": 0.389,
+   "end": 2.05,
+   "text": "One missile leaves the site"
+  },
+  {
+   "start": 2.05,
+   "end": 3.994,
+   "text": "area in western Cuba,"
+  },
+  {
+   "start": 3.994,
+   "end": 5.56,
+   "text": "aimed at the White House."
+  },
+  {
+   "start": 6.024,
+   "end": 9.62,
+   "text": "1889 km."
+  },
+  {
+   "start": 9.997,
+   "end": 11.51,
+   "text": "A second launches from a"
+  },
+  {
+   "start": 11.51,
+   "end": 13.88,
+   "text": "submarine in the western Atlantic,"
+  },
+  {
+   "start": 14.271,
+   "end": 15.88,
+   "text": "location simulated,"
+  },
+  {
+   "start": 16.185,
+   "end": 19.02,
+   "text": "aimed at Naval Station Norfolk, Virginia."
+  },
+  {
+   "start": 19.628,
+   "end": 23.248,
+   "text": "1275 km."
+  },
+  {
+   "start": 23.502,
+   "end": 24.88,
+   "text": "In 1962,"
+  },
+  {
+   "start": 25.33,
+   "end": 27.8,
+   "text": "a U-2 could photograph every site,"
+  },
+  {
+   "start": 28.069,
+   "end": 29.56,
+   "text": "and ships took days."
+  },
+  {
+   "start": 29.845,
+   "end": 31.25,
+   "text": "A submarine has no"
+  },
+  {
+   "start": 31.25,
+   "end": 32.48,
+   "text": "site to photograph."
+  },
+  {
+   "start": 33.102,
+   "end": 34.49,
+   "text": "Now the crossing means"
+  },
+  {
+   "start": 34.49,
+   "end": 36.89,
+   "text": "7 minutes to Norfolk and"
+  },
+  {
+   "start": 36.89,
+   "end": 39.1,
+   "text": "almost nine to Washington."
+  }
+ ],
+ "slug": "034-cuban-missile-crisis-hour-by-hour-today-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 39.41,
+ "shots": [
+  {
+   "id": "c4-launch1",
+   "type": "region",
+   "start": 0.0,
+   "end": 3.844,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -81.8815,
+     23.7811
+    ],
+    "widthKm": 927.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -81.8815,
+      23.7811
+     ],
+     "widthKm": 927.0
+    },
+    {
+     "t": 1.92,
+     "center": [
+      -81.3946,
+      24.5018
+     ],
+     "widthKm": 1030.0
+    },
+    {
+     "t": 3.84,
+     "center": [
+      -80.9078,
+      25.2225
+     ],
+     "widthKm": 1424.2
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 7.51,
+   "ships": [
+    {
+     "path": [
+      [
+       -83.05,
+       22.7
+      ],
+      [
+       -82.71758,
+       23.59539
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.84,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "MISSILE",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "MISSILE SITE AREA"
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "HAVANA"
+    },
+    {
+     "at": [
+      -81.78,
+      24.56
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KEY WEST"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -85.16769,
+      23.04851
+     ],
+     "text": "ONE MISSILE LEAVES",
+     "color": "#FF3B3B",
+     "t": 0.24
+    }
+   ]
+  },
+  {
+   "id": "c4-wash1",
+   "type": "region",
+   "start": 3.844,
+   "end": 9.9,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -80.0,
+     30.0
+    ],
+    "widthKm": 2678.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -80.0,
+      30.0
+     ],
+     "widthKm": 2678.0
+    },
+    {
+     "t": 2.02,
+     "center": [
+      -79.6667,
+      30.3333
+     ],
+     "widthKm": 2540.7
+    },
+    {
+     "t": 4.04,
+     "center": [
+      -79.3333,
+      30.6667
+     ],
+     "widthKm": 2403.3
+    },
+    {
+     "t": 6.06,
+     "center": [
+      -79.0,
+      31.0
+     ],
+     "widthKm": 2266.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:29",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -82.71758,
+       23.59539
+      ],
+      [
+       -82.02435,
+       25.46263
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.06,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "MISSILE",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -83.05,
+      22.7
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.8,
+     "width": 3,
+     "label": "1,889 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -79.93,
+      32.78
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHARLESTON"
+    },
+    {
+     "at": [
+      -81.66,
+      30.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "JACKSONVILLE"
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    },
+    {
+     "at": [
+      -82.46,
+      27.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TAMPA"
+    }
+   ]
+  },
+  {
+   "id": "c4-sub",
+   "type": "region",
+   "start": 9.9,
+   "end": 16.035,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -69.0,
+     36.5
+    ],
+    "widthKm": 1957.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -69.0,
+      36.5
+     ],
+     "widthKm": 1957.0
+    },
+    {
+     "t": 2.05,
+     "center": [
+      -68.6667,
+      36.5
+     ],
+     "widthKm": 1945.6
+    },
+    {
+     "t": 4.09,
+     "center": [
+      -68.3333,
+      36.5
+     ],
+     "widthKm": 2030.4
+    },
+    {
+     "t": 6.14,
+     "center": [
+      -68.0,
+      36.5
+     ],
+     "widthKm": 2115.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+01:29",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -64.90875,
+       36.59066
+      ],
+      [
+       -66.9004,
+       36.65273
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.14,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "SUBMARINE MISSILE",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -82.02435,
+       25.46263
+      ],
+      [
+       -81.32208,
+       27.35424
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.14,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -62.0,
+      36.5
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "SUBMARINE (SIM)"
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -60.59097,
+      33.1402
+     ],
+     "text": "WESTERN ATLANTIC",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-norf",
+   "type": "region",
+   "start": 16.035,
+   "end": 23.448,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -69.0,
+     36.7
+    ],
+    "widthKm": 1957.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -69.0,
+      36.7
+     ],
+     "widthKm": 1957.0
+    },
+    {
+     "t": 1.85,
+     "center": [
+      -69.0,
+      36.7
+     ],
+     "widthKm": 1879.8
+    },
+    {
+     "t": 3.7,
+     "center": [
+      -69.0,
+      36.7
+     ],
+     "widthKm": 1860.7
+    },
+    {
+     "t": 5.56,
+     "center": [
+      -69.0,
+      36.7
+     ],
+     "widthKm": 1860.7
+    },
+    {
+     "t": 7.41,
+     "center": [
+      -69.0,
+      36.7
+     ],
+     "widthKm": 1860.7
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+02:30",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -66.9004,
+       36.65273
+      ],
+      [
+       -69.30693,
+       36.72774
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.41,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "SUBMARINE MISSILE",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -81.32208,
+       27.35424
+      ],
+      [
+       -80.47352,
+       29.63989
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.41,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -62.0,
+      36.5
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 1.8,
+     "width": 3,
+     "label": "1,275 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -62.0,
+      36.5
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SUBMARINE (SIM)"
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "NAVAL STATION NORFOLK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -65.0,
+      34.0
+     ],
+     "text": "OPEN ATLANTIC",
+     "color": "#FFFFFF",
+     "t": 3.6
+    }
+   ]
+  },
+  {
+   "id": "c4-u2",
+   "type": "region",
+   "start": 23.448,
+   "end": 29.695,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -83.0,
+     23.5
+    ],
+    "widthKm": 515.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -83.0,
+      23.5
+     ],
+     "widthKm": 515.0
+    },
+    {
+     "t": 2.08,
+     "center": [
+      -82.8333,
+      23.4333
+     ],
+     "widthKm": 473.8
+    },
+    {
+     "t": 4.16,
+     "center": [
+      -82.6667,
+      23.3667
+     ],
+     "widthKm": 432.6
+    },
+    {
+     "t": 6.25,
+     "center": [
+      -82.5,
+      23.3
+     ],
+     "widthKm": 391.4
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "MISSILE SITE (SIMULATED)",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+03:44",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -80.47352,
+       29.63989
+      ],
+      [
+       -79.75843,
+       31.56602
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.25,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "EVERY SITE: PHOTOGRAPHED",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -82.37,
+      23.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "HAVANA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -83.94951,
+      24.05101
+     ],
+     "text": "1962: SHIPS TOOK DAYS",
+     "color": "#FFD23F",
+     "t": 4.59
+    }
+   ]
+  },
+  {
+   "id": "c4-nosite",
+   "type": "region",
+   "start": 29.695,
+   "end": 32.952,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -64.0,
+     36.0
+    ],
+    "widthKm": 1545.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -64.0,
+      36.0
+     ],
+     "widthKm": 1545.0
+    },
+    {
+     "t": 1.62,
+     "center": [
+      -65.0,
+      36.0
+     ],
+     "widthKm": 1339.0
+    },
+    {
+     "t": 3.26,
+     "center": [
+      -66.0,
+      36.0
+     ],
+     "widthKm": 1133.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+04:46",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -71.33494,
+       36.79094
+      ],
+      [
+       -72.39228,
+       36.8239
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.26,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "SUBMARINE MISSILE",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -62.0,
+      36.5
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "SUBMARINE: NO SITE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -61.32622,
+      33.82601
+     ],
+     "text": "NOTHING TO PHOTOGRAPH",
+     "color": "#FFD23F",
+     "t": 1.03
+    }
+   ]
+  },
+  {
+   "id": "c4-cross",
+   "type": "region",
+   "start": 32.952,
+   "end": 39.41,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -75.0,
+     33.0
+    ],
+    "widthKm": 3329.8
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -75.0,
+      33.0
+     ],
+     "widthKm": 3329.8
+    },
+    {
+     "t": 2.26,
+     "center": [
+      -75.6667,
+      34.0
+     ],
+     "widthKm": 2765.2
+    },
+    {
+     "t": 4.52,
+     "center": [
+      -76.3333,
+      35.0
+     ],
+     "widthKm": 2200.6
+    },
+    {
+     "t": 6.78,
+     "center": [
+      -77.0,
+      36.0
+     ],
+     "widthKm": 1636.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+05:18",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 9.94,
+   "ships": [
+    {
+     "path": [
+      [
+       -79.38561,
+       32.57025
+      ],
+      [
+       -78.60985,
+       34.6598
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.78,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "TO WASHINGTON",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -72.39228,
+       36.8239
+      ],
+      [
+       -74.59235,
+       36.89247
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.78,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "TO NORFOLK",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -70.50431,
+      33.03547
+     ],
+     "text": "7 MIN / ALMOST 9 MIN",
+     "color": "#FFD23F",
+     "t": 1.39
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "2 MISSILES",
+  "9 MIN TO DC"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

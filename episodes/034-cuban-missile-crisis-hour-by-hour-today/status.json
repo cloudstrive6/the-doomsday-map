@@ -34,7 +34,12 @@
       "stage": "visual_approved",
       "note": "visual screener PASS",
       "at": "2026-12-14T22:56:56+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "packaged; visual, thumbnail and Shorts gates passed",
+      "at": "2026-12-14T23:02:56+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }
