@@ -53,19 +53,53 @@ Compiled 2026-12-14. Every claim the script uses is listed with its sources. Two
 | B8 | 2012-12-12: a North Korean rocket flew over Okinawa about 12 minutes after launch (09:49 JST); Japan had ordered PAC-3 and Aegis units to prepare to destroy it and did not fire. This is the last time before 2023 that such an order was given (per a Diplomat piece in search results) | GlobalSecurity, CNA report (search result, NOT OPENED); The Diplomat (search result, NOT OPENED). SINGLE-SOURCE-equivalent, use with softening |
 | B9 | 2026-12-09 and 2026-12-10: North Korean short-range ballistic missile launches toward the Sea of Japan after Kim Jong Un's Beijing summit, outside Japan's economic zone, Japan's prime minister's office posts an emergency notice | Business Today (https://www.businesstoday.in/world/story/japan-issues-emergency-alert-as-north-korea-fires-suspected-ballistic-missile-572120-2026-12-09); Al Jazeera, 2026-12-10 (https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles) |
 
-## C. Simulation assumptions
+## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-12-14 by the scenario designer. Every number below comes from `scenario.computed.json` (studio/scenario.py). Everything here is a simulation choice, not a fact, and the script says so.
 
-Suggestions only (researcher, not facts; the designer decides):
+**Framing, must be in the script.** The real launches of 2026-12-09 and 2026-12-10 were short-range ballistic missiles fired toward the Sea of Japan; they landed outside Japan's exclusive economic zone, did not fly over Japan and were not an attack (A1, A2, A3, B9). The simulation is not a reading of them, a prelude to them or a forecast. It has not happened. No calendar date is shown: the scenario runs on clock times ("six ten in the morning, Japan time") and minutes after launch. The engine's t0 is set to a February morning only for the sun and light; the script gives no year or date. It avoids 2026-12-14 to 2026-12-15 (G20 summit) and the end-of-December security documents (A26).
 
-- Trigger: an unannounced launch of a Nodong-class or Hwasong-class missile from North Korea's east coast on a depressed trajectory, one warhead, aimed at a central Tokyo target. Use the engine for flight time; do not type a minute count by hand. Compare the engine's output with Japan's "about ten minutes" planning figure (A16).
-- Warhead: choose a yield inside the published range (15 to 250 kt, A6; the 38 North study used the same range). A single air burst at one real target; label it a simulation choice, not a fact.
-- Warning chain: detection, J-Alert broadcast, then the sirens. Assume a real-world delay of about a minute or more between launch and alert (2017) up to about six minutes (2022, A15); keep the simulated delay inside that published range and say so.
-- Defence: a small number of Aegis ships in the Sea of Japan and PAC-3 batteries around Tokyo. Treat an intercept as a simulation choice with a stated probability, and show at least one version in which the defence fails, as no real intercept record exists (A20). Note the dedicated ASEV ships are not in service yet (A21).
-- Do not state a casualty figure for the simulated strike unless a published study supplies it; the 38 North study (A27) assumed a whole arsenal and cannot be applied to one warhead.
-- The day after: shelters (A25), the alert system, and the political reaction (A26). End on the aftermath, not on history.
-- Do not name a real date, and do not tie the sim to the 2026-12-09 launches or the G20 summit.
+**Escalation logic (why a launch happens at all).** The script does not narrate a war. The simulation starts at minute zero with one launch and does not explain Pyongyang's decision, because no published source supports a trigger. It states plainly that this is a single-warhead stress test of Japan's warning chain, built on real rows: North Korea has about fifty to sixty warheads (A4, SIPRI and CRS, "about"), its sixth test in 2017 was disputed between about 50 and 250 kt (A5, A6), a Nodong-class missile covers all of Japan (A10), and Japan has never fired an interceptor in anger (A20, A19). Tokyo is chosen as the hero because it is the capital and the denser, better mapped city (city file `video/public/city/tokyo.json`).
+
+**Strike group (one strike, one warhead).**
+
+| Item | Simulation choice | Basis |
+|---|---|---|
+| Launch | Mobile launcher on North Korea's east coast, inland of Hamhung, 39.9 N 127.6 E (location simulated) | Solid or liquid road-mobile launch, A10; the site is invented |
+| Weapon | Nodong-class missile (Hwasong-7), weapon_class irbm, one warhead | Range 1,200 to 1,500 km (A10, CSIS, single-source for range, so say "about"); no ICBM is needed (D row) |
+| Target | Tokyo Station and Marunouchi, 35.681 N 139.767 E | Simulation choice: the centre of the capital's business and rail core, not a claim about North Korean targeting |
+| Yield and burst | 50 kt, air burst | 50 kt is the low end of the range for the 2017-09-03 test (A6, South Korea 50 to 60 kt). It is not a claim about what a Nodong warhead carries. Hiroshima was about 15 kt (A6). Air burst chosen for maximum blast area |
+| Time | Minute zero is 06:10 Japan time, in the morning peak. The engine's clock is for sun only | Simulation choice |
+
+**Flight time from the engine.** Distance 1,166 km, bearing about 110 degrees, flight 6.5 minutes (impact at minute 6.5). The real overflights took 14 minutes (A12) and 19 minutes (A14) because they flew far longer, higher paths; a missile at Tokyo's range flies a shorter one. The engine value is below the "about ten minutes" planning figure (A16, single-source, soften). The script must say: "ten minutes" is a rough Japanese government figure for missiles generally; in this simulation the engine gives about six and a half minutes, and the warning has to fit inside that. Do not round 6.5 up to ten. A depressed or lofted trajectory would change the time; the engine does not model that.
+
+**Warning chain (SIMULATION assumptions, not data).** Detection from satellite and radar goes to J-Alert, then sirens, phone alerts and TV (A23, soften). The simulated delay from launch to the first alert is set inside the published real range, from about a minute (2017) to about six minutes (2022) (A13, A15, both single-source on exact times: say "reports from past launches range from about one to about six minutes"). In the simulation the alert reaches phones at about minute 3, leaving about three and a half minutes. This is a choice and must be labelled. The script says that in real alerts residents are told to get into a sturdy building or underground (do not invent wording; if used, cite Japan's J-Alert guidance, which has not been opened, so cut it unless a second source is added). Japan is still building its shelter system (A25, say only that).
+
+**Defence (SIMULATION).** About eight Aegis BMD ships exist as a planning count (A18, "about eight") and PAC-3 batteries protect high-value sites (A17); the two dedicated missile-defence ships are not in service (A21). Japan has never fired an interceptor at a North Korean missile (A20), and SM-3 Block IIA failed two of three tests in 2018 (A19). The script does not give an intercept probability. It shows the defence attempt and states that in this simulation the interception fails and the warhead detonates, as a labelled choice, with the real record (no intercept ever attempted) as the reason no one can say what would happen. If the director wants a "defence works" beat it may be shown as an alternate, labelled hypothetical, with no probability.
+
+**Hero strike, engine numbers (ring by ring, Tokyo Station, 50 kt air burst).** The script gives these as the engine's estimates ("about").
+
+- Fireball: radius 0.29 km, about 580 m across.
+- 20 psi: 0.51 km.
+- 5 psi: 2.50 km radius, inside which most ordinary buildings are heavily damaged or destroyed; area about 19.6 square km. Describe in land terms ("would flatten or gut most buildings").
+- Third-degree burns: 3.13 km radius.
+- 1 psi: 6.75 km radius, where windows break and flying glass injures; at 06:10 in winter morning, people are indoors or on trains, which the script may state as a simulation condition, not as a casualty claim.
+- Fallout: the engine says little local fallout for an air burst, because the fireball does not touch the ground.
+
+Ring radii are drawn on `tokyo.json` (60 km wide, 12 km detail): 6.75 km fits inside the detail ring. Name only places from the map's labels; do not claim the number of people inside any ring.
+
+**The day after (what published models and real data support).**
+- Fallout: an air burst of this size makes little local fallout (engine). The script says that, and that the flash, fire and damage, not radiation downwind, are the main effect. The weather is a simulation choice: a February morning with the usual winter westerly flow in the area would carry what dust rises toward the Pacific, east of Tokyo (a general climatological statement, no data row in A; keep it to one clause and mark it as a simulation assumption, or cut).
+- Response: J-Alert follow-up messages, rail and road stopped, the government's emergency centre convened, the question of a response by Japan, the US and South Korea. Japan's new long-range missiles (A24, 2026-03-31) are the real fact that makes the question of a Japanese counterstrike concrete; the script asks it and does not answer it. The US extended deterrence (A30, single-source, a clause at most). No claim about what any government decides.
+- What stops working (real systems named in A, simulation of the effect): trains and subway (A15 shows trains halted in Hokkaido and Aomori after the 2022 alert, so a stop in Tokyo is a labelled extrapolation); mobile networks and the alert system depend on power and are modelled only as "disrupted", with no published study of Tokyo to cite. Shelters are incomplete (A25).
+- The episode ends on this aftermath (the morning after and the decision Japan faces), never on history or statistics.
+
+**What the script must not claim.**
+- No death or casualty total. The only published figure is the 2017 38 North study (A27), up to 2.1 million deaths across Tokyo and Seoul with 20 to 25 warheads and up to 250 kt each; it cannot be applied to one 50 kt warhead. If cited, name it as "one 2017 study of a whole arsenal" and give no number for this strike.
+- No claim that Japan would or would not intercept, that North Korea would or would not launch, or that the warning leaves exactly some number of minutes in real life.
+- No linking the simulation to the real 2026-12-09 and 2026-12-10 launches, the Beijing visit or the G20 summit as cause. Say they were short range and not an attack, once, in the real data chapter.
+- No named living person as a victim; Takaichi and Koizumi may appear only as named in real, sourced policy statements (A24, A26), not as characters.
+- The yield (50 kt) and the burst height are choices; the script says "a fifty-kiloton warhead, the low end of what the 2017 test is estimated to have been" and does not say that North Korea has a deployable 50 kt Nodong warhead.
 
 ## D. Figures the script must NOT use
 

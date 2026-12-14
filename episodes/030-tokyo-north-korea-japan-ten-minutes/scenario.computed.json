@@ -1,0 +1,52 @@
+{
+ "slug": "030-tokyo-north-korea-japan-ten-minutes",
+ "title": "A North Korean missile launched at Tokyo: the ten minutes Japan has",
+ "t0_utc": "2027-02-23T21:10:00+00:00",
+ "sun": {
+  "lat": -10.28,
+  "lon": -134.04
+ },
+ "totals": {
+  "strikes": 1,
+  "warheads": 1,
+  "yield_mt": 0.05,
+  "first_impact_min": 6.5,
+  "last_impact_min": 6.5
+ },
+ "strikes": [
+  {
+   "id": "nodong-tokyo",
+   "launch_name": "Mobile launcher, east coast inland of Hamhung (location simulated)",
+   "launch_lat": 39.9,
+   "launch_lon": 127.6,
+   "target_name": "Tokyo Station and Marunouchi, Tokyo",
+   "target_lat": 35.681,
+   "target_lon": 139.767,
+   "weapon": "Nodong-class missile (Hwasong-7)",
+   "weapon_class": "irbm",
+   "yield_kt": 50,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "one warhead, 06:10 Japan time (21:10 UTC the day before). Weapon: Nodong, 1,200 to 1,500 km range, covers all of Japan (A10). Yield 50 kt, the low end of estimates for the 2017-09-03 test (A6; South Korea 50 to 60 kt), a simulation choice, not a fact about the warhead. Airburst for maximum blast area.",
+   "distance_km": 1166.2,
+   "bearing_deg": 109.9,
+   "flight_min": 6.5,
+   "launch_min": 0,
+   "impact_min": 6.5,
+   "effects": {
+    "yield_kt": 50,
+    "burst": "air",
+    "fireball_km": 0.291,
+    "psi20_km": 0.508,
+    "psi5_km": 2.495,
+    "psi1_km": 6.752,
+    "thermal3_km": 3.129,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 19.6
+  }
+ ],
+ "sources": [],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
