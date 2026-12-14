@@ -1,0 +1,81 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "daylight-flash",
+  "palette": "daylight",
+  "line1": "33 MIN",
+  "line2": "CAPITOL",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Photoreal single continuous photograph in bright daylight from the ground at the foot of the National Mall: a gigantic blinding white-hot spherical air-burst fireball with a saturated orange and yellow edge and a bright orange shock halo, hovering in the sky directly above the white domed US Capitol, enormous, filling the centre-left of the frame, far larger than the dome and the brightest thing in the frame, no mushroom stem, no ground dust. Orange light blazing on the marble facade. One seamless clear blue sky of even brightness, no vertical edge, no panel, no band, no grey haze. Upper right is plain clear blue sky. Bottom edge empty lawn. No people, no text, no signs.",
+  "image": "thumbs/032-c.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "6 MIN",
+  "line2": "VILNIUS",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal low-angle close shot of exactly one Russian road-mobile intermediate-range missile launcher: a large dark-green multi-axle military truck with one long grey missile raised at about 70 degrees, on a flat snowy road in eastern Europe at sunrise, golden sunlight flooding the whole scene, bright orange vapour and glow at the base of the missile as it prepares to fire, pale blue sky with bright orange clouds. The truck and missile fill the right 60 percent of the frame; the left 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no flags, no ring.",
+  "image": "thumbs/032-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "33 MIN",
+  "line2": "WASHINGTON",
+  "tag": "",
+  "align": "right",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     -25,
+     50
+    ],
+    "widthKm": 11000
+   },
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.22)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 18
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "km": 500,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ }
+]
