@@ -547,9 +547,9 @@ P = {k: S(k) for k in U}
 
 # ================================================================== Cold open [SIMULATION]
 a, b = 0.0, FLT_FLASH
-RG("open-run", a, b, [(offp(RAM, 60, 80), 800), (offp(RAM, 5, 5), 450)], step=1.1, highlight=HLEU, **FIX("T+08:12", "MINUTE EIGHT"),
-   ships=[fly(a, b, offp(RAM, -150, 170), RAM, 0.05, b - 0.05, None, 28, RED, "pla")],
-   cities=[mk(RAM, "RAMSTEIN AIR BASE", 0.0, RED, "target", 8), mk([7.77, 49.44], None, 0.0, WHITE, "dot", 5)], labels=[lb(offp(RAM, 95, -70), "KAISERSLAUTERN", 0.0, WHITE)])
+RG("open-run", a, b, [(offp(RAM, 230, 70), 1600), (offp(RAM, 90, 25), 900)], step=1.1, highlight=HLEU + HLRU, countryLabels=[cl(ISO_DE, "GERMANY", BLUE), cl("112", "BELARUS", AMBER)], **FIX("T+08:12", "MINUTE EIGHT"),
+   ships=[fly(a, b, offp(RAM, 520, 160), RAM, 0.05, b - 0.05, None, 28, RED, "pla")], lines=[ln(offp(RAM, 520, 160), RAM, 0.0, 0.8, RED, None, True, 3)],
+   cities=[mk(RAM, "RAMSTEIN AIR BASE", 0.0, RED, "target", 8)])
 a, b = b, 6.2
 CT("open-flash", a, b, "ramstein", RAM, [(offp(RAM, 0, -0.8), 7), (offp(RAM, 0, -1.0), 17)], step=2.0, flash=a + 0.1, **FIX("T+08:12", "MINUTE EIGHT"),
    rings=[rk("fire", a + 0.3), rk("p20", a + 0.9), rk("p5", a + 1.6)],
@@ -763,9 +763,14 @@ CT("c5-burns", a, b, "ramstein", RAM, [(offp(RAM, 0, -1.0), 10), (offp(RAM, 0, -
 a, b = S34, S35
 CT("c5-1psi", a, b, "ramstein", RAM, [(offp(RAM, 0, -1.0), 14), (offp(RAM, 0, -1.0), 18), (offp(RAM, 0, -1.0), 22)], step=2.6, **FIX("T+08:12", "ONE OF FOUR"),
    rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", a - 1), rk("p1", W("p34", "one"))], labels=[fl(RAM, -0.22, 0.22, 16, "1 PSI: 4 KM, WINDOWS BREAK", W("p34", "windows"), TEAL)])
-a, b = S35, S36
-RG("c5-fallout", a, b, [(offp(RAM, 20, 0), 450), (offp(RAM, 40, 0), 700), (offp(RAM, 0, 0), 900)], highlight=HLEU, step=2.4, **FIX("T+08:12", "ONE OF FOUR"),
-   cities=[mk(RAM, "RAMSTEIN", a, RED, "target", 8)], labels=[lb(offp(RAM, -40, 28), "LITTLE LOCAL FALLOUT", W("p35", "little"), YELLOW), lb(offp(RAM, -90, 50), "NO DEATH TOLL: NO STUDY", W("p35", "study"), WHITE)])
+a, b = S35, W("p35", "no") - 0.3
+CT("c5-fallout", a, b, "ramstein", RAM, [(offp(RAM, 0, -1.0), 18), (offp(RAM, 0, -1.0), 24), (offp(RAM, 0, -1.0), 20)], step=2.6, **FIX("T+08:12", "ONE OF FOUR"),
+   rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("p1", a - 1)],
+   labels=[fl(RAM, -0.22, 0.22, 20, "LITTLE LOCAL FALLOUT", W("p35", "little"), YELLOW), fl(RAM, 0.2, -0.22, 20, "THE DAMAGE IS THE BLAST", W("p35", "damage"), WHITE)])
+a, b = b, S36
+RG("c5-toll", a, b, [(offp(RAM, 40, 0), 700), (offp(RAM, 70, 0), 1100)], highlight=HLEU, step=2.4, **FIX("T+08:12", "ONE OF FOUR"),
+   plume={"at": RAM, "bearing": 80, "lengthKm": 120, "widthKm": 24, "t0": a + 0.2, "t1": a + 3.0, "color": "#C9D4E4"},
+   cities=[mk(RAM, "RAMSTEIN", a, RED, "target", 8)], labels=[lb(offp(RAM, -60, 45), "NO DEATH TOLL: NO STUDY", W("p35", "study"), WHITE)])
 
 # ================================================================== Chapter 06 [SIMULATION + REAL DATA]: the day after
 S37, S38, S39, S40, S41, S42, S43, S44, S45, S46 = [S("p%d" % i) for i in range(37, 47)]
@@ -776,8 +781,9 @@ RG("c6-list", a, b, [FIT(RAM, SIA, padx=330, drift=1.3), FIT(RAM, SIA, padx=330,
 a, b = b, S37
 G2("c6-through", a, b, [(a, 42, -50, 170), (b, 40, -70, 190)], markers=[mk(NORF, "NORFOLK: THROUGH", a, RED, "target", 8)], **FIX("MORNING", "THE DAY AFTER"))
 a, b = S37, W("p37", "nato", 2) - 0.15
-RG("c6-ram-dark", a, b, [(offp(RAM, 60, 30), 900), (offp(RAM, 10, 5), 600)], highlight=HLEU, step=2.4, **FIX("MORNING", "THE DAY AFTER"),
-   cities=[mk(RAM, "RAMSTEIN: DARK", a, RED, "target", 9)], labels=[lb(offp(RAM, -140, 85), "COMMAND SITE FOR THE SHIELD", W("p37", "command"), BLUE)])
+CT("c6-ram-dark", a, b, "ramstein", RAM, [(offp(RAM, 0, -0.8), 12), (offp(RAM, 0, -1.0), 20), (offp(RAM, 0, -1.0), 26)], step=2.6, **FIX("MORNING", "THE DAY AFTER"),
+   rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", a + 1.0), rk("p1", a + 2.5)],
+   labels=[fl(RAM, -0.22, 0.22, 16, "RAMSTEIN: DARK", a + 0.3, RED), fl(RAM, 0.2, -0.22, 16, "COMMAND SITE FOR THE SHIELD", W("p37", "command"), BLUE), fl(RAM, -0.22, -0.3, 20, "5 PSI: 1.5 KM", W("p37", "target"), RED)])
 a, b = b, S38
 RG("c6-sites", a, b, [FIT(KUR, REDZ, RAM, padx=330, drift=1.3), FIT(KUR, REDZ, RAM, padx=330, drift=1.12)], highlight=HLEU, step=2.4, **FIX("MORNING", "THE DAY AFTER"),
    cities=[mk(RAM, "RAMSTEIN: DARK", a, RED, "target", 9), mk(KUR, "KURECIK: RADAR", W("p37", "kurecik") - 0.2, BLUE, "base", 8), mk(DEV, "DEVESELU", W("p37", "deveselu") - 0.2, BLUE, "base", 8), mk(REDZ, "REDZIKOWO", W("p37", "redzikowo") - 0.2, BLUE, "base", 8)],

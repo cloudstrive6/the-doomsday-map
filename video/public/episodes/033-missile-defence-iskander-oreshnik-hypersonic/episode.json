@@ -107,27 +107,27 @@
    "tag": "SIMULATION",
    "view": {
     "center": [
-     8.4289,
-     50.1577
+     10.7773,
+     50.0676
     ],
-    "widthKm": 800.0
+    "widthKm": 1600.0
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      8.4289,
-      50.1577
+      10.7773,
+      50.0676
      ],
-     "widthKm": 800.0
+     "widthKm": 1600.0
     },
     {
      "t": 2.2,
      "center": [
-      7.6691,
-      49.4821
+      8.8433,
+      49.6622
      ],
-     "widthKm": 450.0
+     "widthKm": 900.0
     }
    ],
    "highlight": [
@@ -145,6 +145,28 @@
      "iso": "440",
      "color": "#6EA8FF",
      "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "276",
+     "text": "GERMANY",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "112",
+     "text": "BELARUS",
+     "color": "#F2B01E"
     }
    ],
    "clock": "T+08:12",
@@ -154,8 +176,8 @@
     {
      "path": [
       [
-       5.52788,
-       50.96853
+       14.78335,
+       50.87844
       ],
       [
        7.6,
@@ -171,6 +193,23 @@
      "t": 0.07
     }
    ],
+   "lines": [
+    {
+     "from": [
+      14.78335,
+      50.87844
+     ],
+     "to": [
+      7.6,
+      49.437
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.8,
+     "width": 3
+    }
+   ],
    "cities": [
     {
      "at": [
@@ -181,35 +220,6 @@
      "color": "#FF3B3B",
      "size": 8,
      "label": "RAMSTEIN AIR BASE"
-    },
-    {
-     "at": [
-      7.77,
-      49.44
-     ],
-     "kind": "dot",
-     "color": "#FFFFFF",
-     "size": 5
-    },
-    {
-     "at": [
-      8.68,
-      50.11
-     ],
-     "kind": "dot",
-     "color": "#8FA0B5",
-     "size": 6,
-     "label": "FRANKFURT"
-    }
-   ],
-   "labels": [
-    {
-     "at": [
-      8.91234,
-      48.80637
-     ],
-     "text": "KAISERSLAUTERN",
-     "color": "#FFFFFF"
     }
    ]
   },
@@ -5879,49 +5889,139 @@
   },
   {
    "id": "c5-fallout",
-   "type": "region",
+   "type": "city",
    "start": 464.217,
+   "end": 470.654,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 18.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 18.0
+    },
+    {
+     "t": 3.22,
+     "center": [
+      7.6183,
+      49.428
+     ],
+     "widthKm": 19.0
+    },
+    {
+     "t": 6.44,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 20.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "angle": 200
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.53922,
+      49.4592
+     ],
+     "text": "LITTLE LOCAL FALLOUT",
+     "color": "#FFD23F",
+     "t": 1.47
+    },
+    {
+     "at": [
+      7.65526,
+      49.4148
+     ],
+     "text": "THE DAMAGE IS THE BLAST",
+     "color": "#FFFFFF",
+     "t": 4.93
+    }
+   ]
+  },
+  {
+   "id": "c5-toll",
+   "type": "region",
+   "start": 470.654,
    "end": 476.12,
    "tag": "SIMULATION",
    "view": {
     "center": [
-     7.8763,
+     8.1526,
      49.437
     ],
-    "widthKm": 450.0
+    "widthKm": 700.0
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      7.8763,
+      8.1526,
       49.437
      ],
-     "widthKm": 450.0
+     "widthKm": 700.0
     },
     {
-     "t": 3.97,
+     "t": 2.73,
      "center": [
-      7.7842,
+      8.3598,
       49.437
      ],
-     "widthKm": 567.0
+     "widthKm": 877.5
     },
     {
-     "t": 7.94,
+     "t": 5.47,
      "center": [
-      7.6921,
+      8.567,
       49.437
      ],
-     "widthKm": 714.3
-    },
-    {
-     "t": 11.9,
-     "center": [
-      7.6,
-      49.437
-     ],
-     "widthKm": 900.0
+     "widthKm": 1100.0
     }
    ],
    "highlight": [
@@ -5944,6 +6044,18 @@
    "clock": "T+08:12",
    "clockLabel": "ONE OF FOUR",
    "clockRate": 0,
+   "plume": {
+    "at": [
+     7.6,
+     49.437
+    ],
+    "bearing": 80,
+    "lengthKm": 120,
+    "widthKm": 24,
+    "t0": 0.2,
+    "t1": 3.0,
+    "color": "#C9D4E4"
+   },
    "cities": [
     {
      "at": [
@@ -5954,36 +6066,17 @@
      "color": "#FF3B3B",
      "size": 8,
      "label": "RAMSTEIN"
-    },
-    {
-     "at": [
-      8.68,
-      50.11
-     ],
-     "kind": "dot",
-     "color": "#8FA0B5",
-     "size": 6,
-     "label": "FRANKFURT"
     }
    ],
    "labels": [
     {
      "at": [
-      7.04743,
-      49.68925
-     ],
-     "text": "LITTLE LOCAL FALLOUT",
-     "color": "#FFD23F",
-     "t": 1.47
-    },
-    {
-     "at": [
-      6.35673,
-      49.88745
+      6.77115,
+      49.84241
      ],
      "text": "NO DEATH TOLL: NO STUDY",
      "color": "#FFFFFF",
-     "t": 6.95
+     "t": 0.52
     }
    ]
   },
@@ -6143,94 +6236,115 @@
   },
   {
    "id": "c6-ram-dark",
-   "type": "region",
+   "type": "city",
    "start": 493.52,
    "end": 502.832,
    "tag": "SIMULATION",
+   "city": "ramstein",
    "view": {
     "center": [
-     8.4289,
-     49.7073
+     7.6,
+     49.4298
     ],
-    "widthKm": 900.0
+    "widthKm": 12.0
    },
+   "gz": [
+    7.6,
+    49.437
+   ],
    "camera": [
     {
      "t": 0.0,
      "center": [
-      8.4289,
-      49.7073
+      7.6,
+      49.4298
      ],
-     "widthKm": 900.0
+     "widthKm": 12.0
     },
     {
      "t": 4.66,
      "center": [
-      8.0835,
-      49.5947
+      7.6,
+      49.4289
      ],
-     "widthKm": 734.8
+     "widthKm": 17.7
     },
     {
      "t": 9.31,
      "center": [
-      7.7381,
-      49.4821
+      7.6,
+      49.428
      ],
-     "widthKm": 600.0
+     "widthKm": 26.0
     }
    ],
-   "highlight": [
+   "rings": [
     {
-     "iso": "276",
-     "color": "#6EA8FF",
-     "fill": "rgba(110,168,255,0.07)"
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
     },
     {
-     "iso": "616",
-     "color": "#6EA8FF",
-     "fill": "rgba(110,168,255,0.07)"
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
     },
     {
-     "iso": "440",
-     "color": "#6EA8FF",
-     "fill": "rgba(110,168,255,0.09)"
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 1.0,
+     "angle": 150
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 2.5,
+     "angle": 200
     }
    ],
    "clock": "MORNING",
    "clockLabel": "THE DAY AFTER",
    "clockRate": 0,
-   "cities": [
-    {
-     "at": [
-      7.6,
-      49.437
-     ],
-     "kind": "target",
-     "color": "#FF3B3B",
-     "size": 9,
-     "label": "RAMSTEIN: DARK"
-    },
-    {
-     "at": [
-      8.68,
-      50.11
-     ],
-     "kind": "dot",
-     "color": "#8FA0B5",
-     "size": 6,
-     "label": "FRANKFURT"
-    }
-   ],
    "labels": [
     {
      "at": [
-      5.66602,
-      50.20277
+      7.55145,
+      49.45352
+     ],
+     "text": "RAMSTEIN: DARK",
+     "color": "#FF3B3B",
+     "t": 0.3
+    },
+    {
+     "at": [
+      7.64421,
+      49.41924
      ],
      "text": "COMMAND SITE FOR THE SHIELD",
      "color": "#6EA8FF",
      "t": 4.21
+    },
+    {
+     "at": [
+      7.53922,
+      49.40673
+     ],
+     "text": "5 PSI: 1.5 KM",
+     "color": "#FF3B3B",
+     "t": 8.05
     }
    ]
   },
