@@ -6838,7 +6838,7 @@
      139.767,
      35.681
     ],
-    "widthKm": 44.0
+    "widthKm": 22.0
    },
    "gz": [
     139.767,
@@ -6851,7 +6851,7 @@
       139.767,
       35.681
      ],
-     "widthKm": 44.0
+     "widthKm": 22.0
     },
     {
      "t": 1.63,
@@ -6859,7 +6859,7 @@
       139.767,
       35.681
      ],
-     "widthKm": 39.3
+     "widthKm": 24.7
     },
     {
      "t": 3.26,
@@ -6867,7 +6867,7 @@
       139.767,
       35.681
      ],
-     "widthKm": 34.7
+     "widthKm": 27.3
     },
     {
      "t": 4.89,
@@ -6885,21 +6885,31 @@
    "labels": [
     {
      "at": [
-      139.67853,
-      35.72605
+      139.72829,
+      35.70352
      ],
-     "text": "PHONES BUZZ AT ONCE",
-     "color": "#3ED6C8",
-     "t": 1.63
+     "text": "TOKYO: PHONES BUZZ AT ONCE",
+     "color": "#3ED6C8"
     },
     {
      "at": [
-      139.85547,
-      35.64496
+      139.80571,
+      35.66298
      ],
      "text": "T+03:00: ALERT",
-     "color": "#FFD23F",
-     "t": 0.2
+     "color": "#FFD23F"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "TOKYO STATION"
     }
    ]
   },
@@ -7375,27 +7385,27 @@
    "tag": "SIMULATION",
    "view": {
     "center": [
-     138.0,
-     37.5
+     134.5,
+     38.0
     ],
-    "widthKm": 1500.0
+    "widthKm": 1900.0
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      138.0,
-      37.5
+      134.5,
+      38.0
      ],
-     "widthKm": 1500.0
+     "widthKm": 1900.0
     },
     {
      "t": 2.04,
      "center": [
-      138.5,
-      37.0
+      136.75,
+      37.25
      ],
-     "widthKm": 1300.0
+     "widthKm": 1500.0
     },
     {
      "t": 4.07,
@@ -7416,6 +7426,13 @@
      "iso": "408",
      "color": "#F2B01E",
      "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "408",
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
     }
    ],
    "clock": "T+04:34",
@@ -7488,12 +7505,11 @@
    "labels": [
     {
      "at": [
-      136.44801,
-      38.67399
+      134.20592,
+      35.5
      ],
      "text": "PAST THE MIDDLE: TURNS DOWN",
-     "color": "#FFD23F",
-     "t": 0.2
+     "color": "#FFFFFF"
     }
    ]
   },

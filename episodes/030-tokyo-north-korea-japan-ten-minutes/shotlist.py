@@ -695,8 +695,8 @@ a, b = b, S("p26")
 RG("c4-pac3", a, b, [(offp(GZ, -80, 40), 800), (offp(GZ, -20, 0), 500)], step=2.4, highlight=HLJ, **ckp(a, b),
    ships=MF(a, b), cities=[mk(GZ, "TOKYO", a, TEAL, "base", 9), mk(YOKO, "YOKOHAMA", a, TEAL, "dot", 7)], labels=[lb(offp(GZ, 100, 90), "PAC-3: FINAL SECONDS ONLY", W("p25", "final"), TEAL)])
 a, b = S("p26"), W("p26", "sirens")
-CT("c4-buzz", a, b, CITY, GZ, [(GZ, 44), (GZ, 30)], step=2.4, **ckp(a, b, "ALERT: SINCE LAUNCH"),
-   labels=[lb(offp(GZ, -8, 5), "PHONES BUZZ AT ONCE", W("p26", "phones"), TEAL), lb(offp(GZ, 8, -4), "T+03:00: ALERT", a + 0.2, YELLOW)])
+CT("c4-buzz", a, b, CITY, GZ, [(GZ, 22), (GZ, 30)], step=2.4, **ckp(a, b, "ALERT: SINCE LAUNCH"),
+   labels=[lb(offp(GZ, -3.5, 2.5), "TOKYO: PHONES BUZZ AT ONCE", a, TEAL), lb(offp(GZ, 3.5, -2), "T+03:00: ALERT", a, YELLOW)], cities=[mk(GZ, "TOKYO STATION", a, RED, "target", 9)])
 a, b = b, W("p26", "winter")
 CT("c4-sirens", a, b, CITY, GZ, [(GZ, 30), (offp(GZ, 0, -1.0), 16)], step=2.4, **ckp(a, b),
    labels=[lb(offp(GZ, -5, 3), "SIRENS START", a + 0.2, TEAL)])
@@ -716,8 +716,8 @@ a, b = b, S("p29")
 CT("c4-stops", a, b, CITY, GZ, [(GZ, 12), (GZ, 6)], step=2.4, **ckp(a, b),
    labels=[lb(offp(GZ, 2.0, 1.0), "A TRAIN STOPS WHEREVER IT IS", W("p28", "stops"), RED)])
 a, b = S("p29"), W("p29", "ships")
-RG("c4-down", a, b, [([138.0, 37.5], 1500), ([139.0, 36.5], 1100)], step=2.4, highlight=HLJ, **ckp(a, b),
-   ships=MF(a, b), cities=[mk(GZ, "TOKYO", a, TEAL, "dot", 8)], labels=[lb([136.0, 39.8], "PAST THE MIDDLE: TURNS DOWN", a + 0.2, YELLOW)])
+RG("c4-down", a, b, [([134.5, 38.0], 1900), ([139.0, 36.5], 1100)], step=2.4, highlight=HLJ, countryLabels=[cl("408", "NORTH KOREA", AMBER)], **ckp(a, b),
+   ships=MF(a, b), cities=[mk(GZ, "TOKYO", a, TEAL, "dot", 8)], labels=[lb([134.0, 35.5], "PAST THE MIDDLE: TURNS DOWN", a, WHITE)])
 a, b = b, S("p30")
 RG("c4-fire", a, b, [([136.0, 37.5], 1500), ([138.0, 37.0], 1100)], step=2.4, highlight=HLJ, **ckp(a, b),
    ships=MF(a, b) + [aegis(a, b, [135.0, 38.5], "AEGIS", a), aegis(a, b, [136.5, 38.8], None, a)],

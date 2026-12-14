@@ -1,0 +1,652 @@
+{
+ "subtitles": [
+  {
+   "start": 0.0,
+   "end": 1.134,
+   "text": "6:13."
+  },
+  {
+   "start": 1.785,
+   "end": 3.284,
+   "text": "Phones across the Tokyo"
+  },
+  {
+   "start": 3.284,
+   "end": 4.644,
+   "text": "region buzz at once,"
+  },
+  {
+   "start": 4.644,
+   "end": 6.354,
+   "text": "and sirens start."
+  },
+  {
+   "start": 6.929,
+   "end": 8.423,
+   "text": "It is a winter morning,"
+  },
+  {
+   "start": 8.423,
+   "end": 10.244,
+   "text": "and in this simulation most people"
+  },
+  {
+   "start": 10.244,
+   "end": 12.338,
+   "text": "are indoors or on trains,"
+  },
+  {
+   "start": 12.338,
+   "end": 13.114,
+   "text": "commuting."
+  },
+  {
+   "start": 14.054,
+   "end": 15.944,
+   "text": "Japan is still building"
+  },
+  {
+   "start": 15.944,
+   "end": 17.434,
+   "text": "its shelter system."
+  },
+  {
+   "start": 18.191,
+   "end": 20.325,
+   "text": "On the platforms at Tokyo Station,"
+  },
+  {
+   "start": 20.325,
+   "end": 21.917,
+   "text": "trains are still arriving."
+  },
+  {
+   "start": 21.917,
+   "end": 23.014,
+   "text": "In the simulation,"
+  },
+  {
+   "start": 23.192,
+   "end": 25.314,
+   "text": "the rail operators halt trains,"
+  },
+  {
+   "start": 25.468,
+   "end": 26.164,
+   "text": "as they did in the"
+  },
+  {
+   "start": 26.164,
+   "end": 27.514,
+   "text": "north in 2022."
+  },
+  {
+   "start": 28.054,
+   "end": 30.494,
+   "text": "A train stops wherever it is."
+  }
+ ],
+ "slug": "030-tokyo-north-korea-japan-ten-minutes-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 30.824,
+ "shots": [
+  {
+   "id": "c4-buzz",
+   "type": "city",
+   "start": 0.0,
+   "end": 4.894,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.681
+    ],
+    "widthKm": 17.6
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 1.63,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 19.76
+    },
+    {
+     "t": 3.26,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 21.84
+    },
+    {
+     "t": 4.89,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 24.0
+    }
+   ],
+   "rings": [],
+   "clock": "T+03:00",
+   "clockLabel": "ALERT: SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.72829,
+      35.70352
+     ],
+     "text": "TOKYO: PHONES BUZZ AT ONCE",
+     "color": "#3ED6C8"
+    },
+    {
+     "at": [
+      139.80571,
+      35.66298
+     ],
+     "text": "T+03:00: ALERT",
+     "color": "#FFD23F"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "TOKYO STATION"
+    }
+   ]
+  },
+  {
+   "id": "c4-sirens",
+   "type": "city",
+   "start": 4.894,
+   "end": 7.114,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.681
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      139.767,
+      35.672
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [],
+   "clock": "T+03:15",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.71172,
+      35.70362
+     ],
+     "text": "SIRENS START",
+     "color": "#3ED6C8",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-commute",
+   "type": "city",
+   "start": 7.114,
+   "end": 13.593,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.672
+    ],
+    "widthKm": 12.8
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.672
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 2.16,
+     "center": [
+      139.767,
+      35.6735
+     ],
+     "widthKm": 10.64
+    },
+    {
+     "t": 4.32,
+     "center": [
+      139.767,
+      35.675
+     ],
+     "widthKm": 8.56
+    },
+    {
+     "t": 6.48,
+     "center": [
+      139.767,
+      35.6765
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [],
+   "clock": "T+03:22",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.78912,
+      35.69001
+     ],
+     "text": "WINTER MORNING",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      139.74488,
+      35.67199
+     ],
+     "text": "INDOORS OR ON TRAINS",
+     "color": "#FFD23F",
+     "t": 3.18
+    }
+   ]
+  },
+  {
+   "id": "c4-shelter",
+   "type": "region",
+   "start": 13.593,
+   "end": 17.721,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     138.0,
+     37.0
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      138.0,
+      37.0
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 1.38,
+     "center": [
+      138.0,
+      36.8333
+     ],
+     "widthKm": 2000.0
+    },
+    {
+     "t": 2.75,
+     "center": [
+      138.0,
+      36.6667
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 4.13,
+     "center": [
+      138.0,
+      36.5
+     ],
+     "widthKm": 1600.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+03:42",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       134.5123,
+       37.50311
+      ],
+      [
+       134.90611,
+       37.36655
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.13,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "NODONG-CLASS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TOKYO"
+    },
+    {
+     "at": [
+      140.87,
+      38.27
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "SENDAI"
+    },
+    {
+     "at": [
+      139.05,
+      37.92
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NIIGATA"
+    },
+    {
+     "at": [
+      135.5,
+      34.69
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "OSAKA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      136.30917,
+      39.66216
+     ],
+     "text": "SHELTERS: STILL BEING BUILT",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-platforms",
+   "type": "city",
+   "start": 17.721,
+   "end": 21.767,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.681
+    ],
+    "widthKm": 2.4
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 2.02,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 2.08
+    },
+    {
+     "t": 4.05,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 1.76
+    }
+   ],
+   "rings": [],
+   "clock": "T+03:54",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.77253,
+      35.68325
+     ],
+     "text": "TRAINS STILL ARRIVING",
+     "color": "#FFFFFF",
+     "t": 2.45
+    }
+   ]
+  },
+  {
+   "id": "c4-halt",
+   "type": "city",
+   "start": 21.767,
+   "end": 27.904,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.681
+    ],
+    "widthKm": 1.76
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 1.76
+    },
+    {
+     "t": 2.05,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 3.76
+    },
+    {
+     "t": 4.09,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 6.14,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 9.6
+    }
+   ],
+   "rings": [],
+   "clock": "T+04:07",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.77649,
+      35.68535
+     ],
+     "text": "RAIL OPERATORS HALT TRAINS",
+     "color": "#FF3B3B",
+     "t": 2.27
+    },
+    {
+     "at": [
+      139.75751,
+      35.67665
+     ],
+     "text": "AS IN THE NORTH, 2022",
+     "color": "#FFD23F",
+     "t": 4.25
+    }
+   ]
+  },
+  {
+   "id": "c4-stops",
+   "type": "city",
+   "start": 27.904,
+   "end": 30.824,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.681
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 1.48,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 2.96,
+     "center": [
+      139.767,
+      35.681
+     ],
+     "widthKm": 4.8
+    }
+   ],
+   "rings": [],
+   "clock": "T+04:25",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "labels": [
+    {
+     "at": [
+      139.78912,
+      35.69001
+     ],
+     "text": "A TRAIN STOPS WHEREVER IT IS",
+     "color": "#FF3B3B",
+     "t": 0.65
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "3 MINUTES AFTER LAUNCH",
+  "TOKYO'S PHONES BUZZ"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

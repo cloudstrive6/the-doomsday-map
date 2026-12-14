@@ -1,0 +1,1210 @@
+{
+ "subtitles": [
+  {
+   "start": 0.456,
+   "end": 2.129,
+   "text": "Past the middle of its flight,"
+  },
+  {
+   "start": 2.339,
+   "end": 3.889,
+   "text": "the missile turns down."
+  },
+  {
+   "start": 4.219,
+   "end": 5.199,
+   "text": "Ships in the Sea of"
+  },
+  {
+   "start": 5.199,
+   "end": 7.609,
+   "text": "Japan can fire their interceptors."
+  },
+  {
+   "start": 8.177,
+   "end": 9.479,
+   "text": "Nobody can honestly say"
+  },
+  {
+   "start": 9.479,
+   "end": 10.951,
+   "text": "what would happen next."
+  },
+  {
+   "start": 10.951,
+   "end": 11.699,
+   "text": "Japan let the"
+  },
+  {
+   "start": 11.699,
+   "end": 13.771,
+   "text": "2017 overflights pass,"
+  },
+  {
+   "start": 13.771,
+   "end": 14.899,
+   "text": "and none was reported fired"
+  },
+  {
+   "start": 14.899,
+   "end": 15.659,
+   "text": "at in 2022."
+  },
+  {
+   "start": 15.659,
+   "end": 17.339,
+   "text": "No interceptor has ever been"
+  },
+  {
+   "start": 17.339,
+   "end": 18.219,
+   "text": "fired at one of these"
+  },
+  {
+   "start": 18.219,
+   "end": 19.649,
+   "text": "missiles in anger."
+  },
+  {
+   "start": 20.597,
+   "end": 22.009,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 22.284,
+   "end": 23.519,
+   "text": "the interception fails,"
+  },
+  {
+   "start": 23.519,
+   "end": 25.449,
+   "text": "and the warhead continues."
+  },
+  {
+   "start": 25.882,
+   "end": 27.149,
+   "text": "That is a choice,"
+  },
+  {
+   "start": 27.32,
+   "end": 28.399,
+   "text": "and the real record is"
+  },
+  {
+   "start": 28.399,
+   "end": 30.349,
+   "text": "why we cannot say otherwise."
+  },
+  {
+   "start": 31.196,
+   "end": 32.479,
+   "text": "The defence does not get"
+  },
+  {
+   "start": 32.479,
+   "end": 33.659,
+   "text": "a second chance in the"
+  },
+  {
+   "start": 33.659,
+   "end": 34.969,
+   "text": "minutes that remain."
+  },
+  {
+   "start": 35.839,
+   "end": 36.909,
+   "text": "6:16."
+  },
+  {
+   "start": 37.452,
+   "end": 40.109,
+   "text": "The warhead detonates above Tokyo Station,"
+  },
+  {
+   "start": 40.303,
+   "end": 41.019,
+   "text": "six and a half"
+  },
+  {
+   "start": 41.019,
+   "end": 42.489,
+   "text": "minutes after launch."
+  },
+  {
+   "start": 42.911,
+   "end": 43.719,
+   "text": "That is the moment"
+  },
+  {
+   "start": 43.719,
+   "end": 44.949,
+   "text": "we began with."
+  },
+  {
+   "start": 45.129,
+   "end": 44.959,
+   "text": "Three and a half minutes,"
+  },
+  {
+   "start": 46.6,
+   "end": 44.959,
+   "text": "from phone to blast."
+  }
+ ],
+ "slug": "030-tokyo-north-korea-japan-ten-minutes-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 44.959,
+ "shots": [
+  {
+   "id": "c4-down",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.069,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     134.5,
+     38.0
+    ],
+    "widthKm": 1900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      134.5,
+      38.0
+     ],
+     "widthKm": 1900.0
+    },
+    {
+     "t": 2.04,
+     "center": [
+      136.75,
+      37.25
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 4.07,
+     "center": [
+      139.0,
+      36.5
+     ],
+     "widthKm": 1100.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "408",
+     "text": "NORTH KOREA",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+04:34",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       136.16004,
+       36.93174
+      ],
+      [
+       136.54822,
+       36.79714
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.07,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "NODONG-CLASS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TOKYO"
+    },
+    {
+     "at": [
+      140.87,
+      38.27
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "SENDAI"
+    },
+    {
+     "at": [
+      139.05,
+      37.92
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NIIGATA"
+    },
+    {
+     "at": [
+      136.9,
+      35.18
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NAGOYA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      134.20592,
+      35.5
+     ],
+     "text": "PAST THE MIDDLE: TURNS DOWN",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c4-fire",
+   "type": "region",
+   "start": 4.069,
+   "end": 8.161,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     136.0,
+     37.5
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      136.0,
+      37.5
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.05,
+     "center": [
+      137.0,
+      37.25
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 4.09,
+     "center": [
+      138.0,
+      37.0
+     ],
+     "widthKm": 1100.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+04:47",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       136.54822,
+       36.79714
+      ],
+      [
+       136.9386,
+       36.66177
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.09,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "NODONG-CLASS",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       135.0,
+       38.5
+      ],
+      [
+       135.0,
+       38.5
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.09,
+     "kind": "ally",
+     "color": "#3ED6C8",
+     "size": 22,
+     "wake": false,
+     "label": "AEGIS",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       136.5,
+       38.8
+      ],
+      [
+       136.5,
+       38.8
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.09,
+     "kind": "ally",
+     "color": "#3ED6C8",
+     "size": 22,
+     "wake": false,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      135.0,
+      38.5
+     ],
+     "to": [
+      138.4399,
+      36.40172
+     ],
+     "color": "#3ED6C8",
+     "dashed": true,
+     "t0": 0.8,
+     "t1": 2.0,
+     "width": 3,
+     "label": "INTERCEPTORS"
+    },
+    {
+     "from": [
+      136.5,
+      38.8
+     ],
+     "to": [
+      138.77167,
+      36.40172
+     ],
+     "color": "#3ED6C8",
+     "dashed": true,
+     "t0": 1.0,
+     "t1": 2.2,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TOKYO"
+    },
+    {
+     "at": [
+      140.87,
+      38.27
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "SENDAI"
+    },
+    {
+     "at": [
+      139.05,
+      37.92
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NIIGATA"
+    },
+    {
+     "at": [
+      136.9,
+      35.18
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NAGOYA"
+    }
+   ]
+  },
+  {
+   "id": "c4-nobody",
+   "type": "region",
+   "start": 8.161,
+   "end": 13.749,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     140.0,
+     40.0
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      140.0,
+      40.0
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 1.86,
+     "center": [
+      140.0,
+      40.0
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 3.73,
+     "center": [
+      140.0,
+      40.0
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 5.59,
+     "center": [
+      140.0,
+      40.0
+     ],
+     "widthKm": 1200.0
+    }
+   ],
+   "source": "Nippon.com; CBC; Al Jazeera",
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "2017 AND 2022",
+   "clockLabel": "REAL EVENTS",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      141.66675,
+      42.37162
+     ],
+     "text": "2017: LET PASS",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      143.5,
+      38.0
+     ],
+     "text": "2022: NONE REPORTED FIRED",
+     "color": "#FFD23F",
+     "t": 3.39
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      140.74,
+      40.82
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "AOMORI"
+    },
+    {
+     "at": [
+      140.87,
+      38.27
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "SENDAI"
+    },
+    {
+     "at": [
+      139.05,
+      37.92
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NIIGATA"
+    },
+    {
+     "at": [
+      140.73,
+      41.77
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "HAKODATE"
+    }
+   ]
+  },
+  {
+   "id": "c4-never",
+   "type": "region",
+   "start": 13.749,
+   "end": 20.073,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     138.0,
+     37.5
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      138.0,
+      37.5
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.11,
+     "center": [
+      138.0,
+      37.5
+     ],
+     "widthKm": 1633.3
+    },
+    {
+     "t": 4.22,
+     "center": [
+      138.0,
+      37.5
+     ],
+     "widthKm": 1766.7
+    },
+    {
+     "t": 6.32,
+     "center": [
+      138.0,
+      37.5
+     ],
+     "widthKm": 1900.0
+    }
+   ],
+   "source": "Nippon.com; CBC; Al Jazeera",
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      138.0,
+      40.46453
+     ],
+     "text": "NEVER FIRED IN ANGER",
+     "color": "#FF3B3B",
+     "t": 0.3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      140.87,
+      38.27
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "SENDAI"
+    },
+    {
+     "at": [
+      139.05,
+      37.92
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NIIGATA"
+    },
+    {
+     "at": [
+      136.9,
+      35.18
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NAGOYA"
+    },
+    {
+     "at": [
+      139.64,
+      35.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "YOKOHAMA"
+    }
+   ]
+  },
+  {
+   "id": "c4-fails",
+   "type": "region",
+   "start": 20.073,
+   "end": 27.269,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     137.0,
+     37.0
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      137.0,
+      37.0
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 2.4,
+     "center": [
+      137.6667,
+      36.7667
+     ],
+     "widthKm": 1133.3
+    },
+    {
+     "t": 4.8,
+     "center": [
+      138.3333,
+      36.5333
+     ],
+     "widthKm": 966.7
+    },
+    {
+     "t": 7.2,
+     "center": [
+      139.0,
+      36.3
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+05:36",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       138.075,
+       36.26772
+      ],
+      [
+       138.76149,
+       36.02967
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.2,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "NODONG-CLASS",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       135.0,
+       38.5
+      ],
+      [
+       135.0,
+       38.5
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.2,
+     "kind": "ally",
+     "color": "#3ED6C8",
+     "size": 22,
+     "wake": false,
+     "label": "AEGIS",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      135.0,
+      38.5
+     ],
+     "to": [
+      137.5,
+      37.5
+     ],
+     "color": "#3ED6C8",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 1.4,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      136.26154,
+      37.88108
+     ],
+     "text": "INTERCEPTION FAILS",
+     "color": "#FF3B3B",
+     "t": 2.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TOKYO"
+    },
+    {
+     "at": [
+      136.9,
+      35.18
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "NAGOYA"
+    }
+   ]
+  },
+  {
+   "id": "c4-choice",
+   "type": "region",
+   "start": 27.269,
+   "end": 35.513,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     139.5,
+     36.5
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.5,
+      36.5
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 2.06,
+     "center": [
+      139.55,
+      36.35
+     ],
+     "widthKm": 625.0
+    },
+    {
+     "t": 4.12,
+     "center": [
+      139.6,
+      36.2
+     ],
+     "widthKm": 550.0
+    },
+    {
+     "t": 6.18,
+     "center": [
+      139.65,
+      36.05
+     ],
+     "widthKm": 475.0
+    },
+    {
+     "t": 8.24,
+     "center": [
+      139.7,
+      35.9
+     ],
+     "widthKm": 400.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+05:58",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       138.76149,
+       36.02967
+      ],
+      [
+       139.54796,
+       35.75695
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.24,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "NODONG-CLASS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "TOKYO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      138.13479,
+      36.69054
+     ],
+     "text": "OUR CHOICE, NOT A FORECAST",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "c4-last",
+   "type": "region",
+   "start": 35.513,
+   "end": 37.809,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     139.214,
+     35.8612
+    ],
+    "widthKm": 320.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.214,
+      35.8612
+     ],
+     "widthKm": 320.0
+    },
+    {
+     "t": 1.15,
+     "center": [
+      139.4352,
+      35.7711
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      139.6564,
+      35.681
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.08)"
+    },
+    {
+     "iso": "408",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "clock": "T+06:23",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 3.06,
+   "ships": [
+    {
+     "path": [
+      [
+       139.54796,
+       35.75695
+      ],
+      [
+       139.767,
+       35.681
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.3,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "WARHEAD",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "TOKYO STATION"
+    },
+    {
+     "at": [
+      139.64,
+      35.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "YOKOHAMA"
+    }
+   ]
+  },
+  {
+   "id": "c4-flash+moment",
+   "type": "city",
+   "start": 37.809,
+   "end": 44.959,
+   "tag": "SIMULATION",
+   "city": "tokyo",
+   "view": {
+    "center": [
+     139.767,
+     35.672
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    139.767,
+    35.681
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      139.767,
+      35.672
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.65,
+     "center": [
+      139.767,
+      35.672
+     ],
+     "widthKm": 19.76
+    },
+    {
+     "t": 3.3,
+     "center": [
+      139.767,
+      35.672
+     ],
+     "widthKm": 19.2
+    },
+    {
+     "t": 4.95,
+     "center": [
+      139.767,
+      35.6675
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 7.17,
+     "center": [
+      139.767,
+      35.6675
+     ],
+     "widthKm": 28.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.291,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.508,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 2.495,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+06:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      139.7117,
+      35.70803
+     ],
+     "text": "06:16:30",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      139.66747,
+      35.70803
+     ],
+     "text": "THE MOMENT WE BEGAN WITH",
+     "color": "#FFD23F",
+     "t": 5.25
+    }
+   ],
+   "flashT": 0.1
+  }
+ ],
+ "shortTitle": [
+  "CAN JAPAN STOP",
+  "ONE NODONG MISSILE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
