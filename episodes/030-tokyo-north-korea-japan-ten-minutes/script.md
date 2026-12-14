@@ -22,11 +22,11 @@ That morning is the model for our simulation, with one change. That missile flew
 
 One report quotes Japan's government as saying a North Korean missile could arrive in roughly ten minutes or less, a rough planning figure. Our engine, for the path from the east coast to Tokyo, gives six and a half. [A16, C]
 
-That path is about eleven hundred sixty kilometres. A Nodong-class missile has an estimated range of twelve hundred to fifteen hundred kilometres, so Tokyo is inside it, by one estimate. [A10, C]
+That path is about eleven hundred seventy kilometres. A Nodong-class missile has an estimated range of twelve hundred to fifteen hundred kilometres, so Tokyo is inside it, by one estimate. [A10, C]
 
 SIPRI puts North Korea's arsenal at about sixty warheads, and the Congressional Research Service at about fifty. Its last test, in twenty seventeen, was estimated at anywhere from about fifty to two hundred fifty kilotons, depending on who measures. Hiroshima was about fifteen. [A4, A5, A6]
 
-So the weapon exists, and the flight is short. What has Japan done with its warnings so far? [A20]
+What has Japan done with its warnings so far? [A20]
 
 ## Chapter 02: how close it has come [REAL HISTORY]
 
@@ -38,7 +38,7 @@ On the ninth of December, twenty twenty-six, North Korea fired short-range missi
 
 Japan has never fired an interceptor at a North Korean missile. Its defence has two layers: Aegis ships with interceptors in space, and PAC-3 batteries in the last seconds. About eight of the ships are planned. [A17, A18, A20]
 
-An interceptor planned for those ships, the SM-3 Block IIA, failed two of its first three tests, the last in January twenty eighteen. The first of two dedicated missile-defence ships is due in twenty twenty-eight, and the second in twenty twenty-nine, by one report. [A19, A21]
+An interceptor planned for those ships, the SM-3 Block IIA, failed two of three tests, the last in January twenty eighteen. The first of two dedicated missile-defence ships is due in twenty twenty-eight, and the second in twenty twenty-nine, by one report. [A19, A21]
 
 Every one of the overflights lasted longer than the six and a half minutes in our simulation. What happens when the flight is shorter than the warning chain is used to? [A12, A14, A15, C]
 
@@ -48,7 +48,7 @@ In our simulation, the launcher sits on North Korea's east coast, inland of Hamh
 
 The warhead is fifty kilotons, the low end of estimates for the twenty seventeen test. No published source says what a Nodong warhead carries, so this number is our choice. It bursts in the air, to spread the blast as widely as it can. [A6, C]
 
-We do not say why the launch happens. No published source supports a trigger. United Nations Security Council resolutions ban these launches, and North Korea rejects them as an infringement of its right to self-defence. Tokyo is the hero because it is the capital and the denser, better mapped city, not because of any motive. This is a stress test of one thing: the warning chain. [A28, C]
+We do not say why the launch happens. No published source supports a trigger. United Nations Security Council resolutions ban these launches, and North Korea rejects them as an infringement of its right to self-defence. We chose Tokyo as the capital and the better mapped city, not for any motive. This is a stress test of one thing: the warning chain. [A28, C]
 
 At six ten, satellites and radar pick up the launch. The detection goes to the national alert system, J-Alert, which sets off sirens, phone alerts and television. [A23, C]
 
@@ -88,7 +88,7 @@ At two and a half kilometres, the pressure is five pounds per square inch, enoug
 
 At three kilometres, the heat of the flash is enough to cause third-degree burns on bare skin, in a circle about six kilometres across. Anyone at a window is exposed. [C]
 
-At nearly seven kilometres, the pressure is one pound per square inch. Windows break, and flying glass injures people far from the flash, in a circle about thirteen and a half kilometres across. [C]
+At nearly seven kilometres, the pressure is one pound per square inch. Windows break and flying glass injures people, in a circle about thirteen and a half kilometres across. [C]
 
 Because the burst is in the air, the engine reports little local fallout. The main damage is the flash, the blast and the fires. [C]
 
@@ -106,7 +106,7 @@ Where could people have gone? In our simulation, most people have no shelter bui
 
 What does Japan do next? In March twenty twenty-six, Japan deployed an upgraded missile with a range of about a thousand kilometres, one report says, its first with that reach. What Japan does with it is the question the simulation leaves open. [A24, C]
 
-Every earlier flight ended in the Pacific with no damage reported on land. This one does not. Real warnings have come from about one to about six minutes after launch. [A28, A13, A15, A23]
+Every real overflight ended in the Pacific with no damage reported on land. This one does not. Reports from past launches put the first alert between about one and about six minutes after launch. [A13, A15, A23]
 
 ## End slate
 
