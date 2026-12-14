@@ -1,0 +1,7508 @@
+{
+ "slug": "033-missile-defence-iskander-oreshnik-hypersonic",
+ "fps": 60,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 672.6,
+ "banner": {
+  "start": 1.9,
+  "end": 4.9
+ },
+ "musicPlan": [
+  {
+   "src": "bed_tense.mp3",
+   "from": 0,
+   "to": 33.463,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  },
+  {
+   "src": "bed.mp3",
+   "from": 31.463,
+   "to": 216.839,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 214.839,
+   "to": 672.6,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  }
+ ],
+ "sfxPlan": [
+  {
+   "src": "impact.mp3",
+   "t": 32.613,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 118.525,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 215.989,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 278.46799999999996,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 411.09299999999996,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 476.27,
+   "gain_db": -9
+  },
+  {
+   "src": "boom.mp3",
+   "t": 2.4,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 291.45,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 360.7,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 399.19,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 414.84,
+   "gain_db": -4
+  }
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated.",
+ "shots": [
+  {
+   "id": "open-run",
+   "type": "region",
+   "start": 0.0,
+   "end": 2.2,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     8.4289,
+     50.1577
+    ],
+    "widthKm": 800.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      8.4289,
+      50.1577
+     ],
+     "widthKm": 800.0
+    },
+    {
+     "t": 2.2,
+     "center": [
+      7.6691,
+      49.4821
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "MINUTE EIGHT",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       5.52788,
+       50.96853
+      ],
+      [
+       7.6,
+       49.437
+      ]
+     ],
+     "t0": 0.05,
+     "t1": 2.15,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 28,
+     "wake": true,
+     "t": 0.07
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN AIR BASE"
+    },
+    {
+     "at": [
+      7.77,
+      49.44
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 5
+    },
+    {
+     "at": [
+      8.68,
+      50.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "FRANKFURT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      8.91234,
+      48.80637
+     ],
+     "text": "KAISERSLAUTERN",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "open-flash",
+   "type": "city",
+   "start": 2.2,
+   "end": 6.2,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4298
+    ],
+    "widthKm": 7.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4298
+     ],
+     "widthKm": 7.0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      7.6,
+      49.4289
+     ],
+     "widthKm": 10.9
+    },
+    {
+     "t": 4.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "MINUTE EIGHT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56962,
+      49.44363
+     ],
+     "text": "RAMSTEIN AIR BASE",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      7.62763,
+      49.4259
+     ],
+     "text": "FOUR WARHEADS",
+     "color": "#FF3B3B",
+     "t": 1.5
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "open-eu",
+   "type": "region",
+   "start": 6.2,
+   "end": 13.121,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     9.6721,
+     51.0586
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      9.6721,
+      51.0586
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.46,
+     "center": [
+      11.7443,
+      51.2839
+     ],
+     "widthKm": 1024.7
+    },
+    {
+     "t": 6.92,
+     "center": [
+      13.8164,
+      51.5091
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "MINUTE EIGHT",
+   "clockRate": 0,
+   "countryLabels": [
+    {
+     "iso": "276",
+     "text": "GERMANY",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "BERLIN",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      6.00463,
+      49.67515
+     ],
+     "text": "SIMULATION",
+     "color": "#FF3B3B",
+     "t": 2.37
+    },
+    {
+     "at": [
+      11.11935,
+      49.67515
+     ],
+     "text": "IT HAS NOT HAPPENED",
+     "color": "#FFD23F",
+     "t": 5.97
+    }
+   ]
+  },
+  {
+   "id": "open-three",
+   "type": "globe",
+   "start": 13.121,
+   "end": 19.321,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 48.0,
+     "lon": 14.0,
+     "scale": 525
+    },
+    {
+     "t": 3.1,
+     "lat": 50.0,
+     "lon": 37.0,
+     "scale": 498
+    },
+    {
+     "t": 6.2,
+     "lat": 52.0,
+     "lon": 60.0,
+     "scale": 472
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      21.0,
+      54.9
+     ],
+     "to": [
+      23.395,
+      55.894
+     ],
+     "t0": 1.75,
+     "t1": 6.1,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.25
+    },
+    {
+     "from": [
+      31.7,
+      53.7
+     ],
+     "to": [
+      7.6,
+      49.437
+     ],
+     "t0": 1.75,
+     "t1": 6.1,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 1.75,
+     "t1": 6.1,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD",
+     "t": 3.01
+    },
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "BELARUS",
+     "t": 3.31
+    },
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "URALS",
+     "t": 3.61
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "open-clocks",
+   "type": "region",
+   "start": 19.321,
+   "end": 22.633,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3276.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3276.0
+    },
+    {
+     "t": 3.31,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       21.0,
+       54.9
+      ],
+      [
+       23.395,
+       55.894
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.31,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       31.7,
+       53.7
+      ],
+      [
+       20.78381,
+       51.76906
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.31,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD"
+    },
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ]
+  },
+  {
+   "id": "open-times",
+   "type": "region",
+   "start": 22.633,
+   "end": 26.63,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3007.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3007.0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      22.021,
+      52.996
+     ],
+     "widthKm": 2820.7
+    },
+    {
+     "t": 4.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2646.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.03582,
+      57.15526
+     ],
+     "text": "ABOUT 3 MIN",
+     "color": "#FFD23F",
+     "t": 0.14
+    },
+    {
+     "at": [
+      7.6,
+      48.17574
+     ],
+     "text": "ABOUT 8 MIN",
+     "color": "#FFD23F",
+     "t": 1.86
+    },
+    {
+     "at": [
+      8.0,
+      56.5
+     ],
+     "text": "ABOUT 40 MIN: VIRGINIA",
+     "color": "#FFD23F",
+     "t": 2.96
+    }
+   ]
+  },
+  {
+   "id": "open-question",
+   "type": "globe",
+   "start": 26.63,
+   "end": 32.463,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 50.0,
+     "lon": -20.0,
+     "scale": 525
+    },
+    {
+     "t": 2.92,
+     "lat": 50.0,
+     "lon": 10.0,
+     "scale": 525
+    },
+    {
+     "t": 5.83,
+     "lat": 50.0,
+     "lon": 40.0,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      31.7,
+      53.7
+     ],
+     "to": [
+      7.6,
+      49.437
+     ],
+     "t0": 0.0,
+     "t1": 0.2,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI"
+    }
+   ],
+   "caption": "Which layer gets there in time?",
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "c1-card",
+   "type": "chapter",
+   "start": 32.463,
+   "end": 36.163,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 01",
+   "title": "A test, and a war"
+  },
+  {
+   "id": "c1-test",
+   "type": "region",
+   "start": 36.163,
+   "end": 43.393,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     199.76,
+     26.129
+    ],
+    "widthKm": 13452.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 13452.0
+    },
+    {
+     "t": 3.62,
+     "center": [
+      208.4269,
+      26.129
+     ],
+     "widthKm": 12374.3
+    },
+    {
+     "t": 7.23,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 11383.0
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "11 DEC 2023",
+   "clockLabel": "PACIFIC TEST",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       167.18471,
+       8.72
+      ],
+      [
+       164.09474,
+       9.26054
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.23,
+     "kind": "pla",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": true,
+     "label": "TARGET FROM A C-17",
+     "t": 0.3
+    },
+    {
+     "path": [
+      [
+       -120.6,
+       34.74
+      ],
+      [
+       81.231,
+       16.526
+      ]
+     ],
+     "t0": 4.37,
+     "t1": 7.23,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "size": 22,
+     "wake": true,
+     "label": "INTERCEPTOR",
+     "t": 4.37
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "KWAJALEIN"
+    },
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "VANDENBERG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      160.13991,
+      33.0
+     ],
+     "text": "A HIT",
+     "color": "#3ED6C8",
+     "t": 6.47
+    }
+   ]
+  },
+  {
+   "id": "c1-scripted",
+   "type": "globe",
+   "start": 43.393,
+   "end": 49.584,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 25.0,
+     "lon": -160.0,
+     "scale": 578
+    },
+    {
+     "t": 3.1,
+     "lat": 26.5,
+     "lon": -150.0,
+     "scale": 595
+    },
+    {
+     "t": 6.19,
+     "lat": 28.0,
+     "lon": -140.0,
+     "scale": 612
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "markers": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "VANDENBERG"
+    },
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "KWAJALEIN",
+     "t": 1.0
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -120.6,
+      34.74
+     ],
+     "to": [
+      167.73,
+      8.72
+     ],
+     "t0": 0.2,
+     "t1": 2.6,
+     "color": "#6EA8FF",
+     "width": 2.5,
+     "loft": 0.25
+    }
+   ],
+   "caption": "A scripted test, and the last one planned."
+  },
+  {
+   "id": "c1-gmd",
+   "type": "region",
+   "start": 49.584,
+   "end": 56.47,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -125.0,
+     50.0
+    ],
+    "widthKm": 5200.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -125.0,
+      50.0
+     ],
+     "widthKm": 5200.0
+    },
+    {
+     "t": 3.44,
+     "center": [
+      -118.9607,
+      48.5
+     ],
+     "widthKm": 4783.3
+    },
+    {
+     "t": 6.89,
+     "center": [
+      -122.0,
+      47.0
+     ],
+     "widthKm": 4400.0
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "GMD",
+   "clockLabel": "HOMELAND SHIELD",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -128.94059,
+      55.69595
+     ],
+     "text": "THE US HOMELAND SHIELD",
+     "color": "#6EA8FF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -137.0,
+      53.0
+     ],
+     "text": "LONG-RANGE ONLY",
+     "color": "#FFD23F",
+     "t": 4.05
+    }
+   ]
+  },
+  {
+   "id": "c1-gmd2",
+   "type": "region",
+   "start": 56.47,
+   "end": 64.11,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -129.275,
+     49.989
+    ],
+    "widthKm": 11785.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 11785.0
+    },
+    {
+     "t": 3.82,
+     "center": [
+      -118.6724,
+      49.989
+     ],
+     "widthKm": 10840.7
+    },
+    {
+     "t": 7.64,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 9972.0
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "GMD",
+   "clockLabel": "HOMELAND SHIELD",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ALASKA: 40",
+     "t": 2.24
+    },
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "CALIFORNIA: 4",
+     "t": 3.5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -120.0,
+      62.0
+     ],
+     "text": "44 INTERCEPTORS",
+     "color": "#6EA8FF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-12of21",
+   "type": "isotype",
+   "start": 64.11,
+   "end": 67.992,
+   "tag": "REAL DATA",
+   "headline": "LONG-RANGE INTERCEPT TESTS",
+   "label": "HITS",
+   "total": 21,
+   "filled": 12,
+   "per": "test",
+   "color": "#6EA8FF",
+   "cols": 7,
+   "sub": "about 12 hits in 21 tests",
+   "source": "Arms Control Association; MDA"
+  },
+  {
+   "id": "c1-limited",
+   "type": "globe",
+   "start": 67.992,
+   "end": 74.532,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 38.0,
+     "lon": 80.0,
+     "scale": 525
+    },
+    {
+     "t": 3.27,
+     "lat": 40.0,
+     "lon": 60.0,
+     "scale": 534
+    },
+    {
+     "t": 6.54,
+     "lat": 42.0,
+     "lon": 40.0,
+     "scale": 542
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "markers": [
+    {
+     "at": [
+      127.0,
+      39.0
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "NORTH KOREA",
+     "t": 1.2
+    },
+    {
+     "at": [
+      53.0,
+      33.0
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "IRAN",
+     "t": 2.0
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      127.0,
+      39.0
+     ],
+     "to": [
+      -100.0,
+      40.0
+     ],
+     "t0": 1.6,
+     "t1": 4.6,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.5
+    }
+   ],
+   "caption": "Built for a limited attack."
+  },
+  {
+   "id": "c1-russia",
+   "type": "globe",
+   "start": 74.532,
+   "end": 76.75,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 55.0,
+     "lon": 40.0,
+     "scale": 525
+    },
+    {
+     "t": 2.22,
+     "lat": 60.0,
+     "lon": -30.0,
+     "scale": 508
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "markers": [
+    {
+     "at": [
+      60.0,
+      55.0
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "RUSSIA",
+     "t": 0.2
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      60.0,
+      56.0
+     ],
+     "to": [
+      -100.0,
+      40.0
+     ],
+     "t0": 0.3,
+     "t1": 1.2,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.5
+    },
+    {
+     "from": [
+      60.0,
+      54.0
+     ],
+     "to": [
+      -100.0,
+      41.0
+     ],
+     "t0": 0.5,
+     "t1": 1.4,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.5
+    },
+    {
+     "from": [
+      62.0,
+      55.0
+     ],
+     "to": [
+      -95.0,
+      40.0
+     ],
+     "t0": 0.7,
+     "t1": 1.6,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.5
+    }
+   ],
+   "caption": "Not a salvo from Russia."
+  },
+  {
+   "id": "c1-cannot",
+   "type": "region",
+   "start": 76.75,
+   "end": 80.856,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3276.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3276.0
+    },
+    {
+     "t": 2.05,
+     "center": [
+      22.2224,
+      52.996
+     ],
+     "widthKm": 3013.5
+    },
+    {
+     "t": 4.11,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2772.0
+    }
+   ],
+   "source": "Arms Control Association; MDA",
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "GMD",
+   "clockLabel": "HOMELAND SHIELD",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       31.7,
+       53.7
+      ],
+      [
+       18.22298,
+       51.31608
+      ]
+     ],
+     "t0": 0.3,
+     "t1": 4.11,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.32
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      7.6,
+      48.08565
+     ],
+     "text": "SHORT RANGE: OUT OF REACH",
+     "color": "#FF3B3B",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "c1-layers",
+   "type": "region",
+   "start": 80.856,
+   "end": 86.251,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3150.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3150.0
+    },
+    {
+     "t": 2.7,
+     "center": [
+      22.1613,
+      52.996
+     ],
+     "widthKm": 2955.0
+    },
+    {
+     "t": 5.4,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2772.0
+    }
+   ],
+   "source": "CSIS Missile Threat; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "LAYERS",
+   "clockLabel": "OTHER SHIELDS",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      17.68802,
+      58.47445
+     ],
+     "text": "PATRIOT",
+     "color": "#6EA8FF",
+     "t": 3.31
+    },
+    {
+     "at": [
+      15.0,
+      57.4
+     ],
+     "text": "THAAD",
+     "color": "#6EA8FF",
+     "t": 4.11
+    }
+   ]
+  },
+  {
+   "id": "c1-layers2",
+   "type": "region",
+   "start": 86.251,
+   "end": 91.41,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     10.0,
+     56.0
+    ],
+    "widthKm": 2600.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      10.0,
+      56.0
+     ],
+     "widthKm": 2600.0
+    },
+    {
+     "t": 2.58,
+     "center": [
+      7.5,
+      57.0
+     ],
+     "widthKm": 2884.4
+    },
+    {
+     "t": 5.16,
+     "center": [
+      5.0,
+      58.0
+     ],
+     "widthKm": 3200.0
+    }
+   ],
+   "source": "CSIS Missile Threat; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "LAYERS",
+   "clockLabel": "OTHER SHIELDS",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      5.0,
+      58.5
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      2.0,
+      60.5
+     ],
+     "text": "NAVY: STANDARD MISSILE 3",
+     "color": "#6EA8FF",
+     "t": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c1-sm3",
+   "type": "isotype",
+   "start": 91.41,
+   "end": 96.297,
+   "tag": "REAL DATA",
+   "headline": "STANDARD MISSILE 3 TEST HITS",
+   "label": "HITS",
+   "total": 50,
+   "filled": 40,
+   "per": "try",
+   "color": "#6EA8FF",
+   "cols": 10,
+   "sub": "40 hits in 50 tries, by one count",
+   "source": "CSIS Missile Threat; Arms Control Association"
+  },
+  {
+   "id": "c1-aegis",
+   "type": "region",
+   "start": 96.297,
+   "end": 103.43,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     20.97,
+     49.342
+    ],
+    "widthKm": 4438.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      20.97,
+      49.342
+     ],
+     "widthKm": 4438.0
+    },
+    {
+     "t": 3.57,
+     "center": [
+      24.9355,
+      49.342
+     ],
+     "widthKm": 4108.8
+    },
+    {
+     "t": 7.13,
+     "center": [
+      20.97,
+      49.342
+     ],
+     "widthKm": 3804.0
+    }
+   ],
+   "source": "NATO; CSIS Missile Threat",
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "AEGIS ASHORE",
+   "clockLabel": "EUROPE'S SHIELD",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      24.1,
+      44.1
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "DEVESELU, ROMANIA",
+     "t": 5.43
+    },
+    {
+     "at": [
+      17.1,
+      54.48
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "REDZIKOWO, POLAND",
+     "t": 6.21
+    },
+    {
+     "at": [
+      8.68,
+      50.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "FRANKFURT"
+    },
+    {
+     "at": [
+      27.57,
+      53.9
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "MINSK"
+    }
+   ]
+  },
+  {
+   "id": "c1-ramstein",
+   "type": "region",
+   "start": 103.43,
+   "end": 112.297,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     16.267,
+     49.434
+    ],
+    "widthKm": 4004.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      16.267,
+      49.434
+     ],
+     "widthKm": 4004.0
+    },
+    {
+     "t": 4.43,
+     "center": [
+      12.348,
+      49.6608
+     ],
+     "widthKm": 1789.7
+    },
+    {
+     "t": 8.87,
+     "center": [
+      8.4289,
+      49.8875
+     ],
+     "widthKm": 800.0
+    }
+   ],
+   "source": "NATO; CSIS Missile Threat",
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "AEGIS ASHORE",
+   "clockLabel": "EUROPE'S SHIELD",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      24.1,
+      44.1
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "DEVESELU"
+    },
+    {
+     "at": [
+      17.1,
+      54.48
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "REDZIKOWO"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "RAMSTEIN: COMMAND",
+     "t": 0.48
+    }
+   ],
+   "caption": "Command at Ramstein Air Base, Germany."
+  },
+  {
+   "id": "c1-name",
+   "type": "city",
+   "start": 112.297,
+   "end": 118.375,
+   "tag": "REAL DATA",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.437
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 3.04,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 10.6
+    },
+    {
+     "t": 6.08,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [],
+   "source": "NATO; CSIS Missile Threat",
+   "labels": [
+    {
+     "at": [
+      7.56657,
+      49.44921
+     ],
+     "text": "RAMSTEIN AIR BASE",
+     "color": "#6EA8FF",
+     "t": 0.3
+    }
+   ],
+   "clock": "HOLD ON TO THIS NAME",
+   "clockRate": 0
+  },
+  {
+   "id": "c2-card",
+   "type": "chapter",
+   "start": 118.375,
+   "end": 122.075,
+   "tag": "REAL HISTORY",
+   "kicker": "CHAPTER 02",
+   "title": "How close, how fast"
+  },
+  {
+   "id": "c2-patriot",
+   "type": "region",
+   "start": 122.075,
+   "end": 128.33,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     46.0,
+     26.5
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      46.0,
+      26.5
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 3.13,
+     "center": [
+      46.5,
+      26.75
+     ],
+     "widthKm": 2078.5
+    },
+    {
+     "t": 6.26,
+     "center": [
+      47.0,
+      27.0
+     ],
+     "widthKm": 1800.0
+    }
+   ],
+   "source": "National Security Archive; GAO",
+   "highlight": [
+    {
+     "iso": "682",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "368",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "18 JAN 1991",
+   "clockLabel": "GULF WAR",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      50.1,
+      26.3
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "DHAHRAN"
+    },
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "RIYADH"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      41.5,
+      29.5
+     ],
+     "text": "PATRIOT KILL CREDITED",
+     "color": "#FFD23F",
+     "t": 0.55
+    },
+    {
+     "at": [
+      41.5,
+      27.9
+     ],
+     "text": "NO SCUD WAS FIRED THERE",
+     "color": "#FF3B3B",
+     "t": 3.58
+    }
+   ]
+  },
+  {
+   "id": "c2-dhahran",
+   "type": "region",
+   "start": 128.33,
+   "end": 142.32,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     50.1,
+     26.3
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      50.1,
+      26.3
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 4.66,
+     "center": [
+      48.4,
+      26.2
+     ],
+     "widthKm": 1084.1
+    },
+    {
+     "t": 9.33,
+     "center": [
+      46.7,
+      26.1
+     ],
+     "widthKm": 1678.9
+    },
+    {
+     "t": 13.99,
+     "center": [
+      45.0,
+      26.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "source": "National Security Archive; GAO",
+   "highlight": [
+    {
+     "iso": "682",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "25 FEB 1991",
+   "clockLabel": "DHAHRAN",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      50.1,
+      26.3
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "DHAHRAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      49.39858,
+      25.89459
+     ],
+     "text": "28 US SOLDIERS KILLED",
+     "color": "#FF3B3B",
+     "t": 2.32
+    },
+    {
+     "at": [
+      47.46354,
+      27.68345
+     ],
+     "text": "CLOCK DRIFT: ABOUT 100 HOURS",
+     "color": "#F2B01E",
+     "t": 5.4
+    },
+    {
+     "at": [
+      47.36444,
+      27.38108
+     ],
+     "text": "THE ARMY CUT ITS OWN CLAIMS",
+     "color": "#FFD23F",
+     "t": 10.44
+    }
+   ]
+  },
+  {
+   "id": "c2-claimed",
+   "type": "region",
+   "start": 142.32,
+   "end": 149.776,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     45.0,
+     26.0
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      45.0,
+      26.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 3.73,
+     "center": [
+      45.0,
+      26.0
+     ],
+     "widthKm": 2683.3
+    },
+    {
+     "t": 7.46,
+     "center": [
+      45.0,
+      26.0
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "source": "National Security Archive; GAO",
+   "highlight": [
+    {
+     "iso": "682",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "1991",
+   "clockLabel": "CLAIM AND RECORD",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      50.1,
+      26.3
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "DHAHRAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      39.0,
+      30.0
+     ],
+     "text": "WHAT IT IS CLAIMED TO DO",
+     "color": "#FFD23F",
+     "t": 3.47
+    },
+    {
+     "at": [
+      39.0,
+      28.2
+     ],
+     "text": "WHAT IT DID",
+     "color": "#FFFFFF",
+     "t": 5.77
+    }
+   ]
+  },
+  {
+   "id": "c2-ukraine",
+   "type": "region",
+   "start": 149.776,
+   "end": 160.59,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     33.0,
+     49.0
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      33.0,
+      49.0
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 3.6,
+     "center": [
+      33.0,
+      48.8333
+     ],
+     "widthKm": 1615.0
+    },
+    {
+     "t": 7.21,
+     "center": [
+      33.0,
+      48.6667
+     ],
+     "widthKm": 1448.9
+    },
+    {
+     "t": 10.81,
+     "center": [
+      33.0,
+      48.5
+     ],
+     "widthKm": 1300.0
+    }
+   ],
+   "source": "RUSI, 2025-11; data compiled by P. Ivaniuk",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "SEP 2022 TO OCT 2025",
+   "clockLabel": "UKRAINE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "KYIV"
+    },
+    {
+     "at": [
+      30.72,
+      46.48
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "ODESA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      35.98567,
+      51.06926
+     ],
+     "text": "939 ISKANDERS AND KINZHALS",
+     "color": "#FF3B3B",
+     "t": 4.17
+    },
+    {
+     "at": [
+      37.0,
+      50.3
+     ],
+     "text": "ABOUT 1 IN 4 STOPPED",
+     "color": "#3ED6C8",
+     "t": 9.27
+    }
+   ]
+  },
+  {
+   "id": "c2-caveat",
+   "type": "region",
+   "start": 160.59,
+   "end": 174.904,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     32.0,
+     49.0
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      32.0,
+      49.0
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 4.77,
+     "center": [
+      32.0,
+      49.0
+     ],
+     "widthKm": 1513.7
+    },
+    {
+     "t": 9.54,
+     "center": [
+      32.0,
+      49.0
+     ],
+     "widthKm": 1347.7
+    },
+    {
+     "t": 14.31,
+     "center": [
+      32.0,
+      49.0
+     ],
+     "widthKm": 1200.0
+    }
+   ],
+   "source": "RUSI, 2025-11; data compiled by P. Ivaniuk",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ],
+   "clock": "A CAVEAT",
+   "clockLabel": "SAME TALLY",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      36.21577,
+      51.37162
+     ],
+     "text": "MISS: MAYBE NO PATRIOT THERE",
+     "color": "#FFD23F",
+     "t": 2.4
+    },
+    {
+     "at": [
+      38.40811,
+      46.62838
+     ],
+     "text": "RECORD STILL UNEXPLAINED",
+     "color": "#FFFFFF",
+     "t": 9.06
+    }
+   ]
+  },
+  {
+   "id": "c2-iran",
+   "type": "region",
+   "start": 174.904,
+   "end": 186.181,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     48.0,
+     31.0
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      48.0,
+      31.0
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 3.76,
+     "center": [
+      49.5973,
+      30.6667
+     ],
+     "widthKm": 3096.8
+    },
+    {
+     "t": 7.52,
+     "center": [
+      46.6667,
+      30.3333
+     ],
+     "widthKm": 3196.8
+    },
+    {
+     "t": 11.28,
+     "center": [
+      48.3961,
+      30.0
+     ],
+     "widthKm": 3300.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "364",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "376",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "2025",
+   "clockLabel": "TWELVE-DAY WAR",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      34.78,
+      32.08
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TEL AVIV"
+    },
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "TEHRAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      43.41455,
+      36.52196
+     ],
+     "text": "THE 2025 WAR WITH IRAN",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      40.0,
+      36.2
+     ],
+     "text": "THAAD: 100 TO 150",
+     "color": "#6EA8FF",
+     "t": 6.12
+    },
+    {
+     "at": [
+      40.0,
+      34.4
+     ],
+     "text": "IN 12 DAYS",
+     "color": "#FFFFFF",
+     "t": 10.13
+    }
+   ]
+  },
+  {
+   "id": "c2-bars",
+   "type": "bars",
+   "start": 186.181,
+   "end": 190.317,
+   "tag": "REAL HISTORY",
+   "title": "INTERCEPTORS FIRED IN 12 DAYS",
+   "sub": "press accounts, Iran war 2025",
+   "bars": [
+    {
+     "label": "THAAD",
+     "value": 125,
+     "display": "ABOUT 100 TO 150",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "STANDARD MISSILE 3",
+     "value": 80,
+     "display": "ABOUT 80",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30"
+  },
+  {
+   "id": "c2-out",
+   "type": "region",
+   "start": 190.317,
+   "end": 193.76,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     45.0,
+     30.0
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      45.0,
+      30.0
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 3.44,
+     "center": [
+      30.0,
+      34.0
+     ],
+     "widthKm": 3800.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "364",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "376",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "THE STOCK PROBLEM",
+   "clockLabel": "REAL WAR",
+   "clockRate": 0,
+   "caption": "Defence works, and then you run out."
+  },
+  {
+   "id": "c2-speed",
+   "type": "region",
+   "start": 193.76,
+   "end": 203.1,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     22.182,
+     55.403
+    ],
+    "widthKm": 394.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 394.0
+    },
+    {
+     "t": 4.67,
+     "center": [
+      22.5837,
+      55.403
+     ],
+     "widthKm": 362.8
+    },
+    {
+     "t": 9.34,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 334.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "source": "Scenario engine estimate",
+   "clock": "T+00:00",
+   "clockLabel": "ISKANDER FLIGHT",
+   "clockRate": 19.91,
+   "ships": [
+    {
+     "path": [
+      [
+       21.0,
+       54.9
+      ],
+      [
+       22.99112,
+       55.72638
+      ]
+     ],
+     "t0": 4.41,
+     "t1": 9.34,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 4.43
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD",
+     "t": 4.41
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "BASE IN LITHUANIA",
+     "t": 6.17
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.93736,
+      55.71081
+     ],
+     "text": "ABOUT 3 MINUTES",
+     "color": "#FFD23F",
+     "t": 7.87
+    }
+   ]
+  },
+  {
+   "id": "c2-window",
+   "type": "timeline",
+   "start": 203.1,
+   "end": 208.809,
+   "tag": "REAL HISTORY",
+   "title": "THE WINDOW: ONE ISKANDER FLIGHT",
+   "sub": "detect, decide and fire inside it",
+   "total": 3.1,
+   "unit": "min",
+   "segments": [
+    {
+     "from": 0,
+     "to": 3.1,
+     "label": "ABOUT 3.1 MIN",
+     "color": "#FF3B3B"
+    }
+   ],
+   "source": "Scenario engine estimate",
+   "highlight": {
+    "from": 0,
+    "to": 3.1,
+    "label": "DETECT, DECIDE, FIRE"
+   },
+   "cursorTo": 3.1
+  },
+  {
+   "id": "c2-bridge",
+   "type": "globe",
+   "start": 208.809,
+   "end": 215.839,
+   "tag": "REAL HISTORY",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 48.0,
+     "lon": 20.0,
+     "scale": 525
+    },
+    {
+     "t": 3.52,
+     "lat": 46.5,
+     "lon": 12.5,
+     "scale": 552
+    },
+    {
+     "t": 7.03,
+     "lat": 45.0,
+     "lon": 5.0,
+     "scale": 578
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN",
+     "t": 0.5
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI",
+     "t": 2.0
+    }
+   ],
+   "caption": "What does a defence do in the first ten minutes?"
+  },
+  {
+   "id": "c3-card",
+   "type": "chapter",
+   "start": 215.839,
+   "end": 219.539,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 03",
+   "title": "The trigger"
+  },
+  {
+   "id": "c3-sites",
+   "type": "globe",
+   "start": 219.539,
+   "end": 224.919,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 52.0,
+     "lon": 38.0,
+     "scale": 542
+    },
+    {
+     "t": 2.69,
+     "lat": 52.0,
+     "lon": 34.0,
+     "scale": 507
+    },
+    {
+     "t": 5.38,
+     "lat": 52.0,
+     "lon": 30.0,
+     "scale": 472
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD",
+     "t": 0.4
+    },
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV",
+     "t": 1.5
+    },
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SOUTHERN URALS",
+     "t": 2.5
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      21.0,
+      54.9
+     ],
+     "to": [
+      23.395,
+      55.894
+     ],
+     "t0": 0.3,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.25
+    },
+    {
+     "from": [
+      31.7,
+      53.7
+     ],
+     "to": [
+      7.6,
+      49.437
+     ],
+     "t0": 0.3,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 0.3,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.4
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-simulated",
+   "type": "region",
+   "start": 224.919,
+   "end": 233.463,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3276.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3276.0
+    },
+    {
+     "t": 4.27,
+     "center": [
+      22.2507,
+      52.996
+     ],
+     "widthKm": 3040.5
+    },
+    {
+     "t": 8.54,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD (SIM)"
+    },
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV (SIM)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      8.0,
+      56.8
+     ],
+     "text": "LOCATIONS SIMULATED",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      8.0,
+      55.2
+     ],
+     "text": "NO LEADER, NO CAUSE, NO DATE",
+     "color": "#FFFFFF",
+     "t": 2.67
+    }
+   ]
+  },
+  {
+   "id": "c3-siauliai",
+   "type": "city",
+   "start": 233.463,
+   "end": 238.238,
+   "tag": "SIMULATION",
+   "city": "siauliai",
+   "view": {
+    "center": [
+     23.395,
+     55.894
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    23.395,
+    55.894
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      23.395,
+      55.894
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 4.78,
+     "center": [
+      23.395,
+      55.894
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [],
+   "clock": "TARGET 1",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      23.35975,
+      55.9051
+     ],
+     "text": "SIAULIAI AIR BASE",
+     "color": "#6EA8FF",
+     "t": 1.88
+    }
+   ]
+  },
+  {
+   "id": "c3-ramstein",
+   "type": "city",
+   "start": 238.238,
+   "end": 240.83,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.437
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 2.59,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [],
+   "clock": "TARGET 2",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56961,
+      49.4481
+     ],
+     "text": "RAMSTEIN AIR BASE",
+     "color": "#6EA8FF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c3-norfolk",
+   "type": "city",
+   "start": 240.83,
+   "end": 245.509,
+   "tag": "SIMULATION",
+   "city": "norfolk",
+   "view": {
+    "center": [
+     -76.31,
+     36.946
+    ],
+    "widthKm": 16.0
+   },
+   "gz": [
+    -76.31,
+    36.946
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -76.31,
+      36.946
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 4.68,
+     "center": [
+      -76.31,
+      36.946
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [],
+   "clock": "TARGET 3",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -76.33473,
+      36.9571
+     ],
+     "text": "NAVAL STATION NORFOLK",
+     "color": "#6EA8FF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c3-yield",
+   "type": "region",
+   "start": 245.509,
+   "end": 257.136,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.182,
+     55.403
+    ],
+    "widthKm": 424.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 424.0
+    },
+    {
+     "t": 3.88,
+     "center": [
+      22.6283,
+      55.403
+     ],
+     "widthKm": 403.0
+    },
+    {
+     "t": 7.75,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 383.0
+    },
+    {
+     "t": 11.63,
+     "center": [
+      22.5851,
+      55.403
+     ],
+     "widthKm": 364.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.41957,
+      56.12239
+     ],
+     "text": "10 KT EACH: HALF OF NAGASAKI",
+     "color": "#FF3B3B",
+     "t": 0.3
+    },
+    {
+     "at": [
+      21.41197,
+      56.12239
+     ],
+     "text": "NO PUBLISHED YIELD",
+     "color": "#FFD23F",
+     "t": 4.25
+    },
+    {
+     "at": [
+      21.4044,
+      56.12239
+     ],
+     "text": "TEN KT IS OUR ASSUMPTION",
+     "color": "#FFFFFF",
+     "t": 7.46
+    }
+   ]
+  },
+  {
+   "id": "c3-oreshnik",
+   "type": "region",
+   "start": 257.136,
+   "end": 265.576,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     29.617,
+     49.281
+    ],
+    "widthKm": 1708.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      29.617,
+      49.281
+     ],
+     "widthKm": 1708.0
+    },
+    {
+     "t": 4.22,
+     "center": [
+      31.1413,
+      49.281
+     ],
+     "widthKm": 1581.3
+    },
+    {
+     "t": 8.44,
+     "center": [
+      29.617,
+      49.281
+     ],
+     "widthKm": 1464.0
+    }
+   ],
+   "source": "CSIS; Wikipedia",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    }
+   ],
+   "clock": "ORESHNIK",
+   "clockLabel": "COMBAT USES",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "DNIPRO: 2024",
+     "t": 0.3
+    },
+    {
+     "at": [
+      24.03,
+      49.84
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "LVIV REGION: 2026",
+     "t": 4.81
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.47934,
+      51.5
+     ],
+     "text": "NOT NUCLEAR",
+     "color": "#FFD23F",
+     "t": 6.57
+    }
+   ]
+  },
+  {
+   "id": "c3-bars",
+   "type": "bars",
+   "start": 265.576,
+   "end": 271.376,
+   "tag": "SIMULATION",
+   "title": "FLIGHT TIME, MINUTES",
+   "sub": "the engine's estimates, all from minute zero",
+   "bars": [
+    {
+     "label": "ISKANDER, SIAULIAI",
+     "value": 3.1,
+     "display": "ABOUT 3",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "ORESHNIK, RAMSTEIN",
+     "value": 8.2,
+     "display": "ABOUT 8",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "GLIDER, NORFOLK",
+     "value": 40.3,
+     "display": "ABOUT 40",
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "c3-uncertain",
+   "type": "region",
+   "start": 271.376,
+   "end": 278.318,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.074,
+     52.996
+    ],
+    "widthKm": 3276.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 3276.0
+    },
+    {
+     "t": 3.47,
+     "center": [
+      22.2507,
+      52.996
+     ],
+     "widthKm": 3040.5
+    },
+    {
+     "t": 6.94,
+     "center": [
+      19.074,
+      52.996
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "caption": "At first the defence cannot tell nuclear from conventional.",
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI",
+     "t": 2.0
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "WARSAW"
+    }
+   ]
+  },
+  {
+   "id": "c4-card",
+   "type": "chapter",
+   "start": 278.318,
+   "end": 282.018,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 04",
+   "title": "Minute by minute"
+  },
+  {
+   "id": "c4-iskander",
+   "type": "region",
+   "start": 282.018,
+   "end": 291.25,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.182,
+     55.403
+    ],
+    "widthKm": 394.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 394.0
+    },
+    {
+     "t": 4.62,
+     "center": [
+      22.5837,
+      55.403
+     ],
+     "widthKm": 362.8
+    },
+    {
+     "t": 9.23,
+     "center": [
+      22.182,
+      55.403
+     ],
+     "widthKm": 334.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 20.15,
+   "ships": [
+    {
+     "path": [
+      [
+       21.0,
+       54.9
+      ],
+      [
+       23.395,
+       55.894
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 9.23,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD"
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      23.41524,
+      54.7429
+     ],
+     "text": "FLAT PATH, DECOYS",
+     "color": "#FFD23F",
+     "t": 0.73
+    },
+    {
+     "at": [
+      20.34517,
+      55.53063
+     ],
+     "text": "PATRIOT: 1 OR 2 WINDOWS",
+     "color": "#6EA8FF",
+     "t": 4.69
+    }
+   ]
+  },
+  {
+   "id": "c4-siauliai",
+   "type": "city",
+   "start": 291.25,
+   "end": 299.755,
+   "tag": "SIMULATION",
+   "city": "siauliai",
+   "view": {
+    "center": [
+     23.395,
+     55.8895
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    23.395,
+    55.894
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      23.395,
+      55.8895
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 4.25,
+     "center": [
+      23.395,
+      55.8881
+     ],
+     "widthKm": 9.2
+    },
+    {
+     "t": 8.5,
+     "center": [
+      23.395,
+      55.8868
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+03:06",
+   "clockLabel": "ISKANDER IMPACT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      23.36684,
+      55.90136
+     ],
+     "text": "SIAULIAI AIR BASE",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      23.42063,
+      55.88512
+     ],
+     "text": "ONE ISKANDER THROUGH",
+     "color": "#FF3B3B",
+     "t": 2.44
+    }
+   ],
+   "caption": "Our simulation lets the one Iskander through.",
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-half",
+   "type": "region",
+   "start": 299.755,
+   "end": 307.127,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3276.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3276.0
+    },
+    {
+     "t": 3.69,
+     "center": [
+      22.1946,
+      52.187
+     ],
+     "widthKm": 3040.5
+    },
+    {
+     "t": 7.37,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+03:06",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 0.54,
+   "ships": [
+    {
+     "path": [
+      [
+       29.50909,
+       53.31245
+      ],
+      [
+       24.1253,
+       52.36013
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.37,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "WARSAW"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      13.81636,
+      50.87844
+     ],
+     "text": "SECOND MISSILE: NOT HALFWAY",
+     "color": "#FFD23F",
+     "t": 4.16
+    }
+   ]
+  },
+  {
+   "id": "c4-krichev",
+   "type": "region",
+   "start": 307.127,
+   "end": 320.785,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3528.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3528.0
+    },
+    {
+     "t": 4.55,
+     "center": [
+      22.5604,
+      52.187
+     ],
+     "widthKm": 3397.2
+    },
+    {
+     "t": 9.11,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3271.3
+    },
+    {
+     "t": 13.66,
+     "center": [
+      22.3068,
+      52.187
+     ],
+     "widthKm": 3150.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 5.86,
+   "ships": [
+    {
+     "path": [
+      [
+       31.7,
+       53.7
+      ],
+      [
+       23.55081,
+       52.25851
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 13.66,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV, BELARUS (SIM)"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      28.66523,
+      55.05135
+     ],
+     "text": "ORESHNIK-CLASS",
+     "color": "#F2B01E",
+     "t": 6.16
+    },
+    {
+     "at": [
+      28.66523,
+      54.51081
+     ],
+     "text": "SIX WARHEADS (ESTIMATE)",
+     "color": "#FFD23F",
+     "t": 11.36
+    }
+   ]
+  },
+  {
+   "id": "c4-claim",
+   "type": "region",
+   "start": 320.785,
+   "end": 327.551,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3150.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3150.0
+    },
+    {
+     "t": 3.38,
+     "center": [
+      22.4952,
+      52.187
+     ],
+     "widthKm": 3333.6
+    },
+    {
+     "t": 6.77,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3528.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+01:20",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 16.26,
+   "ships": [
+    {
+     "path": [
+      [
+       23.66667,
+       52.279
+      ],
+      [
+       19.78427,
+       51.59225
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.77,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      28.66523,
+      55.05135
+     ],
+     "text": "RUSSIA: CANNOT BE STOPPED",
+     "color": "#F2B01E",
+     "t": 1.19
+    },
+    {
+     "at": [
+      28.66523,
+      54.51081
+     ],
+     "text": "NO INDEPENDENT TEST",
+     "color": "#FFFFFF",
+     "t": 3.76
+    }
+   ]
+  },
+  {
+   "id": "c4-flight",
+   "type": "region",
+   "start": 327.551,
+   "end": 339.13,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3024.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3024.0
+    },
+    {
+     "t": 3.86,
+     "center": [
+      22.1069,
+      52.187
+     ],
+     "widthKm": 2955.1
+    },
+    {
+     "t": 7.72,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 2887.8
+    },
+    {
+     "t": 11.58,
+     "center": [
+      21.9704,
+      52.187
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+03:20",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 21.59,
+   "ships": [
+    {
+     "path": [
+      [
+       17.24,
+       51.1422
+      ],
+      [
+       7.6,
+       49.437
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.0,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       6.90929,
+       49.16673
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.18558,
+       49.27484
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.46186,
+       49.38295
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.73814,
+       49.49105
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       8.01442,
+       49.59916
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       8.29071,
+       49.70727
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      17.1,
+      54.48
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "AEGIS ASHORE, POLAND",
+     "t": 9.46
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      13.63991,
+      52.61262
+     ],
+     "text": "8.2 MIN, 1,700 KM",
+     "color": "#FFD23F",
+     "t": 1.74
+    },
+    {
+     "at": [
+      13.63991,
+      51.71172
+     ],
+     "text": "SIX WARHEADS SEPARATE",
+     "color": "#FF3B3B",
+     "t": 6.72
+    }
+   ]
+  },
+  {
+   "id": "c4-four",
+   "type": "region",
+   "start": 339.13,
+   "end": 348.872,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     8.4289,
+     49.5271
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      8.4289,
+      49.5271
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 4.87,
+     "center": [
+      8.0835,
+      49.4821
+     ],
+     "widthKm": 438.2
+    },
+    {
+     "t": 9.74,
+     "center": [
+      7.7381,
+      49.437
+     ],
+     "widthKm": 320.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+07:30",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 4.31,
+   "ships": [
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.32372,
+       49.34691
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.51712,
+       49.41898
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.71051,
+       49.49105
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.90391,
+       49.56313
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      6.0141,
+      50.06943
+     ],
+     "text": "TWO STOPPED, FOUR ARRIVE",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      9.4621,
+      48.80457
+     ],
+     "text": "OUR CHOICE, NOT A FORECAST",
+     "color": "#FFFFFF",
+     "t": 3.02
+    }
+   ]
+  },
+  {
+   "id": "c4-why",
+   "type": "region",
+   "start": 348.872,
+   "end": 360.504,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     8.1526,
+     49.7073
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      8.1526,
+      49.7073
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 3.88,
+     "center": [
+      8.0144,
+      49.6472
+     ],
+     "widthKm": 604.1
+    },
+    {
+     "t": 7.75,
+     "center": [
+      7.8763,
+      49.5872
+     ],
+     "widthKm": 521.4
+    },
+    {
+     "t": 11.63,
+     "center": [
+      7.7381,
+      49.5271
+     ],
+     "widthKm": 450.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+08:00",
+   "clockLabel": "WHY NOT STOP MORE?",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      8.68,
+      50.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "FRANKFURT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      5.44025,
+      50.41646
+     ],
+     "text": "ONE INTERCEPTOR PER WARHEAD",
+     "color": "#FFD23F",
+     "t": 1.68
+    },
+    {
+     "at": [
+      5.30925,
+      50.06763
+     ],
+     "text": "MORE WARHEADS: CHEAPER THAN DECOYS",
+     "color": "#FF3B3B",
+     "t": 6.94
+    }
+   ]
+  },
+  {
+   "id": "c4-ramstein",
+   "type": "city",
+   "start": 360.504,
+   "end": 367.096,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4325
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4325
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 3.3,
+     "center": [
+      7.6,
+      49.4312
+     ],
+     "widthKm": 9.2
+    },
+    {
+     "t": 6.59,
+     "center": [
+      7.6,
+      49.4298
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "MINUTE EIGHT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57573,
+      49.44436
+     ],
+     "text": "SHIELD COMMAND",
+     "color": "#6EA8FF",
+     "t": 4.69
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "NATO'S OWN ACCOUNT",
+     "color": "#FFFFFF",
+     "t": 2.5
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-glider",
+   "type": "globe",
+   "start": 367.096,
+   "end": 381.081,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 52.0,
+     "lon": 55.0,
+     "scale": 298
+    },
+    {
+     "t": 4.66,
+     "lat": 53.333,
+     "lon": 23.333,
+     "scale": 298
+    },
+    {
+     "t": 9.32,
+     "lat": 54.667,
+     "lon": -8.333,
+     "scale": 298
+    },
+    {
+     "t": 13.99,
+     "lat": 56.0,
+     "lon": -40.0,
+     "scale": 298
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 367.396,
+     "t1": 401.081,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SOUTHERN URALS (SIM)",
+     "t": 367.096
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 372.143
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 64.35,
+   "caption": "Radars see a hypersonic glider late: one try, by CRS."
+  },
+  {
+   "id": "c4-alaska",
+   "type": "region",
+   "start": 381.081,
+   "end": 385.05,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -153.8968,
+     61.2973
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -153.8968,
+      61.2973
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 3.97,
+     "center": [
+      -149.7984,
+      63.0991
+     ],
+     "widthKm": 2300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "THE ONE ATTEMPT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY, ALASKA"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -145.7,
+       64.0
+      ],
+      [
+       -151.84761,
+       67.6036
+      ]
+     ],
+     "t0": 0.5,
+     "t1": 4.97,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "size": 22,
+     "wake": true,
+     "label": "INTERCEPTOR",
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -157.17553,
+      61.92793
+     ],
+     "text": "ONE ATTEMPT",
+     "color": "#6EA8FF",
+     "t": 1.73
+    }
+   ]
+  },
+  {
+   "id": "c4-fail",
+   "type": "globe",
+   "start": 385.05,
+   "end": 390.981,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 60.0,
+     "lon": -150.0,
+     "scale": 289
+    },
+    {
+     "t": 2.97,
+     "lat": 55.0,
+     "lon": -120.0,
+     "scale": 302
+    },
+    {
+     "t": 5.93,
+     "lat": 50.0,
+     "lon": -90.0,
+     "scale": 315
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 365.05,
+     "t1": 395.981,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY",
+     "t": 385.05
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 385.35
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 101.16,
+   "caption": "A defence that fails once has no second shot."
+  },
+  {
+   "id": "c4-time",
+   "type": "globe",
+   "start": 390.981,
+   "end": 398.985,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 50.0,
+     "lon": -90.0,
+     "scale": 315
+    },
+    {
+     "t": 4.0,
+     "lat": 46.0,
+     "lon": -80.0,
+     "scale": 324
+    },
+    {
+     "t": 8.0,
+     "lat": 42.0,
+     "lon": -70.0,
+     "scale": 332
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 360.981,
+     "t1": 399.985,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 390.981
+    }
+   ],
+   "labels": null,
+   "clock": "T+35:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 39.73,
+   "caption": "Forty point three minutes: the engine's own estimate, not an Avangard test figure."
+  },
+  {
+   "id": "c4-norfolk",
+   "type": "city",
+   "start": 398.985,
+   "end": 404.585,
+   "tag": "SIMULATION",
+   "city": "norfolk",
+   "view": {
+    "center": [
+     -76.31,
+     36.9415
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    -76.31,
+    36.946
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -76.31,
+      36.9415
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.8,
+     "center": [
+      -76.31,
+      36.9402
+     ],
+     "widthKm": 9.2
+    },
+    {
+     "t": 5.6,
+     "center": [
+      -76.31,
+      36.9388
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+40:18",
+   "clockLabel": "GLIDER IMPACT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -76.32978,
+      36.95336
+     ],
+     "text": "NAVAL STATION NORFOLK",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -76.29202,
+      36.93712
+     ],
+     "text": "40.3 MINUTES",
+     "color": "#FF3B3B",
+     "t": 1.4
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-all",
+   "type": "region",
+   "start": 404.585,
+   "end": 410.943,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -38.202,
+     57.925
+    ],
+    "widthKm": 12546.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 12546.0
+    },
+    {
+     "t": 3.18,
+     "center": [
+      -24.4124,
+      57.925
+     ],
+     "widthKm": 11645.2
+    },
+    {
+     "t": 6.36,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 10809.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+40:18",
+   "clockLabel": "ALL THREE LANDED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIAULIAI: 3.1 MIN"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN: 8.2",
+     "t": 2.0
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK: 40.3",
+     "t": 4.0
+    }
+   ]
+  },
+  {
+   "id": "c5-card",
+   "type": "chapter",
+   "start": 410.943,
+   "end": 414.643,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 05",
+   "title": "One warhead, ring by ring"
+  },
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 414.643,
+   "end": 425.976,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4316
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4316
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 3.78,
+     "center": [
+      7.6,
+      49.4304
+     ],
+     "widthKm": 8.3
+    },
+    {
+     "t": 7.56,
+     "center": [
+      7.6,
+      49.4292
+     ],
+     "widthKm": 11.5
+    },
+    {
+     "t": 11.33,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 2.69,
+     "angle": 300
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57573,
+      49.44346
+     ],
+     "text": "ONE 10 KT AIRBURST",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "FIREBALL: 150 M",
+     "color": "#FFFFFF",
+     "t": 3.25
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 425.976,
+   "end": 432.848,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4289
+    ],
+    "widthKm": 12.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4289
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 3.44,
+     "center": [
+      7.6,
+      49.4284
+     ],
+     "widthKm": 9.8
+    },
+    {
+     "t": 6.87,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 1.77,
+     "angle": 20
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.5757,
+      49.44381
+     ],
+     "text": "20 PSI: 300 M",
+     "color": "#FF7A1A",
+     "t": 0.39
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "CONCRETE FAILS",
+     "color": "#FFFFFF",
+     "t": 4.05
+    }
+   ]
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 432.848,
+   "end": 444.817,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 9.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 3.99,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 10.9
+    },
+    {
+     "t": 7.98,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 13.2
+    },
+    {
+     "t": 11.97,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.15,
+     "angle": 80
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56661,
+      49.44579
+     ],
+     "text": "5 PSI: 1.5 KM",
+     "color": "#FF3B3B",
+     "t": 1.32
+    },
+    {
+     "at": [
+      7.63868,
+      49.42146
+     ],
+     "text": "ABOUT 6.7 SQ KM",
+     "color": "#FFD23F",
+     "t": 8.26
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 444.817,
+   "end": 454.489,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 10.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 10.0
+    },
+    {
+     "t": 4.84,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 13.0
+    },
+    {
+     "t": 9.67,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 3.63,
+     "angle": 150
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56355,
+      49.44776
+     ],
+     "text": "3RD-DEGREE BURNS: 1.6 KM",
+     "color": "#F2B01E",
+     "t": 6.29
+    }
+   ]
+  },
+  {
+   "id": "c5-1psi",
+   "type": "city",
+   "start": 454.489,
+   "end": 464.217,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 4.86,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 17.5
+    },
+    {
+     "t": 9.73,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 22.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 0.05,
+     "angle": 150
+    },
+    {
+     "km": 3.949,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": 1.44,
+     "angle": 200
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.55137,
+      49.45476
+     ],
+     "text": "1 PSI: 4 KM, WINDOWS BREAK",
+     "color": "#3ED6C8",
+     "t": 3.85
+    }
+   ]
+  },
+  {
+   "id": "c5-fallout",
+   "type": "region",
+   "start": 464.217,
+   "end": 476.12,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     7.8763,
+     49.437
+    ],
+    "widthKm": 450.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.8763,
+      49.437
+     ],
+     "widthKm": 450.0
+    },
+    {
+     "t": 3.97,
+     "center": [
+      7.7842,
+      49.437
+     ],
+     "widthKm": 567.0
+    },
+    {
+     "t": 7.94,
+     "center": [
+      7.6921,
+      49.437
+     ],
+     "widthKm": 714.3
+    },
+    {
+     "t": 11.9,
+     "center": [
+      7.6,
+      49.437
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      8.68,
+      50.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "FRANKFURT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      7.04743,
+      49.68925
+     ],
+     "text": "LITTLE LOCAL FALLOUT",
+     "color": "#FFD23F",
+     "t": 1.47
+    },
+    {
+     "at": [
+      6.35673,
+      49.88745
+     ],
+     "text": "NO DEATH TOLL: NO STUDY",
+     "color": "#FFFFFF",
+     "t": 6.95
+    }
+   ]
+  },
+  {
+   "id": "c6-card",
+   "type": "chapter",
+   "start": 476.12,
+   "end": 479.82,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 06",
+   "title": "The day after"
+  },
+  {
+   "id": "c6-list",
+   "type": "region",
+   "start": 479.82,
+   "end": 489.966,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     14.91,
+     52.927
+    ],
+    "widthKm": 2579.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      14.91,
+      52.927
+     ],
+     "widthKm": 2579.0
+    },
+    {
+     "t": 5.07,
+     "center": [
+      17.407,
+      52.927
+     ],
+     "widthKm": 2393.9
+    },
+    {
+     "t": 10.15,
+     "center": [
+      14.91,
+      52.927
+     ],
+     "widthKm": 2222.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIAULIAI: THROUGH",
+     "t": 8.27
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      4.28461,
+      50.87844
+     ],
+     "text": "2 STOPPED OVER GERMANY",
+     "color": "#3ED6C8",
+     "t": 4.92
+    }
+   ]
+  },
+  {
+   "id": "c6-through",
+   "type": "globe",
+   "start": 489.966,
+   "end": 493.52,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 42.0,
+     "lon": -50.0,
+     "scale": 298
+    },
+    {
+     "t": 3.55,
+     "lat": 40.0,
+     "lon": -70.0,
+     "scale": 332
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK: THROUGH",
+     "t": 489.966
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0
+  },
+  {
+   "id": "c6-ram-dark",
+   "type": "region",
+   "start": 493.52,
+   "end": 502.832,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     8.4289,
+     49.7073
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      8.4289,
+      49.7073
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 4.66,
+     "center": [
+      8.0835,
+      49.5947
+     ],
+     "widthKm": 734.8
+    },
+    {
+     "t": 9.31,
+     "center": [
+      7.7381,
+      49.4821
+     ],
+     "widthKm": 600.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "RAMSTEIN: DARK"
+    },
+    {
+     "at": [
+      8.68,
+      50.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "FRANKFURT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      5.66602,
+      50.20277
+     ],
+     "text": "COMMAND SITE FOR THE SHIELD",
+     "color": "#6EA8FF",
+     "t": 4.21
+    }
+   ]
+  },
+  {
+   "id": "c6-sites",
+   "type": "region",
+   "start": 502.832,
+   "end": 515.064,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     24.161,
+     46.957
+    ],
+    "widthKm": 6119.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.161,
+      46.957
+     ],
+     "widthKm": 6119.0
+    },
+    {
+     "t": 4.08,
+     "center": [
+      29.5252,
+      46.957
+     ],
+     "widthKm": 5822.5
+    },
+    {
+     "t": 8.15,
+     "center": [
+      24.161,
+      46.957
+     ],
+     "widthKm": 5540.4
+    },
+    {
+     "t": 12.23,
+     "center": [
+      29.018,
+      46.957
+     ],
+     "widthKm": 5272.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "RAMSTEIN: DARK"
+    },
+    {
+     "at": [
+      37.8,
+      38.35
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "KURECIK: RADAR",
+     "t": 1.46
+    },
+    {
+     "at": [
+      24.1,
+      44.1
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "DEVESELU",
+     "t": 3.78
+    },
+    {
+     "at": [
+      17.1,
+      54.48
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "REDZIKOWO",
+     "t": 5.12
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.34867,
+      57.37632
+     ],
+     "text": "UNTOUCHED, BUT UNLINKED",
+     "color": "#FFD23F",
+     "t": 7.32
+    }
+   ]
+  },
+  {
+   "id": "c6-greely",
+   "type": "region",
+   "start": 515.064,
+   "end": 521.81,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -151.8476,
+     62.1982
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -151.8476,
+      62.1982
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 3.37,
+     "center": [
+      -150.3107,
+      62.4235
+     ],
+     "widthKm": 1816.6
+    },
+    {
+     "t": 6.75,
+     "center": [
+      -148.7738,
+      62.6487
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY, ALASKA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -153.41796,
+      65.61323
+     ],
+     "text": "44 INTERCEPTORS IN ALL",
+     "color": "#6EA8FF",
+     "t": 3.14
+    }
+   ]
+  },
+  {
+   "id": "c6-one-shot",
+   "type": "region",
+   "start": 521.81,
+   "end": 536.777,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -129.275,
+     49.989
+    ],
+    "widthKm": 11785.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 11785.0
+    },
+    {
+     "t": 4.99,
+     "center": [
+      -118.3075,
+      49.989
+     ],
+     "widthKm": 11213.8
+    },
+    {
+     "t": 9.98,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 10670.2
+    },
+    {
+     "t": 14.97,
+     "center": [
+      -119.3449,
+      49.989
+     ],
+     "widthKm": 10153.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY"
+    },
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "VANDENBERG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -132.0,
+      50.0
+     ],
+     "text": "ONE SHOT, AT ONE GLIDER",
+     "color": "#FFD23F",
+     "t": 2.34
+    },
+    {
+     "at": [
+      -132.0,
+      46.5
+     ],
+     "text": "THE REST: UNTOUCHED",
+     "color": "#3ED6C8",
+     "t": 5.2
+    },
+    {
+     "at": [
+      -132.0,
+      43.0
+     ],
+     "text": "ONLY ONE TRY (CRS)",
+     "color": "#FFFFFF",
+     "t": 10.28
+    }
+   ]
+  },
+  {
+   "id": "c6-stock",
+   "type": "region",
+   "start": 536.777,
+   "end": 551.186,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     42.0,
+     33.0
+    ],
+    "widthKm": 2900.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      42.0,
+      33.0
+     ],
+     "widthKm": 2900.0
+    },
+    {
+     "t": 4.8,
+     "center": [
+      44.7477,
+      32.3333
+     ],
+     "widthKm": 2796.3
+    },
+    {
+     "t": 9.61,
+     "center": [
+      43.3333,
+      31.6667
+     ],
+     "widthKm": 2696.4
+    },
+    {
+     "t": 14.41,
+     "center": [
+      45.9074,
+      31.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "364",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "376",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "2026",
+   "clockLabel": "BEFORE THE SIMULATION",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      38.00827,
+      36.13851
+     ],
+     "text": "THE STOCKROOM",
+     "color": "#FFD23F",
+     "t": 1.53
+    },
+    {
+     "at": [
+      37.0,
+      35.7
+     ],
+     "text": "ALREADY THIN",
+     "color": "#FFFFFF",
+     "t": 7.53
+    },
+    {
+     "at": [
+      37.0,
+      33.9
+     ],
+     "text": "THE IRAN WAR, 2026",
+     "color": "#FFD23F",
+     "t": 12.11
+    }
+   ]
+  },
+  {
+   "id": "c6-patriot",
+   "type": "isotype",
+   "start": 551.186,
+   "end": 555.097,
+   "tag": "REAL DATA",
+   "headline": "PATRIOT STOCK USED, IRAN WAR 2026",
+   "label": "USED",
+   "total": 100,
+   "filled": 65,
+   "per": "percent",
+   "color": "#6EA8FF",
+   "cols": 20,
+   "sub": "about two thirds, a CSIS estimate",
+   "source": "CSIS; Military Times, 2026-07-30"
+  },
+  {
+   "id": "c6-thaad",
+   "type": "region",
+   "start": 555.097,
+   "end": 565.097,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     46.0,
+     30.0
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      46.0,
+      30.0
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 5.0,
+     "center": [
+      49.3648,
+      30.5
+     ],
+     "widthKm": 3240.4
+    },
+    {
+     "t": 10.0,
+     "center": [
+      48.0,
+      31.0
+     ],
+     "widthKm": 3500.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "364",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "376",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "2026",
+   "clockLabel": "IRAN WAR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      37.75523,
+      35.92905
+     ],
+     "text": "THAAD STOCKS: DOWN A THIRD TO HALF",
+     "color": "#F2B01E",
+     "t": 0.78
+    },
+    {
+     "at": [
+      37.0,
+      35.7
+     ],
+     "text": "PENTAGON: NOT CONFIRMED",
+     "color": "#FFD23F",
+     "t": 5.69
+    }
+   ]
+  },
+  {
+   "id": "c6-shelves",
+   "type": "region",
+   "start": 565.097,
+   "end": 574.35,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     14.91,
+     52.927
+    ],
+    "widthKm": 2579.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      14.91,
+      52.927
+     ],
+     "widthKm": 2579.0
+    },
+    {
+     "t": 4.63,
+     "center": [
+      17.407,
+      52.927
+     ],
+     "widthKm": 2393.9
+    },
+    {
+     "t": 9.25,
+     "center": [
+      14.91,
+      52.927
+     ],
+     "widthKm": 2222.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "OUR COUNT",
+   "clockLabel": "SIMULATION CHOICE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      21.0,
+      54.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KALININGRAD"
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SIAULIAI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.31746,
+      54.18229
+     ],
+     "text": "PATRIOT: THE ISKANDER",
+     "color": "#6EA8FF",
+     "t": 3.72
+    },
+    {
+     "at": [
+      5.61224,
+      48.53555
+     ],
+     "text": "SM-3: THE ORESHNIK WARHEADS",
+     "color": "#6EA8FF",
+     "t": 5.71
+    }
+   ]
+  },
+  {
+   "id": "c6-gbi",
+   "type": "region",
+   "start": 574.35,
+   "end": 585.745,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -129.275,
+     49.989
+    ],
+    "widthKm": 11785.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 11785.0
+    },
+    {
+     "t": 3.8,
+     "center": [
+      -118.3075,
+      49.989
+     ],
+     "widthKm": 11213.8
+    },
+    {
+     "t": 7.6,
+     "center": [
+      -129.275,
+      49.989
+     ],
+     "widthKm": 10670.2
+    },
+    {
+     "t": 11.39,
+     "center": [
+      -119.3449,
+      49.989
+     ],
+     "widthKm": 10153.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "OUR COUNT",
+   "clockLabel": "SIMULATION CHOICE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -132.0,
+      50.0
+     ],
+     "text": "GROUND-BASED: THE GLIDER",
+     "color": "#6EA8FF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -132.0,
+      46.5
+     ],
+     "text": "OUR COUNT: 6 SM-3, 1 GBI",
+     "color": "#FFD23F",
+     "t": 3.8
+    }
+   ],
+   "caption": "A simulation choice, not a record."
+  },
+  {
+   "id": "c6-three",
+   "type": "region",
+   "start": 585.745,
+   "end": 595.978,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     48.0,
+     30.0
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      48.0,
+      30.0
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 3.41,
+     "center": [
+      48.7505,
+      30.3333
+     ],
+     "widthKm": 2860.3
+    },
+    {
+     "t": 6.82,
+     "center": [
+      45.3333,
+      30.6667
+     ],
+     "widthKm": 2727.0
+    },
+    {
+     "t": 10.23,
+     "center": [
+      45.9074,
+      31.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "364",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "376",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "2025 AND 2026",
+   "clockLabel": "IRAN WARS",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      37.39487,
+      35.92905
+     ],
+     "text": "PATRIOT",
+     "color": "#6EA8FF",
+     "t": 5.26
+    },
+    {
+     "at": [
+      36.5,
+      35.3
+     ],
+     "text": "THAAD",
+     "color": "#6EA8FF",
+     "t": 6.35
+    },
+    {
+     "at": [
+      37.14027,
+      33.6
+     ],
+     "text": "STANDARD MISSILE 3",
+     "color": "#6EA8FF",
+     "t": 7.88
+    }
+   ]
+  },
+  {
+   "id": "c6-three-years",
+   "type": "number",
+   "start": 595.978,
+   "end": 601.878,
+   "tag": "REAL DATA",
+   "value": "3 YEARS",
+   "label": "AT LEAST, TO REBUILD",
+   "sub": "CSIS",
+   "color": "#F2B01E",
+   "countTo": 3,
+   "suffix": " YEARS",
+   "source": "CSIS; Military Times, 2026-07-30"
+  },
+  {
+   "id": "c6-59b",
+   "type": "globe",
+   "start": 601.878,
+   "end": 609.682,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 38.0,
+     "lon": -100.0,
+     "scale": 525
+    },
+    {
+     "t": 3.9,
+     "lat": 42.0,
+     "lon": -75.0,
+     "scale": 534
+    },
+    {
+     "t": 7.8,
+     "lat": 46.0,
+     "lon": -50.0,
+     "scale": 542
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "markers": [
+    {
+     "at": [
+      -100.0,
+      40.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "UNITED STATES",
+     "t": 0.3
+    }
+   ],
+   "caption": "A Patriot missile contract worth up to about $59 billion, through fiscal 2032."
+  },
+  {
+   "id": "c6-price",
+   "type": "region",
+   "start": 609.682,
+   "end": 627.15,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -30.0,
+     45.0
+    ],
+    "widthKm": 9000.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -30.0,
+      45.0
+     ],
+     "widthKm": 9000.0
+    },
+    {
+     "t": 4.37,
+     "center": [
+      -30.0486,
+      44.5
+     ],
+     "widthKm": 8451.9
+    },
+    {
+     "t": 8.73,
+     "center": [
+      -45.0,
+      44.0
+     ],
+     "widthKm": 7937.3
+    },
+    {
+     "t": 13.1,
+     "center": [
+      -46.0383,
+      43.5
+     ],
+     "widthKm": 7453.9
+    },
+    {
+     "t": 17.47,
+     "center": [
+      -60.0,
+      43.0
+     ],
+     "widthKm": 7000.0
+    }
+   ],
+   "source": "CSIS; Military Times, 2026-07-30",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "REAL FIGURES",
+   "clockLabel": "THE PRICE",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -71.56347,
+      36.0
+     ],
+     "text": "THE PRICE, IN REAL FIGURES",
+     "color": "#FFD23F",
+     "t": 1.91
+    },
+    {
+     "at": [
+      -71.56347,
+      32.0
+     ],
+     "text": "PATRIOT: ABOUT $4 MILLION",
+     "color": "#6EA8FF",
+     "t": 7.13
+    },
+    {
+     "at": [
+      -73.80645,
+      29.16554
+     ],
+     "text": "STANDARD MISSILE 3: ABOUT $12.5 MILLION",
+     "color": "#6EA8FF",
+     "t": 12.77
+    }
+   ]
+  },
+  {
+   "id": "c6-golden",
+   "type": "globe",
+   "start": 627.15,
+   "end": 633.55,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 38.0,
+     "lon": -100.0,
+     "scale": 525
+    },
+    {
+     "t": 3.2,
+     "lat": 41.5,
+     "lon": -80.0,
+     "scale": 542
+    },
+    {
+     "t": 6.4,
+     "lat": 45.0,
+     "lon": -60.0,
+     "scale": 560
+    }
+   ],
+   "source": "Congressional Budget Office, 2026-05-12",
+   "markers": [
+    {
+     "at": [
+      -100.0,
+      40.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "UNITED STATES",
+     "t": 0.3
+    }
+   ],
+   "caption": "The proposed Golden Dome shield, as the CBO priced one version."
+  },
+  {
+   "id": "c6-12t",
+   "type": "number",
+   "start": 633.55,
+   "end": 637.09,
+   "tag": "REAL DATA",
+   "value": "$1.2 TRILLION",
+   "label": "CBO, ONE ILLUSTRATIVE VERSION",
+   "sub": "over 20 years",
+   "color": "#F2B01E",
+   "source": "Congressional Budget Office, 2026-05-12"
+  },
+  {
+   "id": "c6-nodeploy",
+   "type": "globe",
+   "start": 637.09,
+   "end": 641.25,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 45.0,
+     "lon": -60.0,
+     "scale": 560
+    },
+    {
+     "t": 4.16,
+     "lat": 30.0,
+     "lon": -100.0,
+     "scale": 595
+    }
+   ],
+   "source": "Congressional Budget Office, 2026-05-12",
+   "markers": [
+    {
+     "at": [
+      -100.0,
+      40.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "UNITED STATES"
+    }
+   ],
+   "caption": "Its space-based interceptors have never been fielded."
+  },
+  {
+   "id": "c6-answer",
+   "type": "region",
+   "start": 641.25,
+   "end": 648.482,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -38.202,
+     57.925
+    ],
+    "widthKm": 12546.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 12546.0
+    },
+    {
+     "t": 3.62,
+     "center": [
+      -24.4124,
+      57.925
+     ],
+     "widthKm": 11645.2
+    },
+    {
+     "t": 7.23,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 10809.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "THE ANSWER",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIAULIAI: THROUGH"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN: 2 OF 6 STOPPED",
+     "t": 3.94
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK: THROUGH",
+     "t": 4.3
+    }
+   ]
+  },
+  {
+   "id": "c6-thin",
+   "type": "globe",
+   "start": 648.482,
+   "end": 652.155,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 42.0,
+     "lon": -40.0,
+     "scale": 525
+    },
+    {
+     "t": 3.67,
+     "lat": 46.0,
+     "lon": 10.0,
+     "scale": 542
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN",
+     "t": 0.5
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIAULIAI",
+     "t": 1.0
+    }
+   ],
+   "caption": "Some stopped. The stocks were already thin.",
+   "clock": "THE ANSWER",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0
+  },
+  {
+   "id": "c6-last",
+   "type": "globe",
+   "start": 652.155,
+   "end": 657.505,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 46.0,
+     "lon": 10.0,
+     "scale": 542
+    },
+    {
+     "t": 2.68,
+     "lat": 43.0,
+     "lon": -20.0,
+     "scale": 534
+    },
+    {
+     "t": 5.35,
+     "lat": 40.0,
+     "lon": -50.0,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 1.5
+    }
+   ],
+   "caption": "The shield is thinner than it looks, and the rebuild takes years.",
+   "clock": "THE ANSWER",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0
+  },
+  {
+   "id": "end",
+   "type": "endslate",
+   "start": 657.505,
+   "end": 672.6,
+   "tag": "",
+   "title": "Next scenario",
+   "line": "The Cuban Missile Crisis, hour by hour, with today's missiles."
+  }
+ ],
+ "narration": "episodes/033-missile-defence-iskander-oreshnik-hypersonic/narration.wav"
+}
