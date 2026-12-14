@@ -30,7 +30,7 @@ jobs:
           if has social.yml; then gh workflow run social.yml -R "$R" && echo "-> social"; fi              # every tick
           if has monitor.yml && [ "$M" -lt 30 ]; then gh workflow run monitor.yml -R "$R" && echo "-> monitor"; fi   # hourly
           if has produce.yml && { [ "$H" = "05" ] || [ "$H" = "17" ]; } && [ "$M" -lt 30 ]; then
-            gh workflow run produce.yml -R "$R" && echo "-> produce"
+            gh workflow run produce.yml -R "$R" -f from_tick=true && echo "-> produce"
           fi
           if [ "$H" = "23" ] && [ "$M" -ge 30 ]; then gh workflow run snapshot.yml -R "$R" && echo "-> snapshot"; fi   # daily
           if [ "$DOW" = "7" ] && [ "$H" = "20" ] && [ "$M" -lt 30 ]; then gh workflow run growth.yml -R "$R" && echo "-> growth"; fi   # weekly, Monday 09:00 NZDT

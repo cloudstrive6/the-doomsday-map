@@ -25,6 +25,19 @@ def classify(lines, rc):
     return 1
 
 
+def result_text(lines):
+    """The text of the final result event, for recording the reset time of a confirmed limit."""
+    last = {}
+    for line in lines:
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(event, dict) and event.get("type") == "result":
+            last = event
+    return str(last.get("result", "")) + " " + str(last.get("errors", ""))
+
+
 def read(path):
     return Path(path).read_text(encoding="utf-8")
 
@@ -144,8 +157,12 @@ verbatim with scores and evidence. Images in order:
 
 if __name__ == "__main__":
     if sys.argv[1] == "classify":
-        rc = classify(read(sys.argv[2]).splitlines(), int(sys.argv[3]))
+        lines = read(sys.argv[2]).splitlines()
+        rc = classify(lines, int(sys.argv[3]))
         if rc == 75:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))      # python -I drops the script directory
+            import cooldown
+            cooldown.start(result_text(lines))     # no Claude until the window reopens; committed by the save step
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 print("quota=true", file=f)
             print("::warning::Claude subscription exhausted. Requesting isolated fallback.")
