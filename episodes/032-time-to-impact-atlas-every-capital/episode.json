@@ -1,0 +1,11946 @@
+{
+ "slug": "032-time-to-impact-atlas-every-capital",
+ "fps": 60,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 684.44,
+ "banner": {
+  "start": 0.0,
+  "end": 3.4
+ },
+ "musicPlan": [
+  {
+   "src": "bed_tense.mp3",
+   "from": 0,
+   "to": 46.878,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  },
+  {
+   "src": "bed.mp3",
+   "from": 44.878,
+   "to": 160.509,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 158.509,
+   "to": 223.14,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  },
+  {
+   "src": "bed.mp3",
+   "from": 221.14,
+   "to": 329.085,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 327.085,
+   "to": 684.44,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  }
+ ],
+ "sfxPlan": [
+  {
+   "src": "impact.mp3",
+   "t": 46.028,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 86.667,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 159.659,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 222.29,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 328.23499999999996,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 533.093,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 601.645,
+   "gain_db": -9
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 314.742,
+   "gain_db": -14
+  },
+  {
+   "src": "boom.mp3",
+   "t": 2.4,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 536.84,
+   "gain_db": -4
+  }
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated.",
+ "shots": [
+  {
+   "id": "open-run",
+   "type": "region",
+   "start": 0.0,
+   "end": 2.2,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -77.0365,
+     39.3481
+    ],
+    "widthKm": 400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      39.3481
+     ],
+     "widthKm": 400.0
+    },
+    {
+     "t": 1.1,
+     "center": [
+      -77.0365,
+      39.168
+     ],
+     "widthKm": 350.0
+    },
+    {
+     "t": 2.2,
+     "center": [
+      -77.0365,
+      38.9878
+     ],
+     "widthKm": 300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "02:33",
+   "clockLabel": "WASHINGTON, LOCAL",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -77.44049,
+       40.83464
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0.05,
+     "t1": 2.15,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 28,
+     "wake": true,
+     "t": 0.07
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -76.61,
+      39.29
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6
+    },
+    {
+     "at": [
+      -76.49,
+      38.98
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -76.76808,
+      38.94406
+     ],
+     "text": "WASHINGTON",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      -76.35834,
+      39.33636
+     ],
+     "text": "BALTIMORE",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -76.23945,
+      39.02636
+     ],
+     "text": "ANNAPOLIS",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "open-flash",
+   "type": "city",
+   "start": 2.2,
+   "end": 6.1,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 30.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 1.95,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 26.0
+    },
+    {
+     "t": 3.9,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 22.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.11709,
+      38.93218
+     ],
+     "text": "GOVERNMENT DISTRICT",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -76.96147,
+      38.85716
+     ],
+     "text": "ONE WARHEAD",
+     "color": "#FF3B3B",
+     "t": 1.4
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "open-coast",
+   "type": "region",
+   "start": 6.1,
+   "end": 9.9,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.658,
+     37.874
+    ],
+    "widthKm": 845.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.658,
+      37.874
+     ],
+     "widthKm": 845.0
+    },
+    {
+     "t": 1.27,
+     "center": [
+      -76.2847,
+      38.1763
+     ],
+     "widthKm": 1066.7
+    },
+    {
+     "t": 2.53,
+     "center": [
+      -75.9113,
+      38.4787
+     ],
+     "widthKm": 1288.3
+    },
+    {
+     "t": 3.8,
+     "center": [
+      -75.538,
+      38.781
+     ],
+     "widthKm": 1510.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "840",
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -76.29,
+      36.85
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "t": 1.5
+    },
+    {
+     "at": [
+      -74.0,
+      40.7
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 2.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -76.40076,
+      39.0075
+     ],
+     "text": "WASHINGTON",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      -75.7972,
+      36.9598
+     ],
+     "text": "NORFOLK",
+     "color": "#FFFFFF",
+     "t": 1.5
+    },
+    {
+     "at": [
+      -73.77741,
+      39.54402
+     ],
+     "text": "NEW YORK",
+     "color": "#FFFFFF",
+     "t": 2.3
+    }
+   ],
+   "clock": "T+33:22",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1
+  },
+  {
+   "id": "open-globe",
+   "type": "globe",
+   "start": 9.9,
+   "end": 13.582,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 42,
+     "lon": -70,
+     "scale": 578
+    },
+    {
+     "t": 1.8,
+     "lat": 52,
+     "lon": 20,
+     "scale": 542
+    },
+    {
+     "t": 3.68,
+     "lat": 46,
+     "lon": 85,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": 0.2,
+     "t1": 3.58,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "INNER MONGOLIA",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "clock": "T+33:26",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1
+  },
+  {
+   "id": "open-bursts",
+   "type": "city",
+   "start": 13.582,
+   "end": 19.951,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8941
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8941
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.13,
+     "center": [
+      -77.0365,
+      38.8929
+     ],
+     "widthKm": 9.3
+    },
+    {
+     "t": 4.25,
+     "center": [
+      -77.0365,
+      38.8917
+     ],
+     "widthKm": 12.7
+    },
+    {
+     "t": 6.37,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:29",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.06188,
+      38.90596
+     ],
+     "text": "02:33 IN THE MORNING",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -77.00949,
+      38.88329
+     ],
+     "text": "ONE WARHEAD",
+     "color": "#FF3B3B",
+     "t": 3.05
+    },
+    {
+     "at": [
+      -77.06351,
+      38.90596
+     ],
+     "text": "GOVERNMENT DISTRICT",
+     "color": "#FFFFFF",
+     "t": 4.67
+    }
+   ]
+  },
+  {
+   "id": "open-notreal",
+   "type": "region",
+   "start": 19.951,
+   "end": 25.591,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -92.0,
+     40.0
+    ],
+    "widthKm": 5200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -92.0,
+      40.0
+     ],
+     "widthKm": 5200.0
+    },
+    {
+     "t": 1.88,
+     "center": [
+      -90.0,
+      40.1667
+     ],
+     "widthKm": 5600.0
+    },
+    {
+     "t": 3.76,
+     "center": [
+      -88.0,
+      40.3333
+     ],
+     "widthKm": 6000.0
+    },
+    {
+     "t": 5.64,
+     "center": [
+      -86.0,
+      40.5
+     ],
+     "widthKm": 6400.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "840",
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+33:36",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHICAGO"
+    },
+    {
+     "at": [
+      -104.99,
+      39.74
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "DENVER"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -103.0,
+      33.0
+     ],
+     "text": "SIMULATION",
+     "color": "#FF3B3B",
+     "t": 0.7
+    },
+    {
+     "at": [
+      -103.0,
+      30.0
+     ],
+     "text": "BUILT FROM PUBLISHED NUMBERS",
+     "color": "#FFFFFF",
+     "t": 1.38
+    },
+    {
+     "at": [
+      -101.0,
+      46.5
+     ],
+     "text": "IT HAS NOT HAPPENED",
+     "color": "#FFD23F",
+     "t": 4.32
+    }
+   ]
+  },
+  {
+   "id": "open-launch",
+   "type": "region",
+   "start": 25.591,
+   "end": 31.791,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     104.0,
+     42.0
+    ],
+    "widthKm": 2600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      104.0,
+      42.0
+     ],
+     "widthKm": 2600.0
+    },
+    {
+     "t": 2.07,
+     "center": [
+      104.6667,
+      41.5
+     ],
+     "widthKm": 2233.3
+    },
+    {
+     "t": 4.13,
+     "center": [
+      105.3333,
+      41.0
+     ],
+     "widthKm": 1866.7
+    },
+    {
+     "t": 6.2,
+     "center": [
+      106.0,
+      40.5
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "496",
+     "text": "MONGOLIA",
+     "color": "#8FA0B5"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "LAUNCH DETECTED",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       105.7,
+       39.8
+      ],
+      [
+       106.40155,
+       44.48468
+      ]
+     ],
+     "t0": 2.02,
+     "t1": 6.2,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 2.02
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI SILO FIELD (SIM)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      104.44236,
+      43.46453
+     ],
+     "text": "INNER MONGOLIA",
+     "color": "#F2B01E",
+     "t": 4.26
+    },
+    {
+     "at": [
+      99.08906,
+      37.53547
+     ],
+     "text": "33 MINUTES EARLIER",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "open-polar",
+   "type": "globe",
+   "start": 31.791,
+   "end": 37.491,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": 110,
+     "scale": 578
+    },
+    {
+     "t": 2.8,
+     "lat": 74,
+     "lon": 40,
+     "scale": 525
+    },
+    {
+     "t": 5.7,
+     "lat": 70,
+     "lon": -40,
+     "scale": 508
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": 0.2,
+     "t1": 5.5,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON",
+     "t": 2.5
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 252.63
+  },
+  {
+   "id": "open-approach",
+   "type": "region",
+   "start": 37.491,
+   "end": 41.791,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -87.158,
+     55.993
+    ],
+    "widthKm": 13123.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -87.158,
+      55.993
+     ],
+     "widthKm": 13123.0
+    },
+    {
+     "t": 2.15,
+     "center": [
+      -85.8035,
+      51.621
+     ],
+     "widthKm": 9275.5
+    },
+    {
+     "t": 4.3,
+     "center": [
+      -84.449,
+      47.249
+     ],
+     "widthKm": 5428.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "840",
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+24:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 95.35,
+   "ships": [
+    {
+     "path": [
+      [
+       -112.0,
+       71.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.3,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "WARHEAD",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "OTTAWA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -112.46336,
+      36.52136
+     ],
+     "text": "THE CITY IS ASLEEP",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "open-minutes",
+   "type": "city",
+   "start": 41.791,
+   "end": 45.878,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 34.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 34.0
+    },
+    {
+     "t": 2.04,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 25.0
+    },
+    {
+     "t": 4.09,
+     "center": [
+      -77.0365,
+      38.8923
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "T+30:50",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 36.21,
+   "labels": [
+    {
+     "at": [
+      -77.10852,
+      38.92392
+     ],
+     "text": "HOW MANY OF THE 33 MINUTES?",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      -76.96448,
+      38.86068
+     ],
+     "text": "ALMOST NO TIME TO DECIDE",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c1-card",
+   "type": "chapter",
+   "start": 45.878,
+   "end": 49.578,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 01",
+   "title": "The midnight test"
+  },
+  {
+   "id": "c1-vand",
+   "type": "region",
+   "start": 49.578,
+   "end": 54.26,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -120.1627,
+     34.9202
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -120.1627,
+      34.9202
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 1.56,
+     "center": [
+      -120.272,
+      34.8901
+     ],
+     "widthKm": 526.7
+    },
+    {
+     "t": 3.12,
+     "center": [
+      -120.3814,
+      34.8601
+     ],
+     "widthKm": 453.3
+    },
+    {
+     "t": 4.68,
+     "center": [
+      -120.4907,
+      34.8301
+     ],
+     "widthKm": 380.0
+    }
+   ],
+   "source": "Air & Space Forces Magazine, 2026-05-20",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "00:01",
+   "clockLabel": "PACIFIC TIME",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.2
+    },
+    {
+     "at": [
+      -119.7,
+      34.42
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "t": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -119.79445,
+      34.80832
+     ],
+     "text": "VANDENBERG SPACE FORCE BASE",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -119.25105,
+      34.48832
+     ],
+     "text": "SANTA BARBARA",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -121.41988,
+      35.2355
+     ],
+     "text": "20 MAY 2026",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      -121.5292,
+      34.28955
+     ],
+     "text": "UNARMED MINUTEMAN III",
+     "color": "#FFFFFF",
+     "t": 2.81
+    }
+   ]
+  },
+  {
+   "id": "c1-leaves",
+   "type": "region",
+   "start": 54.26,
+   "end": 58.574,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -133.733,
+     30.79
+    ],
+    "widthKm": 5155.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -133.733,
+      30.79
+     ],
+     "widthKm": 5155.0
+    },
+    {
+     "t": 2.16,
+     "center": [
+      -138.703,
+      29.7095
+     ],
+     "widthKm": 6394.0
+    },
+    {
+     "t": 4.31,
+     "center": [
+      -143.673,
+      28.629
+     ],
+     "widthKm": 7633.0
+    }
+   ],
+   "source": "Air & Space Forces Magazine, 2026-05-20",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 69.54,
+   "ships": [
+    {
+     "path": [
+      [
+       -120.6,
+       34.74
+      ],
+      [
+       -142.101,
+       26.934
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.31,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "MINUTEMAN III TEST",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "VANDENBERG"
+    }
+   ]
+  },
+  {
+   "id": "c1-4200",
+   "type": "region",
+   "start": 58.574,
+   "end": 60.73,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     199.76,
+     26.129
+    ],
+    "widthKm": 13452.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 13452.0
+    },
+    {
+     "t": 2.16,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 11590.0
+    }
+   ],
+   "source": "Air & Space Forces Magazine, 2026-05-20",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "00:01",
+   "clockLabel": "PACIFIC TIME",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      -120.6,
+      34.74
+     ],
+     "to": [
+      167.73,
+      8.72
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.4,
+     "t1": 3.0,
+     "width": 3,
+     "label": "ABOUT 4,200 MILES"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "VANDENBERG"
+    },
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KWAJALEIN ATOLL",
+     "t": 5.2
+    }
+   ]
+  },
+  {
+   "id": "c1-half",
+   "type": "region",
+   "start": 60.73,
+   "end": 64.364,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     199.76,
+     26.129
+    ],
+    "widthKm": 13452.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 13452.0
+    },
+    {
+     "t": 1.82,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 12521.0
+    },
+    {
+     "t": 3.63,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 11590.0
+    }
+   ],
+   "source": "US Air Force; National Security Archive",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "TYPICAL TEST FLIGHT",
+   "clockRate": 223.1,
+   "ships": [
+    {
+     "path": [
+      [
+       -120.6,
+       34.74
+      ],
+      [
+       -152.8817,
+       23.02003
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.63,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "VANDENBERG"
+    },
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KWAJALEIN ATOLL"
+    }
+   ]
+  },
+  {
+   "id": "c1-half2",
+   "type": "region",
+   "start": 64.364,
+   "end": 69.198,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     199.76,
+     26.129
+    ],
+    "widthKm": 10865.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 10865.0
+    },
+    {
+     "t": 1.62,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 11555.0
+    },
+    {
+     "t": 3.23,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 12245.0
+    },
+    {
+     "t": 4.83,
+     "center": [
+      199.76,
+      26.129
+     ],
+     "widthKm": 12935.0
+    }
+   ],
+   "source": "US Air Force; National Security Archive",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+13:31",
+   "clockLabel": "TYPICAL TEST FLIGHT",
+   "clockRate": 204.64,
+   "ships": [
+    {
+     "path": [
+      [
+       -152.8817,
+       23.02003
+      ],
+      [
+       -192.27,
+       8.72
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.43,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "VANDENBERG"
+    },
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KWAJALEIN ATOLL"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      157.3626,
+      33.0
+     ],
+     "text": "ABOUT HALF AN HOUR",
+     "color": "#FFD23F",
+     "t": 3.29
+    }
+   ]
+  },
+  {
+   "id": "c1-rule",
+   "type": "globe",
+   "start": 69.198,
+   "end": 73.305,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 20,
+     "lon": -170,
+     "scale": 595
+    },
+    {
+     "t": 4.11,
+     "lat": 22,
+     "lon": -150,
+     "scale": 630
+    }
+   ],
+   "source": "US Air Force; National Security Archive",
+   "arcs": [
+    {
+     "from": [
+      -120.6,
+      34.74
+     ],
+     "to": [
+      167.73,
+      8.72
+     ],
+     "t0": 0.3,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.25
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -120.6,
+      34.74
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "VANDENBERG"
+    },
+    {
+     "at": [
+      167.73,
+      8.72
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KWAJALEIN",
+     "t": 0.5
+    }
+   ],
+   "caption": "About half an hour is the rule of thumb between continents."
+  },
+  {
+   "id": "c1-cold",
+   "type": "globe",
+   "start": 73.305,
+   "end": 79.767,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 42,
+     "lon": -70,
+     "scale": 578
+    },
+    {
+     "t": 3.0,
+     "lat": 62,
+     "lon": -10,
+     "scale": 525
+    },
+    {
+     "t": 6.46,
+     "lat": 52,
+     "lon": 40,
+     "scale": 560
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": 0.2,
+     "t1": 3.2,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON",
+     "t": 0.2
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "THE COLD OPEN",
+   "clockRate": 0,
+   "caption": "Thirty-three minutes: the rule of thumb, with a capital at the end."
+  },
+  {
+   "id": "c1-closer",
+   "type": "region",
+   "start": 79.767,
+   "end": 86.517,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     53.0
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      53.0
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 2.25,
+     "center": [
+      21.3333,
+      52.6667
+     ],
+     "widthKm": 2933.3
+    },
+    {
+     "t": 4.5,
+     "center": [
+      20.6667,
+      52.3333
+     ],
+     "widthKm": 2666.7
+    },
+    {
+     "t": 6.75,
+     "center": [
+      20.0,
+      52.0
+     ],
+     "widthKm": 2400.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE MISSILE STARTS CLOSER",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ],
+     "t0": 0.5,
+     "t1": 3.6,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.52
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 4.68
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 4.98
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      30.3,
+      54.87222
+     ],
+     "text": "ORESHNIK SITE (SIM)",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      13.405,
+      52.23096
+     ],
+     "text": "BERLIN",
+     "color": "#FFFFFF",
+     "t": 4.68
+    },
+    {
+     "at": [
+      21.012,
+      51.94096
+     ],
+     "text": "WARSAW",
+     "color": "#FFFFFF",
+     "t": 4.98
+    },
+    {
+     "at": [
+      22.0,
+      56.2
+     ],
+     "text": "WHAT DOES THE CLOCK LOOK LIKE?",
+     "color": "#FFD23F",
+     "t": 3.32
+    }
+   ]
+  },
+  {
+   "id": "c2-card",
+   "type": "chapter",
+   "start": 86.517,
+   "end": 90.217,
+   "tag": "REAL HISTORY",
+   "kicker": "CHAPTER 02",
+   "title": "How warning shrank"
+  },
+  {
+   "id": "c2-bomber",
+   "type": "region",
+   "start": 90.217,
+   "end": 94.312,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 14347.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 14347.0
+    },
+    {
+     "t": 2.04,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13354.0
+    },
+    {
+     "t": 4.09,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12361.0
+    }
+   ],
+   "source": "National Security Archive",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "clock": "BOMBER AGE",
+   "clockLabel": "REAL HISTORY",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       37.618,
+       55.751
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.09,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 24,
+     "wake": true,
+     "label": "BOMBERS",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -30.0,
+      66.0
+     ],
+     "text": "BOMBER AGE: HOURS",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      -50.0,
+      44.0
+     ],
+     "text": "BY 1961: A LETTER",
+     "color": "#FFFFFF",
+     "t": 2.01
+    }
+   ]
+  },
+  {
+   "id": "c2-1961",
+   "type": "region",
+   "start": 94.312,
+   "end": 99.325,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -65.949,
+     55.652
+    ],
+    "widthKm": 12769.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -65.949,
+      55.652
+     ],
+     "widthKm": 12769.0
+    },
+    {
+     "t": 1.67,
+     "center": [
+      -67.4473,
+      52.2197
+     ],
+     "widthKm": 9911.7
+    },
+    {
+     "t": 3.34,
+     "center": [
+      -68.9457,
+      48.7873
+     ],
+     "widthKm": 7054.3
+    },
+    {
+     "t": 5.01,
+     "center": [
+      -70.444,
+      45.355
+     ],
+     "widthKm": 4197.0
+    }
+   ],
+   "source": "National Security Archive",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "1961",
+   "clockLabel": "BMEWS ERA",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -40.0,
+       70.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.01,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "MISSILE",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -79.38,
+      43.65
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TORONTO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -85.0,
+      52.0
+     ],
+     "text": "ABOUT 15 MINUTES",
+     "color": "#FFD23F",
+     "t": 0.72
+    },
+    {
+     "at": [
+      -85.0,
+      48.5
+     ],
+     "text": "TACTICAL WARNING",
+     "color": "#FFFFFF",
+     "t": 1.9
+    }
+   ]
+  },
+  {
+   "id": "c2-cuba",
+   "type": "region",
+   "start": 99.325,
+   "end": 108.949,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -82.0,
+     24.5
+    ],
+    "widthKm": 1200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -82.0,
+      24.5
+     ],
+     "widthKm": 1200.0
+    },
+    {
+     "t": 1.92,
+     "center": [
+      -82.0,
+      24.4
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 3.84,
+     "center": [
+      -82.0,
+      24.3
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 5.77,
+     "center": [
+      -82.0,
+      24.2
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 7.69,
+     "center": [
+      -82.0,
+      24.1
+     ],
+     "widthKm": 1600.0
+    },
+    {
+     "t": 9.62,
+     "center": [
+      -82.0,
+      24.0
+     ],
+     "widthKm": 1700.0
+    }
+   ],
+   "source": "CFR; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.14)"
+    }
+   ],
+   "clock": "16 OCT 1962",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      -81.78,
+      24.56
+     ],
+     "to": [
+      -82.37,
+      23.14
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 7.36,
+     "t1": 9.46,
+     "width": 3,
+     "label": "ABOUT 90 MILES"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -81.78,
+      24.56
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 5.22
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -81.78,
+      25.04611
+     ],
+     "text": "KEY WEST",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      -83.05,
+      22.55548
+     ],
+     "text": "MISSILE SITES, CUBA",
+     "color": "#F2B01E",
+     "t": 5.22
+    }
+   ]
+  },
+  {
+   "id": "c2-ten",
+   "type": "region",
+   "start": 108.949,
+   "end": 112.974,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -80.299,
+     30.833
+    ],
+    "widthKm": 6427.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -80.299,
+      30.833
+     ],
+     "widthKm": 6427.0
+    },
+    {
+     "t": 2.01,
+     "center": [
+      -80.299,
+      30.833
+     ],
+     "widthKm": 5932.5
+    },
+    {
+     "t": 4.03,
+     "center": [
+      -80.299,
+      30.833
+     ],
+     "widthKm": 5438.0
+    }
+   ],
+   "source": "CFR; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "192",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.14)"
+    }
+   ],
+   "clock": "1962",
+   "clockLabel": "WARNING CUT",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       -83.05,
+       22.7
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.0,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "MISSILE FROM CUBA",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -83.05,
+      22.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "CUBA"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -90.0,
+      27.5
+     ],
+     "text": "UNDER 10 MINUTES OF WARNING",
+     "color": "#FFD23F",
+     "t": 1.94
+    }
+   ]
+  },
+  {
+   "id": "c2-norad",
+   "type": "region",
+   "start": 112.974,
+   "end": 122.63,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -104.159,
+     39.8211
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -104.159,
+      39.8211
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 1.94,
+     "center": [
+      -104.2281,
+      39.785
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 3.87,
+     "center": [
+      -104.2972,
+      39.749
+     ],
+     "widthKm": 1600.0
+    },
+    {
+     "t": 5.8,
+     "center": [
+      -104.3663,
+      39.713
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 7.73,
+     "center": [
+      -104.4354,
+      39.6769
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 9.66,
+     "center": [
+      -104.5045,
+      39.6409
+     ],
+     "widthKm": 1300.0
+    }
+   ],
+   "source": "National Security Archive; UCS",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "NOV 1979",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORAD, COLORADO"
+    },
+    {
+     "at": [
+      -104.99,
+      39.74
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "DENVER",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -111.89,
+      40.76
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "SALT LAKE CITY",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -104.82,
+      41.14
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "CHEYENNE",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -103.3528,
+      38.19946
+     ],
+     "text": "A COMPUTER SHOWS AN ATTACK",
+     "color": "#FF3B3B",
+     "t": 4.12
+    },
+    {
+     "at": [
+      -103.3528,
+      37.88414
+     ],
+     "text": "IT IS NOT REAL",
+     "color": "#FFD23F",
+     "t": 7.82
+    }
+   ]
+  },
+  {
+   "id": "c2-adviser",
+   "type": "region",
+   "start": 122.63,
+   "end": 128.51,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -90.959,
+     39.654
+    ],
+    "widthKm": 4755.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4755.0
+    },
+    {
+     "t": 1.96,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4535.3
+    },
+    {
+     "t": 3.92,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4315.7
+    },
+    {
+     "t": 5.88,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4096.0
+    }
+   ],
+   "source": "National Security Archive; UCS",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "3 A.M.",
+   "clockLabel": "NOV 1979",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 2.6,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHICAGO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -106.38904,
+      39.14259
+     ],
+     "text": "NORAD",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      -74.70547,
+      39.30029
+     ],
+     "text": "WASHINGTON",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      -95.0,
+      34.0
+     ],
+     "text": "THE ADVISER: 3 TO 7 MINUTES",
+     "color": "#FFD23F",
+     "t": 1.88
+    }
+   ]
+  },
+  {
+   "id": "c2-third",
+   "type": "region",
+   "start": 128.51,
+   "end": 134.518,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -90.959,
+     39.654
+    ],
+    "widthKm": 5486.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5486.0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5181.3
+    },
+    {
+     "t": 4.01,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4876.7
+    },
+    {
+     "t": 6.01,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4572.0
+    }
+   ],
+   "source": "National Security Archive; UCS",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "3 A.M.",
+   "clockLabel": "NOV 1979",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.05,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORAD"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.0,
+      33.0
+     ],
+     "text": "A THIRD CALL",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -103.46049,
+      30.61812
+     ],
+     "text": "NO OTHER SYSTEM SEES A LAUNCH",
+     "color": "#FFD23F",
+     "t": 1.94
+    },
+    {
+     "at": [
+      -82.0,
+      42.5
+     ],
+     "text": "IT ENDS",
+     "color": "#3ED6C8",
+     "t": 4.6
+    }
+   ]
+  },
+  {
+   "id": "c2-rocket",
+   "type": "region",
+   "start": 134.518,
+   "end": 141.545,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     22.0,
+     71.0
+    ],
+    "widthKm": 1700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      71.0
+     ],
+     "widthKm": 1700.0
+    },
+    {
+     "t": 1.75,
+     "center": [
+      23.0,
+      71.25
+     ],
+     "widthKm": 1600.0
+    },
+    {
+     "t": 3.51,
+     "center": [
+      24.0,
+      71.5
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 5.27,
+     "center": [
+      25.0,
+      71.75
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 7.03,
+     "center": [
+      26.0,
+      72.0
+     ],
+     "widthKm": 1300.0
+    }
+   ],
+   "source": "Arms Control Association; Wikipedia",
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    }
+   ],
+   "clock": "JAN 1995",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       16.0,
+       69.3
+      ],
+      [
+       28.0,
+       75.0
+      ]
+     ],
+     "t0": 0.6,
+     "t1": 8.53,
+     "kind": "pla",
+     "color": "#FFFFFF",
+     "size": 22,
+     "wake": true,
+     "label": "NORWEGIAN SCIENCE ROCKET",
+     "t": 0.6
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ANDOYA, NORWAY"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      36.0,
+      69.8
+     ],
+     "text": "LOOKS LIKE A TRIDENT",
+     "color": "#FF3B3B",
+     "t": 5.59
+    }
+   ]
+  },
+  {
+   "id": "c2-briefcase",
+   "type": "region",
+   "start": 141.545,
+   "end": 144.61,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     34.17,
+     57.878
+    ],
+    "widthKm": 1901.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      34.17,
+      57.878
+     ],
+     "widthKm": 1901.0
+    },
+    {
+     "t": 1.54,
+     "center": [
+      34.17,
+      57.878
+     ],
+     "widthKm": 1742.5
+    },
+    {
+     "t": 3.07,
+     "center": [
+      34.17,
+      57.878
+     ],
+     "widthKm": 1584.0
+    }
+   ],
+   "source": "Arms Control Association; Wikipedia",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "clock": "JAN 1995",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      30.3,
+      59.9
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "ST PETERSBURG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.58527,
+      56.38163
+     ],
+     "text": "THE NUCLEAR BRIEFCASE",
+     "color": "#FF3B3B",
+     "t": 0.49
+    },
+    {
+     "at": [
+      40.01226,
+      54.94019
+     ],
+     "text": "BROUGHT TO THE PRESIDENT",
+     "color": "#FFFFFF",
+     "t": 1.49
+    }
+   ]
+  },
+  {
+   "id": "c2-eight",
+   "type": "timeline",
+   "start": 144.61,
+   "end": 150.518,
+   "tag": "REAL HISTORY",
+   "title": "1995 ROCKET SCARE: MINUTES USED",
+   "sub": "about eight of the roughly ten available",
+   "total": 10,
+   "unit": "min",
+   "segments": [
+    {
+     "from": 0,
+     "to": 8,
+     "label": "ABOUT 8 USED",
+     "color": "#F2B01E"
+    },
+    {
+     "from": 8,
+     "to": 10,
+     "label": "ABOUT 2 LEFT",
+     "color": "#8FA0B5"
+    }
+   ],
+   "source": "Arms Control Association; Wikipedia",
+   "highlight": {
+    "from": 0,
+    "to": 8,
+    "label": "BRIEFCASE TO STAND-DOWN"
+   },
+   "cursorTo": 8
+  },
+  {
+   "id": "c2-next",
+   "type": "region",
+   "start": 150.518,
+   "end": 159.509,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     53.0
+    ],
+    "widthKm": 3600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      53.0
+     ],
+     "widthKm": 3600.0
+    },
+    {
+     "t": 2.99,
+     "center": [
+      19.3333,
+      52.3333
+     ],
+     "widthKm": 2866.7
+    },
+    {
+     "t": 5.99,
+     "center": [
+      18.6667,
+      52.1667
+     ],
+     "widthKm": 2666.7
+    },
+    {
+     "t": 8.99,
+     "center": [
+      20.0,
+      52.5
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       21.012,
+       52.23
+      ]
+     ],
+     "t0": 4.22,
+     "t1": 8.99,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 4.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "WARSAW",
+     "t": 6.27
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      16.37,
+      48.21
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "VIENNA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      14.0,
+      57.0
+     ],
+     "text": "DISTANCE SETS THE CLOCK",
+     "color": "#FFD23F",
+     "t": 2.99
+    }
+   ]
+  },
+  {
+   "id": "c3-card",
+   "type": "chapter",
+   "start": 159.509,
+   "end": 163.209,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 03",
+   "title": "The trigger"
+  },
+  {
+   "id": "c3-jilantai",
+   "type": "region",
+   "start": 163.209,
+   "end": 170.469,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     105.077,
+     39.744
+    ],
+    "widthKm": 1903.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      105.077,
+      39.744
+     ],
+     "widthKm": 1903.0
+    },
+    {
+     "t": 1.81,
+     "center": [
+      105.077,
+      39.744
+     ],
+     "widthKm": 1859.8
+    },
+    {
+     "t": 3.63,
+     "center": [
+      105.077,
+      39.744
+     ],
+     "widthKm": 1816.5
+    },
+    {
+     "t": 5.44,
+     "center": [
+      105.077,
+      39.744
+     ],
+     "widthKm": 1773.2
+    },
+    {
+     "t": 7.26,
+     "center": [
+      105.077,
+      39.744
+     ],
+     "widthKm": 1730.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      109.55851,
+      39.9982
+     ],
+     "text": "JILANTAI SILO FIELD",
+     "color": "#F2B01E",
+     "t": 4.46
+    },
+    {
+     "at": [
+      100.78917,
+      42.5027
+     ],
+     "text": "INNER MONGOLIA",
+     "color": "#F2B01E",
+     "t": 5.36
+    },
+    {
+     "at": [
+      100.78917,
+      36.82703
+     ],
+     "text": "ONE MISSILE: DF-41",
+     "color": "#FF3B3B",
+     "t": 1.38
+    }
+   ]
+  },
+  {
+   "id": "c3-choice",
+   "type": "region",
+   "start": 170.469,
+   "end": 180.09,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     105.7,
+     39.8
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      105.7,
+      39.8
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 2.4,
+     "center": [
+      105.7,
+      39.8
+     ],
+     "widthKm": 3050.0
+    },
+    {
+     "t": 4.81,
+     "center": [
+      105.7,
+      39.8
+     ],
+     "widthKm": 2900.0
+    },
+    {
+     "t": 7.21,
+     "center": [
+      105.7,
+      39.8
+     ],
+     "widthKm": 2750.0
+    },
+    {
+     "t": 9.62,
+     "center": [
+      105.7,
+      39.8
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "496",
+     "color": "#8FA0B5",
+     "fill": "rgba(143,160,181,0.05)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "496",
+     "text": "MONGOLIA",
+     "color": "#8FA0B5"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "LAUNCH POINT: OUR CHOICE"
+    },
+    {
+     "at": [
+      106.9,
+      47.9
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "ULAANBAATAR",
+     "t": 0.4
+    },
+    {
+     "at": [
+      103.8,
+      36.06
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "LANZHOU",
+     "t": 1.2
+    },
+    {
+     "at": [
+      108.9,
+      34.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "XI'AN",
+     "t": 2.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      102.65996,
+      40.88108
+     ],
+     "text": "ONE WARHEAD: 300 KT",
+     "color": "#FF3B3B",
+     "t": 4.26
+    },
+    {
+     "at": [
+      102.65996,
+      38.53874
+     ],
+     "text": "TOP OF THE PUBLISHED RANGE",
+     "color": "#FFFFFF",
+     "t": 7.44
+    }
+   ]
+  },
+  {
+   "id": "c3-cause",
+   "type": "region",
+   "start": 180.09,
+   "end": 185.629,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     100.0,
+     45.0
+    ],
+    "widthKm": 5200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      100.0,
+      45.0
+     ],
+     "widthKm": 5200.0
+    },
+    {
+     "t": 1.85,
+     "center": [
+      96.6667,
+      46.0
+     ],
+     "widthKm": 5866.7
+    },
+    {
+     "t": 3.69,
+     "center": [
+      93.3333,
+      47.0
+     ],
+     "widthKm": 6533.3
+    },
+    {
+     "t": 5.54,
+     "center": [
+      90.0,
+      48.0
+     ],
+     "widthKm": 7200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.05)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      106.9,
+      47.9
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ULAANBAATAR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      81.16514,
+      34.72297
+     ],
+     "text": "CAUSE: NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      127.69754,
+      34.72297
+     ],
+     "text": "NO GOVERNMENT IS BLAMED",
+     "color": "#FFFFFF",
+     "t": 3.5
+    }
+   ]
+  },
+  {
+   "id": "c3-zero",
+   "type": "globe",
+   "start": 185.629,
+   "end": 191.532,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 52,
+     "lon": 110,
+     "scale": 578
+    },
+    {
+     "t": 5.9,
+     "lat": 45,
+     "lon": 60,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 2.5,
+     "t1": 5.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "caption": "Minute zero: one launch, the same kind each time."
+  },
+  {
+   "id": "c3-capitals",
+   "type": "globe",
+   "start": 191.532,
+   "end": 195.862,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 52,
+     "lon": 40,
+     "scale": 525
+    },
+    {
+     "t": 2.5,
+     "lat": 50,
+     "lon": -30,
+     "scale": 508
+    },
+    {
+     "t": 4.33,
+     "lat": 45,
+     "lon": -75,
+     "scale": 525
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LONDON",
+     "t": 2.9
+    },
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "OTTAWA",
+     "t": 3.3
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "WASHINGTON",
+     "t": 3.7
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 0.0,
+     "t1": 1.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -75.697,
+      45.421
+     ],
+     "t0": 1.0,
+     "t1": 2.8,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": 2.0,
+     "t1": 4.2,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-fit",
+   "type": "region",
+   "start": 195.862,
+   "end": 200.074,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     60.686,
+     59.245
+    ],
+    "widthKm": 14562.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 14562.0
+    },
+    {
+     "t": 2.11,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 13554.0
+    },
+    {
+     "t": 4.21,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 12546.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "ESTIMATE",
+   "clockLabel": "NOT A TRAJECTORY",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.4,
+     "t1": 3.6,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      50.0,
+      62.0
+     ],
+     "text": "NO TRAJECTORY IS FLOWN",
+     "color": "#FFD23F",
+     "t": 2.21
+    }
+   ]
+  },
+  {
+   "id": "c3-class",
+   "type": "region",
+   "start": 200.074,
+   "end": 205.25,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     60.686,
+     59.245
+    ],
+    "widthKm": 14562.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 14562.0
+    },
+    {
+     "t": 2.59,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 13441.5
+    },
+    {
+     "t": 5.18,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 12321.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    }
+   ],
+   "clock": "ESTIMATE",
+   "clockLabel": "FITTED BY MISSILE CLASS",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 1.8,
+     "width": 3
+    },
+    {
+     "from": [
+      30.3,
+      53.9
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.9,
+     "t1": 2.0,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-41"
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SARMAT",
+     "t": 0.3
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK",
+     "t": 0.9
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      145.09791,
+      34.89437
+     ],
+     "text": "ANCHORED TO PUBLISHED RANGES",
+     "color": "#FFFFFF",
+     "t": 2.97
+    }
+   ]
+  },
+  {
+   "id": "c3-range",
+   "type": "region",
+   "start": 205.25,
+   "end": 213.374,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     16.0,
+     52.0
+    ],
+    "widthKm": 8800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      16.0,
+      52.0
+     ],
+     "widthKm": 8800.0
+    },
+    {
+     "t": 2.03,
+     "center": [
+      16.5,
+      52.0
+     ],
+     "widthKm": 8650.0
+    },
+    {
+     "t": 4.06,
+     "center": [
+      17.0,
+      52.0
+     ],
+     "widthKm": 8500.0
+    },
+    {
+     "t": 6.09,
+     "center": [
+      17.5,
+      52.0
+     ],
+     "widthKm": 8350.0
+    },
+    {
+     "t": 8.12,
+     "center": [
+      18.0,
+      52.0
+     ],
+     "widthKm": 8200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "380",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "clock": "ESTIMATE",
+   "clockLabel": "RANGE CAP",
+   "clockRate": 0,
+   "rings": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "km": 3500,
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "dashed": true,
+     "label": "THE RANGE WE CHOSE"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.2
+    },
+    {
+     "at": [
+      12.496,
+      41.903
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      30.3,
+      56.46944
+     ],
+     "text": "ORESHNIK SITE (SIM)",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      -4.89511,
+      52.40978
+     ],
+     "text": "LONDON",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      12.496,
+      41.13911
+     ],
+     "text": "ROME",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      7.43043,
+      67.41351
+     ],
+     "text": "NUMBERS ARE ESTIMATES",
+     "color": "#FFD23F",
+     "t": 6.5
+    }
+   ]
+  },
+  {
+   "id": "c3-five",
+   "type": "globe",
+   "start": 213.374,
+   "end": 222.14,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 58,
+     "lon": 60,
+     "scale": 578
+    },
+    {
+     "t": 3.4,
+     "lat": 60,
+     "lon": 10,
+     "scale": 525
+    },
+    {
+     "t": 6.0,
+     "lat": 48,
+     "lon": -80,
+     "scale": 578
+    },
+    {
+     "t": 8.77,
+     "lat": 40,
+     "lon": -100,
+     "scale": 595
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK",
+     "t": 1.2
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SARMAT",
+     "t": 1.9
+    },
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-41",
+     "t": 2.5
+    },
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "TRIDENT",
+     "t": 3.2
+    },
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "MINUTEMAN III",
+     "t": 5.4
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "caption": "Five missiles. What can each one reach?"
+  },
+  {
+   "id": "c4-card",
+   "type": "chapter",
+   "start": 222.14,
+   "end": 225.84,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 04",
+   "title": "The five missiles"
+  },
+  {
+   "id": "c4-mm",
+   "type": "globe",
+   "start": 225.84,
+   "end": 232.541,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 38,
+     "lon": -100,
+     "scale": 578
+    },
+    {
+     "t": 3.0,
+     "lat": 45,
+     "lon": -20,
+     "scale": 525
+    },
+    {
+     "t": 6.7,
+     "lat": 48,
+     "lon": 30,
+     "scale": 525
+    }
+   ],
+   "source": "CSIS Missile Threat; US Navy; AFGSC",
+   "arcs": [
+    {
+     "from": [
+      -104.867,
+      41.145
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 1.2,
+     "t1": 4.8,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "MINUTEMAN III"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LONDON",
+     "t": 1.2
+    }
+   ],
+   "caption": "Range: more than 9,700 km."
+  },
+  {
+   "id": "c4-trident",
+   "type": "globe",
+   "start": 232.541,
+   "end": 238.845,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 70,
+     "lon": 30,
+     "scale": 560
+    },
+    {
+     "t": 6.3,
+     "lat": 60,
+     "lon": -10,
+     "scale": 525
+    }
+   ],
+   "source": "CSIS Missile Threat; US Navy; AFGSC",
+   "markers": [
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "TRIDENT II D5",
+     "t": 0.3
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW",
+     "t": 3.0
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.0,
+      72.0
+     ],
+     "to": [
+      37.618,
+      55.751
+     ],
+     "t0": 2.0,
+     "t1": 4.5,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.2
+    }
+   ],
+   "caption": "Submarine-launched. Navy-listed range: about 7,400 km."
+  },
+  {
+   "id": "c4-sub-close",
+   "type": "region",
+   "start": 238.845,
+   "end": 244.845,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     36.69,
+     63.881
+    ],
+    "widthKm": 6444.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 6444.0
+    },
+    {
+     "t": 3.0,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 5998.0
+    },
+    {
+     "t": 6.0,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 5552.0
+    }
+   ],
+   "source": "CSIS Missile Threat; US Navy; AFGSC",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      35.0,
+      72.0
+     ],
+     "to": [
+      37.618,
+      55.751
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 0.5,
+     "t1": 3.0,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SUBMARINE IN THE BARENTS SEA"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW",
+     "t": 0.3
+    },
+    {
+     "at": [
+      18.07,
+      59.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "STOCKHOLM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      48.0,
+      68.5
+     ],
+     "text": "CLOSER THAN ANY SILO",
+     "color": "#FFD23F",
+     "t": 2.65
+    }
+   ]
+  },
+  {
+   "id": "c4-sarmat",
+   "type": "region",
+   "start": 244.845,
+   "end": 247.82,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     86.0,
+     58.0
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      86.0,
+      58.0
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 1.49,
+     "center": [
+      88.0,
+      57.0
+     ],
+     "widthKm": 2500.0
+    },
+    {
+     "t": 2.98,
+     "center": [
+      90.0,
+      56.0
+     ],
+     "widthKm": 1800.0
+    }
+   ],
+   "source": "CSIS; Al Jazeera, 2026-05-13",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR, KRASNOYARSK REGION"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      87.46243,
+      56.39108
+     ],
+     "text": "SARMAT: HEAVY MISSILE",
+     "color": "#FF3B3B",
+     "t": 0.36
+    }
+   ]
+  },
+  {
+   "id": "c4-sarmat-range",
+   "type": "globe",
+   "start": 247.82,
+   "end": 257.797,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 52,
+     "lon": 100,
+     "scale": 578
+    },
+    {
+     "t": 3.0,
+     "lat": 5,
+     "lon": 130,
+     "scale": 508
+    },
+    {
+     "t": 9.98,
+     "lat": -15,
+     "lon": 140,
+     "scale": 508
+    }
+   ],
+   "source": "CSIS; Al Jazeera, 2026-05-13",
+   "arcs": [
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 0.3,
+     "t1": 2.5,
+     "color": "#F2B01E",
+     "width": 2.5,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      149.129,
+      -35.281
+     ],
+     "t0": 1.0,
+     "t1": 4.5,
+     "color": "#F2B01E",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SARMAT"
+    },
+    {
+     "at": [
+      149.129,
+      -35.281
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "CANBERRA",
+     "t": 4.0
+    }
+   ],
+   "caption": "Western estimate of range: about 18,000 km."
+  },
+  {
+   "id": "c4-claim",
+   "type": "region",
+   "start": 257.797,
+   "end": 263.197,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     60.0,
+     58.0
+    ],
+    "widthKm": 8200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.0,
+      58.0
+     ],
+     "widthKm": 8200.0
+    },
+    {
+     "t": 1.8,
+     "center": [
+      56.6667,
+      58.6667
+     ],
+     "widthKm": 7533.3
+    },
+    {
+     "t": 3.6,
+     "center": [
+      53.3333,
+      59.3333
+     ],
+     "widthKm": 6866.7
+    },
+    {
+     "t": 5.4,
+     "center": [
+      50.0,
+      60.0
+     ],
+     "widthKm": 6200.0
+    }
+   ],
+   "source": "Fox News, 2023; Moscow Times, 2026",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      18.07,
+      59.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "STOCKHOLM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      75.0,
+      70.0
+     ],
+     "text": "RUSSIA SAYS: ON COMBAT DUTY",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      75.0,
+      65.0
+     ],
+     "text": "CLAIMED BEFORE",
+     "color": "#FFFFFF",
+     "t": 0.49
+    },
+    {
+     "at": [
+      93.44233,
+      47.74662
+     ],
+     "text": "NOT INDEPENDENTLY CONFIRMED",
+     "color": "#FFD23F",
+     "t": 2.97
+    }
+   ]
+  },
+  {
+   "id": "c4-df41",
+   "type": "globe",
+   "start": 263.197,
+   "end": 269.958,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 42,
+     "lon": 100,
+     "scale": 578
+    },
+    {
+     "t": 3.4,
+     "lat": 50,
+     "lon": 0,
+     "scale": 525
+    },
+    {
+     "t": 6.76,
+     "lat": 42,
+     "lon": -50,
+     "scale": 525
+    }
+   ],
+   "source": "CSIS Missile Threat",
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 1.0,
+     "t1": 3.8,
+     "color": "#F2B01E",
+     "width": 2.5,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -75.697,
+      45.421
+     ],
+     "t0": 2.0,
+     "t1": 5.0,
+     "color": "#F2B01E",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-41"
+    }
+   ],
+   "caption": "China's DF-41: range of 12,000 to 15,000 km."
+  },
+  {
+   "id": "c4-ore",
+   "type": "region",
+   "start": 269.958,
+   "end": 275.024,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     30.0,
+     53.5
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      30.0,
+      53.5
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 2.53,
+     "center": [
+      29.5,
+      53.25
+     ],
+     "widthKm": 1450.0
+    },
+    {
+     "t": 5.07,
+     "center": [
+      29.0,
+      53.0
+     ],
+     "widthKm": 1100.0
+    }
+   ],
+   "source": "PBS NewsHour; Irish Times, 2025-12-30",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "112",
+     "text": "BELARUS",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK, EASTERN BELARUS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.5,
+      55.0
+     ],
+     "text": "INTERMEDIATE RANGE",
+     "color": "#FFFFFF",
+     "t": 1.89
+    }
+   ]
+  },
+  {
+   "id": "c4-ore-active",
+   "type": "region",
+   "start": 275.024,
+   "end": 280.035,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     24.0,
+     52.5
+    ],
+    "widthKm": 2800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.0,
+      52.5
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 2.51,
+     "center": [
+      22.0,
+      52.5
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 5.01,
+     "center": [
+      20.0,
+      52.5
+     ],
+     "widthKm": 3600.0
+    }
+   ],
+   "source": "PBS NewsHour; Irish Times, 2025-12-30",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      30.0,
+      57.5
+     ],
+     "text": "ACTIVE SERVICE: 30 DEC 2025",
+     "color": "#FFD23F",
+     "t": 1.37
+    }
+   ]
+  },
+  {
+   "id": "c4-ore-warhead",
+   "type": "region",
+   "start": 280.035,
+   "end": 286.966,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     22.0,
+     52.0
+    ],
+    "widthKm": 3400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      52.0
+     ],
+     "widthKm": 3400.0
+    },
+    {
+     "t": 2.31,
+     "center": [
+      19.3333,
+      51.6667
+     ],
+     "widthKm": 3133.3
+    },
+    {
+     "t": 4.62,
+     "center": [
+      16.6667,
+      51.3333
+     ],
+     "widthKm": 2866.7
+    },
+    {
+     "t": 6.93,
+     "center": [
+      14.0,
+      51.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "source": "PBS NewsHour; CSIS Missile Threat",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 6.43,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "WARSAW"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      19.26222,
+      56.13851
+     ],
+     "text": "NUCLEAR OR CONVENTIONAL?",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      20.0,
+      48.0
+     ],
+     "text": "UNKNOWN BEFORE IMPACT",
+     "color": "#FFFFFF",
+     "t": 4.89
+    }
+   ]
+  },
+  {
+   "id": "c4-sipri",
+   "type": "number",
+   "start": 286.966,
+   "end": 292.866,
+   "tag": "REAL DATA",
+   "value": "2,100 TO 2,200",
+   "label": "WARHEADS ON BALLISTIC MISSILES IN HIGH ALERT",
+   "sub": "SIPRI Yearbook 2026",
+   "color": "#F2B01E",
+   "source": "SIPRI Yearbook 2026, 2026-06-08"
+  },
+  {
+   "id": "c4-force",
+   "type": "globe",
+   "start": 292.866,
+   "end": 302.07,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 50,
+     "lon": 90,
+     "scale": 578
+    },
+    {
+     "t": 3.0,
+     "lat": 45,
+     "lon": 20,
+     "scale": 560
+    },
+    {
+     "t": 6.0,
+     "lat": 40,
+     "lon": -70,
+     "scale": 578
+    },
+    {
+     "t": 9.2,
+     "lat": 38,
+     "lon": -100,
+     "scale": 595
+    }
+   ],
+   "source": "SIPRI Yearbook 2026, 2026-06-08",
+   "markers": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "RUSSIA"
+    },
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "t": 0.4
+    },
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "UNITED STATES",
+     "t": 6.0
+    }
+   ],
+   "caption": "The scale of the force behind this clock."
+  },
+  {
+   "id": "c4-doctrine",
+   "type": "region",
+   "start": 302.07,
+   "end": 309.492,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     48.0,
+     56.5
+    ],
+    "widthKm": 3400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      48.0,
+      56.5
+     ],
+     "widthKm": 3400.0
+    },
+    {
+     "t": 2.47,
+     "center": [
+      46.3333,
+      56.2667
+     ],
+     "widthKm": 3100.0
+    },
+    {
+     "t": 4.95,
+     "center": [
+      44.6667,
+      56.0333
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 7.42,
+     "center": [
+      43.0,
+      55.8
+     ],
+     "widthKm": 2500.0
+    }
+   ],
+   "source": "Arms Control Association, 2024",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "clock": "NOV 2024",
+   "clockLabel": "RUSSIAN DOCTRINE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      49.1,
+      55.8
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "KAZAN"
+    },
+    {
+     "at": [
+      44.0,
+      56.3
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "NIZHNY NOVGOROD"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      50.0,
+      60.0
+     ],
+     "text": "TWO MORE REAL FACTS",
+     "color": "#FFD23F",
+     "t": 0.58
+    },
+    {
+     "at": [
+      58.58227,
+      51.0
+     ],
+     "text": "DOCTRINE, NOVEMBER 2024",
+     "color": "#FFFFFF",
+     "t": 5.26
+    }
+   ]
+  },
+  {
+   "id": "c4-trigger",
+   "type": "region",
+   "start": 309.492,
+   "end": 315.142,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     50.0,
+     54.0
+    ],
+    "widthKm": 4600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      50.0,
+      54.0
+     ],
+     "widthKm": 4600.0
+    },
+    {
+     "t": 1.89,
+     "center": [
+      47.3333,
+      54.0
+     ],
+     "widthKm": 4066.7
+    },
+    {
+     "t": 3.77,
+     "center": [
+      44.6667,
+      54.0
+     ],
+     "widthKm": 3533.3
+    },
+    {
+     "t": 5.65,
+     "center": [
+      42.0,
+      54.0
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "source": "Arms Control Association, 2024",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "clock": "NOV 2024",
+   "clockLabel": "RUSSIAN DOCTRINE",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       75.0,
+       66.0
+      ],
+      [
+       37.618,
+       55.751
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.15,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "label": "MISSILE WARNING",
+     "t": 0.2
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "MOSCOW"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.88109,
+      49.0
+     ],
+     "text": "WARNING DATA IS THE TRIGGER",
+     "color": "#FFD23F",
+     "t": 0.24
+    }
+   ]
+  },
+  {
+   "id": "c4-start",
+   "type": "stamp",
+   "start": 315.142,
+   "end": 318.912,
+   "tag": "REAL DATA",
+   "text": "FEB 2026",
+   "line": "NEW START EXPIRED",
+   "color": "#F2B01E",
+   "source": "Arms Control Association, 2026"
+  },
+  {
+   "id": "c4-nocap",
+   "type": "region",
+   "start": 318.912,
+   "end": 328.085,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 14347.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 14347.0
+    },
+    {
+     "t": 2.3,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13795.2
+    },
+    {
+     "t": 4.59,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13243.5
+    },
+    {
+     "t": 6.88,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12691.8
+    },
+    {
+     "t": 9.17,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12140.0
+    }
+   ],
+   "source": "Arms Control Association, 2026",
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    },
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -30.0,
+      66.0
+     ],
+     "text": "NO LEGALLY BINDING CAP",
+     "color": "#FFD23F",
+     "t": 3.9
+    }
+   ],
+   "clock": "FEB 2026",
+   "clockLabel": "NEW START EXPIRED",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-card",
+   "type": "chapter",
+   "start": 328.085,
+   "end": 331.785,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 05",
+   "title": "Minute by minute"
+  },
+  {
+   "id": "c5-all",
+   "type": "globe",
+   "start": 331.785,
+   "end": 340.389,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 45,
+     "lon": 60,
+     "scale": 700
+    },
+    {
+     "t": 4.0,
+     "lat": 52,
+     "lon": 0,
+     "scale": 578
+    },
+    {
+     "t": 6.2,
+     "lat": 45,
+     "lon": -70,
+     "scale": 578
+    },
+    {
+     "t": 8.6,
+     "lat": 40,
+     "lon": -100,
+     "scale": 595
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "EVERY ROW LAUNCHES HERE",
+   "clockRate": 0,
+   "arcs": [
+    {
+     "from": [
+      30.3,
+      53.9
+     ],
+     "to": [
+      13.405,
+      52.52
+     ],
+     "t0": -1.04,
+     "t1": 0.96,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.2
+    },
+    {
+     "from": [
+      35.0,
+      72.0
+     ],
+     "to": [
+      37.618,
+      55.751
+     ],
+     "t0": -0.84,
+     "t1": 1.16,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.2
+    },
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": -0.64,
+     "t1": 2.76,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": -0.26,
+     "t1": 4.24,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      -104.867,
+      41.145
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": -0.04,
+     "t1": 3.96,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "ORESHNIK"
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "SARMAT"
+    },
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "DF-41"
+    },
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "MINUTEMAN III"
+    },
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "TRIDENT"
+    }
+   ],
+   "caption": "Every row launches at minute zero. Flight time only."
+  },
+  {
+   "id": "m-belarus",
+   "type": "region",
+   "start": 340.389,
+   "end": 346.096,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     30.0,
+     54.5
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      30.0,
+      54.5
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 1.9,
+     "center": [
+      29.6667,
+      54.3333
+     ],
+     "widthKm": 2500.0
+    },
+    {
+     "t": 3.8,
+     "center": [
+      29.3333,
+      54.1667
+     ],
+     "widthKm": 2000.0
+    },
+    {
+     "t": 5.71,
+     "center": [
+      29.0,
+      54.0
+     ],
+     "widthKm": 1500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "112",
+     "text": "BELARUS",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.0,
+      56.5
+     ],
+     "text": "EASTERN BELARUS",
+     "color": "#FFD23F",
+     "t": 4.14
+    }
+   ]
+  },
+  {
+   "id": "m-six",
+   "type": "region",
+   "start": 346.096,
+   "end": 351.803,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     53.3
+    ],
+    "widthKm": 2300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      53.3
+     ],
+     "widthKm": 2300.0
+    },
+    {
+     "t": 1.9,
+     "center": [
+      21.6667,
+      53.2
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 3.8,
+     "center": [
+      21.3333,
+      53.1
+     ],
+     "widthKm": 2100.0
+    },
+    {
+     "t": 5.71,
+     "center": [
+      21.0,
+      53.0
+     ],
+     "widthKm": 2000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       25.28,
+       54.687
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.94,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       21.012,
+       52.23
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.94,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.2,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      25.28,
+      54.687
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.2
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 1.03
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 1.97
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.28,
+      55.48561
+     ],
+     "text": "VILNIUS: 6 MIN",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      18.52859,
+      52.51059
+     ],
+     "text": "WARSAW: 6 MIN",
+     "color": "#FFFFFF",
+     "t": 1.03
+    },
+    {
+     "at": [
+      13.405,
+      52.28258
+     ],
+     "text": "BERLIN: 6 MIN",
+     "color": "#FFFFFF",
+     "t": 1.97
+    },
+    {
+     "at": [
+      31.5,
+      56.3
+     ],
+     "text": "ENGINE FLOOR: 6 MIN",
+     "color": "#FFD23F",
+     "t": 4.05
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 91.43
+  },
+  {
+   "id": "m-nine",
+   "type": "region",
+   "start": 351.803,
+   "end": 358.069,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     6.749,
+     51.626
+    ],
+    "widthKm": 4706.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      6.749,
+      51.626
+     ],
+     "widthKm": 4706.0
+    },
+    {
+     "t": 2.09,
+     "center": [
+      6.749,
+      51.4283
+     ],
+     "widthKm": 4510.0
+    },
+    {
+     "t": 4.18,
+     "center": [
+      6.749,
+      51.2307
+     ],
+     "widthKm": 4314.0
+    },
+    {
+     "t": 6.27,
+     "center": [
+      6.749,
+      51.033
+     ],
+     "widthKm": 4118.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "250",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "380",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "056",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       4.352,
+       50.85
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.88,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       12.496,
+       41.903
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.02,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       2.352,
+       48.857
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.21,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.3,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.352,
+      50.85
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7
+    },
+    {
+     "at": [
+      12.496,
+      41.903
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 2.29
+    },
+    {
+     "at": [
+      2.352,
+      48.857
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 2.93
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 3.71
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      7.84795,
+      51.21599
+     ],
+     "text": "BRUSSELS: 8 MIN",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      22.52252,
+      42.89439
+     ],
+     "text": "ROME: 9 MIN",
+     "color": "#FFFFFF",
+     "t": 2.29
+    },
+    {
+     "at": [
+      -0.49388,
+      49.22299
+     ],
+     "text": "PARIS: 9 MIN",
+     "color": "#FFFFFF",
+     "t": 2.93
+    },
+    {
+     "at": [
+      -0.128,
+      52.54867
+     ],
+     "text": "LONDON: 9 MIN",
+     "color": "#FFFFFF",
+     "t": 3.71
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 128.37
+  },
+  {
+   "id": "m-lower",
+   "type": "region",
+   "start": 358.069,
+   "end": 361.63,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     52.0
+    ],
+    "widthKm": 3600.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      52.0
+     ],
+     "widthKm": 3600.0
+    },
+    {
+     "t": 1.78,
+     "center": [
+      20.0,
+      52.0
+     ],
+     "widthKm": 3300.0
+    },
+    {
+     "t": 3.56,
+     "center": [
+      18.0,
+      52.0
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "THE ENGINE'S ROWS",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      16.37,
+      48.21
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "VIENNA"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.0,
+      57.0
+     ],
+     "text": "THESE ARE LOWER BOUNDS",
+     "color": "#FFD23F",
+     "t": 0.26
+    }
+   ]
+  },
+  {
+   "id": "m-dnipro",
+   "type": "region",
+   "start": 361.63,
+   "end": 365.834,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     36.0,
+     49.5
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      36.0,
+      49.5
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.1,
+     "center": [
+      35.75,
+      49.25
+     ],
+     "widthKm": 1250.0
+    },
+    {
+     "t": 4.2,
+     "center": [
+      35.5,
+      49.0
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "source": "CSIS Missile Threat; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.09)"
+    }
+   ],
+   "clock": "NOV 2024",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "countryLabels": [
+    {
+     "iso": "804",
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "DNIPRO",
+     "t": 1.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.62379,
+      49.81135
+     ],
+     "text": "ONE REAL DATA POINT",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "m-dnipro2",
+   "type": "region",
+   "start": 365.834,
+   "end": 369.712,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     38.0,
+     49.0
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      38.0,
+      49.0
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 1.94,
+     "center": [
+      39.0,
+      48.75
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 3.88,
+     "center": [
+      40.0,
+      48.5
+     ],
+     "widthKm": 1700.0
+    }
+   ],
+   "source": "CSIS Missile Threat; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.09)"
+    }
+   ],
+   "clock": "NOV 2024",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "DNIPRO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.35287,
+      49.54108
+     ],
+     "text": "ABOUT 800 KM",
+     "color": "#FFFFFF",
+     "t": 0.24
+    },
+    {
+     "at": [
+      39.92666,
+      48.82036
+     ],
+     "text": "ABOUT 15 MIN, REPORTEDLY",
+     "color": "#FFD23F",
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "m-lofted",
+   "type": "region",
+   "start": 369.712,
+   "end": 375.062,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     36.0,
+     49.0
+    ],
+    "widthKm": 1800.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      36.0,
+      49.0
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 1.79,
+     "center": [
+      35.3333,
+      50.0
+     ],
+     "widthKm": 2333.3
+    },
+    {
+     "t": 3.57,
+     "center": [
+      34.6667,
+      51.0
+     ],
+     "widthKm": 2866.7
+    },
+    {
+     "t": 5.35,
+     "center": [
+      34.0,
+      52.0
+     ],
+     "widthKm": 3400.0
+    }
+   ],
+   "source": "CSIS Missile Threat; Arms Control Association",
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    }
+   ],
+   "clock": "NOV 2024",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 8,
+     "label": "DNIPRO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      29.65338,
+      52.55743
+     ],
+     "text": "OVER 2X THE ENGINE'S FIT",
+     "color": "#FF3B3B",
+     "t": 0.3
+    },
+    {
+     "at": [
+      29.0,
+      51.7
+     ],
+     "text": "A LOFTED PATH?",
+     "color": "#FFD23F",
+     "t": 3.44
+    }
+   ]
+  },
+  {
+   "id": "m-claims",
+   "type": "region",
+   "start": 375.062,
+   "end": 382.582,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     14.0,
+     52.0
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      14.0,
+      52.0
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 2.51,
+     "center": [
+      13.3333,
+      51.6667
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 5.02,
+     "center": [
+      12.6667,
+      51.3333
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 7.52,
+     "center": [
+      12.0,
+      51.0
+     ],
+     "widthKm": 2600.0
+    }
+   ],
+   "source": "Reported claims; not measurements",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.08)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "056",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "POLAND",
+     "t": 2.77
+    },
+    {
+     "at": [
+      4.352,
+      50.85
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "BRUSSELS",
+     "t": 3.31
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      16.37,
+      48.21
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "VIENNA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      13.58851,
+      56.13851
+     ],
+     "text": "STATE MEDIA: CLAIMS ONLY",
+     "color": "#FFD23F",
+     "t": 0.31
+    }
+   ],
+   "clock": "CLAIMS",
+   "clockLabel": "RUSSIAN STATE MEDIA",
+   "clockRate": 0
+  },
+  {
+   "id": "m-trident",
+   "type": "region",
+   "start": 382.582,
+   "end": 389.05,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     36.69,
+     63.881
+    ],
+    "widthKm": 6692.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 6692.0
+    },
+    {
+     "t": 2.16,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 6361.3
+    },
+    {
+     "t": 4.31,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 6030.7
+    },
+    {
+     "t": 6.47,
+     "center": [
+      36.69,
+      63.881
+     ],
+     "widthKm": 5700.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       35.0,
+       72.0
+      ],
+      [
+       37.618,
+       55.751
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.2,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 4.27
+    },
+    {
+     "at": [
+      35.0,
+      72.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "SUBMARINE, BARENTS SEA (SIM)"
+    },
+    {
+     "at": [
+      18.07,
+      59.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "STOCKHOLM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      40.43824,
+      56.04379
+     ],
+     "text": "MOSCOW: 9 MIN",
+     "color": "#FFFFFF",
+     "t": 4.27
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 100.38
+  },
+  {
+   "id": "m-1995",
+   "type": "region",
+   "start": 389.05,
+   "end": 392.422,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     29.306,
+     62.921
+    ],
+    "widthKm": 5451.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      29.306,
+      62.921
+     ],
+     "widthKm": 5451.0
+    },
+    {
+     "t": 1.69,
+     "center": [
+      29.306,
+      62.921
+     ],
+     "widthKm": 5073.5
+    },
+    {
+     "t": 3.37,
+     "center": [
+      29.306,
+      62.921
+     ],
+     "widthKm": 4696.0
+    }
+   ],
+   "source": "Arms Control Association; Wikipedia",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "clock": "JAN 1995",
+   "clockLabel": "REAL EVENT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "ANDOYA"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      18.07,
+      59.33
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "STOCKHOLM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      48.0,
+      70.0
+     ],
+     "text": "1995 SCARE: ABOUT 10 MIN",
+     "color": "#FFD23F",
+     "t": 2.08
+    }
+   ]
+  },
+  {
+   "id": "m-mm",
+   "type": "globe",
+   "start": 392.422,
+   "end": 399.584,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 48,
+     "lon": -60,
+     "scale": 525
+    },
+    {
+     "t": 3.63,
+     "lat": 55,
+     "lon": -40,
+     "scale": 499
+    },
+    {
+     "t": 7.16,
+     "lat": 58,
+     "lon": -20,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.867,
+      41.145
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 2.13,
+     "t1": 13.55,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      -104.867,
+      41.145
+     ],
+     "to": [
+      37.618,
+      55.751
+     ],
+     "t0": 2.13,
+     "t1": 15.17,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WYOMING (SIM)"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LONDON: 23 MIN",
+     "t": 4.55
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 122.39
+  },
+  {
+   "id": "m-mm-eu",
+   "type": "region",
+   "start": 399.584,
+   "end": 408.064,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     17.761,
+     54.805
+    ],
+    "widthKm": 5275.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      17.761,
+      54.805
+     ],
+     "widthKm": 5275.0
+    },
+    {
+     "t": 2.83,
+     "center": [
+      17.761,
+      54.805
+     ],
+     "widthKm": 5004.7
+    },
+    {
+     "t": 5.66,
+     "center": [
+      17.761,
+      54.805
+     ],
+     "widthKm": 4734.3
+    },
+    {
+     "t": 8.48,
+     "center": [
+      17.761,
+      54.805
+     ],
+     "widthKm": 4464.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.39,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.17,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       21.012,
+       52.23
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.61,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       37.618,
+       55.751
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.01,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 3.34
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 6.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -4.84159,
+      52.01939
+     ],
+     "text": "LONDON: 23 MIN",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      13.405,
+      53.97833
+     ],
+     "text": "BERLIN: 25 MIN",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.012,
+      51.79644
+     ],
+     "text": "WARSAW: 26 MIN",
+     "color": "#FFFFFF",
+     "t": 3.34
+    },
+    {
+     "at": [
+      37.618,
+      55.31744
+     ],
+     "text": "MOSCOW: 27 MIN",
+     "color": "#FFFFFF",
+     "t": 6.05
+    }
+   ],
+   "clock": "T+10:16",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 122.39
+  },
+  {
+   "id": "m-beijing",
+   "type": "globe",
+   "start": 408.064,
+   "end": 413.126,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 52,
+     "lon": -150,
+     "scale": 525
+    },
+    {
+     "t": 2.5,
+     "lat": 50,
+     "lon": 170,
+     "scale": 525
+    },
+    {
+     "t": 5.06,
+     "lat": 50,
+     "lon": 120,
+     "scale": 542
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.867,
+      41.145
+     ],
+     "to": [
+      116.4,
+      39.9
+     ],
+     "t0": 0.2,
+     "t1": 2.0,
+     "color": "#8FA0B5",
+     "width": 2,
+     "loft": 0.2
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -104.867,
+      41.145
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WYOMING (SIM)"
+    },
+    {
+     "at": [
+      116.4,
+      39.9
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "BEIJING: OUT OF RANGE",
+     "t": 0.1
+    }
+   ],
+   "caption": "Out of range: the atlas shows no time at all.",
+   "clock": "T+00:00",
+   "clockLabel": "NO TIME SHOWN",
+   "clockRate": 0
+  },
+  {
+   "id": "m-sarmat-eu",
+   "type": "region",
+   "start": 413.126,
+   "end": 421.046,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     42.129,
+     60.571
+    ],
+    "widthKm": 10978.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      42.129,
+      60.571
+     ],
+     "widthKm": 10978.0
+    },
+    {
+     "t": 2.64,
+     "center": [
+      42.129,
+      60.571
+     ],
+     "widthKm": 10471.3
+    },
+    {
+     "t": 5.28,
+     "center": [
+      42.129,
+      60.571
+     ],
+     "widthKm": 9964.7
+    },
+    {
+     "t": 7.92,
+     "center": [
+      42.129,
+      60.571
+     ],
+     "widthKm": 9458.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "250",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       89.83,
+       55.31
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.36,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       89.83,
+       55.31
+      ],
+      [
+       2.352,
+       48.857
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.44,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 3.72
+    },
+    {
+     "at": [
+      2.352,
+      48.857
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 5.86
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR (SARMAT)"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -8.4329,
+      52.40978
+     ],
+     "text": "LONDON: 18 MIN",
+     "color": "#FFFFFF",
+     "t": 3.72
+    },
+    {
+     "at": [
+      2.352,
+      48.09311
+     ],
+     "text": "PARIS: 19 MIN",
+     "color": "#FFFFFF",
+     "t": 5.86
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-sarmat-na",
+   "type": "region",
+   "start": 421.046,
+   "end": 425.41,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.401,
+     42.161
+    ],
+    "widthKm": 2785.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2785.0
+    },
+    {
+     "t": 2.18,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2586.5
+    },
+    {
+     "t": 4.36,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2388.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "124",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -18.0,
+       58.0
+      ],
+      [
+       -75.697,
+       45.421
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.76,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -18.0,
+       58.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.52,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.3
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 2.55
+    },
+    {
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BOSTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.89533,
+      46.88053
+     ],
+     "text": "OTTAWA: 27 MIN",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -77.0365,
+      38.36091
+     ],
+     "text": "WASHINGTON: 29 MIN",
+     "color": "#FFFFFF",
+     "t": 2.55
+    }
+   ],
+   "clock": "T+19:48",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-range",
+   "type": "globe",
+   "start": 425.41,
+   "end": 433.622,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 20,
+     "lon": 120,
+     "scale": 560
+    },
+    {
+     "t": 3.0,
+     "lat": -10,
+     "lon": 130,
+     "scale": 525
+    },
+    {
+     "t": 8.21,
+     "lat": -18,
+     "lon": 135,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      149.129,
+      -35.281
+     ],
+     "t0": 0.0,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      149.129,
+      -35.281
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "CANBERRA: 34 MIN",
+     "t": 0.1
+    }
+   ],
+   "caption": "Western estimate of range: 18,000 km.",
+   "clock": "T+30:43",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-longest",
+   "type": "globe",
+   "start": 433.622,
+   "end": 442.607,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 5,
+     "lon": 150,
+     "scale": 560
+    },
+    {
+     "t": 3.4,
+     "lat": -25,
+     "lon": 145,
+     "scale": 665
+    },
+    {
+     "t": 8.99,
+     "lat": -35,
+     "lon": 149,
+     "scale": 752
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      149.129,
+      -35.281
+     ],
+     "t0": -4.0,
+     "t1": -3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      149.129,
+      -35.281
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "CANBERRA: 34 MIN"
+    }
+   ],
+   "caption": "Not the far larger figure Russia claims. The longest row on the atlas.",
+   "clock": "T+34:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "m-df41",
+   "type": "globe",
+   "start": 442.607,
+   "end": 446.138,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 50,
+     "lon": 90,
+     "scale": 525
+    },
+    {
+     "t": 2.0,
+     "lat": 62,
+     "lon": 30,
+     "scale": 499
+    },
+    {
+     "t": 3.53,
+     "lat": 60,
+     "lon": -5,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 0.0,
+     "t1": 5.7,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LONDON: 24 MIN",
+     "t": 1.7
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 249.66
+  },
+  {
+   "id": "m-df41-na",
+   "type": "region",
+   "start": 446.138,
+   "end": 450.813,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.401,
+     42.161
+    ],
+    "widthKm": 2785.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2785.0
+    },
+    {
+     "t": 2.34,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2586.5
+    },
+    {
+     "t": 4.68,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2388.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "124",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -18.0,
+       62.0
+      ],
+      [
+       -75.697,
+       45.421
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.02,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -18.0,
+       62.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.47,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.5
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 2.65
+    },
+    {
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BOSTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.89533,
+      46.88053
+     ],
+     "text": "OTTAWA: 31 MIN",
+     "color": "#FFFFFF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -77.0365,
+      38.36091
+     ],
+     "text": "WASHINGTON: 33 MIN",
+     "color": "#FF3B3B",
+     "t": 2.65
+    }
+   ],
+   "clock": "T+14:42",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 249.66
+  },
+  {
+   "id": "m-hero",
+   "type": "region",
+   "start": 450.813,
+   "end": 453.623,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -75.538,
+     39.809
+    ],
+    "widthKm": 825.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -75.538,
+      39.809
+     ],
+     "widthKm": 825.0
+    },
+    {
+     "t": 1.41,
+     "center": [
+      -75.538,
+      39.809
+     ],
+     "widthKm": 756.0
+    },
+    {
+     "t": 2.81,
+     "center": [
+      -75.538,
+      39.809
+     ],
+     "widthKm": 687.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "countryLabels": [],
+   "clock": "T+33:18",
+   "clockLabel": "THE HERO ROW",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "WASHINGTON: 33 MIN"
+    },
+    {
+     "at": [
+      -74.0,
+      40.7
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "NEW YORK"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.30513,
+      40.60941
+     ],
+     "text": "OUR HERO ROW",
+     "color": "#FFD23F",
+     "t": 1.52
+    }
+   ]
+  },
+  {
+   "id": "m-bars",
+   "type": "bars",
+   "start": 453.623,
+   "end": 458.17,
+   "tag": "SIMULATION",
+   "title": "FLIGHT TIME, MINUTES (ENGINE ESTIMATES)",
+   "sub": "one launch row each, all from minute zero",
+   "bars": [
+    {
+     "label": "ORESHNIK, VILNIUS",
+     "value": 6,
+     "display": "ABOUT 6",
+     "color": "#F2B01E"
+    },
+    {
+     "label": "TRIDENT, MOSCOW",
+     "value": 9,
+     "display": "ABOUT 9",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "SARMAT, LONDON",
+     "value": 18,
+     "display": "ABOUT 18",
+     "color": "#F2B01E"
+    },
+    {
+     "label": "MINUTEMAN, LONDON",
+     "value": 23,
+     "display": "ABOUT 23",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "DF-41, WASHINGTON",
+     "value": 33,
+     "display": "ABOUT 33",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "SARMAT, CANBERRA",
+     "value": 34,
+     "display": "ABOUT 34",
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "m-order",
+   "type": "region",
+   "start": 458.17,
+   "end": 464.976,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     60.686,
+     59.245
+    ],
+    "widthKm": 14562.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 14562.0
+    },
+    {
+     "t": 2.27,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 13890.0
+    },
+    {
+     "t": 4.54,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 13218.0
+    },
+    {
+     "t": 6.81,
+     "center": [
+      60.686,
+      59.245
+     ],
+     "widthKm": 12546.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SAME TARGET, LONDON",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      30.3,
+      53.9
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 1.6,
+     "width": 3
+    },
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.2,
+     "t1": 2.8,
+     "width": 3
+    },
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.4,
+     "t1": 4.2,
+     "width": 3
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "LONDON"
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK: 9 MIN",
+     "t": 0.4
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "SARMAT: 18 MIN",
+     "t": 1.2
+    },
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "DF-41: 24 MIN",
+     "t": 2.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -25.2674,
+      34.4497
+     ],
+     "text": "DISTANCE DECIDES MOST OF IT",
+     "color": "#FFD23F",
+     "t": 3.22
+    }
+   ]
+  },
+  {
+   "id": "m-sensor",
+   "type": "region",
+   "start": 464.976,
+   "end": 470.095,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -90.959,
+     39.654
+    ],
+    "widthKm": 5486.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5486.0
+    },
+    {
+     "t": 2.56,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5029.0
+    },
+    {
+     "t": 5.12,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4572.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON",
+     "t": 1.65
+    },
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SENSOR",
+     "t": 2.89
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "CHICAGO"
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    },
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "OTTAWA"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 3.21,
+     "t1": 4.61,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.0,
+      33.0
+     ],
+     "text": "A LAUNCH IS REPORTED",
+     "color": "#FF3B3B",
+     "t": 3.83
+    }
+   ]
+  },
+  {
+   "id": "m-1979",
+   "type": "region",
+   "start": 470.095,
+   "end": 475.99,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.8
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -79.0,
+      38.8
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 1.97,
+     "center": [
+      -78.3333,
+      38.8667
+     ],
+     "widthKm": 1100.0
+    },
+    {
+     "t": 3.93,
+     "center": [
+      -77.6667,
+      38.9333
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 5.9,
+     "center": [
+      -77.0,
+      39.0
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -75.17,
+      39.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "PHILADELPHIA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -78.42159,
+      39.43824
+     ],
+     "text": "1979: 3 TO 7 MIN TO DECIDE",
+     "color": "#FFD23F",
+     "t": 3.4
+    }
+   ]
+  },
+  {
+   "id": "m-two",
+   "type": "region",
+   "start": 475.99,
+   "end": 481.48,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -81.0,
+     40.0
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -81.0,
+      40.0
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 1.83,
+     "center": [
+      -80.0,
+      39.8
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 3.66,
+     "center": [
+      -79.0,
+      39.6
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 5.49,
+     "center": [
+      -78.0,
+      39.4
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -75.17,
+      39.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "PHILADELPHIA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -78.53702,
+      38.08689
+     ],
+     "text": "US LAUNCH PROCESS: ABOUT 2 MIN",
+     "color": "#FFFFFF",
+     "t": 0.38
+    }
+   ]
+  },
+  {
+   "id": "m-usable",
+   "type": "region",
+   "start": 481.48,
+   "end": 490.748,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -90.959,
+     39.654
+    ],
+    "widthKm": 5120.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5120.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4937.2
+    },
+    {
+     "t": 4.63,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4754.5
+    },
+    {
+     "t": 6.95,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4571.8
+    },
+    {
+     "t": 9.27,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4389.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "ASSESS",
+     "t": 6.99
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    },
+    {
+     "at": [
+      -79.38,
+      43.65
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TORONTO"
+    },
+    {
+     "at": [
+      -94.58,
+      39.1
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KANSAS CITY"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 7.83,
+     "t1": 8.83,
+     "width": 3,
+     "label": "RELAY"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -96.0,
+      45.0
+     ],
+     "text": "FAR LESS THAN 33 MINUTES",
+     "color": "#FFD23F",
+     "t": 2.01
+    }
+   ]
+  },
+  {
+   "id": "m-guide",
+   "type": "region",
+   "start": 490.748,
+   "end": 496.726,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 13695.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13695.0
+    },
+    {
+     "t": 1.99,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13063.0
+    },
+    {
+     "t": 3.98,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12431.0
+    },
+    {
+     "t": 5.98,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 11799.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -124.32188,
+      39.51803
+     ],
+     "text": "NO EXACT NUMBER",
+     "color": "#FFD23F",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -124.32188,
+      39.51803
+     ],
+     "text": "1979: 3 TO 7 MIN",
+     "color": "#FFFFFF",
+     "t": 4.66
+    }
+   ]
+  },
+  {
+   "id": "m-guide2",
+   "type": "region",
+   "start": 496.726,
+   "end": 503.416,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 12431.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12431.0
+    },
+    {
+     "t": 2.23,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13203.7
+    },
+    {
+     "t": 4.46,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13976.3
+    },
+    {
+     "t": 6.69,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 14749.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      79.41052,
+      44.5
+     ],
+     "text": "1995: 8 OF ROUGHLY 10",
+     "color": "#FFFFFF",
+     "t": 2.62
+    },
+    {
+     "at": [
+      -45.0,
+      64.0
+     ],
+     "text": "THE ONLY GUIDE",
+     "color": "#FFD23F",
+     "t": 5.08
+    }
+   ]
+  },
+  {
+   "id": "m-top",
+   "type": "region",
+   "start": 503.416,
+   "end": 512.332,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     28.0,
+     54.6
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      28.0,
+      54.6
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      27.75,
+      54.55
+     ],
+     "widthKm": 1375.0
+    },
+    {
+     "t": 4.45,
+     "center": [
+      27.5,
+      54.5
+     ],
+     "widthKm": 1250.0
+    },
+    {
+     "t": 6.68,
+     "center": [
+      27.25,
+      54.45
+     ],
+     "widthKm": 1125.0
+    },
+    {
+     "t": 8.92,
+     "center": [
+      27.0,
+      54.4
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       25.28,
+       54.687
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.4,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      25.28,
+      54.687
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 7.85
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.28,
+      54.50119
+     ],
+     "text": "VILNIUS: 6 MIN",
+     "color": "#FFFFFF",
+     "t": 7.85
+    },
+    {
+     "at": [
+      27.47282,
+      56.37635
+     ],
+     "text": "THE TOP OF THE ATLAS",
+     "color": "#FFD23F",
+     "t": 1.49
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 56.25
+  },
+  {
+   "id": "m-inside",
+   "type": "region",
+   "start": 512.332,
+   "end": 520.089,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     25.5,
+     54.7
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      25.5,
+      54.7
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 2.59,
+     "center": [
+      25.4333,
+      54.7
+     ],
+     "widthKm": 620.0
+    },
+    {
+     "t": 5.17,
+     "center": [
+      25.3667,
+      54.7
+     ],
+     "widthKm": 540.0
+    },
+    {
+     "t": 7.76,
+     "center": [
+      25.3,
+      54.7
+     ],
+     "widthKm": 460.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      25.28,
+      54.687
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "VILNIUS"
+    },
+    {
+     "at": [
+      24.1,
+      56.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "RIGA"
+    },
+    {
+     "at": [
+      27.57,
+      53.9
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "MINSK"
+    },
+    {
+     "at": [
+      23.9,
+      54.9
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KAUNAS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.67865,
+      55.22754
+     ],
+     "text": "INSIDE THE 1979 WINDOW",
+     "color": "#FFD23F",
+     "t": 0.66
+    },
+    {
+     "at": [
+      26.67865,
+      54.14646
+     ],
+     "text": "NO TIME LEFT OVER",
+     "color": "#FF3B3B",
+     "t": 5.6
+    }
+   ]
+  },
+  {
+   "id": "m-defender",
+   "type": "region",
+   "start": 520.089,
+   "end": 527.409,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     24.0,
+     53.0
+    ],
+    "widthKm": 3000.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      24.0,
+      53.0
+     ],
+     "widthKm": 3000.0
+    },
+    {
+     "t": 2.44,
+     "center": [
+      23.0,
+      52.8
+     ],
+     "widthKm": 2733.3
+    },
+    {
+     "t": 4.88,
+     "center": [
+      22.0,
+      52.6
+     ],
+     "widthKm": 2466.7
+    },
+    {
+     "t": 7.32,
+     "center": [
+      21.0,
+      52.4
+     ],
+     "widthKm": 2200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       21.012,
+       52.23
+      ]
+     ],
+     "t0": 1.0,
+     "t1": 9.32,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "ORESHNIK CLIMBING",
+     "t": 1.0
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)"
+    },
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BERLIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.0,
+      56.5
+     ],
+     "text": "A SECOND PROBLEM",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "m-unknown",
+   "type": "region",
+   "start": 527.409,
+   "end": 532.943,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.0,
+     52.0
+    ],
+    "widthKm": 2400.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      19.0,
+      52.0
+     ],
+     "widthKm": 2400.0
+    },
+    {
+     "t": 1.84,
+     "center": [
+      17.3333,
+      51.8333
+     ],
+     "widthKm": 2600.0
+    },
+    {
+     "t": 3.69,
+     "center": [
+      15.6667,
+      51.6667
+     ],
+     "widthKm": 2800.0
+    },
+    {
+     "t": 5.53,
+     "center": [
+      14.0,
+      51.5
+     ],
+     "widthKm": 3000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       23.542,
+       53.348
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.53,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      13.405,
+      52.52
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "BERLIN"
+    },
+    {
+     "at": [
+      21.012,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "WARSAW"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.0,
+      55.5
+     ],
+     "text": "NUCLEAR OR CONVENTIONAL?",
+     "color": "#FFD23F",
+     "t": 1.52
+    },
+    {
+     "at": [
+      18.0,
+      48.5
+     ],
+     "text": "CANNOT BE KNOWN BEFORE IMPACT",
+     "color": "#FFFFFF",
+     "t": 1.88
+    }
+   ]
+  },
+  {
+   "id": "c6-card",
+   "type": "chapter",
+   "start": 532.943,
+   "end": 536.643,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 06",
+   "title": "One warhead, ring by ring"
+  },
+  {
+   "id": "c6-flash",
+   "type": "city",
+   "start": 536.643,
+   "end": 544.855,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 20.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 20.0
+    },
+    {
+     "t": 2.06,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 22.0
+    },
+    {
+     "t": 4.11,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 6.16,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 26.0
+    },
+    {
+     "t": 8.21,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 28.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.11712,
+      38.92823
+     ],
+     "text": "300 KT AIR BURST",
+     "color": "#FFFFFF",
+     "t": 0.51
+    },
+    {
+     "at": [
+      -76.9557,
+      38.85265
+     ],
+     "text": "WE CHOSE THE YIELD",
+     "color": "#FFD23F",
+     "t": 6.91
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c6-ground",
+   "type": "city",
+   "start": 544.855,
+   "end": 549.17,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.895
+    ],
+    "widthKm": 6.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.895
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.15,
+     "center": [
+      -77.0365,
+      38.8946
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 4.31,
+     "center": [
+      -77.0365,
+      38.8941
+     ],
+     "widthKm": 12.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.90686
+     ],
+     "text": "THE POINT BELOW THE BURST",
+     "color": "#FFFFFF",
+     "t": 1.86
+    }
+   ]
+  },
+  {
+   "id": "c6-rings",
+   "type": "city",
+   "start": 549.17,
+   "end": 552.568,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8941
+    ],
+    "widthKm": 12.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8941
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 1.7,
+     "center": [
+      -77.0365,
+      38.8914
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 3.4,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 20.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.09046,
+      38.91782
+     ],
+     "text": "EVERY RING STARTS HERE",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c6-fire",
+   "type": "city",
+   "start": 552.568,
+   "end": 556.563,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8959
+    ],
+    "widthKm": 3.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 3.0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 2.6
+    },
+    {
+     "t": 4.0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 2.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0266,
+      38.89275
+     ],
+     "text": "ABOUT 600 M RADIUS",
+     "color": "#FFFFFF",
+     "t": 1.52
+    }
+   ]
+  },
+  {
+   "id": "c6-20psi",
+   "type": "city",
+   "start": 556.563,
+   "end": 559.43,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8959
+    ],
+    "widthKm": 3.6
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 1.44,
+     "center": [
+      -77.0365,
+      38.8945
+     ],
+     "widthKm": 4.3
+    },
+    {
+     "t": 2.87,
+     "center": [
+      -77.0365,
+      38.8932
+     ],
+     "widthKm": 5.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.05271,
+      38.903
+     ],
+     "text": "20 PSI: ABOUT 900 M",
+     "color": "#FF7A1A",
+     "t": 1.01
+    }
+   ]
+  },
+  {
+   "id": "c6-nothing",
+   "type": "city",
+   "start": 559.43,
+   "end": 567.28,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8923
+    ],
+    "widthKm": 5.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8923
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 1.96,
+     "center": [
+      -77.0365,
+      38.8918
+     ],
+     "widthKm": 5.6
+    },
+    {
+     "t": 3.93,
+     "center": [
+      -77.0365,
+      38.8914
+     ],
+     "widthKm": 6.2
+    },
+    {
+     "t": 5.89,
+     "center": [
+      -77.0365,
+      38.8909
+     ],
+     "widthKm": 6.9
+    },
+    {
+     "t": 7.85,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 7.5
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.90218
+     ],
+     "text": "ALMOST NOTHING STANDS",
+     "color": "#FF3B3B",
+     "t": 3.98
+    }
+   ]
+  },
+  {
+   "id": "c6-5psi",
+   "type": "city",
+   "start": 567.28,
+   "end": 573.586,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8905
+    ],
+    "widthKm": 9.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 2.1,
+     "center": [
+      -77.0365,
+      38.8899
+     ],
+     "widthKm": 10.7
+    },
+    {
+     "t": 4.2,
+     "center": [
+      -77.0365,
+      38.8893
+     ],
+     "widthKm": 12.3
+    },
+    {
+     "t": 6.31,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.07698,
+      38.90829
+     ],
+     "text": "5 PSI: ABOUT 4.5 KM",
+     "color": "#FF3B3B",
+     "t": 2.62
+    },
+    {
+     "at": [
+      -76.99599,
+      38.87271
+     ],
+     "text": "HEAVY DAMAGE",
+     "color": "#FFFFFF",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "c6-area",
+   "type": "city",
+   "start": 573.586,
+   "end": 578.912,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 14.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 1.77,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 15.3
+    },
+    {
+     "t": 3.55,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 16.7
+    },
+    {
+     "t": 5.33,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 18.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.09945,
+      38.91637
+     ],
+     "text": "ABOUT 65 SQ KM",
+     "color": "#FFD23F",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -76.97349,
+      38.86103
+     ],
+     "text": "CENTRAL WASHINGTON",
+     "color": "#FFFFFF",
+     "t": 3.16
+    }
+   ]
+  },
+  {
+   "id": "c6-burns",
+   "type": "city",
+   "start": 578.912,
+   "end": 583.824,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 16.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 2.46,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 19.0
+    },
+    {
+     "t": 4.91,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 22.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": -1.0,
+     "angle": 150
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.10852,
+      38.92032
+     ],
+     "text": "3RD-DEGREE BURNS: 6.5 KM",
+     "color": "#F2B01E",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c6-1psi",
+   "type": "city",
+   "start": 583.824,
+   "end": 589.425,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 1.87,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 26.7
+    },
+    {
+     "t": 3.74,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 29.3
+    },
+    {
+     "t": 5.6,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 32.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": -1.0,
+     "angle": 150
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.14452,
+      38.93613
+     ],
+     "text": "1 PSI: WINDOWS BREAK",
+     "color": "#3ED6C8",
+     "t": 3.83
+    },
+    {
+     "at": [
+      -76.92848,
+      38.84127
+     ],
+     "text": "12 KM OUT",
+     "color": "#FFFFFF",
+     "t": 0.25
+    }
+   ]
+  },
+  {
+   "id": "c6-model",
+   "type": "city",
+   "start": 589.425,
+   "end": 595.636,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 30.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 2.08,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 4.15,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 34.0
+    },
+    {
+     "t": 6.21,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 36.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": -1.0,
+     "angle": 150
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.17153,
+      38.94799
+     ],
+     "text": "BLAST-SCALING MODEL",
+     "color": "#FFD23F",
+     "t": 1.73
+    },
+    {
+     "at": [
+      -76.90147,
+      38.82941
+     ],
+     "text": "CALIBRATED TO HIROSHIMA",
+     "color": "#FFFFFF",
+     "t": 2.97
+    }
+   ]
+  },
+  {
+   "id": "c6-estimates",
+   "type": "city",
+   "start": 595.636,
+   "end": 601.495,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.9067
+    ],
+    "widthKm": 38.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.9067
+     ],
+     "widthKm": 38.0
+    },
+    {
+     "t": 1.95,
+     "center": [
+      -77.0365,
+      38.9067
+     ],
+     "widthKm": 34.7
+    },
+    {
+     "t": 3.9,
+     "center": [
+      -77.0365,
+      38.9067
+     ],
+     "widthKm": 31.3
+    },
+    {
+     "t": 5.86,
+     "center": [
+      -77.0365,
+      38.9067
+     ],
+     "widthKm": 28.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": -1.0,
+     "angle": 150
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.16226,
+      38.96204
+     ],
+     "text": "ESTIMATES, LABELLED SIM",
+     "color": "#FFD23F",
+     "t": 0.47
+    },
+    {
+     "at": [
+      -76.91044,
+      38.85136
+     ],
+     "text": "NO DEATH TOLL COMPUTED",
+     "color": "#FFFFFF",
+     "t": 3.67
+    }
+   ]
+  },
+  {
+   "id": "c7-card",
+   "type": "chapter",
+   "start": 601.495,
+   "end": 605.195,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 07",
+   "title": "The day after"
+  },
+  {
+   "id": "c7-question",
+   "type": "city",
+   "start": 605.195,
+   "end": 609.97,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 24.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 27.0
+    },
+    {
+     "t": 4.77,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 30.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.14029,
+      38.93613
+     ],
+     "text": "HOW MANY OF THE 33 MINUTES?",
+     "color": "#FFD23F",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c7-ring",
+   "type": "city",
+   "start": 609.97,
+   "end": 617.439,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 20.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 20.0
+    },
+    {
+     "t": 2.49,
+     "center": [
+      -77.0365,
+      38.8902
+     ],
+     "widthKm": 18.0
+    },
+    {
+     "t": 4.98,
+     "center": [
+      -77.0365,
+      38.8917
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 7.47,
+     "center": [
+      -77.0365,
+      38.8932
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.09946,
+      38.92087
+     ],
+     "text": "RING OF HEAVY DAMAGE",
+     "color": "#FF3B3B",
+     "t": 0.9
+    },
+    {
+     "at": [
+      -76.97348,
+      38.86553
+     ],
+     "text": "ABOUT 9 KM ACROSS",
+     "color": "#FFFFFF",
+     "t": 2.54
+    }
+   ]
+  },
+  {
+   "id": "c7-fallout",
+   "type": "region",
+   "start": 617.439,
+   "end": 622.635,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.8056,
+     38.8977
+    ],
+    "widthKm": 260.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.8056,
+      38.8977
+     ],
+     "widthKm": 260.0
+    },
+    {
+     "t": 2.6,
+     "center": [
+      -76.6902,
+      38.8977
+     ],
+     "widthKm": 340.0
+    },
+    {
+     "t": 5.2,
+     "center": [
+      -76.5748,
+      38.8977
+     ],
+     "widthKm": 420.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -76.49,
+      38.98
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "ANNAPOLIS"
+    },
+    {
+     "at": [
+      -76.61,
+      39.29
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BALTIMORE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.84447,
+      39.34815
+     ],
+     "text": "AIR BURST: LITTLE FALLOUT",
+     "color": "#FFD23F",
+     "t": 0.39
+    }
+   ]
+  },
+  {
+   "id": "c7-plume",
+   "type": "region",
+   "start": 622.635,
+   "end": 630.439,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.344,
+     38.8977
+    ],
+    "widthKm": 480.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.344,
+      38.8977
+     ],
+     "widthKm": 480.0
+    },
+    {
+     "t": 2.61,
+     "center": [
+      -76.1516,
+      38.8677
+     ],
+     "widthKm": 620.0
+    },
+    {
+     "t": 5.21,
+     "center": [
+      -75.9592,
+      38.8376
+     ],
+     "widthKm": 760.0
+    },
+    {
+     "t": 7.8,
+     "center": [
+      -75.7668,
+      38.8076
+     ],
+     "widthKm": 900.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "plume": {
+    "at": [
+     -77.0365,
+     38.8977
+    ],
+    "bearing": 90,
+    "lengthKm": 240,
+    "widthKm": 42,
+    "t0": 0.5,
+    "t1": 5.0,
+    "color": "#C9D4E4"
+   },
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -76.40167,
+      38.67247
+     ],
+     "text": "CHESAPEAKE BAY",
+     "color": "#FFFFFF",
+     "t": 7.67
+    },
+    {
+     "at": [
+      -74.72801,
+      38.71752
+     ],
+     "text": "ATLANTIC",
+     "color": "#FFFFFF",
+     "t": 8.94
+    },
+    {
+     "at": [
+      -77.84447,
+      39.21302
+     ],
+     "text": "WESTERLY FLOW: OUR ASSUMPTION",
+     "color": "#FFD23F",
+     "t": 0.38
+    },
+    {
+     "at": [
+      -75.99768,
+      39.24004
+     ],
+     "text": "THIN PLUME (ASSUMED)",
+     "color": "#FFFFFF",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "c7-nofoot",
+   "type": "region",
+   "start": 630.439,
+   "end": 636.128,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -75.7668,
+     38.8076
+    ],
+    "widthKm": 900.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -75.7668,
+      38.8076
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 1.9,
+     "center": [
+      -76.0362,
+      38.8376
+     ],
+     "widthKm": 766.7
+    },
+    {
+     "t": 3.79,
+     "center": [
+      -76.3055,
+      38.8677
+     ],
+     "widthKm": 633.3
+    },
+    {
+     "t": 5.69,
+     "center": [
+      -76.5748,
+      38.8977
+     ],
+     "widthKm": 500.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.07429,
+      39.43824
+     ],
+     "text": "NO FALLOUT FOOTPRINT CLAIMED",
+     "color": "#FFD23F",
+     "t": 3.37
+    }
+   ]
+  },
+  {
+   "id": "c7-windows",
+   "type": "city",
+   "start": 636.128,
+   "end": 640.602,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 40.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 2.24,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 35.0
+    },
+    {
+     "t": 4.47,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 30.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.17153,
+      38.94799
+     ],
+     "text": "WINDOWS RING: 12 KM",
+     "color": "#3ED6C8",
+     "t": 1.84
+    }
+   ]
+  },
+  {
+   "id": "c7-glass",
+   "type": "region",
+   "start": 640.602,
+   "end": 645.856,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 160.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 160.0
+    },
+    {
+     "t": 1.75,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 186.7
+    },
+    {
+     "t": 3.5,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 213.3
+    },
+    {
+     "t": 5.25,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 240.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "rings": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "dashed": false,
+     "label": "5 PSI"
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "km": 12.269,
+     "color": "#3ED6C8",
+     "t": 0.05,
+     "dashed": false,
+     "label": "1 PSI"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      39.21392
+     ],
+     "text": "A WIDER BAND CUT BY GLASS",
+     "color": "#FFD23F",
+     "t": 0.31
+    }
+   ]
+  },
+  {
+   "id": "c7-blank",
+   "type": "city",
+   "start": 645.856,
+   "end": 648.641,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 20.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 20.0
+    },
+    {
+     "t": 2.78,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 28.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.12637,
+      38.92823
+     ],
+     "text": "WHAT STOPS WORKING?",
+     "color": "#FFD23F",
+     "t": 0.18
+    },
+    {
+     "at": [
+      -76.94648,
+      38.85265
+     ],
+     "text": "NOT COMPUTED HERE",
+     "color": "#FFFFFF",
+     "t": 1.53
+    }
+   ]
+  },
+  {
+   "id": "c7-lines",
+   "type": "city",
+   "start": 648.641,
+   "end": 656.588,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 30.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 2.65,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 27.3
+    },
+    {
+     "t": 5.3,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 24.7
+    },
+    {
+     "t": 7.95,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 22.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "t": -1.0,
+     "angle": 200
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.12846,
+      38.93218
+     ],
+     "text": "POWER: NO PUBLISHED ROW",
+     "color": "#FFFFFF",
+     "t": 3.13
+    },
+    {
+     "at": [
+      -76.94416,
+      38.90671
+     ],
+     "text": "PHONES: NO PUBLISHED ROW",
+     "color": "#FFFFFF",
+     "t": 4.09
+    },
+    {
+     "at": [
+      -76.94416,
+      38.85265
+     ],
+     "text": "HOSPITALS: NO PUBLISHED ROW",
+     "color": "#FFFFFF",
+     "t": 5.05
+    }
+   ]
+  },
+  {
+   "id": "c7-blank2",
+   "type": "region",
+   "start": 656.588,
+   "end": 661.688,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.8056,
+     38.8977
+    ],
+    "widthKm": 300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.8056,
+      38.8977
+     ],
+     "widthKm": 300.0
+    },
+    {
+     "t": 2.55,
+     "center": [
+      -76.8634,
+      38.8977
+     ],
+     "widthKm": 250.0
+    },
+    {
+     "t": 5.1,
+     "center": [
+      -76.9211,
+      38.8977
+     ],
+     "widthKm": 200.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "MORNING",
+   "clockLabel": "THE DAY AFTER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.72442,
+      39.29297
+     ],
+     "text": "LEFT BLANK ON PURPOSE",
+     "color": "#FFD23F",
+     "t": 1.24
+    },
+    {
+     "at": [
+      -76.34067,
+      38.50243
+     ],
+     "text": "NOT INVENTED",
+     "color": "#FFFFFF",
+     "t": 3.42
+    }
+   ]
+  },
+  {
+   "id": "c7-last",
+   "type": "globe",
+   "start": 661.688,
+   "end": 669.223,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 40,
+     "lon": -78,
+     "scale": 735
+    },
+    {
+     "t": 3.0,
+     "lat": 50,
+     "lon": -30,
+     "scale": 578
+    },
+    {
+     "t": 7.53,
+     "lat": 52,
+     "lon": 30,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "t0": 0.0,
+     "t1": 0.2,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "WASHINGTON: ABOUT 33 MIN"
+    },
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "JILANTAI"
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "THE ENGINE'S ESTIMATE",
+   "clockRate": 0,
+   "caption": "Nobody can say how many of them anyone could use."
+  },
+  {
+   "id": "end",
+   "type": "endslate",
+   "start": 669.223,
+   "end": 684.44,
+   "tag": "",
+   "title": "Next scenario",
+   "line": "Is it nuclear? The missiles nobody can tell apart."
+  }
+ ]
+}

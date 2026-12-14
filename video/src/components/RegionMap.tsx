@@ -109,7 +109,7 @@ export function viewAt(a: RegionView, b: RegionView | undefined, t: number, dur:
 // view centre. Deep zooms and long pans repaint at the right scale instead of stretching one wide canvas.
 export function baseFor(view: RegionView, width?: number): RegionView {
   const w = width ?? Math.pow(2, Math.ceil(Math.log2(view.widthKm * 1.6)));
-  const stepKm = w / 8;
+  const stepKm = w / 64;   // 2026-12-14: was w / 8; a base painted around a centre far from the view centre put markers up to 1,000 km off the outlines on wide views (032)
   const latStep = stepKm / 111.2;
   const lat = Math.max(-85, Math.min(85, Math.round(view.center[1] / latStep) * latStep));
   const lonStep = stepKm / (111.2 * Math.max(0.2, Math.cos(lat * Math.PI / 180)));
