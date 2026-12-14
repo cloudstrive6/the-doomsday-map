@@ -1,0 +1,120 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "8 MIN",
+  "line2": "RAMSTEIN",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal low-angle close shot of one NATO Patriot air-defence launcher: a large olive-green military truck with a box of missile canisters raised at about 60 degrees, one interceptor missile just leaving the box with a bright orange flame and white smoke trail, on a flat airfield in Europe at sunrise, golden sunlight flooding the scene, pale blue sky with bright orange clouds. The truck and rising missile fill the right 60 percent of the frame; the left 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no flags, no ring, no halo.",
+  "image": "thumbs/033-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "witness",
+  "palette": "fire-night",
+  "line1": "1 TRY",
+  "line2": "GLIDER",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal view from behind of one small distant figure in a dark jacket standing on a grassy hill at dusk beside a parked car, looking up at one single long bright orange and white streak of a hypersonic glider falling at a steep angle through a vivid orange and deep blue sky above a coastline with a naval harbour with grey ships in the distance. The streak ends in a glowing orange point and is the brightest thing in the frame; the figure and hill sit in the right 40 percent of the frame, small; the left 60 percent is open glowing sky. The glow lights the whole scene, no dark areas. No face, no text, no flags, no ring, no halo.",
+  "image": "thumbs/033-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "40 MIN",
+  "line2": "ONE SHIELD",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     -22,
+     48
+    ],
+    "widthKm": 11500
+   },
+   "lines": [
+    {
+     "from": [
+      21.0,
+      54.9
+     ],
+     "to": [
+      23.395,
+      55.894
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 16
+    },
+    {
+     "from": [
+      31.7,
+      53.7
+     ],
+     "to": [
+      7.6,
+      49.437
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 16
+    },
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 16
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "km": 300,
+     "color": "#FF3A00",
+     "t": 0
+    },
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "km": 300,
+     "color": "#FF3A00",
+     "t": 0
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "km": 300,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ }
+]
