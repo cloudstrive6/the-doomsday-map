@@ -88,7 +88,7 @@ That is the first nine minutes of the map. What does it look like the next morni
 
 ## Chapter 06: the day after [SIMULATION]
 
-Thirteen days became nine minutes, and the first change is in the west. At minute thirty, the American warhead bursts on the ground at the missile site area. The fireball reaches about seven hundred and fifty metres. The house-collapsing ring reaches three and a half kilometres, and windows break out to almost ten. A ground burst lifts soil into the cloud, so the engine reports heavy local fallout. Of the three nuclear bursts on this map, it is the only one that does. [C, engine]
+Thirteen days became nine minutes, and the last change is in the west. At minute thirty, the American warhead bursts on the ground at the missile site area. The fireball reaches about seven hundred and fifty metres. The house-collapsing ring reaches three and a half kilometres, and windows break out to almost ten. A ground burst lifts soil into the cloud, so the engine reports heavy local fallout. Of the three nuclear bursts on this map, it is the only one that does. [C, engine]
 
 On this map, the aircraft strike three hours earlier is the only part of the day with no nuclear weapon in it. After minute zero, every impact is one. [C]
 
