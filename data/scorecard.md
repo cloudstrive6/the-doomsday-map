@@ -1,4 +1,4 @@
-# Scorecard (2026-12-13, latest snapshot 2026-12-13)
+# Scorecard (2026-12-14, latest snapshot 2026-12-14)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -81,6 +81,8 @@ Subscribers: 43 (target 50 by 2026-12-10)
 | 028 | Ag3olLmKzlY | 28 | due 2027-01-08 | - | - | - | - | - | - |
 | 029 | oJ1YJQAh3aI | 7 | due 2026-12-22 | - | - | - | - | - | - |
 | 029 | oJ1YJQAh3aI | 28 | due 2027-01-12 | - | - | - | - | - | - |
+| 030 | KxRpk_fCedc | 7 | due 2026-12-23 | - | - | - | - | - | - |
+| 030 | KxRpk_fCedc | 28 | due 2027-01-13 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -254,3 +256,9 @@ Subscribers: 43 (target 50 by 2026-12-10)
 | 029 | jyPrjzSKCNA | 28 | due 2027-01-12 | - | - | - |
 | 029 | kt4dpAyqIDg | 7 | due 2026-12-23 | - | - | - |
 | 029 | kt4dpAyqIDg | 28 | due 2027-01-13 | - | - | - |
+| 030 | E5ycFF98qTM | 7 | due 2026-12-23 | - | - | - |
+| 030 | E5ycFF98qTM | 28 | due 2027-01-13 | - | - | - |
+| 030 | C6APKjPVkyk | 7 | due 2026-12-23 | - | - | - |
+| 030 | C6APKjPVkyk | 28 | due 2027-01-13 | - | - | - |
+| 030 | pzxX9qx3Q-0 | 7 | due 2026-12-24 | - | - | - |
+| 030 | pzxX9qx3Q-0 | 28 | due 2027-01-14 | - | - | - |
