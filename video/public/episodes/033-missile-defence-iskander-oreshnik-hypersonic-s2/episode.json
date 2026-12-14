@@ -1,0 +1,820 @@
+{
+ "subtitles": [
+  {
+   "start": 0.712,
+   "end": 2.063,
+   "text": "Minute 0 again,"
+  },
+  {
+   "start": 2.392,
+   "end": 3.543,
+   "text": "on another clock."
+  },
+  {
+   "start": 4.117,
+   "end": 5.923,
+   "text": "Near Krichev in Belarus,"
+  },
+  {
+   "start": 6.195,
+   "end": 8.683,
+   "text": "an Oreshnik-class missile lifts off."
+  },
+  {
+   "start": 9.103,
+   "end": 11.073,
+   "text": "Open-source estimates say it"
+  },
+  {
+   "start": 11.073,
+   "end": 13.103,
+   "text": "carries six warheads."
+  },
+  {
+   "start": 14.008,
+   "end": 14.993,
+   "text": "Russia has said it"
+  },
+  {
+   "start": 14.993,
+   "end": 16.883,
+   "text": "cannot be intercepted,"
+  },
+  {
+   "start": 17.086,
+   "end": 18.573,
+   "text": "and no independent test"
+  },
+  {
+   "start": 18.573,
+   "end": 19.943,
+   "text": "has confirmed that."
+  },
+  {
+   "start": 20.569,
+   "end": 21.973,
+   "text": "The engine puts the flight"
+  },
+  {
+   "start": 21.973,
+   "end": 23.573,
+   "text": "at 8.2 minutes"
+  },
+  {
+   "start": 23.573,
+   "end": 25.983,
+   "text": "over 1700 km."
+  },
+  {
+   "start": 26.399,
+   "end": 28.063,
+   "text": "Six warheads separate."
+  },
+  {
+   "start": 28.354,
+   "end": 29.663,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 30.033,
+   "end": 33.673,
+   "text": "Aegis Ashore stops two. Four arrive."
+  },
+  {
+   "start": 33.777,
+   "end": 33.673,
+   "text": "That split is our choice,"
+  },
+  {
+   "start": 36.184,
+   "end": 33.673,
+   "text": "between test records and wartime tallies,"
+  },
+  {
+   "start": 39.513,
+   "end": 33.673,
+   "text": "and not a forecast."
+  }
+ ],
+ "slug": "033-missile-defence-iskander-oreshnik-hypersonic-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 33.673,
+ "shots": [
+  {
+   "id": "c4-krichev",
+   "type": "region",
+   "start": 0.0,
+   "end": 13.658,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3528.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3528.0
+    },
+    {
+     "t": 4.55,
+     "center": [
+      22.5604,
+      52.187
+     ],
+     "widthKm": 3397.2
+    },
+    {
+     "t": 9.11,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3271.3
+    },
+    {
+     "t": 13.66,
+     "center": [
+      22.3068,
+      52.187
+     ],
+     "widthKm": 3150.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 5.86,
+   "ships": [
+    {
+     "path": [
+      [
+       31.7,
+       53.7
+      ],
+      [
+       23.55081,
+       52.25851
+      ]
+     ],
+     "t0": 0.2,
+     "t1": 13.66,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV, BELARUS (SIM)"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      28.66523,
+      55.05135
+     ],
+     "text": "ORESHNIK-CLASS",
+     "color": "#F2B01E",
+     "t": 6.16
+    },
+    {
+     "at": [
+      28.66523,
+      54.51081
+     ],
+     "text": "SIX WARHEADS (ESTIMATE)",
+     "color": "#FFD23F",
+     "t": 11.36
+    }
+   ]
+  },
+  {
+   "id": "c4-claim",
+   "type": "region",
+   "start": 13.658,
+   "end": 20.424,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3150.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3150.0
+    },
+    {
+     "t": 3.38,
+     "center": [
+      22.4952,
+      52.187
+     ],
+     "widthKm": 3333.6
+    },
+    {
+     "t": 6.77,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3528.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+01:20",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 16.26,
+   "ships": [
+    {
+     "path": [
+      [
+       23.66667,
+       52.279
+      ],
+      [
+       19.78427,
+       51.59225
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.77,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      28.66523,
+      55.05135
+     ],
+     "text": "RUSSIA: CANNOT BE STOPPED",
+     "color": "#F2B01E",
+     "t": 1.19
+    },
+    {
+     "at": [
+      28.66523,
+      54.51081
+     ],
+     "text": "NO INDEPENDENT TEST",
+     "color": "#FFFFFF",
+     "t": 3.76
+    }
+   ]
+  },
+  {
+   "id": "c4-flight",
+   "type": "region",
+   "start": 20.424,
+   "end": 32.003,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.076,
+     52.187
+    ],
+    "widthKm": 3024.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 3024.0
+    },
+    {
+     "t": 3.86,
+     "center": [
+      22.1069,
+      52.187
+     ],
+     "widthKm": 2955.1
+    },
+    {
+     "t": 7.72,
+     "center": [
+      19.076,
+      52.187
+     ],
+     "widthKm": 2887.8
+    },
+    {
+     "t": 11.58,
+     "center": [
+      21.9704,
+      52.187
+     ],
+     "widthKm": 2822.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    }
+   ],
+   "clock": "T+03:20",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 21.59,
+   "ships": [
+    {
+     "path": [
+      [
+       17.24,
+       51.1422
+      ],
+      [
+       7.6,
+       49.437
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.0,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       6.90929,
+       49.16673
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.18558,
+       49.27484
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.46186,
+       49.38295
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       7.73814,
+       49.49105
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       8.01442,
+       49.59916
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    },
+    {
+     "path": [
+      [
+       14.348,
+       50.63064
+      ],
+      [
+       8.29071,
+       49.70727
+      ]
+     ],
+     "t0": 5.82,
+     "t1": 11.58,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 5.82
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      31.7,
+      53.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KRICHEV"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    },
+    {
+     "at": [
+      17.1,
+      54.48
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "AEGIS ASHORE, POLAND",
+     "t": 9.46
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      13.63991,
+      52.61262
+     ],
+     "text": "8.2 MIN, 1,700 KM",
+     "color": "#FFD23F",
+     "t": 1.74
+    },
+    {
+     "at": [
+      13.63991,
+      51.71172
+     ],
+     "text": "SIX WARHEADS SEPARATE",
+     "color": "#FF3B3B",
+     "t": 6.72
+    }
+   ]
+  },
+  {
+   "id": "c4-four",
+   "type": "region",
+   "start": 32.003,
+   "end": 33.673,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     8.4289,
+     49.5271
+    ],
+    "widthKm": 600.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      8.4289,
+      49.5271
+     ],
+     "widthKm": 600.0
+    },
+    {
+     "t": 4.87,
+     "center": [
+      8.0835,
+      49.4821
+     ],
+     "widthKm": 438.2
+    },
+    {
+     "t": 9.74,
+     "center": [
+      7.7381,
+      49.437
+     ],
+     "widthKm": 320.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+07:30",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 4.31,
+   "ships": [
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.32372,
+       49.34691
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.51712,
+       49.41898
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.71051,
+       49.49105
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       10.974,
+       50.03382
+      ],
+      [
+       7.90391,
+       49.56313
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.74,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 18,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "RAMSTEIN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      6.0141,
+      50.06943
+     ],
+     "text": "TWO STOPPED, FOUR ARRIVE",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      9.4621,
+      48.80457
+     ],
+     "text": "OUR CHOICE, NOT A FORECAST",
+     "color": "#FFFFFF",
+     "t": 3.02
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ORESHNIK: 8 MIN",
+  "TO GERMANY"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

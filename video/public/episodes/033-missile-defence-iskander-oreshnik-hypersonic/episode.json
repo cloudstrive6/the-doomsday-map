@@ -4926,7 +4926,7 @@
    "id": "c4-glider",
    "type": "globe",
    "start": 367.096,
-   "end": 381.081,
+   "end": 372.043,
    "tag": "SIMULATION",
    "sun": {
     "lat": -14.71,
@@ -4936,25 +4936,13 @@
     {
      "t": 0.0,
      "lat": 52.0,
-     "lon": 55.0,
+     "lon": 52.0,
      "scale": 298
     },
     {
-     "t": 4.66,
-     "lat": 53.333,
-     "lon": 23.333,
-     "scale": 298
-    },
-    {
-     "t": 9.32,
-     "lat": 54.667,
-     "lon": -8.333,
-     "scale": 298
-    },
-    {
-     "t": 13.99,
+     "t": 4.95,
      "lat": 56.0,
-     "lon": -40.0,
+     "lon": 18.0,
      "scale": 298
     }
    ],
@@ -4968,8 +4956,8 @@
       -76.31,
       36.946
      ],
-     "t0": 367.396,
-     "t1": 401.081,
+     "t0": 0.3,
+     "t1": 8.0,
      "color": "#FF3B3B",
      "width": 3,
      "loft": 0.5
@@ -4984,8 +4972,63 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 8,
-     "label": "SOUTHERN URALS (SIM)",
-     "t": 367.096
+     "label": "URALS (SIM)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 60.64
+  },
+  {
+   "id": "c4-glider2",
+   "type": "globe",
+   "start": 372.043,
+   "end": 376.47,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 58.0,
+     "lon": -5.0,
+     "scale": 298
+    },
+    {
+     "t": 4.43,
+     "lat": 50.0,
+     "lon": -50.0,
+     "scale": 306
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -4.65,
+     "t1": 3.05,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
     },
     {
      "at": [
@@ -4996,13 +5039,71 @@
      "color": "#6EA8FF",
      "size": 8,
      "label": "NORFOLK",
-     "t": 372.143
+     "t": 0.3
     }
    ],
-   "clock": "T+00:00",
+   "caption": "Radars see a hypersonic glider late.",
+   "clock": "T+05:00",
    "clockLabel": "SINCE MINUTE ZERO",
-   "clockRate": 64.35,
-   "caption": "Radars see a hypersonic glider late: one try, by CRS."
+   "clockRate": 90.35
+  },
+  {
+   "id": "c4-glider3",
+   "type": "globe",
+   "start": 376.47,
+   "end": 381.081,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 46.0,
+     "lon": -60.0,
+     "scale": 324
+    },
+    {
+     "t": 4.61,
+     "lat": 42.0,
+     "lon": -75.0,
+     "scale": 350
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -9.07,
+     "t1": -1.37,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK"
+    }
+   ],
+   "caption": "A CRS report: one intercept attempt.",
+   "clock": "T+11:40",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 43.37
   },
   {
    "id": "c4-alaska",
@@ -5131,8 +5232,8 @@
       -76.31,
       36.946
      ],
-     "t0": 365.05,
-     "t1": 395.981,
+     "t0": -20.0,
+     "t1": 10.93,
      "color": "#FF3B3B",
      "width": 3,
      "loft": 0.5
@@ -5147,8 +5248,7 @@
      "kind": "base",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "FORT GREELY",
-     "t": 385.05
+     "label": "FORT GREELY"
     },
     {
      "at": [
@@ -5159,7 +5259,7 @@
      "color": "#6EA8FF",
      "size": 8,
      "label": "NORFOLK",
-     "t": 385.35
+     "t": 0.3
     }
    ],
    "clock": "T+25:00",
@@ -5207,8 +5307,8 @@
       -76.31,
       36.946
      ],
-     "t0": 360.981,
-     "t1": 399.985,
+     "t0": -30.0,
+     "t1": 9.0,
      "color": "#FF3B3B",
      "width": 3,
      "loft": 0.5
@@ -5223,8 +5323,7 @@
      "kind": "target",
      "color": "#6EA8FF",
      "size": 8,
-     "label": "NORFOLK",
-     "t": 390.981
+     "label": "NORFOLK"
     }
    ],
    "labels": null,
@@ -5437,13 +5536,13 @@
    "id": "c5-fire",
    "type": "city",
    "start": 414.643,
-   "end": 425.976,
+   "end": 417.23,
    "tag": "SIMULATION",
    "city": "ramstein",
    "view": {
     "center": [
      7.6,
-     49.4316
+     49.4334
     ],
     "widthKm": 6.0
    },
@@ -5456,41 +5555,78 @@
      "t": 0.0,
      "center": [
       7.6,
-      49.4316
+      49.4334
      ],
      "widthKm": 6.0
     },
     {
-     "t": 3.78,
+     "t": 2.59,
      "center": [
       7.6,
-      49.4304
+      49.4343
      ],
-     "widthKm": 8.3
+     "widthKm": 6.6
+    }
+   ],
+   "rings": [],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57573,
+      49.44526
+     ],
+     "text": "ONE 10 KT AIRBURST",
+     "color": "#FFFFFF",
+     "t": 0.4
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-fireball",
+   "type": "city",
+   "start": 417.23,
+   "end": 420.53,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4352
+    ],
+    "widthKm": 5.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4352
+     ],
+     "widthKm": 5.0
     },
     {
-     "t": 7.56,
+     "t": 3.3,
      "center": [
       7.6,
-      49.4292
+      49.4357
      ],
-     "widthKm": 11.5
-    },
-    {
-     "t": 11.33,
-     "center": [
-      7.6,
-      49.428
-     ],
-     "widthKm": 16.0
+     "widthKm": 5.0
     }
    ],
    "rings": [
     {
      "km": 0.153,
      "label": "FIREBALL",
-     "color": "#FFFFFF",
-     "t": 2.69,
+     "color": "#FF7A1A",
+     "t": 0.1,
      "angle": 300
     }
    ],
@@ -5500,12 +5636,11 @@
    "labels": [
     {
      "at": [
-      7.57573,
-      49.44346
+      7.5757,
+      49.44508
      ],
      "text": "ONE 10 KT AIRBURST",
-     "color": "#FFFFFF",
-     "t": 0.4
+     "color": "#FFFFFF"
     },
     {
      "at": [
@@ -5514,10 +5649,85 @@
      ],
      "text": "FIREBALL: 150 M",
      "color": "#FFFFFF",
-     "t": 3.25
+     "t": 0.66
+    }
+   ]
+  },
+  {
+   "id": "c5-gone",
+   "type": "city",
+   "start": 420.53,
+   "end": 425.976,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4357
+    ],
+    "widthKm": 5.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4357
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 2.72,
+     "center": [
+      7.6,
+      49.435
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 5.45,
+     "center": [
+      7.6,
+      49.4343
+     ],
+     "widthKm": 5.0
     }
    ],
-   "flashT": 0.1
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57572,
+      49.44418
+     ],
+     "text": "FIREBALL: 150 M",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "EVERYTHING INSIDE: GONE",
+     "color": "#FF3B3B",
+     "t": 2.4
+    }
+   ]
   },
   {
    "id": "c5-20psi",

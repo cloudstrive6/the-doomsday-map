@@ -1,0 +1,737 @@
+{
+ "subtitles": [
+  {
+   "start": 0.27,
+   "end": 1.244,
+   "text": "And on a third clock,"
+  },
+  {
+   "start": 1.244,
+   "end": 2.924,
+   "text": "a glider leaves the southern"
+  },
+  {
+   "start": 2.924,
+   "end": 5.034,
+   "text": "Urals on an ICBM."
+  },
+  {
+   "start": 5.197,
+   "end": 6.674,
+   "text": "Radars see it late."
+  },
+  {
+   "start": 7.022,
+   "end": 9.144,
+   "text": "A Congressional Research Service report"
+  },
+  {
+   "start": 9.144,
+   "end": 10.964,
+   "text": "says a hypersonic target may"
+  },
+  {
+   "start": 10.964,
+   "end": 13.534,
+   "text": "allow only one intercept attempt."
+  },
+  {
+   "start": 14.421,
+   "end": 15.864,
+   "text": "In our simulation the one"
+  },
+  {
+   "start": 15.864,
+   "end": 17.894,
+   "text": "attempt is fired from Alaska,"
+  },
+  {
+   "start": 18.063,
+   "end": 19.114,
+   "text": "and it fails."
+  },
+  {
+   "start": 19.619,
+   "end": 21.494,
+   "text": "A defence that fails once"
+  },
+  {
+   "start": 21.748,
+   "end": 23.334,
+   "text": "has no second shot."
+  },
+  {
+   "start": 23.934,
+   "end": 25.304,
+   "text": "The engine puts the flight at"
+  },
+  {
+   "start": 25.304,
+   "end": 27.795,
+   "text": "40.3 minutes to Norfolk."
+  },
+  {
+   "start": 27.795,
+   "end": 29.083,
+   "text": "Its own estimate,"
+  },
+  {
+   "start": 29.083,
+   "end": 31.394,
+   "text": "not an Avangard test figure."
+  },
+  {
+   "start": 31.904,
+   "end": 33.184,
+   "text": "40 minutes is long enough"
+  },
+  {
+   "start": 33.184,
+   "end": 34.414,
+   "text": "to watch it come."
+  },
+  {
+   "start": 34.944,
+   "end": 36.134,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 36.284,
+   "end": 37.384,
+   "text": "it is not long enough"
+  },
+  {
+   "start": 37.384,
+   "end": 38.704,
+   "text": "to change the outcome."
+  },
+  {
+   "start": 39.144,
+   "end": 38.704,
+   "text": "And while it flies,"
+  },
+  {
+   "start": 40.044,
+   "end": 38.704,
+   "text": "the other two strikes"
+  },
+  {
+   "start": 41.404,
+   "end": 38.704,
+   "text": "have already landed."
+  }
+ ],
+ "slug": "033-missile-defence-iskander-oreshnik-hypersonic-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 38.704,
+ "shots": [
+  {
+   "id": "c4-glider",
+   "type": "globe",
+   "start": 0.0,
+   "end": 4.947,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 52.0,
+     "lon": 52.0,
+     "scale": 298
+    },
+    {
+     "t": 4.95,
+     "lat": 56.0,
+     "lon": 18.0,
+     "scale": 298
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": 0.3,
+     "t1": 8.0,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "URALS (SIM)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 60.64
+  },
+  {
+   "id": "c4-glider2",
+   "type": "globe",
+   "start": 4.947,
+   "end": 9.374,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 58.0,
+     "lon": -5.0,
+     "scale": 298
+    },
+    {
+     "t": 4.43,
+     "lat": 50.0,
+     "lon": -50.0,
+     "scale": 306
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -4.65,
+     "t1": 3.05,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.8,
+      51.2
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 0.3
+    }
+   ],
+   "caption": "Radars see a hypersonic glider late.",
+   "clock": "T+05:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 90.35
+  },
+  {
+   "id": "c4-glider3",
+   "type": "globe",
+   "start": 9.374,
+   "end": 13.985,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 46.0,
+     "lon": -60.0,
+     "scale": 324
+    },
+    {
+     "t": 4.61,
+     "lat": 42.0,
+     "lon": -75.0,
+     "scale": 350
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -9.07,
+     "t1": -1.37,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK"
+    }
+   ],
+   "caption": "A CRS report: one intercept attempt.",
+   "clock": "T+11:40",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 43.37
+  },
+  {
+   "id": "c4-alaska",
+   "type": "region",
+   "start": 13.985,
+   "end": 17.954,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -153.8968,
+     61.2973
+    ],
+    "widthKm": 3200.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -153.8968,
+      61.2973
+     ],
+     "widthKm": 3200.0
+    },
+    {
+     "t": 3.97,
+     "center": [
+      -149.7984,
+      63.0991
+     ],
+     "widthKm": 2300.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "THE ONE ATTEMPT",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY, ALASKA"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -145.7,
+       64.0
+      ],
+      [
+       -151.84761,
+       67.6036
+      ]
+     ],
+     "t0": 0.5,
+     "t1": 4.97,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "size": 22,
+     "wake": true,
+     "label": "INTERCEPTOR",
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -157.17553,
+      61.92793
+     ],
+     "text": "ONE ATTEMPT",
+     "color": "#6EA8FF",
+     "t": 1.73
+    }
+   ]
+  },
+  {
+   "id": "c4-fail",
+   "type": "globe",
+   "start": 17.954,
+   "end": 23.885,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 60.0,
+     "lon": -150.0,
+     "scale": 289
+    },
+    {
+     "t": 2.97,
+     "lat": 55.0,
+     "lon": -120.0,
+     "scale": 302
+    },
+    {
+     "t": 5.93,
+     "lat": 50.0,
+     "lon": -90.0,
+     "scale": 315
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -20.0,
+     "t1": 10.93,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -145.7,
+      64.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "FORT GREELY"
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK",
+     "t": 0.3
+    }
+   ],
+   "clock": "T+25:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 101.16,
+   "caption": "A defence that fails once has no second shot."
+  },
+  {
+   "id": "c4-time",
+   "type": "globe",
+   "start": 23.885,
+   "end": 31.889,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -14.71,
+    "lon": -123.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 50.0,
+     "lon": -90.0,
+     "scale": 315
+    },
+    {
+     "t": 4.0,
+     "lat": 46.0,
+     "lon": -80.0,
+     "scale": 324
+    },
+    {
+     "t": 8.0,
+     "lat": 42.0,
+     "lon": -70.0,
+     "scale": 332
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      59.8,
+      51.2
+     ],
+     "to": [
+      -76.31,
+      36.946
+     ],
+     "t0": -30.0,
+     "t1": 9.0,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORFOLK"
+    }
+   ],
+   "labels": null,
+   "clock": "T+35:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 39.73,
+   "caption": "Forty point three minutes: the engine's own estimate, not an Avangard test figure."
+  },
+  {
+   "id": "c4-norfolk",
+   "type": "city",
+   "start": 31.889,
+   "end": 37.489,
+   "tag": "SIMULATION",
+   "city": "norfolk",
+   "view": {
+    "center": [
+     -76.31,
+     36.9415
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    -76.31,
+    36.946
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -76.31,
+      36.9415
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.8,
+     "center": [
+      -76.31,
+      36.9402
+     ],
+     "widthKm": 7.36
+    },
+    {
+     "t": 5.6,
+     "center": [
+      -76.31,
+      36.9388
+     ],
+     "widthKm": 11.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.9,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 1.6,
+     "angle": 80
+    }
+   ],
+   "clock": "T+40:18",
+   "clockLabel": "GLIDER IMPACT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -76.32978,
+      36.95336
+     ],
+     "text": "NAVAL STATION NORFOLK",
+     "color": "#FFFFFF",
+     "t": 0.4
+    },
+    {
+     "at": [
+      -76.29202,
+      36.93712
+     ],
+     "text": "40.3 MINUTES",
+     "color": "#FF3B3B",
+     "t": 1.4
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-all",
+   "type": "region",
+   "start": 37.489,
+   "end": 38.704,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -38.202,
+     57.925
+    ],
+    "widthKm": 12546.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 12546.0
+    },
+    {
+     "t": 3.18,
+     "center": [
+      -24.4124,
+      57.925
+     ],
+     "widthKm": 11645.2
+    },
+    {
+     "t": 6.36,
+     "center": [
+      -38.202,
+      57.925
+     ],
+     "widthKm": 10809.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+40:18",
+   "clockLabel": "ALL THREE LANDED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      23.395,
+      55.894
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SIAULIAI: 3.1 MIN"
+    },
+    {
+     "at": [
+      7.6,
+      49.437
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "RAMSTEIN: 8.2",
+     "t": 2.0
+    },
+    {
+     "at": [
+      -76.31,
+      36.946
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NORFOLK: 40.3",
+     "t": 4.0
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "CAN 1 SHOT STOP",
+  "A HYPERSONIC GLIDER?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

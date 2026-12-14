@@ -729,15 +729,19 @@ a, b = S25, S26
 CT("c4-ramstein", a, b, "ramstein", RAM, [(offp(RAM, 0, -0.5), 6), (offp(RAM, 0, -0.8), 14)], step=2.4, flash=a + 0.1, **FIX("T+08:12", "MINUTE EIGHT"),
    rings=[rk("fire", a + 0.3), rk("p20", a + 0.9), rk("p5", a + 1.6)], labels=[fl(RAM, -0.22, 0.22, 8, "SHIELD COMMAND", W("p25", "shield"), BLUE), fl(RAM, 0.2, -0.22, 8, "NATO'S OWN ACCOUNT", a + 2.5, WHITE)])
 a, b = S26, S27
-G2("c4-glider", a, b, [(a, 52, 55, 170), (a + 6.0, 58, 10, 165), (b, 56, -40, 170)], arcs=[arc(URAL, NORF, a + 0.3, b + 20, RED, 3, 0.5)], markers=[mk(URAL, "SOUTHERN URALS (SIM)", a, AMBER, "base", 8), mk(NORF, "NORFOLK", W("p26", "radars"), BLUE, "target", 8)], **ramp(a, b, 0, 900), caption="Radars see a hypersonic glider late: one try, by CRS.")
+g1 = W("p26", "radars") - 0.1
+g2 = W("p26", "hypersonic") - 0.1
+GL("c4-glider", a, g1, [(a, 52, 52, 170), (g1, 56, 18, 170)], arcs=[arc(URAL, NORF, a + 0.3, a + 8, RED, 3, 0.5)], markers=[mk(URAL, "URALS (SIM)", a, AMBER, "base", 8)], **ramp(a, g1, 0, 300))
+GL("c4-glider2", g1, g2, [(g1, 58, -5, 170), (g2, 50, -50, 175)], arcs=[arc(URAL, NORF, a + 0.3, a + 8, RED, 3, 0.5)], markers=[mk(URAL, "", a, AMBER, "base", 8), mk(NORF, "NORFOLK", g1 + 0.3, BLUE, "target", 8)], caption="Radars see a hypersonic glider late.", **ramp(g1, g2, 300, 700))
+GL("c4-glider3", g2, b, [(g2, 46, -60, 185), (b, 42, -75, 200)], arcs=[arc(URAL, NORF, a + 0.3, a + 8, RED, 3, 0.5)], markers=[mk(NORF, "NORFOLK", g2, BLUE, "target", 8)], caption="A CRS report: one intercept attempt.", **ramp(g2, b, 700, 900))
 a, b = S27, W("p27", "fails") - 0.2
 RG("c4-alaska", a, b, [(offp(GRE, -400, -300), 3200), (offp(GRE, -200, -100), 2300)], highlight=HLUS, step=2.4, **FIX("T+25:00", "THE ONE ATTEMPT"),
    cities=[mk(GRE, "FORT GREELY, ALASKA", a, BLUE, "base", 8)], ships=[ship([GRE, offp(GRE, -300, 400)], a + 0.5, b + 1, "us", BLUE, "INTERCEPTOR", 22, t=a + 0.5)],
    labels=[lb(offp(GRE, -560, -230), "ONE ATTEMPT", W("p27", "attempt"), BLUE)])
 a, b = b, W("p27", "the") if False else S27 + 9.9
-G2("c4-fail", a, b, [(a, 60, -150, 165), (b, 50, -90, 180)], arcs=[arc(URAL, NORF, a - 20, b + 5, RED, 3, 0.5)], markers=[mk(GRE, "FORT GREELY", a, BLUE, "base", 8), mk(NORF, "NORFOLK", a + 0.3, BLUE, "target", 8)], **ramp(a, b, 1500, 2100), caption="A defence that fails once has no second shot.")
+GL("c4-fail", a, b, [(a, 60, -150, 165), (b, 50, -90, 180)], arcs=[arc(URAL, NORF, a - 20, b + 5, RED, 3, 0.5)], markers=[mk(GRE, "FORT GREELY", a, BLUE, "base", 8), mk(NORF, "NORFOLK", a + 0.3, BLUE, "target", 8)], **ramp(a, b, 1500, 2100), caption="A defence that fails once has no second shot.")
 a, b = b, S28
-G2("c4-time", a, b, [(a, 50, -90, 180), (b, 42, -70, 190)], arcs=[arc(URAL, NORF, a - 30, b + 1, RED, 3, 0.5)], markers=[mk(NORF, "NORFOLK", a, BLUE, "target", 8)],
+GL("c4-time", a, b, [(a, 50, -90, 180), (b, 42, -70, 190)], arcs=[arc(URAL, NORF, a - 30, b + 1, RED, 3, 0.5)], markers=[mk(NORF, "NORFOLK", a, BLUE, "target", 8)],
    labels=None, **ramp(a, b, 2100, 2418), caption="Forty point three minutes: the engine's own estimate, not an Avangard test figure.")
 a, b = S28, S28 + 5.6
 CT("c4-norfolk", a, b, "norfolk", NORF, [(offp(NORF, 0, -0.5), 6), (offp(NORF, 0, -0.8), 14)], step=2.4, flash=a + 0.1, **FIX("T+40:18", "GLIDER IMPACT"),
@@ -749,8 +753,13 @@ RG("c4-all", a, b, [FIT(NORF, RAM, SIA, padx=300, drift=1.3), FIT(NORF, RAM, SIA
 # ================================================================== Chapter 05 [SIMULATION]: ring by ring
 a = chapter("c5-card", S29, 3.7, "CHAPTER 05", "One warhead, ring by ring", "SIMULATION")
 b = S31
-CT("c5-fire", a, b, "ramstein", RAM, [(offp(RAM, 0, -0.6), 6), (offp(RAM, 0, -0.9), 12), (offp(RAM, 0, -1.0), 16)], step=2.6, flash=a + 0.1, **FIX("T+08:12", "ONE OF FOUR"),
-   rings=[rk("fire", W("p30", "fireball"))], labels=[fl(RAM, -0.22, 0.22, 8, "ONE 10 KT AIRBURST", a + 0.4, WHITE), fl(RAM, 0.2, -0.22, 8, "FIREBALL: 150 M", W("p30", "reaches"), WHITE)])
+f1, f2 = W("p30", "fireball") - 0.1, W("p30", "from") - 0.1
+CT("c5-fire", a, f1, "ramstein", RAM, [(offp(RAM, 0, -0.4), 6), (offp(RAM, 0, -0.3), 6.6)], step=2.6, flash=a + 0.1, **FIX("T+08:12", "ONE OF FOUR"),
+   labels=[fl(RAM, -0.22, 0.22, 8, "ONE 10 KT AIRBURST", a + 0.4, WHITE)])
+CT("c5-fireball", f1, f2, "ramstein", RAM, [(offp(RAM, 0, -0.2), 3.6), (offp(RAM, 0, -0.15), 2.6)], step=2.6, **FIX("T+08:12", "ONE OF FOUR"),
+   rings=[dict(rk("fire", f1 + 0.1), color=ORANGE)], labels=[fl(RAM, -0.22, 0.22, 8, "ONE 10 KT AIRBURST", f1, WHITE), fl(RAM, 0.2, -0.22, 8, "FIREBALL: 150 M", W("p30", "reaches"), WHITE)])
+CT("c5-gone", f2, b, "ramstein", RAM, [(offp(RAM, 0, -0.15), 2.6), (offp(RAM, 0, -0.3), 5)], step=2.6, **FIX("T+08:12", "ONE OF FOUR"),
+   rings=[dict(rk("fire", f1 + 0.1), color=ORANGE)], labels=[fl(RAM, -0.22, 0.22, 8, "FIREBALL: 150 M", f2, WHITE), fl(RAM, 0.2, -0.22, 8, "EVERYTHING INSIDE: GONE", W("p30", "everything"), RED)])
 a, b = S31, S32
 CT("c5-20psi", a, b, "ramstein", RAM, [(offp(RAM, 0, -0.9), 12), (offp(RAM, 0, -1.0), 6), (offp(RAM, 0, -1.0), 8)], step=2.6, **FIX("T+08:12", "ONE OF FOUR"),
    rings=[rk("fire", a - 1), rk("p20", W("p31", "twenty"))], labels=[fl(RAM, -0.22, 0.22, 8, "20 PSI: 300 M", W("p31", "three"), ORANGE), fl(RAM, 0.2, -0.22, 8, "CONCRETE FAILS", W("p31", "reinforced"), WHITE)])

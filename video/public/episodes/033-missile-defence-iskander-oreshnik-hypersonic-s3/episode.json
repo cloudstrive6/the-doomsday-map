@@ -1,0 +1,580 @@
+{
+ "subtitles": [
+  {
+   "start": 0.795,
+   "end": 1.397,
+   "text": "Take one of the"
+  },
+  {
+   "start": 1.397,
+   "end": 2.597,
+   "text": "four at Ramstein."
+  },
+  {
+   "start": 2.597,
+   "end": 5.467,
+   "text": "One ten-kiloton airburst."
+  },
+  {
+   "start": 6.457,
+   "end": 8.057,
+   "text": "The fireball reaches out about"
+  },
+  {
+   "start": 8.057,
+   "end": 9.837,
+   "text": "150 m"
+  },
+  {
+   "start": 9.837,
+   "end": 11.667,
+   "text": "from the point of burst."
+  },
+  {
+   "start": 12.133,
+   "end": 14.247,
+   "text": "Everything inside it is gone."
+  },
+  {
+   "start": 15.436,
+   "end": 16.951,
+   "text": "At 300 m,"
+  },
+  {
+   "start": 16.951,
+   "end": 18.867,
+   "text": "20 pounds per square inch."
+  },
+  {
+   "start": 19.237,
+   "end": 21.267,
+   "text": "Reinforced concrete fails."
+  },
+  {
+   "start": 22.441,
+   "end": 24.204,
+   "text": "At one and a half kilometres,"
+  },
+  {
+   "start": 24.204,
+   "end": 26.047,
+   "text": "five pounds per square inch."
+  },
+  {
+   "start": 26.512,
+   "end": 28.037,
+   "text": "Most ordinary buildings are"
+  },
+  {
+   "start": 28.037,
+   "end": 29.567,
+   "text": "wrecked or collapse."
+  },
+  {
+   "start": 29.837,
+   "end": 31.037,
+   "text": "That ring covers about"
+  },
+  {
+   "start": 31.037,
+   "end": 33.267,
+   "text": "6.7 square kilometres."
+  },
+  {
+   "start": 34.666,
+   "end": 37.207,
+   "text": "Out to 1.6 km,"
+  },
+  {
+   "start": 37.548,
+   "end": 39.701,
+   "text": "the flash alone can cause"
+  },
+  {
+   "start": 39.701,
+   "end": 42.647,
+   "text": "third-degree burns on bare skin."
+  }
+ ],
+ "slug": "033-missile-defence-iskander-oreshnik-hypersonic-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.157,
+ "shots": [
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 0.0,
+   "end": 6.287,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4334
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4334
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.59,
+     "center": [
+      7.6,
+      49.4343
+     ],
+     "widthKm": 5.28
+    }
+   ],
+   "rings": [],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57573,
+      49.44526
+     ],
+     "text": "ONE 10 KT AIRBURST",
+     "color": "#FFFFFF",
+     "t": 0.4
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c5-fireball",
+   "type": "city",
+   "start": 6.287,
+   "end": 9.587,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4352
+    ],
+    "widthKm": 4.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4352
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 3.3,
+     "center": [
+      7.6,
+      49.4357
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FF7A1A",
+     "t": 0.1,
+     "angle": 300
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.5757,
+      49.44508
+     ],
+     "text": "ONE 10 KT AIRBURST",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "FIREBALL: 150 M",
+     "color": "#FFFFFF",
+     "t": 0.66
+    }
+   ]
+  },
+  {
+   "id": "c5-gone",
+   "type": "city",
+   "start": 9.587,
+   "end": 15.033,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4357
+    ],
+    "widthKm": 4.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4357
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 2.72,
+     "center": [
+      7.6,
+      49.435
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 5.45,
+     "center": [
+      7.6,
+      49.4343
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 300
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.57572,
+      49.44418
+     ],
+     "text": "FIREBALL: 150 M",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "EVERYTHING INSIDE: GONE",
+     "color": "#FF3B3B",
+     "t": 2.4
+    }
+   ]
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 15.033,
+   "end": 21.905,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.4289
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.4289
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 3.44,
+     "center": [
+      7.6,
+      49.4284
+     ],
+     "widthKm": 7.84
+    },
+    {
+     "t": 6.87,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 1.77,
+     "angle": 20
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.5757,
+      49.44381
+     ],
+     "text": "20 PSI: 300 M",
+     "color": "#FF7A1A",
+     "t": 0.39
+    },
+    {
+     "at": [
+      7.6221,
+      49.42812
+     ],
+     "text": "CONCRETE FAILS",
+     "color": "#FFFFFF",
+     "t": 4.05
+    }
+   ]
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 21.905,
+   "end": 33.874,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 7.2
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 3.99,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 8.72
+    },
+    {
+     "t": 7.98,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 10.56
+    },
+    {
+     "t": 11.97,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 12.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 2.15,
+     "angle": 80
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56661,
+      49.44579
+     ],
+     "text": "5 PSI: 1.5 KM",
+     "color": "#FF3B3B",
+     "t": 1.32
+    },
+    {
+     "at": [
+      7.63868,
+      49.42146
+     ],
+     "text": "ABOUT 6.7 SQ KM",
+     "color": "#FFD23F",
+     "t": 8.26
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 33.874,
+   "end": 43.157,
+   "tag": "SIMULATION",
+   "city": "ramstein",
+   "view": {
+    "center": [
+     7.6,
+     49.428
+    ],
+    "widthKm": 8.0
+   },
+   "gz": [
+    7.6,
+    49.437
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 4.84,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 10.4
+    },
+    {
+     "t": 9.67,
+     "center": [
+      7.6,
+      49.428
+     ],
+     "widthKm": 13.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.153,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": 0.05,
+     "angle": 300
+    },
+    {
+     "km": 0.297,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": 0.05,
+     "angle": 20
+    },
+    {
+     "km": 1.459,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": 0.05,
+     "angle": 80
+    },
+    {
+     "km": 1.617,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "t": 3.63,
+     "angle": 150
+    }
+   ],
+   "clock": "T+08:12",
+   "clockLabel": "ONE OF FOUR",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      7.56355,
+      49.44776
+     ],
+     "text": "3RD-DEGREE BURNS: 1.6 KM",
+     "color": "#F2B01E",
+     "t": 6.29
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "SIMULATED 10 KT",
+  "NUKE ON RAMSTEIN"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
