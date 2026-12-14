@@ -9,7 +9,27 @@
       "stage": "researched",
       "note": "29 A, 9 B items",
       "at": "2026-12-14T07:46:20+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script written, about 1600 words",
+      "at": "2026-12-14T07:49:50+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script revised per script_review.md, about 1540 words",
+      "at": "2026-12-14T07:52:00+00:00"
+    },
+    {
+      "stage": "scripted",
+      "note": "script round 2 fixes",
+      "at": "2026-12-14T07:53:45+00:00"
+    },
+    {
+      "stage": "script_approved",
+      "note": "round 3",
+      "at": "2026-12-14T07:54:34+00:00"
     }
   ],
-  "stage": "researched"
+  "stage": "script_approved"
 }
