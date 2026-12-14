@@ -1,0 +1,74 @@
+[
+ {
+  "id": "a",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "9 MIN",
+  "line2": "WHITE HOUSE",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     -88,
+     30.8
+    ],
+    "widthKm": 3800
+   },
+   "lines": [
+    {
+     "from": [
+      -83.05,
+      22.7
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 18
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "km": 300,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "skyline-strike",
+  "palette": "fire-night",
+  "line1": "300 KT",
+  "line2": "ONE BURST",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Photoreal view at dusk from the Ellipse of the white neoclassical White House with its columned south portico, a huge blinding white-orange air-burst fireball with a saturated orange and yellow edge hovering in the sky just above and behind the building, enormous, twice the width of the building, with a thick saturated orange and red glowing edge and orange fire billowing below it and the brightest thing in the frame, no mushroom stem, no ring, no halo. Intense orange light blazes on the white facade and the lawn. The White House and fireball fill the left 60 percent of the frame; the right 40 percent is open sky glowing bright orange and yellow near the fireball fading to blue. The glow lights the whole scene, no dark areas. One seamless sky gradient, no rectangles, no panels, no borders, no watermark. No people, no faces, no text, no flags.",
+  "image": "thumbs/034-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "control-room",
+  "palette": "red-alert",
+  "line1": "12 MIN",
+  "line2": "TO REPLY",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal close shot inside a command bunker lit brilliantly by a huge wall screen that glows bright orange and yellow and floods every surface with warm light: one bright red desk telephone with a coiled cord on a pale steel desk in the right 55 percent of the frame, a giant wall screen behind it of bright orange radar sweep rings with two thick bright yellow converging tracks on a plain grid (no land, no map, no coastlines, no text). Walls and consoles are pale and clearly visible, the whole room evenly bright orange-red, no dark areas, no black corners. The left 45 percent of the frame is a smooth bright orange-red wall. No people, no faces, no text, no flags.",
+  "image": "thumbs/034-c.jpg"
+ }
+]
