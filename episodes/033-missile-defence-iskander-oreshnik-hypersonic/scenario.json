@@ -1,0 +1,16 @@
+{
+  "slug": "033-missile-defence-iskander-oreshnik-hypersonic",
+  "title": "Can anyone stop it? Iskander, Oreshnik and a hypersonic glider against missile defence (simulation)",
+  "t0_utc": "2027-02-10T20:30:00Z",
+  "strikes": [
+    {"id": "avangard-norfolk", "launch_name": "Strategic missile base, southern Urals (location simulated)", "launch_lat": 51.2, "launch_lon": 59.8,
+     "target_name": "Naval Station Norfolk, Virginia", "target_lat": 36.946, "target_lon": -76.31, "weapon": "Avangard-class glide vehicle on an ICBM", "weapon_class": "hypersonic_glide",
+     "yield_kt": 10, "burst": "air", "warheads": 1, "launch_offset_min": 0, "notes": "A28 (Avangard on SS-19 Mod 4, Dombarovsky regiments), A27 (late detection, one intercept attempt), A1 (GMD built for limited ICBM attack). Yield 10 kt is a simulation assumption shared by all three strikes, not a published Avangard figure."},
+    {"id": "oreshnik-ramstein", "launch_name": "Oreshnik launch area near Krichev, Belarus (location simulated)", "launch_lat": 53.7, "launch_lon": 31.7,
+     "target_name": "Ramstein Air Base, Germany", "target_lat": 49.437, "target_lon": 7.6, "weapon": "Oreshnik-class IRBM, nuclear-armed variant (assumed)", "weapon_class": "irbm",
+     "yield_kt": 10, "burst": "air", "warheads": 4, "launch_offset_min": 0, "notes": "A24, A25 (range 3,500 to 5,470 km; open-source estimate six warheads). Simulation: six launched, two stopped by the defence, four arrive; no published yield, 10 kt each is our assumption. Hero strike is one of these four."},
+    {"id": "iskander-siauliai", "launch_name": "Iskander brigade, Kaliningrad Oblast (location simulated)", "launch_lat": 54.9, "launch_lon": 21.0,
+     "target_name": "Siauliai Air Base, Lithuania", "target_lat": 55.894, "target_lon": 23.395, "weapon": "Iskander-M, nuclear (assumed)", "weapon_class": "srbm",
+     "yield_kt": 10, "burst": "air", "warheads": 1, "launch_offset_min": 0, "notes": "A21 (outside nuclear estimate 5 to 50 kt; 10 kt chosen), A18 (Patriot intercepted about 24 percent of Iskanders and Kinzhals in Ukraine), A22."}
+  ]
+}

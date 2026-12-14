@@ -66,16 +66,41 @@ Upcoming real dates: none found for missile-defence tests, treaty talks or Oresh
 
 ## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer. Suggestions from the research desk, clearly marked as suggestions and not decisions:
+Decided 2026-12-14 by the scenario designer. Numbers come from `scenario.computed.json` (studio/scenario.py). The research desk's suggestions were followed: no Ukrainian, Polish or Israeli hero target, no real date, no real leaders, no typed kill probabilities.
 
-- SUGGESTION: do not pick a Ukrainian, Polish or Israeli hero target, and do not tie the launch to a real date or a real person (framing check, items 1 and 2). A western European or NATO-member city or base that is not in a live headline is safer. Make the attacker an unnamed "adversary state" or the real Russian systems without leaders, per CLAUDE.md.
-- SUGGESTION: three missiles, one clock, from the engine only. Iskander-M (A21, about 400 km class, depressed and manoeuvring), Oreshnik (A24, A25, intermediate range, claimed multiple warheads) and a hypersonic glide vehicle (A28, Avangard-class, an ICBM-launched glider). The engine gives each flight time; the script quotes the engine, never A-row folklore such as Russian state media's "11 minutes to a Polish base".
-- SUGGESTION: the defensive layers shown are real ones the designer can name: Aegis Ashore at Deveselu and Redzikowo (A35, short to intermediate range, not an ICBM shield), Patriot (A10, A11, A18), THAAD if a US battery is assumed (A8), and the GMD for the homeland (A1, A2). State that GMD is built for a limited ICBM attack and cannot engage short- or medium-range missiles (A1).
-- SUGGESTION: do not type kill probabilities as facts. If the simulation needs an "interceptor kill chance", label it a simulation choice and bound it by the published test ratios shown as ranges, never as predictions: GMD about 12 of 21 (A2), SM-3 about 40 of 50 (A6), THAAD about 16 of 20 (A8), Patriot in Ukraine about 1 in 4 against Iskander and Kinzhal (A18). Say these are scripted test or wartime tallies, not odds (A3, A4).
-- SUGGESTION: saturation as the engine of the failure: a defence that holds one or two missiles loses to a salvo plus decoys (A29), a limited stock (A12, A13), and a late-detected glider (A27). A decoy-and-MIRV warhead (A29) is the cleanest way to make "defence mostly fails" a published limit, not a simulation invention.
-- SUGGESTION: the engine's burst, yield and rings are the only casualty or damage numbers. No death toll unless a published study supplies it; none was found here. Yield for an Iskander-class warhead should be a clearly labelled assumption within the outside estimate range of A21, and a conventional Oreshnik cannot be the nuclear burst (Putin has called its warheads non-nuclear; Bulletin calls the missile dual-capable).
-- SUGGESTION: end on the aftermath (a defended city's skyline after a partial intercept, what stock the defenders have left, A12), not on test history. Real history (B1 to B10) belongs in the first chapters.
-- SUGGESTION: the next-episode line is the Cuban Missile Crisis (brief), no date.
+**Framing.** An unnamed "adversary state" fires from sites that are labelled "(location simulated)". No trigger event, no leader, no real calendar date is given: the clock is "minute zero" and the engine's t0 (2027-02-10, 20:30 UTC, a night over Europe) is for the sun position only and is never spoken or shown. The war with Iran and the real Oreshnik strikes (A13, A14, A24, A26) are used only as REAL DATA evidence of what interceptors do; the simulation does not borrow them as its trigger. The attacker's systems are the real types (A21, A24, A28) because the episode is about the defence, but who fires and why is not stated.
+
+**Escalation logic and why.** A limited first use against military targets, not cities, because published analysis of Russian doctrine treats a low-yield "escalate to de-escalate" first use as the scenario of concern (A31, A23; Bulletin and FAS). Three weapons, three clocks, chosen so each meets a different layer: a short-range quasi-ballistic missile that flies below most interceptors' best altitude (A21, A18), an intermediate-range missile with several warheads (A24, A25, A29), and a glider launched on an ICBM that only radar sees late (A27, A28). All launch at minute zero. Nuclear versions of the Iskander and Oreshnik are an assumption: the Iskander is dual-capable (A23); Putin has called the Oreshnik warhead non-nuclear and Bulletin calls the missile dual-capable (A24), so a nuclear Oreshnik is a simulation choice and the script says so once.
+
+**Yield, all three: 10 kt airburst.** One shared figure so the comparison is about the defence, not the warhead. It sits inside the outside estimate of 5 to 50 kt for the Iskander (A21, single-source; script: "tens of kilotons at most, by outside estimates"). No published yield exists for Oreshnik or Avangard warheads; 10 kt is our assumption and is labelled as one. It is about half of Nagasaki's 21 kt.
+
+**Strike groups (engine output).**
+
+| Strike | From (simulated) | Target | Class | Distance | Flight | Warheads |
+|---|---|---|---|---|---|---|
+| Iskander-M, nuclear (assumed) | Kaliningrad Oblast | Siauliai Air Base, Lithuania | srbm | 187 km | 3.1 min | 1 |
+| Oreshnik-class IRBM (assumed nuclear) | near Krichev, Belarus | Ramstein Air Base, Germany | irbm | 1,722 km | 8.2 min | 4 arrive (6 launched) |
+| Avangard-class glider on an ICBM | southern Urals | Naval Station Norfolk, Virginia | hypersonic_glide | 9,321 km | 40.3 min | 1 |
+
+Engine totals: 3 strikes, 6 warheads, 0.06 Mt, first impact 3.1 min, last 40.3 min. The 40.3 minutes for the glider is the engine's model of an ICBM-range path, not an Avangard test figure; the script quotes it as "the engine's estimate".
+
+**How the defence is shown (simulation choices, not odds).**
+- Iskander on Siauliai: 3.1 minutes from launch to impact. The Patriot or other short-range battery has at most one or two engagement windows against a flat, possibly manoeuvring missile (A21, A22); real wartime tally in Ukraine is about 24 percent intercepted (A18; RUSI caveat: a miss may mean no Patriot covered the target). Simulation: the one missile gets through.
+- Oreshnik on Ramstein: Aegis Ashore (Deveselu, Redzikowo, command at Ramstein, A35) is the layer built for short to intermediate range. Simulation: six warheads come in, two are stopped, four arrive. "Two of six" is a labelled choice bounded by the published SM-3 record of about 40 in 50 in tests (A6) set against the Ukraine wartime figures (A18) and multi-warhead saturation (A29); the script says these are test and wartime tallies, not predictions (A3, A4).
+- Avangard on Norfolk: GMD (44 interceptors, A1) is built for a limited ICBM attack and was tested about 12 times in 21 (A2); a glider is detected late and "may allow only one intercept attempt" (A27). Simulation: the one attempt fails. Shown as one shot, not a probability.
+- The defence is not shown as useless: it stops two of six warheads, which is why the screen shows "6 launched, 4 arrive". Interceptor stocks are the second limit (A12: Patriot about 65 percent used in the 2026 Iran war, THAAD down about 38 percent, per CSIS, Pentagon unconfirmed).
+
+**Hero strike: one Oreshnik-class warhead on Ramstein Air Base** (`video/public/city/ramstein.json`, centre 49.437 N, 7.600 E). Chosen because Ramstein is also the command site for the NATO missile shield (A35), so the shield's brain is under the shield's failure; it is a NATO and US base not in a live headline. Engine numbers for one 10 kt airburst: fireball radius 0.153 km, 20 psi 0.297 km, 5 psi 1.459 km (area 6.7 km2), third-degree burns 1.617 km, 1 psi 3.949 km, little local fallout. The script describes rings as land features of the 60 km city map, with no names of people and no death toll: no published study supplies one for this target, so none is given.
+
+**The day after (what is allowed).**
+- Fallout: an airburst of this size makes little local fallout (engine); the script says so and does not draw a plume. Drawing one would be a ground-burst choice we did not make. If a map shows wind, say only that February winds over Europe and the North Atlantic usually blow west to east, a general climate fact needing its own two sources before use; otherwise cut.
+- The response: NATO has to decide whether to answer, as in the other episodes; the script shows the options as categories and picks none.
+- What stops working, from real data only: the shield's counted stock. Say how many interceptors fired in this simulation (six at Oreshnik, one at the glider, one or two at the Iskander is a simulation count, labelled) against the real stocks that CSIS says the Iran war already drained (A12) and the multi-year rebuild (A10). Close on that: the shield has been spent and the rebuild takes years.
+- No casualty counts, no infrastructure figures from us.
+
+**The script must not claim.** That Russia has said or planned this; that the Oreshnik is nuclear, unstoppable or Mach 10 as fact (A24: unverified claims); an interceptor "kill probability" as a fact; that 6 launched and 2 stopped is a forecast; the 40.3 minute glider flight as an Avangard fact; any death toll for Ramstein, Siauliai or Norfolk; any real date for a launch; Putin, Lukashenko or any real person as an actor.
+
+**Short and thumbnail hooks the engine supports.** "3.1 minutes" (Iskander to Siauliai), "8.2 minutes" (Oreshnik to Ramstein), "40.3 minutes" (glider to Norfolk). Ramstein's rings are the signature close-up.
 
 ## D. Figures the script must NOT use
 
