@@ -244,9 +244,9 @@ def fl(c, fx, fy, w, text, t, color=WHITE):
 
 def rk(key, t, F=None):
     F = F or FX
-    d = {"fire": {"km": F["fireball_km"], "label": "", "color": WHITE}, "p20": {"km": F["psi20_km"], "label": "", "color": ORANGE},
-         "p5": {"km": F["psi5_km"], "label": "", "color": RED}, "b": {"km": F["thermal3_km"], "label": "", "color": AMBER},
-         "p1": {"km": F["psi1_km"], "label": "", "color": TEAL}}[key]
+    d = {"fire": {"km": F["fireball_km"], "label": "FIREBALL", "color": WHITE}, "p20": {"km": F["psi20_km"], "label": "20 PSI", "color": ORANGE},
+         "p5": {"km": F["psi5_km"], "label": "5 PSI", "color": RED}, "b": {"km": F["thermal3_km"], "label": "BURNS", "color": AMBER},
+         "p1": {"km": F["psi1_km"], "label": "1 PSI", "color": TEAL}}[key]
     d = dict(d)
     d["t"] = t
     d["angle"] = {"fire": 300, "p20": 20, "p5": 80, "b": 150, "p1": 200}[key]
@@ -438,10 +438,10 @@ def HOLD(v):
 FLT = round(W("p01", "detonates") + 0.05, 2)
 S2, S3, S4, S5 = S("p02"), S("p03"), S("p04"), S("p05")
 a, b = 0.0, FLT
-RG("open-run", a, b, [([133.0, 38.0], 1700), ([137.5, 36.4], 800)], step=2.0, highlight=HLJ, countryLabels=CLN, **cd(a, b, 0, FLT, 390, "SINCE LAUNCH"),
+RG("open-run", a, b, [([133.0, 38.0], 1700), ([137.5, 36.4], 800)], step=2.0, highlight=HLJ, countryLabels=[cl("408", "NORTH KOREA", AMBER)], **cd(a, b, 0, FLT, 390, "SINCE LAUNCH"),
    ships=[fly(a, b, KING, GZ, 0.0, FLT, "MISSILE", 26, RED, "pla")],
    cities=[mk(KING, "LAUNCHER (SIMULATED)", 0.0, AMBER, "base", 8), mk(GZ, "TOKYO STATION", 0.0, RED, "target", 8), mk(YOKO, "YOKOHAMA", 1.8, WHITE, "dot", 6)],
-   labels=[lb([134.0, 40.9], "SEA OF JAPAN", 0.7, WHITE)])
+   labels=[lb([134.0, 40.9], "SEA OF JAPAN", 0.7, WHITE), lb([137.6, 37.2], "JAPAN", 0.5, TEAL)])
 a, b = FLT, S2
 CT("open-flash", a, b, CITY, GZ, [(offp(GZ, 0, -1.0), 30), (offp(GZ, 0, -1.0), 22), (offp(GZ, 0, -1.0), 28)], step=2.0, flash=a + 0.1, **CKO(a),
    rings=[rk("fire", a + 0.3), rk("p20", a + 0.9), rk("p5", a + 1.6)], labels=[lb(offp(GZ, -5, 3), "TOKYO STATION", a + 0.4, WHITE)])
@@ -553,9 +553,11 @@ RG("c2-19", a, b, [([145.0, 41.5], 1500), ([147.0, 41.0], 2000)], step=2.4, tag=
    labels=[lb([144.0, 44.3], "19 MINUTES IN THE AIR", a + 0.2, YELLOW), lb([151.0, 38.0], "JAPAN DID NOT FIRE", W("p12", "japan"), WHITE)])
 a, b = S("p13"), W("p13", "trains")
 PATH22 = [MUBONG, AOM, LAND22]
-RG("c2-2022", a, b, [([138.0, 40.5], 1700), ([141.0, 40.5], 1100)], step=2.4, tag="REAL HISTORY", source=SRC_C, highlight=HLJ, **FIX("4 OCT 2022", "REAL EVENT"),
-   ships=[ship(PATH22, a + 0.3, b + 3, "pla", RED, "ABOUT 22 MIN", 24, t=a + 0.3)], cities=[mk(AOM, "AOMORI", a, TEAL, "dot", 8)],
-   labels=[lb([143.0, 43.3], "FIRST OVER JAPAN SINCE 2017", W("p13", "first"), YELLOW)])
+END22 = [146.0, 40.2]
+RG("c2-2022", a, b, [([133.0, 40.0], 1400), ([137.0, 40.2], 1400), ([141.0, 40.3], 1400)], step=2.4, tag="REAL HISTORY", source=SRC_C, highlight=HLJ, **FIX("4 OCT 2022", "REAL EVENT"),
+   lines=[ln(MUBONG, AOM, a + 0.3, a + 3.0, RED, None, False, 3), ln(AOM, END22, a + 3.0, a + 5.5, RED, None, False, 3)],
+   ships=[ship([MUBONG, AOM, END22], a + 0.3, a + 6.0, "pla", RED, None, 24, t=a + 0.3)], cities=[mk(AOM, "AOMORI", a, TEAL, "dot", 8), mk(MUBONG, "LAUNCH AREA", a, AMBER, "base", 8)],
+   labels=[lb([141.0, 43.6], "FIRST OVER JAPAN SINCE 2017", W("p13", "first"), YELLOW), lb([146.6, 41.4], "ABOUT 22 MIN", a + 3.5, RED)])
 a, b = b, W("p13", "residents")
 RG("c2-trains", a, b, [([142.0, 41.9], 700), ([141.5, 42.0], 520)], step=2.4, tag="REAL HISTORY", source=SRC_C, highlight=HLJ, **FIX("4 OCT 2022", "REAL EVENT"),
    cities=[mk(SAPP, "HOKKAIDO", a, TEAL, "dot", 9), mk(AOM, "AOMORI", a, TEAL, "dot", 9)], labels=[lb([144.0, 42.9], "TRAINS STOPPED", W("p13", "stopped"), RED)])
@@ -564,7 +566,7 @@ RG("c2-shelter", a, b, [([141.5, 41.5], 600), ([141.0, 40.5], 1000)], step=2.4, 
    cities=[mk(SAPP, "HOKKAIDO", a, TEAL, "dot", 9), mk(AOM, "AOMORI", a, TEAL, "dot", 9)], labels=[lb([143.5, 39.0], "TOLD TO TAKE SHELTER", W("p13", "take"), YELLOW)])
 a, b = b, W("p13", "our")
 tline("c2-alert", a, b, "OCTOBER 2022: LAUNCH TO IMPACT AREA, MINUTES", "alert about six minutes after launch, in one report", [{"from": 0, "to": 6, "label": "NO ALERT YET", "color": MUTED}, {"from": 6, "to": 22, "label": "AFTER THE ALERT", "color": TEAL}],
-      {"from": 6, "to": 6.4, "label": "ALERT"}, 6, total=22, tag="REAL HISTORY", source=SRC_C)
+      {"from": 6, "to": 9, "label": "ALERT AT 6 MIN"}, 6, total=22, tag="REAL HISTORY", source=SRC_C)
 a, b = b, S("p14")
 RG("c2-ours", a, b, [([133.5, 38.0], 1700), ([136.0, 37.0], 1300)], step=2.2, tag="SIMULATION", highlight=HLJ, **FIX("T+06:30", "OURS: ARRIVAL"),
    lines=[ln(KING, GZ, a + 0.2, a + 2.2, RED, "OURS: 6.5 MIN", False, 4)], cities=[mk(KING, "LAUNCHER (SIMULATED)", a, AMBER, "base", 7), mk(GZ, "TOKYO", a, RED, "target", 8)],
@@ -784,7 +786,7 @@ CT("c5-area", a, b, CITY, GZ, [(GZ, 8.0), (GZ, 11.0)], step=2.4, **CK5(a), rings
    labels=[lb(offp(GZ, 2.6, 1.8), "ABOUT 20 SQ KM", W("p36", "covers"), RED)])
 a, b = S("p37"), W("p37", "anyone")
 CT("c5-burn", a, b, CITY, GZ, [(GZ, 7.5), (GZ, 13.0)], step=2.4, **CK5(a), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", W("p37", "three"))],
-   labels=[lb(offp(GZ, 3.0, 2.2), "THIRD-DEGREE BURNS: 3.1 KM", W("p37", "three"), AMBER)])
+   labels=[lb(offp(GZ, 3.0, 2.2), "THIRD-DEGREE BURNS", W("p37", "three"), AMBER)])
 a, b = b, S("p38")
 CT("c5-window", a, b, CITY, GZ, [(GZ, 13.0), (GZ, 8.0)], step=2.4, **CK5(a), rings=[rk("fire", a - 1), rk("p20", a - 1), rk("p5", a - 1), rk("b", a - 1)],
    labels=[lb(offp(GZ, 3.2, 2.4), "ANYONE AT A WINDOW IS EXPOSED", a + 0.2, AMBER)])

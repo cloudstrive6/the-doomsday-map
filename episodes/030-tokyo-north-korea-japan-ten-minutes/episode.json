@@ -140,11 +140,6 @@
      "iso": "408",
      "text": "NORTH KOREA",
      "color": "#F2B01E"
-    },
-    {
-     "iso": "392",
-     "text": "JAPAN",
-     "color": "#3ED6C8"
     }
    ],
    "clock": "T+00:00",
@@ -224,6 +219,15 @@
      "text": "SEA OF JAPAN",
      "color": "#FFFFFF",
      "t": 0.7
+    },
+    {
+     "at": [
+      137.6,
+      37.2
+     ],
+     "text": "JAPAN",
+     "color": "#3ED6C8",
+     "t": 0.5
     }
    ]
   },
@@ -274,21 +278,21 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.3,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.9,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.6,
      "angle": 80
@@ -365,28 +369,28 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.6,
      "angle": 80
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 3.2,
      "angle": 200
@@ -3194,51 +3198,51 @@
    "tag": "REAL HISTORY",
    "view": {
     "center": [
-     138.0,
-     40.5
+     133.0,
+     40.0
     ],
-    "widthKm": 1700.0
+    "widthKm": 1400.0
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      138.0,
-      40.5
+      133.0,
+      40.0
      ],
-     "widthKm": 1700.0
+     "widthKm": 1400.0
     },
     {
      "t": 2.22,
      "center": [
-      138.75,
-      40.5
+      135.0,
+      40.1
      ],
-     "widthKm": 1550.0
+     "widthKm": 1400.0
     },
     {
      "t": 4.44,
      "center": [
-      139.5,
-      40.5
+      137.0,
+      40.2
      ],
      "widthKm": 1400.0
     },
     {
      "t": 6.67,
      "center": [
-      140.25,
-      40.5
+      139.0,
+      40.25
      ],
-     "widthKm": 1250.0
+     "widthKm": 1400.0
     },
     {
      "t": 8.89,
      "center": [
       141.0,
-      40.5
+      40.3
      ],
-     "widthKm": 1100.0
+     "widthKm": 1400.0
     }
    ],
    "source": "CBS News; Nippon.com, 2022-10-04",
@@ -3257,6 +3261,38 @@
    "clock": "4 OCT 2022",
    "clockLabel": "REAL EVENT",
    "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      126.4,
+      40.0
+     ],
+     "to": [
+      140.74,
+      40.82
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.3,
+     "t1": 3.0,
+     "width": 3
+    },
+    {
+     "from": [
+      140.74,
+      40.82
+     ],
+     "to": [
+      146.0,
+      40.2
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 3.0,
+     "t1": 5.5,
+     "width": 3
+    }
+   ],
    "ships": [
     {
      "path": [
@@ -3269,17 +3305,16 @@
        40.82
       ],
       [
-       158.0,
-       40.0
+       146.0,
+       40.2
       ]
      ],
      "t0": 0.3,
-     "t1": 11.89,
+     "t1": 6.0,
      "kind": "pla",
      "color": "#FF3B3B",
      "size": 24,
      "wake": true,
-     "label": "ABOUT 22 MIN",
      "t": 0.3
     }
    ],
@@ -3293,17 +3328,36 @@
      "color": "#3ED6C8",
      "size": 8,
      "label": "AOMORI"
+    },
+    {
+     "at": [
+      126.4,
+      40.0
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "LAUNCH AREA"
     }
    ],
    "labels": [
     {
      "at": [
-      142.51305,
-      42.67399
+      139.40273,
+      42.76689
      ],
      "text": "FIRST OVER JAPAN SINCE 2017",
      "color": "#FFD23F",
      "t": 5.24
+    },
+    {
+     "at": [
+      139.40273,
+      41.4
+     ],
+     "text": "ABOUT 22 MIN",
+     "color": "#FF3B3B",
+     "t": 3.5
     }
    ]
   },
@@ -3458,8 +3512,8 @@
    "source": "CBS News; Nippon.com, 2022-10-04",
    "highlight": {
     "from": 6,
-    "to": 6.4,
-    "label": "ALERT"
+    "to": 9,
+    "label": "ALERT AT 6 MIN"
    },
    "cursorTo": 6
   },
@@ -5374,14 +5428,14 @@
    "rings": [
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.4,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.4,
      "angle": 80
@@ -8306,21 +8360,21 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.3,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.9,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 1.6,
      "angle": 80
@@ -8555,7 +8609,7 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.08,
      "angle": 300
@@ -8656,14 +8710,14 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 6.3,
      "angle": 20
@@ -8756,14 +8810,14 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
@@ -8855,21 +8909,21 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.48,
      "angle": 80
@@ -8954,21 +9008,21 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
@@ -9052,28 +9106,28 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.39,
      "angle": 150
@@ -9088,7 +9142,7 @@
       139.79935,
       35.69582
      ],
-     "text": "THIRD-DEGREE BURNS: 3.1 KM",
+     "text": "THIRD-DEGREE BURNS",
      "color": "#F2B01E",
      "t": 0.39
     }
@@ -9165,35 +9219,35 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
      "angle": 150
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 3.54,
      "angle": 200
@@ -9294,35 +9348,35 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
      "angle": 150
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -9424,35 +9478,35 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
      "angle": 150
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -10157,14 +10211,14 @@
    "rings": [
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -10241,14 +10295,14 @@
    "rings": [
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -10324,7 +10378,7 @@
    "rings": [
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
@@ -10569,14 +10623,14 @@
    "rings": [
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -11230,35 +11284,35 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
      "angle": 150
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
@@ -11364,35 +11418,35 @@
    "rings": [
     {
      "km": 0.291,
-     "label": "",
+     "label": "FIREBALL",
      "color": "#FFFFFF",
      "t": 0.05,
      "angle": 300
     },
     {
      "km": 0.508,
-     "label": "",
+     "label": "20 PSI",
      "color": "#FF7A1A",
      "t": 0.05,
      "angle": 20
     },
     {
      "km": 2.495,
-     "label": "",
+     "label": "5 PSI",
      "color": "#FF3B3B",
      "t": 0.05,
      "angle": 80
     },
     {
      "km": 3.129,
-     "label": "",
+     "label": "BURNS",
      "color": "#F2B01E",
      "t": 0.05,
      "angle": 150
     },
     {
      "km": 6.752,
-     "label": "",
+     "label": "1 PSI",
      "color": "#3ED6C8",
      "t": 0.05,
      "angle": 200
