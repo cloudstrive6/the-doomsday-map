@@ -1,0 +1,86 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "skyline-strike",
+  "palette": "daylight",
+  "line1": "6.5 MIN",
+  "line2": "TOKYO",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal street-level view at sunrise across the wide plaza in front of the red-brick Tokyo Station building in Japan, the brick facade and its domes sunlit and bright, modern glass office towers of Marunouchi beside it, a gigantic blazing white, yellow and orange fireball with a rising mushroom cloud right above the station roofline, the brightest thing in the frame, filling about half the frame height, bright warm light flooding the plaza and facades, clear pale blue morning sky, vivid and bright, no ring, no halo, no grey haze. The station and fireball sit in the right 60 percent of the frame; the left 40 percent is open bright blue sky and empty plaza. No people, no text, no signs.",
+  "image": "thumbs/030-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "1,170 KM",
+  "line2": "ONE MISSILE",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal low-angle close shot of exactly one North Korean road-mobile ballistic missile launcher: a large olive-green multi-wheeled military truck with one long grey-white missile raised at about 70 degrees on its launcher, on a rural coastal road at sunrise, golden sunlight flooding the whole scene, bright vapour and an orange glow at the base of the missile as it prepares to fire, deep blue sky with bright orange clouds. The truck and missile fill the right 60 percent of the frame; the left 40 percent is open bright sky. Everything bright and evenly lit, no dark areas. No people, no faces, no text, no flags, no ring.",
+  "image": "thumbs/030-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "50 KT",
+  "line2": "ONE AIRBURST",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     134.5,
+     40.6
+    ],
+    "widthKm": 2400
+   },
+   "highlight": [
+    {
+     "iso": "392",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.22)"
+    },
+    {
+     "iso": "408",
+     "color": "#FFB020",
+     "fill": "rgba(255,176,32,0.18)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      127.6,
+      39.9
+     ],
+     "to": [
+      139.767,
+      35.681
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 18
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      139.767,
+      35.681
+     ],
+     "km": 60,
+     "color": "#FF3A00",
+     "t": 0
+    }
+   ]
+  }
+ }
+]
