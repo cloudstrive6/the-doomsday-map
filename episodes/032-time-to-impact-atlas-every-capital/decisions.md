@@ -23,3 +23,9 @@ Shorts: s1 route (Sarmat to London, 413.1 to 453.6, first sentence names weapon 
 
 ## Thumbnail review (2026-12-14)
 3 rounds. Round 1: Capitol image regenerated with a seamless sky (brightness step gone) and made A. Round 2: variety FAIL vs 030 (skyline-strike), tried a reentry image, too faint. Round 3: Capitol air-burst, concept daylight-flash; thumbcheck ok, variety clear, A glow 4.4% (target 18%, not a blocking measure). Kept: A Capitol air burst, B Oreshnik launcher, C map (old A). Review PASS at 16/20.
+
+## Showrunner summary (2026-12-14)
+- Context: 031 (Cuban Missile Crisis) was dropped earlier today after the visual screener failed it over label placement (script and scenario were approved and are reusable; idea 7 is back to backlog). 032 was started in the same run.
+- Rounds: script 3 (fact-screener PASS round 3), visual 3 director passes (PASS round 3; one pass fixed a real region-map projection bug in video/src/components/RegionMap.tsx), Shorts 2 rounds (PASS), thumbnail 3 rounds (A checklist 16/20, PASS).
+- Risks: thumbnail A is less fiery than the best competitors; first-frame white-out of Short s2; c1-half is 8.47 s inside the first 90 s (validator does not flag it); narration 11.3 min; 118 shots; engine change touches every region render (more base repaints, longer render time on deep zooms). The atlas Oreshnik times are engine lower bounds beside one reported real flight. Re-check the news on upload day (new START, Sarmat status).
+- pace: lines left: 0. Hard craft rules: labels on markers on wide region views; Shorts first frames.

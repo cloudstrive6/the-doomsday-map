@@ -1,0 +1,746 @@
+{
+ "subtitles": [
+  {
+   "start": 0.262,
+   "end": 1.674,
+   "text": "A Sarmat from Uzhur,"
+  },
+  {
+   "start": 1.674,
+   "end": 3.181,
+   "text": "as Russia describes it,"
+  },
+  {
+   "start": 3.181,
+   "end": 4.394,
+   "text": "would cross to London in"
+  },
+  {
+   "start": 4.394,
+   "end": 6.474,
+   "text": "about 18 minutes and Paris"
+  },
+  {
+   "start": 6.474,
+   "end": 7.764,
+   "text": "in about 19."
+  },
+  {
+   "start": 8.37,
+   "end": 10.084,
+   "text": "Ottawa takes about 27,"
+  },
+  {
+   "start": 10.623,
+   "end": 12.304,
+   "text": "Washington about 29,"
+  },
+  {
+   "start": 12.616,
+   "end": 14.604,
+   "text": "and Canberra about 34."
+  },
+  {
+   "start": 15.577,
+   "end": 17.434,
+   "text": "For Sarmat we use the Western"
+  },
+  {
+   "start": 17.434,
+   "end": 20.484,
+   "text": "range estimate of 18,000 km,"
+  },
+  {
+   "start": 20.846,
+   "end": 21.914,
+   "text": "not the far larger"
+  },
+  {
+   "start": 21.914,
+   "end": 23.644,
+   "text": "figure Russia claims,"
+  },
+  {
+   "start": 23.894,
+   "end": 26.584,
+   "text": "and Canberra, at about 34 minutes,"
+  },
+  {
+   "start": 26.799,
+   "end": 27.734,
+   "text": "is the longest row"
+  },
+  {
+   "start": 27.734,
+   "end": 28.744,
+   "text": "on the atlas."
+  },
+  {
+   "start": 29.49,
+   "end": 31.734,
+   "text": "The DF-41 gives London"
+  },
+  {
+   "start": 31.734,
+   "end": 33.344,
+   "text": "about 24 minutes,"
+  },
+  {
+   "start": 33.662,
+   "end": 35.364,
+   "text": "Ottawa about 31,"
+  },
+  {
+   "start": 35.635,
+   "end": 37.604,
+   "text": "and Washington about 33."
+  },
+  {
+   "start": 38.137,
+   "end": 37.674,
+   "text": "That last row is our hero."
+  }
+ ],
+ "slug": "032-time-to-impact-atlas-every-capital-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 37.674,
+ "shots": [
+  {
+   "id": "m-sarmat-eu",
+   "type": "region",
+   "start": 0.0,
+   "end": 7.92,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     38.0,
+     55.0
+    ],
+    "widthKm": 9200.0
+   },
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    },
+    {
+     "iso": "250",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.06)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       89.83,
+       55.31
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.36,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       89.83,
+       55.31
+      ],
+      [
+       2.352,
+       48.857
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.44,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7
+    },
+    {
+     "at": [
+      2.352,
+      48.857
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7
+    },
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR (SARMAT)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -9.5,
+      55.6
+     ],
+     "text": "SARMAT TO LONDON: 18 MIN",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      2.352,
+      48.09311
+     ],
+     "text": "SARMAT TO PARIS: 19 MIN",
+     "color": "#FFFFFF",
+     "t": 5.86
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-sarmat-na",
+   "type": "region",
+   "start": 7.92,
+   "end": 12.284,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.401,
+     42.161
+    ],
+    "widthKm": 2785.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2785.0
+    },
+    {
+     "t": 2.18,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2586.5
+    },
+    {
+     "t": 4.36,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2388.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "124",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -18.0,
+       58.0
+      ],
+      [
+       -75.697,
+       45.421
+      ]
+     ],
+     "t0": 0,
+     "t1": 2.76,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -18.0,
+       58.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 3.52,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.3
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 2.55
+    },
+    {
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BOSTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.89533,
+      46.88053
+     ],
+     "text": "SARMAT TO OTTAWA: 27 MIN",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -77.0365,
+      38.36091
+     ],
+     "text": "SARMAT TO WASHINGTON: 29 MIN",
+     "color": "#FFFFFF",
+     "t": 2.55
+    }
+   ],
+   "clock": "T+19:48",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-range",
+   "type": "globe",
+   "start": 12.284,
+   "end": 20.496,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 20,
+     "lon": 120,
+     "scale": 560
+    },
+    {
+     "t": 3.0,
+     "lat": -10,
+     "lon": 130,
+     "scale": 525
+    },
+    {
+     "t": 8.21,
+     "lat": -18,
+     "lon": 135,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      149.129,
+      -35.281
+     ],
+     "t0": 0.0,
+     "t1": 3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.83,
+      55.31
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      149.129,
+      -35.281
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "CANBERRA: 34 MIN",
+     "t": 0.1
+    }
+   ],
+   "caption": "Western estimate of range: 18,000 km.",
+   "clock": "T+30:43",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 150.0
+  },
+  {
+   "id": "m-longest",
+   "type": "globe",
+   "start": 20.496,
+   "end": 29.481,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 5,
+     "lon": 150,
+     "scale": 560
+    },
+    {
+     "t": 3.4,
+     "lat": -25,
+     "lon": 145,
+     "scale": 665
+    },
+    {
+     "t": 8.99,
+     "lat": -35,
+     "lon": 149,
+     "scale": 752
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      89.83,
+      55.31
+     ],
+     "to": [
+      149.129,
+      -35.281
+     ],
+     "t0": -4.0,
+     "t1": -3.5,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      149.129,
+      -35.281
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "CANBERRA: 34 MIN"
+    }
+   ],
+   "caption": "Not the far larger figure Russia claims. The longest row on the atlas.",
+   "clock": "T+34:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 0
+  },
+  {
+   "id": "m-df41",
+   "type": "globe",
+   "start": 29.481,
+   "end": 33.012,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": 7.15,
+    "lon": 90.46
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 50,
+     "lon": 90,
+     "scale": 525
+    },
+    {
+     "t": 2.0,
+     "lat": 62,
+     "lon": 30,
+     "scale": 499
+    },
+    {
+     "t": 3.53,
+     "lat": 60,
+     "lon": -5,
+     "scale": 525
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      105.7,
+      39.8
+     ],
+     "to": [
+      -0.128,
+      51.507
+     ],
+     "t0": 0.0,
+     "t1": 5.7,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      105.7,
+      39.8
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "JILANTAI"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LONDON: 24 MIN",
+     "t": 1.7
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 249.66
+  },
+  {
+   "id": "m-df41-na",
+   "type": "region",
+   "start": 33.012,
+   "end": 37.674,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -76.401,
+     42.161
+    ],
+    "widthKm": 2785.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2785.0
+    },
+    {
+     "t": 2.34,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2586.5
+    },
+    {
+     "t": 4.68,
+     "center": [
+      -76.401,
+      42.161
+     ],
+     "widthKm": 2388.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "124",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.05)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       -18.0,
+       62.0
+      ],
+      [
+       -75.697,
+       45.421
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.02,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       -18.0,
+       62.0
+      ],
+      [
+       -77.0365,
+       38.8977
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.47,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 24,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "t": 0.5
+    },
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 2.65
+    },
+    {
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BOSTON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -75.89533,
+      46.88053
+     ],
+     "text": "DF-41 TO OTTAWA: 31 MIN",
+     "color": "#FFFFFF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -77.0365,
+      38.36091
+     ],
+     "text": "DF-41 TO WASHINGTON: 33 MIN",
+     "color": "#FF3B3B",
+     "t": 2.65
+    }
+   ],
+   "clock": "T+14:42",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 249.66
+  }
+ ],
+ "shortTitle": [
+  "SARMAT: 18 MIN TO LONDON",
+  "DF-41: 33 MIN TO DC"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

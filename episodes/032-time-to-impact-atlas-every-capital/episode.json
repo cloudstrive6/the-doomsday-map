@@ -7799,7 +7799,66 @@
    ],
    "clock": "T+00:00",
    "clockLabel": "SINCE MINUTE ZERO",
-   "clockRate": 150.0
+   "clockRate": 150.0,
+   "short": {
+    "view": {
+     "center": [
+      38.0,
+      55.0
+     ],
+     "widthKm": 9200.0
+    },
+    "camera": null,
+    "cities": [
+     {
+      "at": [
+       -0.128,
+       51.507
+      ],
+      "kind": "target",
+      "color": "#FFFFFF",
+      "size": 7
+     },
+     {
+      "at": [
+       2.352,
+       48.857
+      ],
+      "kind": "target",
+      "color": "#FFFFFF",
+      "size": 7
+     },
+     {
+      "at": [
+       89.83,
+       55.31
+      ],
+      "kind": "base",
+      "color": "#F2B01E",
+      "size": 8,
+      "label": "UZHUR (SARMAT)"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -9.5,
+       55.6
+      ],
+      "text": "SARMAT TO LONDON: 18 MIN",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       2.352,
+       48.09311
+      ],
+      "text": "SARMAT TO PARIS: 19 MIN",
+      "color": "#FFFFFF",
+      "t": 5.86
+     }
+    ]
+   }
   },
   {
    "id": "m-sarmat-na",
@@ -7946,7 +8005,29 @@
    ],
    "clock": "T+19:48",
    "clockLabel": "SINCE MINUTE ZERO",
-   "clockRate": 150.0
+   "clockRate": 150.0,
+   "short": {
+    "labels": [
+     {
+      "at": [
+       -75.89533,
+       46.88053
+      ],
+      "text": "SARMAT TO OTTAWA: 27 MIN",
+      "color": "#FFFFFF",
+      "t": 0.3
+     },
+     {
+      "at": [
+       -77.0365,
+       38.36091
+      ],
+      "text": "SARMAT TO WASHINGTON: 29 MIN",
+      "color": "#FFFFFF",
+      "t": 2.55
+     }
+    ]
+   }
   },
   {
    "id": "m-range",
@@ -8306,7 +8387,29 @@
    ],
    "clock": "T+14:42",
    "clockLabel": "SINCE MINUTE ZERO",
-   "clockRate": 249.66
+   "clockRate": 249.66,
+   "short": {
+    "labels": [
+     {
+      "at": [
+       -75.89533,
+       46.88053
+      ],
+      "text": "DF-41 TO OTTAWA: 31 MIN",
+      "color": "#FFFFFF",
+      "t": 0.5
+     },
+     {
+      "at": [
+       -77.0365,
+       38.36091
+      ],
+      "text": "DF-41 TO WASHINGTON: 33 MIN",
+      "color": "#FF3B3B",
+      "t": 2.65
+     }
+    ]
+   }
   },
   {
    "id": "m-hero",
@@ -8740,7 +8843,69 @@
      "color": "#FF3B3B",
      "t": 3.83
     }
-   ]
+   ],
+   "short": {
+    "view": {
+     "center": [
+      -81.0,
+      40.0
+     ],
+     "widthKm": 2300.0
+    },
+    "camera": null,
+    "cities": [
+     {
+      "at": [
+       -77.0365,
+       38.8977
+      ],
+      "kind": "target",
+      "color": "#6EA8FF",
+      "size": 8,
+      "label": "WASHINGTON"
+     },
+     {
+      "at": [
+       -104.85,
+       38.74
+      ],
+      "kind": "base",
+      "color": "#FF3B3B",
+      "size": 8,
+      "label": "SENSOR",
+      "t": 2.89
+     },
+     {
+      "at": [
+       -75.697,
+       45.421
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 6,
+      "label": "OTTAWA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -81.5,
+       42.4
+      ],
+      "text": "MINUTE ZERO: LAUNCH DETECTED",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       -95.0,
+       35.2
+      ],
+      "text": "A LAUNCH IS REPORTED",
+      "color": "#FF3B3B",
+      "t": 3.83
+     }
+    ]
+   }
   },
   {
    "id": "m-1979",
@@ -9559,7 +9724,31 @@
      "color": "#FF3B3B",
      "t": 5.6
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       25.28,
+       54.687
+      ],
+      "kind": "target",
+      "color": "#FFFFFF",
+      "size": 8,
+      "label": "VILNIUS"
+     },
+     {
+      "at": [
+       23.9,
+       54.9
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 6,
+      "label": "KAUNAS"
+     }
+    ]
+   }
   },
   {
    "id": "m-defender",
@@ -10238,7 +10427,10 @@
      "color": "#FF7A1A",
      "t": 1.01
     }
-   ]
+   ],
+   "short": {
+    "labels": []
+   }
   },
   {
    "id": "c6-nothing",

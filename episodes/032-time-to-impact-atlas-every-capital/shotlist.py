@@ -1027,6 +1027,49 @@ flash_ts = [s["start"] + s["flashT"] + 0.1 for s in shots if s.get("flashT") is 
 booms = sorted(round(t, 2) for t in flash_ts)
 add_context(6)
 clamp_labels()
+
+# ------------------------------------------------------------------ vertical Short overrides (shorts.json windows s1, s2, s3)
+def SH(sid, **ov):
+    sh = [x for x in shots if x["id"] == sid][0]
+    sh["short"] = ov
+    return sh
+
+def _lbl(sh, key, fn):
+    return [y for y in (fn(dict(x)) for x in sh.get(key, [])) if y]
+
+def _pre(prefix, names):
+    def f(x):
+        if x.get("text") and x["text"].split(":")[0] in names:
+            x["text"] = prefix + " TO " + x["text"]
+        return x
+    return f
+
+_sh = [x for x in shots if x["id"] == "m-sarmat-eu"][0]
+def _eu_c(x):
+    if x.get("label") == "KYIV":
+        return None
+    if x.get("kind") == "target":
+        x.pop("t", None)
+    return x
+def _eu_l(x):
+    if x["text"].startswith("LONDON"):
+        x.pop("t", None)
+        x["at"] = [-9.5, 55.6]
+    return _pre("SARMAT", ("LONDON", "PARIS"))(x)
+SH("m-sarmat-eu", view={"center": [38.0, 55.0], "widthKm": 9200.0}, camera=None, cities=_lbl(_sh, "cities", _eu_c), labels=_lbl(_sh, "labels", _eu_l))
+_sh = [x for x in shots if x["id"] == "m-sarmat-na"][0]
+SH("m-sarmat-na", labels=_lbl(_sh, "labels", _pre("SARMAT", ("OTTAWA", "WASHINGTON"))))
+_sh = [x for x in shots if x["id"] == "m-df41-na"][0]
+SH("m-df41-na", labels=_lbl(_sh, "labels", _pre("DF-41", ("OTTAWA", "WASHINGTON"))))
+
+_sh = [x for x in shots if x["id"] == "m-sensor"][0]
+SH("m-sensor", view={"center": [-81.0, 40.0], "widthKm": 2300.0}, camera=None,
+   cities=_lbl(_sh, "cities", lambda x: None if x["label"] in ("CHICAGO", "ATLANTA") else ([x.pop("t", None)] if x["label"] == "WASHINGTON" else None) and x or x),
+   labels=[{"at": [-81.5, 42.4], "text": "MINUTE ZERO: LAUNCH DETECTED", "color": "#FF3B3B"}, {"at": [-95.0, 35.2], "text": "A LAUNCH IS REPORTED", "color": "#FF3B3B", "t": 3.83}])
+_sh = [x for x in shots if x["id"] == "m-inside"][0]
+SH("m-inside", cities=_lbl(_sh, "cities", lambda x: None if x["label"] in ("RIGA", "MINSK") else x))
+_sh = [x for x in shots if x["id"] == "c6-20psi"][0]
+SH("c6-20psi", labels=_lbl(_sh, "labels", lambda x: None if x["text"].startswith("20 PSI") else x))
 episode = {"slug": EP.name, "fps": 60, "width": 1920, "height": 1080, "durationSeconds": END,
            "banner": {"start": 0.0, "end": 3.4},
            "musicPlan": [

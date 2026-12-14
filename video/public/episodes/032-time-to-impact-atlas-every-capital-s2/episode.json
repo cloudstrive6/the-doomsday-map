@@ -1,0 +1,811 @@
+{
+ "subtitles": [
+  {
+   "start": 0.204,
+   "end": 1.527,
+   "text": "At minute 33,"
+  },
+  {
+   "start": 1.964,
+   "end": 4.557,
+   "text": "a three-hundred-kiloton warhead bursts in the"
+  },
+  {
+   "start": 4.557,
+   "end": 6.387,
+   "text": "air over the government district."
+  },
+  {
+   "start": 6.943,
+   "end": 8.037,
+   "text": "We chose an air burst"
+  },
+  {
+   "start": 8.037,
+   "end": 9.867,
+   "text": "to widen the blast area,"
+  },
+  {
+   "start": 10.047,
+   "end": 11.427,
+   "text": "and we chose the yield."
+  },
+  {
+   "start": 12.61,
+   "end": 14.257,
+   "text": "The model starts at the point"
+  },
+  {
+   "start": 14.257,
+   "end": 16.417,
+   "text": "on the ground below the burst,"
+  },
+  {
+   "start": 16.417,
+   "end": 17.597,
+   "text": "and every ring is a"
+  },
+  {
+   "start": 17.597,
+   "end": 19.107,
+   "text": "distance from that point."
+  },
+  {
+   "start": 19.642,
+   "end": 21.297,
+   "text": "The fireball is about"
+  },
+  {
+   "start": 21.297,
+   "end": 23.687,
+   "text": "600 m in radius."
+  },
+  {
+   "start": 23.97,
+   "end": 26.107,
+   "text": "Inside about 900 m,"
+  },
+  {
+   "start": 26.512,
+   "end": 28.357,
+   "text": "the blast pressure is 20"
+  },
+  {
+   "start": 28.357,
+   "end": 30.227,
+   "text": "pounds per square inch,"
+  },
+  {
+   "start": 30.51,
+   "end": 31.757,
+   "text": "and almost nothing that"
+  },
+  {
+   "start": 31.757,
+   "end": 33.727,
+   "text": "stands there stands afterward."
+  },
+  {
+   "start": 34.738,
+   "end": 35.696,
+   "text": "Out to four and"
+  },
+  {
+   "start": 35.696,
+   "end": 37.111,
+   "text": "a half kilometres,"
+  },
+  {
+   "start": 37.111,
+   "end": 38.377,
+   "text": "five pounds per square"
+  },
+  {
+   "start": 38.377,
+   "end": 40.727,
+   "text": "inch causes heavy damage,"
+  },
+  {
+   "start": 40.993,
+   "end": 42.857,
+   "text": "across about 65 square"
+  },
+  {
+   "start": 42.857,
+   "end": 45.307,
+   "text": "kilometres of central Washington."
+  }
+ ],
+ "slug": "032-time-to-impact-atlas-every-capital-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 45.419,
+ "shots": [
+  {
+   "id": "c6-flash",
+   "type": "city",
+   "start": 0.0,
+   "end": 11.912,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 16.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 2.06,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 17.6
+    },
+    {
+     "t": 4.11,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 19.2
+    },
+    {
+     "t": 6.16,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 8.21,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 22.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      -77.11712,
+      38.92823
+     ],
+     "text": "300 KT AIR BURST",
+     "color": "#FFFFFF",
+     "t": 0.51
+    },
+    {
+     "at": [
+      -76.9557,
+      38.85265
+     ],
+     "text": "WE CHOSE THE YIELD",
+     "color": "#FFD23F",
+     "t": 6.91
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c6-ground",
+   "type": "city",
+   "start": 11.912,
+   "end": 16.227,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.895
+    ],
+    "widthKm": 4.8
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.895
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 2.15,
+     "center": [
+      -77.0365,
+      38.8946
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 4.31,
+     "center": [
+      -77.0365,
+      38.8941
+     ],
+     "widthKm": 9.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.90686
+     ],
+     "text": "THE POINT BELOW THE BURST",
+     "color": "#FFFFFF",
+     "t": 1.86
+    }
+   ]
+  },
+  {
+   "id": "c6-rings",
+   "type": "city",
+   "start": 16.227,
+   "end": 19.625,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8941
+    ],
+    "widthKm": 9.6
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8941
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 1.7,
+     "center": [
+      -77.0365,
+      38.8914
+     ],
+     "widthKm": 12.8
+    },
+    {
+     "t": 3.4,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.09046,
+      38.91782
+     ],
+     "text": "EVERY RING STARTS HERE",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c6-fire",
+   "type": "city",
+   "start": 19.625,
+   "end": 23.62,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8959
+    ],
+    "widthKm": 2.4
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 2.0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 2.08
+    },
+    {
+     "t": 4.0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 1.76
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0266,
+      38.89275
+     ],
+     "text": "ABOUT 600 M RADIUS",
+     "color": "#FFFFFF",
+     "t": 1.52
+    }
+   ]
+  },
+  {
+   "id": "c6-20psi",
+   "type": "city",
+   "start": 23.62,
+   "end": 26.487,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8959
+    ],
+    "widthKm": 2.88
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8959
+     ],
+     "widthKm": 2.88
+    },
+    {
+     "t": 1.44,
+     "center": [
+      -77.0365,
+      38.8945
+     ],
+     "widthKm": 3.44
+    },
+    {
+     "t": 2.87,
+     "center": [
+      -77.0365,
+      38.8932
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": []
+  },
+  {
+   "id": "c6-nothing",
+   "type": "city",
+   "start": 26.487,
+   "end": 34.337,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8923
+    ],
+    "widthKm": 4.0
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8923
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 1.96,
+     "center": [
+      -77.0365,
+      38.8918
+     ],
+     "widthKm": 4.48
+    },
+    {
+     "t": 3.93,
+     "center": [
+      -77.0365,
+      38.8914
+     ],
+     "widthKm": 4.96
+    },
+    {
+     "t": 5.89,
+     "center": [
+      -77.0365,
+      38.8909
+     ],
+     "widthKm": 5.52
+    },
+    {
+     "t": 7.85,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.90218
+     ],
+     "text": "ALMOST NOTHING STANDS",
+     "color": "#FF3B3B",
+     "t": 3.98
+    }
+   ]
+  },
+  {
+   "id": "c6-5psi",
+   "type": "city",
+   "start": 34.337,
+   "end": 40.643,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8905
+    ],
+    "widthKm": 7.2
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8905
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 2.1,
+     "center": [
+      -77.0365,
+      38.8899
+     ],
+     "widthKm": 8.56
+    },
+    {
+     "t": 4.2,
+     "center": [
+      -77.0365,
+      38.8893
+     ],
+     "widthKm": 9.84
+    },
+    {
+     "t": 6.31,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 11.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.07698,
+      38.90829
+     ],
+     "text": "5 PSI: ABOUT 4.5 KM",
+     "color": "#FF3B3B",
+     "t": 2.62
+    },
+    {
+     "at": [
+      -76.99599,
+      38.87271
+     ],
+     "text": "HEAVY DAMAGE",
+     "color": "#FFFFFF",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "c6-area",
+   "type": "city",
+   "start": 40.643,
+   "end": 45.419,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0365,
+     38.8887
+    ],
+    "widthKm": 11.2
+   },
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 1.77,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 12.24
+    },
+    {
+     "t": 3.55,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 13.36
+    },
+    {
+     "t": 5.33,
+     "center": [
+      -77.0365,
+      38.8887
+     ],
+     "widthKm": 14.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -1.0,
+     "angle": 300
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "t": -1.0,
+     "angle": 20
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "t": -1.0,
+     "angle": 80
+    }
+   ],
+   "clock": "T+33:18",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.09945,
+      38.91637
+     ],
+     "text": "ABOUT 65 SQ KM",
+     "color": "#FFD23F",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -76.97349,
+      38.86103
+     ],
+     "text": "CENTRAL WASHINGTON",
+     "color": "#FFFFFF",
+     "t": 3.16
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 300 KT NUKE",
+  "ON WASHINGTON"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

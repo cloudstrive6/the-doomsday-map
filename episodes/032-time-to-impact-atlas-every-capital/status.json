@@ -54,7 +54,17 @@
       "stage": "visual_approved",
       "note": "round 3",
       "at": "2026-12-14T08:44:18+00:00"
+    },
+    {
+      "stage": "shotlisted",
+      "note": "118 shots, 684 s, Shorts fixes (s1 end 450.8, labels; s3 first/last frames), validate ok",
+      "at": "2026-12-14T08:53:45+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "packaged",
+      "at": "2026-12-14T08:55:48+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }

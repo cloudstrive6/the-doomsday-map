@@ -1,0 +1,1043 @@
+{
+ "subtitles": [
+  {
+   "start": 0.687,
+   "end": 2.694,
+   "text": "At minute 0 in Washington,"
+  },
+  {
+   "start": 2.955,
+   "end": 4.654,
+   "text": "a sensor reports a launch."
+  },
+  {
+   "start": 5.369,
+   "end": 7.284,
+   "text": "The 1979 case gave"
+  },
+  {
+   "start": 7.284,
+   "end": 9.004,
+   "text": "an adviser an estimated three"
+  },
+  {
+   "start": 9.004,
+   "end": 10.834,
+   "text": "to 7 minutes to decide,"
+  },
+  {
+   "start": 11.247,
+   "end": 12.664,
+   "text": "and one analysis puts the"
+  },
+  {
+   "start": 12.664,
+   "end": 14.664,
+   "text": "American missile launch process at"
+  },
+  {
+   "start": 14.664,
+   "end": 15.974,
+   "text": "about 2 minutes."
+  },
+  {
+   "start": 16.833,
+   "end": 18.664,
+   "text": "So the leader's usable time is"
+  },
+  {
+   "start": 18.664,
+   "end": 21.194,
+   "text": "far shorter than 33 minutes,"
+  },
+  {
+   "start": 21.497,
+   "end": 22.484,
+   "text": "because a good part of the"
+  },
+  {
+   "start": 22.484,
+   "end": 25.454,
+   "text": "flight goes to assessing and relaying."
+  },
+  {
+   "start": 25.922,
+   "end": 26.724,
+   "text": "We do not put an"
+  },
+  {
+   "start": 26.724,
+   "end": 28.216,
+   "text": "exact number on it."
+  },
+  {
+   "start": 28.216,
+   "end": 30.144,
+   "text": "The 1979 estimate of"
+  },
+  {
+   "start": 30.144,
+   "end": 31.674,
+   "text": "3 to 7 minutes,"
+  },
+  {
+   "start": 32.0,
+   "end": 33.924,
+   "text": "and the 1995 case that"
+  },
+  {
+   "start": 33.924,
+   "end": 36.194,
+   "text": "used about eight of roughly ten,"
+  },
+  {
+   "start": 36.774,
+   "end": 38.134,
+   "text": "are the only guide."
+  },
+  {
+   "start": 38.995,
+   "end": 40.084,
+   "text": "For the capitals at the"
+  },
+  {
+   "start": 40.084,
+   "end": 41.434,
+   "text": "top of the atlas,"
+  },
+  {
+   "start": 41.712,
+   "end": 44.494,
+   "text": "the same arithmetic leaves almost nothing."
+  },
+  {
+   "start": 45.043,
+   "end": 46.444,
+   "text": "A missile that arrives in"
+  },
+  {
+   "start": 46.444,
+   "end": 48.904,
+   "text": "6 minutes lands inside the"
+  },
+  {
+   "start": 48.904,
+   "end": 50.777,
+   "text": "3 to 7 minute window"
+  },
+  {
+   "start": 50.777,
+   "end": 52.996,
+   "text": "of the 1979 case,"
+  },
+  {
+   "start": 52.996,
+   "end": 54.563,
+   "text": "with no time left over."
+  }
+ ],
+ "slug": "032-time-to-impact-atlas-every-capital-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 54.563,
+ "shots": [
+  {
+   "id": "m-sensor",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.119,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -81.0,
+     40.0
+    ],
+    "widthKm": 2300.0
+   },
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "SENSOR",
+     "t": 2.89
+    },
+    {
+     "at": [
+      -75.697,
+      45.421
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "OTTAWA"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 3.21,
+     "t1": 4.61,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -81.5,
+      42.4
+     ],
+     "text": "MINUTE ZERO: LAUNCH DETECTED",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      -95.0,
+      35.2
+     ],
+     "text": "A LAUNCH IS REPORTED",
+     "color": "#FF3B3B",
+     "t": 3.83
+    }
+   ]
+  },
+  {
+   "id": "m-1979",
+   "type": "region",
+   "start": 5.119,
+   "end": 11.014,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.8
+    ],
+    "widthKm": 1300.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -79.0,
+      38.8
+     ],
+     "widthKm": 1300.0
+    },
+    {
+     "t": 1.97,
+     "center": [
+      -78.3333,
+      38.8667
+     ],
+     "widthKm": 1100.0
+    },
+    {
+     "t": 3.93,
+     "center": [
+      -77.6667,
+      38.9333
+     ],
+     "widthKm": 900.0
+    },
+    {
+     "t": 5.9,
+     "center": [
+      -77.0,
+      39.0
+     ],
+     "widthKm": 700.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -75.17,
+      39.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "PHILADELPHIA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -78.42159,
+      39.43824
+     ],
+     "text": "1979: 3 TO 7 MIN TO DECIDE",
+     "color": "#FFD23F",
+     "t": 3.4
+    }
+   ]
+  },
+  {
+   "id": "m-two",
+   "type": "region",
+   "start": 11.014,
+   "end": 16.504,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -81.0,
+     40.0
+    ],
+    "widthKm": 2200.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -81.0,
+      40.0
+     ],
+     "widthKm": 2200.0
+    },
+    {
+     "t": 1.83,
+     "center": [
+      -80.0,
+      39.8
+     ],
+     "widthKm": 1800.0
+    },
+    {
+     "t": 3.66,
+     "center": [
+      -79.0,
+      39.6
+     ],
+     "widthKm": 1400.0
+    },
+    {
+     "t": 5.49,
+     "center": [
+      -78.0,
+      39.4
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -75.17,
+      39.95
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "PHILADELPHIA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -78.53702,
+      38.08689
+     ],
+     "text": "US LAUNCH PROCESS: ABOUT 2 MIN",
+     "color": "#FFFFFF",
+     "t": 0.38
+    }
+   ]
+  },
+  {
+   "id": "m-usable",
+   "type": "region",
+   "start": 16.504,
+   "end": 25.772,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -90.959,
+     39.654
+    ],
+    "widthKm": 5120.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 5120.0
+    },
+    {
+     "t": 2.32,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4937.2
+    },
+    {
+     "t": 4.63,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4754.5
+    },
+    {
+     "t": 6.95,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4571.8
+    },
+    {
+     "t": 9.27,
+     "center": [
+      -90.959,
+      39.654
+     ],
+     "widthKm": 4389.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      -104.85,
+      38.74
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "ASSESS",
+     "t": 6.99
+    },
+    {
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ATLANTA"
+    },
+    {
+     "at": [
+      -79.38,
+      43.65
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TORONTO"
+    },
+    {
+     "at": [
+      -94.58,
+      39.1
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KANSAS CITY"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -104.85,
+      38.74
+     ],
+     "to": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 7.83,
+     "t1": 8.83,
+     "width": 3,
+     "label": "RELAY"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -96.0,
+      45.0
+     ],
+     "text": "FAR LESS THAN 33 MINUTES",
+     "color": "#FFD23F",
+     "t": 2.01
+    }
+   ]
+  },
+  {
+   "id": "m-guide",
+   "type": "region",
+   "start": 25.772,
+   "end": 31.75,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 13695.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13695.0
+    },
+    {
+     "t": 1.99,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13063.0
+    },
+    {
+     "t": 3.98,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12431.0
+    },
+    {
+     "t": 5.98,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 11799.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -124.32188,
+      39.51803
+     ],
+     "text": "NO EXACT NUMBER",
+     "color": "#FFD23F",
+     "t": 0.8
+    },
+    {
+     "at": [
+      -124.32188,
+      39.51803
+     ],
+     "text": "1979: 3 TO 7 MIN",
+     "color": "#FFFFFF",
+     "t": 4.66
+    }
+   ]
+  },
+  {
+   "id": "m-guide2",
+   "type": "region",
+   "start": 31.75,
+   "end": 38.44,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -33.775,
+     62.837
+    ],
+    "widthKm": 12431.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 12431.0
+    },
+    {
+     "t": 2.23,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13203.7
+    },
+    {
+     "t": 4.46,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 13976.3
+    },
+    {
+     "t": 6.69,
+     "center": [
+      -33.775,
+      62.837
+     ],
+     "widthKm": 14749.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.09)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.07)"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "WASHINGTON"
+    },
+    {
+     "at": [
+      37.618,
+      55.751
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LONDON"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      79.41052,
+      44.5
+     ],
+     "text": "1995: 8 OF ROUGHLY 10",
+     "color": "#FFFFFF",
+     "t": 2.62
+    },
+    {
+     "at": [
+      -45.0,
+      64.0
+     ],
+     "text": "THE ONLY GUIDE",
+     "color": "#FFD23F",
+     "t": 5.08
+    }
+   ]
+  },
+  {
+   "id": "m-top",
+   "type": "region",
+   "start": 38.44,
+   "end": 47.356,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     28.0,
+     54.6
+    ],
+    "widthKm": 1500.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      28.0,
+      54.6
+     ],
+     "widthKm": 1500.0
+    },
+    {
+     "t": 2.22,
+     "center": [
+      27.75,
+      54.55
+     ],
+     "widthKm": 1375.0
+    },
+    {
+     "t": 4.45,
+     "center": [
+      27.5,
+      54.5
+     ],
+     "widthKm": 1250.0
+    },
+    {
+     "t": 6.68,
+     "center": [
+      27.25,
+      54.45
+     ],
+     "widthKm": 1125.0
+    },
+    {
+     "t": 8.92,
+     "center": [
+      27.0,
+      54.4
+     ],
+     "widthKm": 1000.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.12)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       30.3,
+       53.9
+      ],
+      [
+       25.28,
+       54.687
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.4,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 22,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      25.28,
+      54.687
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 7.85
+    },
+    {
+     "at": [
+      30.3,
+      53.9
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "ORESHNIK SITE (SIM)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      25.28,
+      54.50119
+     ],
+     "text": "VILNIUS: 6 MIN",
+     "color": "#FFFFFF",
+     "t": 7.85
+    },
+    {
+     "at": [
+      27.47282,
+      56.37635
+     ],
+     "text": "THE TOP OF THE ATLAS",
+     "color": "#FFD23F",
+     "t": 1.49
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 56.25
+  },
+  {
+   "id": "m-inside",
+   "type": "region",
+   "start": 47.356,
+   "end": 54.563,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     25.5,
+     54.7
+    ],
+    "widthKm": 700.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      25.5,
+      54.7
+     ],
+     "widthKm": 700.0
+    },
+    {
+     "t": 2.59,
+     "center": [
+      25.4333,
+      54.7
+     ],
+     "widthKm": 620.0
+    },
+    {
+     "t": 5.17,
+     "center": [
+      25.3667,
+      54.7
+     ],
+     "widthKm": 540.0
+    },
+    {
+     "t": 7.76,
+     "center": [
+      25.3,
+      54.7
+     ],
+     "widthKm": 460.0
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.07)"
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "SINCE MINUTE ZERO",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      25.28,
+      54.687
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "VILNIUS"
+    },
+    {
+     "at": [
+      23.9,
+      54.9
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KAUNAS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.67865,
+      55.22754
+     ],
+     "text": "INSIDE THE 1979 WINDOW",
+     "color": "#FFD23F",
+     "t": 0.66
+    },
+    {
+     "at": [
+      26.67865,
+      54.14646
+     ],
+     "text": "NO TIME LEFT OVER",
+     "color": "#FF3B3B",
+     "t": 5.6
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "33 MIN TO WASHINGTON",
+  "HOW MANY CAN A LEADER USE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
