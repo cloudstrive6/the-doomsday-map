@@ -1,25 +1,25 @@
-# Scorecard (2026-12-14, latest snapshot 2026-12-14)
+# Scorecard (2026-12-15, latest snapshot 2026-12-15)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 42 (target 50 by 2026-12-10)
+Subscribers: 44 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 4.0% | 19 | no |
+| C1 Long CTR | 7d | 5.0% | 3.8% | 20 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 8 | no |
 | C4 Long views | 7d | 150 | 26.0 | 8 | no |
-| C5a Shorts views | 7d | 300 | 254 | 47 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 60% | 47 | no |
-| C1 Long CTR | 28d | 5.0% | 4.5% | 3 | no |
+| C5a Shorts views | 7d | 300 | 268 | 49 | no |
+| C5b Shorts avg % viewed | 7d | 80% | 60% | 49 | no |
+| C1 Long CTR | 28d | 5.0% | 4.6% | 4 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 42% | 1 | yes |
 | C4 Long views | 28d | 150 | 91 | 1 | no |
-| C5a Shorts views | 28d | 300 | 195 | 5 | no |
-| C5b Shorts avg % viewed | 28d | 80% | 72% | 5 | no |
+| C5a Shorts views | 28d | 300 | 433 | 7 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 75% | 7 | no |
 
 ## Long videos
 
@@ -38,7 +38,7 @@ Subscribers: 42 (target 50 by 2026-12-10)
 | 006 | DK6UC3_BT6Q | 7 | measured | 27 | 4.0% | 149 | - | 33% | 217 |
 | 006 | DK6UC3_BT6Q | 28 | measured | - | 4.5% | 357 | - | - | - |
 | 008 | -jPUfuzQF4g | 7 | measured | 14 | 5.6% | 90 | - | 51% | 349 |
-| 008 | -jPUfuzQF4g | 28 | due 2026-12-15 | - | - | - | - | - | - |
+| 008 | -jPUfuzQF4g | 28 | measured | - | 4.8% | 272 | - | - | - |
 | 009 | 32-u8DqpnJo | 7 | measured | 25 | 2.6% | 77 | - | 33% | 221 |
 | 009 | 32-u8DqpnJo | 28 | due 2026-12-16 | - | - | - | - | - | - |
 | 010 | yW8PX8vxzT8 | 7 | measured | 22 | 4.3% | 138 | - | 23% | 153 |
@@ -71,7 +71,7 @@ Subscribers: 42 (target 50 by 2026-12-10)
 | 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
 | 024 | NBUbRvJJmoc | 7 | measured | - | 1.8% | 513 | - | - | - |
 | 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
-| 025 | RoMXXUnjbTI | 7 | due 2026-12-15 | - | - | - | - | - | - |
+| 025 | RoMXXUnjbTI | 7 | measured | - | 1.8% | 114 | - | - | - |
 | 025 | RoMXXUnjbTI | 28 | due 2027-01-05 | - | - | - | - | - | - |
 | 026 | 2xkdBDEjLw0 | 7 | due 2026-12-16 | - | - | - | - | - | - |
 | 026 | 2xkdBDEjLw0 | 28 | due 2027-01-06 | - | - | - | - | - | - |
@@ -129,9 +129,9 @@ Subscribers: 42 (target 50 by 2026-12-10)
 | 006 | rVHj7z8O65Q | 7 | measured | 421 | 119% | 57 |
 | 006 | rVHj7z8O65Q | 28 | measured | - | - | - |
 | 008 | IiMf6VMQD6M | 7 | measured | 1,004 | 93% | 28 |
-| 008 | IiMf6VMQD6M | 28 | due 2026-12-15 | - | - | - |
+| 008 | IiMf6VMQD6M | 28 | measured | 1,017 | 93% | 28 |
 | 008 | iqCileJm1CI | 7 | measured | 1,281 | 90% | 30 |
-| 008 | iqCileJm1CI | 28 | due 2026-12-15 | - | - | - |
+| 008 | iqCileJm1CI | 28 | measured | 1,290 | 90% | 30 |
 | 008 | zVxmXn8OHp0 | 7 | measured | 998 | 85% | 39 |
 | 008 | zVxmXn8OHp0 | 28 | due 2026-12-16 | - | - | - |
 | 009 | UVwaVWWRXIE | 7 | measured | 1,075 | 62% | 19 |
@@ -230,9 +230,9 @@ Subscribers: 42 (target 50 by 2026-12-10)
 | 024 | SFcVOoVj48s | 28 | due 2026-12-31 | - | - | - |
 | 024 | MgmNgFHroSQ | 7 | measured | - | - | - |
 | 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
-| 025 | fub963G0nq0 | 7 | due 2026-12-15 | - | - | - |
+| 025 | fub963G0nq0 | 7 | measured | 428 | 77% | 24 |
 | 025 | fub963G0nq0 | 28 | due 2027-01-05 | - | - | - |
-| 025 | iAjqj2lHVr0 | 7 | due 2026-12-15 | - | - | - |
+| 025 | iAjqj2lHVr0 | 7 | measured | 573 | 99% | 45 |
 | 025 | iAjqj2lHVr0 | 28 | due 2027-01-05 | - | - | - |
 | 025 | PeyyfxEVgaw | 7 | due 2026-12-16 | - | - | - |
 | 025 | PeyyfxEVgaw | 28 | due 2027-01-06 | - | - | - |

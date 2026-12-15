@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-14",
-  "latest_snapshot": "2026-12-14",
-  "subscribers": 42,
+  "built": "2026-12-15",
+  "latest_snapshot": "2026-12-15",
+  "subscribers": 44,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0403,
-      "n": 19,
+      "median": 0.03845,
+      "n": 20,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 254,
-      "n": 47,
+      "median": 268,
+      "n": 49,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 59.73,
-      "n": 47,
+      "median": 60.3,
+      "n": 49,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0448,
-      "n": 3,
+      "median": 0.0463,
+      "n": 4,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 195,
-      "n": 5,
-      "met": false
+      "median": 433,
+      "n": 7,
+      "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 71.55,
-      "n": 5,
+      "median": 74.9,
+      "n": 7,
       "met": false
     }
   },
@@ -1033,8 +1033,15 @@
       "publish_at": "2026-11-17T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0478,
+      "impressions": 272
     },
     {
       "episode": "008-full-nuclear-war-minute-by-minute",
@@ -1064,8 +1071,15 @@
       "publish_at": "2026-11-17T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": 1017,
+      "avp": 92.57,
+      "avd": 28,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0411,
+      "impressions": 365
     },
     {
       "episode": "008-full-nuclear-war-minute-by-minute",
@@ -1095,8 +1109,15 @@
       "publish_at": "2026-11-17T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": 1290,
+      "avp": 90.11,
+      "avd": 30,
+      "hold": 1.571,
+      "subs": 0,
+      "ctr": 0.0333,
+      "impressions": 360
     },
     {
       "episode": "008-full-nuclear-war-minute-by-minute",
@@ -3108,8 +3129,15 @@
       "publish_at": "2026-12-08T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0175,
+      "impressions": 114
     },
     {
       "episode": "025-taiwan-strait-nuclear-warning-shot",
@@ -3132,8 +3160,15 @@
       "publish_at": "2026-12-08T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": 428,
+      "avp": 77,
+      "avd": 24,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0114,
+      "impressions": 88
     },
     {
       "episode": "025-taiwan-strait-nuclear-warning-shot",
@@ -3156,8 +3191,15 @@
       "publish_at": "2026-12-08T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-15",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-15",
+      "status": "measured",
+      "views": 573,
+      "avp": 99.03,
+      "avd": 45,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 88
     },
     {
       "episode": "025-taiwan-strait-nuclear-warning-shot",
