@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-15",
-  "latest_snapshot": "2026-12-15",
-  "subscribers": 44,
+  "built": "2026-12-16",
+  "latest_snapshot": "2026-12-16",
+  "subscribers": 43,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.03845,
-      "n": 20,
+      "median": 0.0366,
+      "n": 21,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 268,
-      "n": 49,
+      "median": 276.0,
+      "n": 52,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.3,
-      "n": 49,
+      "median": 60.485,
+      "n": 52,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0463,
-      "n": 4,
+      "median": 0.0448,
+      "n": 5,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 433,
-      "n": 7,
+      "median": 717.0,
+      "n": 10,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 74.9,
-      "n": 7,
+      "median": 73.225,
+      "n": 10,
       "met": false
     }
   },
@@ -1147,8 +1147,15 @@
       "publish_at": "2026-11-18T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 1001,
+      "avp": 84.94,
+      "avd": 39,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0208,
+      "impressions": 192
     },
     {
       "episode": "009-russia-attacks-baltic-72-hours",
@@ -1178,8 +1185,15 @@
       "publish_at": "2026-11-18T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.042,
+      "impressions": 262
     },
     {
       "episode": "009-russia-attacks-baltic-72-hours",
@@ -1209,8 +1223,15 @@
       "publish_at": "2026-11-18T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 1076,
+      "avp": 62.4,
+      "avd": 19,
+      "hold": 1.186,
+      "subs": 1,
+      "ctr": 0.0496,
+      "impressions": 121
     },
     {
       "episode": "009-russia-attacks-baltic-72-hours",
@@ -1240,8 +1261,15 @@
       "publish_at": "2026-11-18T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 289,
+      "avp": 55.48,
+      "avd": 22,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 114
     },
     {
       "episode": "009-russia-attacks-baltic-72-hours",
@@ -3222,8 +3250,15 @@
       "publish_at": "2026-12-09T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 921,
+      "avp": 63.54,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0254,
+      "impressions": 118
     },
     {
       "episode": "025-taiwan-strait-nuclear-warning-shot",
@@ -3246,8 +3281,15 @@
       "publish_at": "2026-12-09T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0116,
+      "impressions": 430
     },
     {
       "episode": "026-poland-rzeszow-first-sixty-minutes",
@@ -3270,8 +3312,15 @@
       "publish_at": "2026-12-09T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 170,
+      "avp": 73.51,
+      "avd": 30,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.025,
+      "impressions": 40
     },
     {
       "episode": "026-poland-rzeszow-first-sixty-minutes",
@@ -3294,8 +3343,15 @@
       "publish_at": "2026-12-09T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-16",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-16",
+      "status": "measured",
+      "views": 1039,
+      "avp": 60.28,
+      "avd": 20,
+      "hold": 1.26,
+      "subs": 0,
+      "ctr": 0.0217,
+      "impressions": 46
     },
     {
       "episode": "026-poland-rzeszow-first-sixty-minutes",
