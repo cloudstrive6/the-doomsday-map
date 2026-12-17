@@ -17,8 +17,8 @@ Subscribers: 45 (target 50 by 2026-12-10)
 | C1 Long CTR | 28d | 5.0% | 4.6% | 6 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
-| C4 Long views | 28d | 150 | 72.5 | 2 | no |
-| C5a Shorts views | 28d | 300 | 1002.0 | 12 | yes |
+| C4 Long views | 28d | 150 | 73.0 | 2 | no |
+| C5a Shorts views | 28d | 300 | 1002.5 | 12 | yes |
 | C5b Shorts avg % viewed | 28d | 80% | 73% | 12 | no |
 
 ## Long videos
@@ -42,7 +42,7 @@ Subscribers: 45 (target 50 by 2026-12-10)
 | 009 | 32-u8DqpnJo | 7 | measured | 25 | 2.6% | 77 | - | 33% | 221 |
 | 009 | 32-u8DqpnJo | 28 | measured | - | 4.2% | 262 | - | - | - |
 | 010 | yW8PX8vxzT8 | 7 | measured | 22 | 4.3% | 138 | - | 23% | 153 |
-| 010 | yW8PX8vxzT8 | 28 | measured | 54 | 5.2% | 366 | - | 26% | 178 |
+| 010 | yW8PX8vxzT8 | 28 | measured | 55 | 5.2% | 366 | - | 26% | 178 |
 | 011 | lBZsX8m3KO4 | 7 | measured | - | 4.2% | 72 | - | - | - |
 | 011 | lBZsX8m3KO4 | 28 | due 2026-12-18 | - | - | - | - | - | - |
 | 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
@@ -143,7 +143,7 @@ Subscribers: 45 (target 50 by 2026-12-10)
 | 010 | 0eqT7omUKg0 | 7 | measured | 1,007 | 95% | 23 |
 | 010 | 0eqT7omUKg0 | 28 | measured | 1,028 | 96% | 23 |
 | 010 | 9Wov8oOgXSM | 7 | measured | 986 | 64% | 21 |
-| 010 | 9Wov8oOgXSM | 28 | measured | 1,003 | 65% | 21 |
+| 010 | 9Wov8oOgXSM | 28 | measured | 1,004 | 65% | 21 |
 | 010 | ughjJdoGf50 | 7 | measured | 1,277 | 63% | 24 |
 | 010 | ughjJdoGf50 | 28 | due 2026-12-18 | - | - | - |
 | 011 | 6zICYBIBLyw | 7 | measured | 538 | 47% | 16 |
@@ -244,7 +244,7 @@ Subscribers: 45 (target 50 by 2026-12-10)
 | 026 | Qsa8Sa04-xk | 28 | due 2027-01-07 | - | - | - |
 | 027 | 01tIIBZKMwI | 7 | measured | - | - | - |
 | 027 | 01tIIBZKMwI | 28 | due 2027-01-07 | - | - | - |
-| 027 | RqLyoNpXkV4 | 7 | measured | 183 | 61% | 24 |
+| 027 | RqLyoNpXkV4 | 7 | measured | 185 | 61% | 24 |
 | 027 | RqLyoNpXkV4 | 28 | due 2027-01-07 | - | - | - |
 | 027 | YuIx3CEx2lM | 7 | due 2026-12-18 | - | - | - |
 | 027 | YuIx3CEx2lM | 28 | due 2027-01-08 | - | - | - |
