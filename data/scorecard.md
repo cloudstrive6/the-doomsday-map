@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 46 (target 50 by 2026-12-10)
+Subscribers: 47 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -44,7 +44,7 @@ Subscribers: 46 (target 50 by 2026-12-10)
 | 010 | yW8PX8vxzT8 | 7 | measured | 22 | 4.3% | 138 | - | 23% | 153 |
 | 010 | yW8PX8vxzT8 | 28 | measured | 55 | 5.2% | 366 | - | 26% | 178 |
 | 011 | lBZsX8m3KO4 | 7 | measured | - | 4.2% | 72 | - | - | - |
-| 011 | lBZsX8m3KO4 | 28 | measured | - | 4.2% | 236 | - | - | - |
+| 011 | lBZsX8m3KO4 | 28 | measured | - | 4.1% | 242 | - | - | - |
 | 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
 | 012 | 3VH3JSj7wNM | 28 | due 2026-12-19 | - | - | - | - | - | - |
 | 013 | xeDNdj7CXg8 | 7 | measured | - | 2.0% | 50 | - | - | - |
@@ -77,7 +77,7 @@ Subscribers: 46 (target 50 by 2026-12-10)
 | 026 | 2xkdBDEjLw0 | 28 | due 2027-01-06 | - | - | - | - | - | - |
 | 027 | Sx2Ve3qyhp0 | 7 | measured | 68 | 2.4% | 1,555 | - | 41% | 257 |
 | 027 | Sx2Ve3qyhp0 | 28 | due 2027-01-07 | - | - | - | - | - | - |
-| 028 | Ag3olLmKzlY | 7 | measured | - | 1.6% | 185 | - | - | - |
+| 028 | Ag3olLmKzlY | 7 | measured | - | 1.6% | 191 | - | - | - |
 | 028 | Ag3olLmKzlY | 28 | due 2027-01-08 | - | - | - | - | - | - |
 | 029 | oJ1YJQAh3aI | 7 | due 2026-12-22 | - | - | - | - | - | - |
 | 029 | oJ1YJQAh3aI | 28 | due 2027-01-12 | - | - | - | - | - | - |
@@ -147,7 +147,7 @@ Subscribers: 46 (target 50 by 2026-12-10)
 | 010 | ughjJdoGf50 | 7 | measured | 1,277 | 63% | 24 |
 | 010 | ughjJdoGf50 | 28 | measured | 1,296 | 75% | 28 |
 | 011 | 6zICYBIBLyw | 7 | measured | 538 | 47% | 16 |
-| 011 | 6zICYBIBLyw | 28 | measured | 544 | 47% | 16 |
+| 011 | 6zICYBIBLyw | 28 | measured | 545 | 47% | 16 |
 | 011 | YxH6xwSmp-0 | 7 | measured | 284 | 50% | 18 |
 | 011 | YxH6xwSmp-0 | 28 | measured | 293 | 48% | 17 |
 | 011 | xZepBukwp_U | 7 | measured | 254 | 43% | 23 |
@@ -250,7 +250,7 @@ Subscribers: 46 (target 50 by 2026-12-10)
 | 027 | YuIx3CEx2lM | 28 | due 2027-01-08 | - | - | - |
 | 028 | eaFBduySNus | 7 | measured | 1,020 | 78% | 27 |
 | 028 | eaFBduySNus | 28 | due 2027-01-08 | - | - | - |
-| 028 | R039FcV7bWc | 7 | measured | 1,142 | 70% | 24 |
+| 028 | R039FcV7bWc | 7 | measured | 1,144 | 70% | 24 |
 | 028 | R039FcV7bWc | 28 | due 2027-01-08 | - | - | - |
 | 028 | as_v5E2NXwc | 7 | due 2026-12-19 | - | - | - |
 | 028 | as_v5E2NXwc | 28 | due 2027-01-09 | - | - | - |
