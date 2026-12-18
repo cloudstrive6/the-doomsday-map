@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-17",
-  "latest_snapshot": "2026-12-17",
-  "subscribers": 45,
+  "built": "2026-12-18",
+  "latest_snapshot": "2026-12-18",
+  "subscribers": 46,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0313,
-      "n": 22,
+      "median": 0.026,
+      "n": 23,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 276.0,
-      "n": 54,
+      "median": 286.5,
+      "n": 56,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.55,
-      "n": 54,
+      "median": 60.635000000000005,
+      "n": 56,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0463,
-      "n": 6,
+      "median": 0.0448,
+      "n": 7,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 1002.5,
-      "n": 12,
+      "median": 1001,
+      "n": 15,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 73.225,
-      "n": 12,
+      "median": 71.55,
+      "n": 15,
       "met": false
     }
   },
@@ -1451,8 +1451,15 @@
       "publish_at": "2026-11-20T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": 1296,
+      "avp": 75.34,
+      "avd": 28,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0125,
+      "impressions": 1117
     },
     {
       "episode": "011-washington-where-the-government-goes",
@@ -1482,8 +1489,15 @@
       "publish_at": "2026-11-20T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0424,
+      "impressions": 236
     },
     {
       "episode": "011-washington-where-the-government-goes",
@@ -1513,8 +1527,15 @@
       "publish_at": "2026-11-20T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": 544,
+      "avp": 46.9,
+      "avd": 16,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0219,
+      "impressions": 228
     },
     {
       "episode": "011-washington-where-the-government-goes",
@@ -1544,8 +1565,15 @@
       "publish_at": "2026-11-20T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": 293,
+      "avp": 48.39,
+      "avd": 17,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.026,
+      "impressions": 269
     },
     {
       "episode": "011-washington-where-the-government-goes",
@@ -3526,8 +3554,15 @@
       "publish_at": "2026-12-11T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0278,
+      "impressions": 72
     },
     {
       "episode": "027-poseidon-us-port-wave",
@@ -3550,8 +3585,15 @@
       "publish_at": "2026-12-11T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0162,
+      "impressions": 185
     },
     {
       "episode": "028-false-alarm-to-real-launch",
@@ -3574,8 +3616,15 @@
       "publish_at": "2026-12-11T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": 1020,
+      "avp": 77.71,
+      "avd": 27,
+      "hold": 1.305,
+      "subs": 2,
+      "ctr": 0.0,
+      "impressions": 90
     },
     {
       "episode": "028-false-alarm-to-real-launch",
@@ -3598,8 +3647,15 @@
       "publish_at": "2026-12-11T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-18",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-18",
+      "status": "measured",
+      "views": 1142,
+      "avp": 70.11,
+      "avd": 24,
+      "hold": 1.349,
+      "subs": 0,
+      "ctr": 0.0377,
+      "impressions": 159
     },
     {
       "episode": "028-false-alarm-to-real-launch",
