@@ -1,4 +1,4 @@
-# Scorecard (2026-12-18, latest snapshot 2026-12-18)
+# Scorecard (2026-12-19, latest snapshot 2026-12-19)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -12,14 +12,14 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 286.5 | 56 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 56 | no |
-| C1 Long CTR | 28d | 5.0% | 4.5% | 7 | no |
+| C5a Shorts views | 7d | 300 | 289 | 57 | no |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 57 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 8 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 1,001 | 15 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 72% | 15 | no |
+| C5a Shorts views | 28d | 300 | 773.0 | 18 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 65% | 18 | no |
 
 ## Long videos
 
@@ -46,7 +46,7 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | 011 | lBZsX8m3KO4 | 7 | measured | - | 4.2% | 72 | - | - | - |
 | 011 | lBZsX8m3KO4 | 28 | measured | - | 4.1% | 242 | - | - | - |
 | 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
-| 012 | 3VH3JSj7wNM | 28 | due 2026-12-19 | - | - | - | - | - | - |
+| 012 | 3VH3JSj7wNM | 28 | measured | - | 4.5% | 223 | - | - | - |
 | 013 | xeDNdj7CXg8 | 7 | measured | - | 2.0% | 50 | - | - | - |
 | 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
 | 014 | MHcEaOzJxHk | 7 | measured | - | 4.2% | 71 | - | - | - |
@@ -151,11 +151,11 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | 011 | YxH6xwSmp-0 | 7 | measured | 284 | 50% | 18 |
 | 011 | YxH6xwSmp-0 | 28 | measured | 293 | 48% | 17 |
 | 011 | xZepBukwp_U | 7 | measured | 254 | 43% | 23 |
-| 011 | xZepBukwp_U | 28 | due 2026-12-19 | - | - | - |
+| 011 | xZepBukwp_U | 28 | measured | 259 | 44% | 23 |
 | 012 | ANkeXZwcpJE | 7 | measured | 1,072 | 61% | 21 |
-| 012 | ANkeXZwcpJE | 28 | due 2026-12-19 | - | - | - |
+| 012 | ANkeXZwcpJE | 28 | measured | 1,077 | 61% | 21 |
 | 012 | vOKBVCZ5scQ | 7 | measured | 298 | 62% | 22 |
-| 012 | vOKBVCZ5scQ | 28 | due 2026-12-19 | - | - | - |
+| 012 | vOKBVCZ5scQ | 28 | measured | 309 | 60% | 22 |
 | 012 | 0eHBIhYckrQ | 7 | measured | 1,076 | 63% | 30 |
 | 012 | 0eHBIhYckrQ | 28 | due 2026-12-20 | - | - | - |
 | 013 | 4vpj9Se7Bgg | 7 | measured | 423 | 57% | 23 |
@@ -252,7 +252,7 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | 028 | eaFBduySNus | 28 | due 2027-01-08 | - | - | - |
 | 028 | R039FcV7bWc | 7 | measured | 1,144 | 70% | 24 |
 | 028 | R039FcV7bWc | 28 | due 2027-01-08 | - | - | - |
-| 028 | as_v5E2NXwc | 7 | due 2026-12-19 | - | - | - |
+| 028 | as_v5E2NXwc | 7 | measured | 1,095 | 60% | 23 |
 | 028 | as_v5E2NXwc | 28 | due 2027-01-09 | - | - | - |
 | 029 | qPHh131c2N4 | 7 | due 2026-12-22 | - | - | - |
 | 029 | qPHh131c2N4 | 28 | due 2027-01-12 | - | - | - |

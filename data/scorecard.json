@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-18",
-  "latest_snapshot": "2026-12-18",
+  "built": "2026-12-19",
+  "latest_snapshot": "2026-12-19",
   "subscribers": 47,
   "subs_target": [
     50,
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 286.5,
-      "n": 56,
+      "median": 289,
+      "n": 57,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.635000000000005,
-      "n": 56,
+      "median": 60.6,
+      "n": 57,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.0448,
-      "n": 7,
+      "n": 8,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 1001,
-      "n": 15,
+      "median": 773.0,
+      "n": 18,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 71.55,
-      "n": 15,
+      "median": 64.69,
+      "n": 18,
       "met": false
     }
   },
@@ -1603,8 +1603,15 @@
       "publish_at": "2026-11-21T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-19",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-19",
+      "status": "measured",
+      "views": 259,
+      "avp": 44.41,
+      "avd": 23,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0105,
+      "impressions": 95
     },
     {
       "episode": "012-nato-russia-first-24-hours",
@@ -1634,8 +1641,15 @@
       "publish_at": "2026-11-21T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-19",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-19",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0448,
+      "impressions": 223
     },
     {
       "episode": "012-nato-russia-first-24-hours",
@@ -1665,8 +1679,15 @@
       "publish_at": "2026-11-21T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-19",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-19",
+      "status": "measured",
+      "views": 1077,
+      "avp": 60.75000000000001,
+      "avd": 21,
+      "hold": 1.271,
+      "subs": 2,
+      "ctr": 0.0199,
+      "impressions": 151
     },
     {
       "episode": "012-nato-russia-first-24-hours",
@@ -1696,8 +1717,15 @@
       "publish_at": "2026-11-21T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-19",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-19",
+      "status": "measured",
+      "views": 309,
+      "avp": 59.53000000000001,
+      "avd": 22,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0189,
+      "impressions": 370
     },
     {
       "episode": "012-nato-russia-first-24-hours",
@@ -3678,8 +3706,15 @@
       "publish_at": "2026-12-12T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-19",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-19",
+      "status": "measured",
+      "views": 1095,
+      "avp": 59.95,
+      "avd": 23,
+      "hold": 1.153,
+      "subs": 1,
+      "ctr": 0.026,
+      "impressions": 77
     },
     {
       "episode": "028-false-alarm-to-real-launch",
