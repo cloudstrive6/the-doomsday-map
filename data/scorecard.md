@@ -1,4 +1,4 @@
-# Scorecard (2026-12-19, latest snapshot 2026-12-19)
+# Scorecard (2026-12-20, latest snapshot 2026-12-20)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -14,12 +14,12 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | C4 Long views | 7d | 150 | 27 | 9 | no |
 | C5a Shorts views | 7d | 300 | 289 | 57 | no |
 | C5b Shorts avg % viewed | 7d | 80% | 61% | 57 | no |
-| C1 Long CTR | 28d | 5.0% | 4.5% | 8 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 9 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 773.0 | 18 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 65% | 18 | no |
+| C5a Shorts views | 28d | 300 | 773.0 | 20 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 65% | 20 | no |
 
 ## Long videos
 
@@ -48,7 +48,7 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | 012 | 3VH3JSj7wNM | 7 | measured | 39 | 4.2% | 142 | - | 26% | 176 |
 | 012 | 3VH3JSj7wNM | 28 | measured | - | 4.5% | 223 | - | - | - |
 | 013 | xeDNdj7CXg8 | 7 | measured | - | 2.0% | 50 | - | - | - |
-| 013 | xeDNdj7CXg8 | 28 | due 2026-12-20 | - | - | - | - | - | - |
+| 013 | xeDNdj7CXg8 | 28 | measured | - | 1.0% | 103 | - | - | - |
 | 014 | MHcEaOzJxHk | 7 | measured | - | 4.2% | 71 | - | - | - |
 | 014 | MHcEaOzJxHk | 28 | due 2026-12-21 | - | - | - | - | - | - |
 | 015 | ZMWCRJiL-iU | 7 | missing | - | - | - | - | - | - |
@@ -157,11 +157,11 @@ Subscribers: 47 (target 50 by 2026-12-10)
 | 012 | vOKBVCZ5scQ | 7 | measured | 298 | 62% | 22 |
 | 012 | vOKBVCZ5scQ | 28 | measured | 309 | 60% | 22 |
 | 012 | 0eHBIhYckrQ | 7 | measured | 1,076 | 63% | 30 |
-| 012 | 0eHBIhYckrQ | 28 | due 2026-12-20 | - | - | - |
+| 012 | 0eHBIhYckrQ | 28 | measured | 1,080 | 68% | 33 |
 | 013 | 4vpj9Se7Bgg | 7 | measured | 423 | 57% | 23 |
-| 013 | 4vpj9Se7Bgg | 28 | due 2026-12-20 | - | - | - |
+| 013 | 4vpj9Se7Bgg | 28 | measured | 423 | 57% | 23 |
 | 013 | YveijTMP8OM | 7 | measured | 39 | 58% | 28 |
-| 013 | YveijTMP8OM | 28 | due 2026-12-20 | - | - | - |
+| 013 | YveijTMP8OM | 28 | measured | - | - | - |
 | 013 | UzDKT-C3p4s | 7 | measured | 243 | 45% | 21 |
 | 013 | UzDKT-C3p4s | 28 | due 2026-12-21 | - | - | - |
 | 014 | znzdvIrrRp4 | 7 | measured | 634 | 48% | 15 |
