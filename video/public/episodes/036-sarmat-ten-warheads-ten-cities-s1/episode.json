@@ -1,0 +1,1908 @@
+{
+ "subtitles": [
+  {
+   "start": 0.709,
+   "end": 3.59,
+   "text": "Now repeat that ring 10 times,"
+  },
+  {
+   "start": 3.777,
+   "end": 5.871,
+   "text": "from Boston to Atlanta,"
+  },
+  {
+   "start": 5.871,
+   "end": 7.53,
+   "text": "inside 3 minutes."
+  },
+  {
+   "start": 8.616,
+   "end": 10.28,
+   "text": "That is ten fireballs of"
+  },
+  {
+   "start": 10.28,
+   "end": 12.113,
+   "text": "0.6 km,"
+  },
+  {
+   "start": 12.113,
+   "end": 14.13,
+   "text": "ten twenty-pound zones,"
+  },
+  {
+   "start": 14.455,
+   "end": 16.11,
+   "text": "ten five-pound rings,"
+  },
+  {
+   "start": 16.333,
+   "end": 17.64,
+   "text": "and ten burn rings of"
+  },
+  {
+   "start": 17.64,
+   "end": 19.45,
+   "text": "6.5 km,"
+  },
+  {
+   "start": 19.738,
+   "end": 21.28,
+   "text": "all along a corridor of"
+  },
+  {
+   "start": 21.28,
+   "end": 23.35,
+   "text": "about 1500 km."
+  },
+  {
+   "start": 24.159,
+   "end": 25.99,
+   "text": "Inside the five-pound ring,"
+  },
+  {
+   "start": 26.147,
+   "end": 28.93,
+   "text": "which covers about 65 square kilometres,"
+  },
+  {
+   "start": 29.181,
+   "end": 31.405,
+   "text": "most ordinary buildings are wrecked."
+  },
+  {
+   "start": 31.405,
+   "end": 32.479,
+   "text": "Outside it,"
+  },
+  {
+   "start": 32.479,
+   "end": 34.0,
+   "text": "the burn ring and the window"
+  },
+  {
+   "start": 34.0,
+   "end": 36.39,
+   "text": "ring still reach into the suburbs."
+  }
+ ],
+ "slug": "036-sarmat-ten-warheads-ten-cities-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 36.62,
+ "shots": [
+  {
+   "id": "c5-repeat",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.721,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -72.8303,
+     41.3685
+    ],
+    "widthKm": 927.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -72.8303,
+      41.3685
+     ],
+     "widthKm": 927.0
+    },
+    {
+     "t": 1.91,
+     "center": [
+      -72.7319,
+      41.4236
+     ],
+     "widthKm": 1064.3
+    },
+    {
+     "t": 3.81,
+     "center": [
+      -72.6335,
+      41.4787
+     ],
+     "widthKm": 1201.7
+    },
+    {
+     "t": 5.72,
+     "center": [
+      -72.5351,
+      41.5338
+     ],
+     "widthKm": 1339.0
+    }
+   ],
+   "clock": "T+28:00",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.1,
+     "dashed": false,
+     "label": "5 PSI"
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 3.83,
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "NEW YORK"
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "BOSTON",
+     "t": 3.83
+    }
+   ],
+   "clockLabel": "REPEAT IT TEN TIMES",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-ten-rings",
+   "type": "region",
+   "start": 5.721,
+   "end": 8.272,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -71.0589,
+     42.3601
+    ],
+    "widthKm": 721.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -71.0589,
+      42.3601
+     ],
+     "widthKm": 721.0
+    },
+    {
+     "t": 1.28,
+     "center": [
+      -75.0294,
+      40.2301
+     ],
+     "widthKm": 1545.0
+    },
+    {
+     "t": 2.55,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2369.0
+    }
+   ],
+   "clock": "T+30:18",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.15,
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.3,
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.45,
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.6,
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.75,
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.9,
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 1.05,
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 1.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 1.35,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.69737,
+      40.97665
+     ],
+     "text": "INSIDE THREE MINUTES",
+     "color": "#FFD23F",
+     "t": 0.39
+    }
+   ],
+   "clockLabel": "ALL TEN HIT",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-t-fire",
+   "type": "region",
+   "start": 8.272,
+   "end": 12.318,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.1
+    ],
+    "widthKm": 2369.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2369.0
+    },
+    {
+     "t": 2.02,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2111.5
+    },
+    {
+     "t": 4.05,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1854.0
+    }
+   ],
+   "clock": "T+30:18",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "t": 0.2,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -85.39258,
+      41.12703
+     ],
+     "text": "TEN FIREBALLS OF 0.6 KM",
+     "color": "#FFFFFF",
+     "t": 0.9
+    }
+   ],
+   "clockLabel": "ALL TEN HIT",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-t-20",
+   "type": "region",
+   "start": 12.318,
+   "end": 16.29,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.1
+    ],
+    "widthKm": 1854.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1854.0
+    },
+    {
+     "t": 1.99,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1802.5
+    },
+    {
+     "t": 3.97,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1751.0
+    }
+   ],
+   "clock": "T+30:18",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 0.597,
+     "color": "#FFFFFF",
+     "dashed": false
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 0.923,
+     "color": "#FF7A1A",
+     "t": 0.2,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -84.75332,
+      40.82432
+     ],
+     "text": "TEN 20 PSI ZONES",
+     "color": "#FF7A1A"
+    }
+   ],
+   "clockLabel": "ALL TEN HIT",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-t-5",
+   "type": "region",
+   "start": 16.29,
+   "end": 19.588,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.1
+    ],
+    "widthKm": 1751.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1751.0
+    },
+    {
+     "t": 1.65,
+     "center": [
+      -78.0177,
+      38.4947
+     ],
+     "widthKm": 1442.0
+    },
+    {
+     "t": 3.3,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 1133.0
+    }
+   ],
+   "clock": "T+30:18",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "t": 0.2,
+     "dashed": false
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 6.523,
+     "color": "#F2B01E",
+     "t": 2.0,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -81.98643,
+      40.82432
+     ],
+     "text": "TEN 5 PSI RINGS",
+     "color": "#FF3B3B",
+     "until": 1.15
+    },
+    {
+     "at": [
+      -74.44288,
+      36.71551
+     ],
+     "text": "TEN BURN RINGS: 6.5 KM",
+     "color": "#F2B01E",
+     "t": 0.3
+    }
+   ],
+   "clockLabel": "ALL TEN HIT",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-corridor",
+   "type": "region",
+   "start": 19.588,
+   "end": 24.105,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -77.0353,
+     38.8895
+    ],
+    "widthKm": 1133.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 1133.0
+    },
+    {
+     "t": 2.26,
+     "center": [
+      -78.0176,
+      38.4948
+     ],
+     "widthKm": 1802.5
+    },
+    {
+     "t": 4.52,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2472.0
+    }
+   ],
+   "clock": "T+30:18",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "km": 4.533,
+     "color": "#FF3B3B",
+     "dashed": false
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -71.0589,
+      42.3601
+     ],
+     "to": [
+      -84.388,
+      33.749
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 0.2,
+     "t1": 2.0,
+     "width": 3,
+     "label": "CORRIDOR OF ABOUT 1,500 KM"
+    }
+   ],
+   "clockLabel": "ALL TEN HIT",
+   "clockRate": 0
+  },
+  {
+   "id": "c5-dc",
+   "type": "city",
+   "start": 24.105,
+   "end": 31.255,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0353,
+     38.8895
+    ],
+    "widthKm": 28.8
+   },
+   "gz": [
+    -77.0353,
+    38.8895
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 28.8
+    },
+    {
+     "t": 2.38,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 25.6
+    },
+    {
+     "t": 4.77,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 22.4
+    },
+    {
+     "t": 7.15,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": 0.05
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 20,
+     "t": 0.05
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 80,
+     "t": 0.05
+    }
+   ],
+   "clock": "WARHEAD 1 OF 10",
+   "clockLabel": "WASHINGTON",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -77.00068,
+      38.91653
+     ],
+     "text": "5 PSI: ABOUT 65 SQ KM",
+     "color": "#FF3B3B",
+     "t": 2.64,
+     "until": 6.64
+    },
+    {
+     "at": [
+      -77.08146,
+      38.85346
+     ],
+     "text": "MOST BUILDINGS WRECKED",
+     "color": "#FFFFFF",
+     "t": 6.37
+    }
+   ]
+  },
+  {
+   "id": "c5-dc2",
+   "type": "city",
+   "start": 31.255,
+   "end": 36.62,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "view": {
+    "center": [
+     -77.0353,
+     38.8895
+    ],
+    "widthKm": 19.2
+   },
+   "gz": [
+    -77.0353,
+    38.8895
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 19.2
+    },
+    {
+     "t": 2.05,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 24.56
+    },
+    {
+     "t": 4.1,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 29.84
+    },
+    {
+     "t": 6.15,
+     "center": [
+      -77.0353,
+      38.8895
+     ],
+     "widthKm": 35.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.597,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": 0.05
+    },
+    {
+     "km": 0.923,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 20,
+     "t": 0.05
+    },
+    {
+     "km": 4.533,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 80,
+     "t": 0.05
+    },
+    {
+     "km": 6.523,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "angle": 150,
+     "t": 1.22
+    },
+    {
+     "km": 12.269,
+     "label": "1 PSI",
+     "color": "#3ED6C8",
+     "angle": 200,
+     "t": 2.27
+    }
+   ],
+   "clock": "WARHEAD 1 OF 10",
+   "clockLabel": "WASHINGTON",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      -76.96605,
+      38.93455
+     ],
+     "text": "BURNS AND WINDOWS REACH THE SUBURBS",
+     "color": "#FFD23F",
+     "t": 4.13
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "TEN 300 KT AIRBURSTS",
+  "INSIDE 3 MINUTES"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

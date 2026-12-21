@@ -34,3 +34,21 @@ Inputs: build/stills/contact.png and 16 stills (f00300 to f38400), build/validat
 2. For c4-nyc (the hero city, the shortest of the run), give the white-out less time or start the shot 0.3 s earlier so the "28.0 MIN" label and ring are visible before the cut; optionally keep the "NEW YORK" label at full opacity through the flash.
 3. In c8-end-a and c8-end-b raise target dot size (7 to 10) or add a faint ring so the last two shots carry weight.
 4. Attach the "FIRST ARRIVAL" label in c4-run to Boston rather than open ground.
+
+## Shorts windows (s1 to s3), checked 2026-12-21
+
+Method: shorts.json windows against words.json paragraph times and the staged short episode.json files (no short frames exist under build/, so shot lengths, tags and subtitles were checked, not pixels).
+
+- s1 (p43 to p45, 486.38 to 523.0, 36.6 s): starts 0.7 s before p43 (487.09), ends 0.6 s after the last word of p45 (522.42) on "reach into the suburbs", a statement and not a cliffhanger. Eight shots, longest 7.1 s, all tagged SIMULATION. No burst anywhere, which is expected for this window.
+- s2 (p21 to the "one estimate says a bus can spread warheads that far" sentence, 238.61 to 271.2, 32.6 s): starts on a paragraph and ends on a sentence end. Six shots, none over 6.8 s.
+- s3 (p34 to "one missile can carry ten", 381.42 to 427.0, 45.6 s): starts on "What about the shield?", ends on the payoff line. Ten shots, none over 7.1 s.
+- All three are 30 to 60 s, have a two-line title band, and carry the Short title and pill rules from the engine. Durations equal the window lengths, so there is no added fade at either end.
+
+Verdict on s1 having no flash in its first 3 s: acceptable. The hook is the title band ("TEN 300 KT AIRBURSTS / INSIDE 3 MINUTES") plus the moving region shot with the red 5 PSI ring on New York and the "REPEAT IT TEN TIMES" tag, and the first subtitle line "Now repeat that ring 10 times" is a clear promise. The rings then multiply, which is the visual payoff.
+
+Weak point: "that ring" refers to something a stranger has not seen.
+
+**PASS**, with these optional fixes:
+1. s1: make the first 4 s self-explanatory, either by a short label on the first ring ("ONE 300 KT AIRBURST, 5 PSI RING") or by starting the window on p42's last sentence if it names the ring. Do not move the end.
+2. s1: the earlier ring-size note in this file (rings are 18 px floor at wide scale, Fix 1 above) applies to the c5-t-20 and c5-t-5 frames inside this Short. Add "NOT TO SCALE" there.
+3. s2: opens mid-flight ("The booster burns and climbs"). If the title band is not on screen at 0 s, check that it is, since the narration gives no setup.

@@ -59,7 +59,12 @@
       "stage": "visual_approved",
       "note": "visual PASS round 1",
       "at": "2026-12-21T17:25:42+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "packaged",
+      "at": "2026-12-21T17:31:03+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }

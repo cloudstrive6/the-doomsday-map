@@ -1,0 +1,977 @@
+{
+ "subtitles": [
+  {
+   "start": 0.003,
+   "end": 1.691,
+   "text": "The booster burns and climbs"
+  },
+  {
+   "start": 1.691,
+   "end": 3.061,
+   "text": "out of the atmosphere."
+  },
+  {
+   "start": 3.221,
+   "end": 4.721,
+   "text": "Then it releases the bus."
+  },
+  {
+   "start": 5.545,
+   "end": 6.791,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 6.791,
+   "end": 9.271,
+   "text": "early-warning radar tracks one object"
+  },
+  {
+   "start": 9.271,
+   "end": 10.721,
+   "text": "up to this moment:"
+  },
+  {
+   "start": 11.052,
+   "end": 14.481,
+   "text": "one launch, one track, one missile."
+  },
+  {
+   "start": 15.527,
+   "end": 16.511,
+   "text": "On the map,"
+  },
+  {
+   "start": 16.511,
+   "end": 18.301,
+   "text": "one track becomes ten."
+  },
+  {
+   "start": 18.747,
+   "end": 20.32,
+   "text": "The warheads separate,"
+  },
+  {
+   "start": 20.32,
+   "end": 21.841,
+   "text": "each on its own path,"
+  },
+  {
+   "start": 22.022,
+   "end": 23.391,
+   "text": "spread over a footprint that"
+  },
+  {
+   "start": 23.391,
+   "end": 25.485,
+   "text": "runs from Boston to Atlanta,"
+  },
+  {
+   "start": 25.485,
+   "end": 27.481,
+   "text": "about 1500 km."
+  },
+  {
+   "start": 28.433,
+   "end": 30.261,
+   "text": "One estimate says a bus"
+  },
+  {
+   "start": 30.63,
+   "end": 32.591,
+   "text": "can spread warheads that far."
+  }
+ ],
+ "slug": "036-sarmat-ten-warheads-ten-cities-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 32.591,
+ "shots": [
+  {
+   "id": "c3-boost",
+   "type": "globe",
+   "start": 0.0,
+   "end": 5.08,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -9.72,
+    "lon": -33.74
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 60,
+     "lon": 85,
+     "scale": 600
+    },
+    {
+     "t": 5.08,
+     "lat": 75,
+     "lon": 60,
+     "scale": 900
+    }
+   ],
+   "clock": "T+00:03",
+   "arcs": [
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -71.0589,
+      42.3601
+     ],
+     "t0": 0.2,
+     "t1": 4.88,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.8,
+      55.3
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "BOOST",
+     "t": 0.2
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clockLabel": "BOOST",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-radar",
+   "type": "globe",
+   "start": 5.08,
+   "end": 10.902,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -9.72,
+    "lon": -33.74
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 75,
+     "lon": 40,
+     "scale": 900
+    },
+    {
+     "t": 5.82,
+     "lat": 65,
+     "lon": -20,
+     "scale": 700
+    }
+   ],
+   "clock": "T+05:00",
+   "arcs": [
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -71.0589,
+      42.3601
+     ],
+     "t0": 0.0,
+     "t1": 0.3,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.8,
+      55.3
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "ONE LAUNCH",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clockLabel": "EARLY WARNING",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-one",
+   "type": "globe",
+   "start": 10.902,
+   "end": 15.032,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -9.72,
+    "lon": -33.74
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 65,
+     "lon": -20,
+     "scale": 700
+    },
+    {
+     "t": 4.13,
+     "lat": 55,
+     "lon": -50,
+     "scale": 900
+    }
+   ],
+   "clock": "T+05:00",
+   "arcs": [
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -71.0589,
+      42.3601
+     ],
+     "t0": 0.0,
+     "t1": 0.3,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.8,
+      55.3
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      -30.0,
+      70.0
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "ONE TRACK, ONE MISSILE",
+     "t": 0.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clockLabel": "EARLY WARNING",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-ten",
+   "type": "globe",
+   "start": 15.032,
+   "end": 21.872,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -9.72,
+    "lon": -33.74
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": -50,
+     "scale": 900
+    },
+    {
+     "t": 6.84,
+     "lat": 45,
+     "lon": -78,
+     "scale": 1500
+    }
+   ],
+   "clock": "T+22:00",
+   "arcs": [
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -71.0589,
+      42.3601
+     ],
+     "t0": 0.5,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -83.0458,
+      42.3314
+     ],
+     "t0": 0.7,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -74.0113,
+      40.7075
+     ],
+     "t0": 0.9,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -81.6944,
+      41.4993
+     ],
+     "t0": 1.1,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -79.9959,
+      40.4406
+     ],
+     "t0": 1.3,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -75.1652,
+      39.9526
+     ],
+     "t0": 1.5,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -77.0353,
+      38.8895
+     ],
+     "t0": 1.7,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -76.3003,
+      36.9465
+     ],
+     "t0": 1.9,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -80.8431,
+      35.2271
+     ],
+     "t0": 2.1,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      89.8,
+      55.3
+     ],
+     "to": [
+      -84.388,
+      33.749
+     ],
+     "t0": 2.3,
+     "t1": 6.74,
+     "color": "#FF3B3B",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.8,
+      55.3
+     ],
+     "kind": "base",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 1.0
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 1.2
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 1.4
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 1.6
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 1.8
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 2.0
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 2.2
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 2.4
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 2.6
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 6,
+     "t": 2.8
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clockLabel": "BUS SEPARATES",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-foot-1",
+   "type": "region",
+   "start": 21.872,
+   "end": 28.283,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.1
+    ],
+    "widthKm": 2472.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2472.0
+    },
+    {
+     "t": 2.14,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2374.0
+    },
+    {
+     "t": 4.27,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2276.1
+    },
+    {
+     "t": 6.41,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2178.0
+    }
+   ],
+   "clock": "T+22:00",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -71.0589,
+      42.3601
+     ],
+     "to": [
+      -84.388,
+      33.749
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 1.85,
+     "t1": 3.35,
+     "width": 3,
+     "label": "ABOUT 1,500 KM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -83.56613,
+      40.92523
+     ],
+     "text": "ONE FOOTPRINT",
+     "color": "#FFD23F",
+     "t": 0.73,
+     "until": 4.73
+    },
+    {
+     "at": [
+      -72.60742,
+      36.08198
+     ],
+     "text": "BOSTON TO ATLANTA",
+     "color": "#FFFFFF",
+     "t": 2.51
+    }
+   ],
+   "clockLabel": "BUS SEPARATES",
+   "clockRate": 0
+  },
+  {
+   "id": "c3-foot-2",
+   "type": "region",
+   "start": 28.283,
+   "end": 32.591,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -79.0,
+     38.1
+    ],
+    "widthKm": 2178.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2178.0
+    },
+    {
+     "t": 2.41,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 2067.5
+    },
+    {
+     "t": 4.82,
+     "center": [
+      -79.0,
+      38.1
+     ],
+     "widthKm": 1957.0
+    }
+   ],
+   "clock": "T+22:00",
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -71.0589,
+      42.3601
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -83.0458,
+      42.3314
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -74.0113,
+      40.7075
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -81.6944,
+      41.4993
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -79.9959,
+      40.4406
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -77.0353,
+      38.8895
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -76.3003,
+      36.9465
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -80.8431,
+      35.2271
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      -84.388,
+      33.749
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -71.0589,
+      42.3601
+     ],
+     "to": [
+      -84.388,
+      33.749
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3,
+     "label": "ABOUT 1,500 KM"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -72.60742,
+      36.08198
+     ],
+     "text": "BOSTON TO ATLANTA",
+     "color": "#FFFFFF",
+     "until": 1.1
+    }
+   ],
+   "clockLabel": "BUS SEPARATES",
+   "clockRate": 0
+  }
+ ],
+ "shortTitle": [
+  "ONE TRACK BECOMES TEN",
+  "BOSTON TO ATLANTA"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
