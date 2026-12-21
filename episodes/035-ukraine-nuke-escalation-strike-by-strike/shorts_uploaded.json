@@ -1,0 +1,40 @@
+[
+  {
+    "id": "s1",
+    "youtube_id": "P71sQpmQ9O8",
+    "url": "https://youtube.com/shorts/P71sQpmQ9O8",
+    "publish_at": "2026-12-23T14:00:00Z",
+    "title": "What If Russia Nuked Ukraine? One Iskander, 3 Minutes #shorts",
+    "warnings": [],
+    "loudness": {
+      "I": -14.0,
+      "TP": -1.8
+    }
+  },
+  {
+    "id": "s2",
+    "youtube_id": "YQIX1IN-A5k",
+    "url": "https://youtube.com/shorts/YQIX1IN-A5k",
+    "publish_at": "2026-12-23T19:00:00Z",
+    "title": "Nuked Russian Ships? One Trident, 7.5 Minutes, Simulated #shorts",
+    "warnings": [
+      "captions: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"The video identified by the <code>videoId</code> parameter could not be found.\". Details: \"[{'message': 'The video identified by the <code>videoId</code> parameter could not be found.', 'domain': 'youtube.caption', 'reason': 'videoNotFound', 'location': 'body.snippet.videoId', 'locationType': 'other'}]\">"
+    ],
+    "loudness": {
+      "I": -13.9,
+      "TP": -4.2
+    }
+  },
+  {
+    "id": "s3",
+    "youtube_id": "PC-R8LnnKek",
+    "url": "https://youtube.com/shorts/PC-R8LnnKek",
+    "publish_at": "2026-12-24T00:00:00Z",
+    "title": "Can NATO Answer a Russian Nuke Without Nukes? Simulated #shorts",
+    "warnings": [],
+    "loudness": {
+      "I": -13.9,
+      "TP": -2.1
+    }
+  }
+]
