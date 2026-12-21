@@ -136,17 +136,45 @@ jobs:
           test -s .current_episode || { python -m studio notify "Doomsday Map: the agents did not finish an episode. $RUN_URL"; exit 1; }
       - id: ep
         name: Episode id and final staging
+        env:
+          PYTHONUNBUFFERED: "1"   # keep prints and tracebacks in order in staging.log
         run: |
           EP=$(cat .current_episode)
-          # narration/ is git-ignored, so an episode narrated in another run or on the PC has no audio here.
-          # Re-narrate it in this run so the shot list, render and mix all use the same timing
-          # (003 crashed on every run from 2026-11-07 because of this).
-          if [ ! -s "episodes/$EP/narration/timing.json" ]; then
-            echo "narration missing for $EP: regenerating in this run"
-            python -m studio narrate "$EP"
+          stage() {
+            set -e
+            # narration/ is git-ignored, so an episode narrated in another run or on the PC has no audio here.
+            # Re-narrate it in this run so the shot list, render and mix all use the same timing
+            # (003 crashed on every run from 2026-11-07 because of this).
+            if [ ! -s "episodes/$EP/narration/timing.json" ]; then
+              echo "narration missing for $EP: regenerating in this run"
+              python -m studio narrate "$EP"
+            fi
+            # shotlist re-aligns words.json when it is missing or older than the audio (034 crashed on every run
+            # from 2026-12-16 to 2026-12-20 without it, and nothing posted after 2026-12-19)
+            python -m studio shotlist "$EP"
+            test -f "episodes/$EP/build/thumbnail.png" || python -m studio package "$EP"
+          }
+          # PIPESTATUS works because this step runs under the default `bash -e` (no pipefail); keep it so if `shell:` is added
+          ( stage ) 2>&1 | tee staging.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" != 0 ]; then
+            # a staging crash repeats on every run until fixed: count it, say so, and after 3 hand the episode back
+            # to the director (a second hold drops it) so one broken episode cannot block the queue
+            f="episodes/$EP/staging_failures"
+            n=$(( $(cat "$f" 2>/dev/null || echo 0) + 1 )); echo "$n" > "$f"
+            err=$(grep -E '^[A-Za-z_.]*(Error|Exception)\b' staging.log | head -n 2 | tr '\n' ' ' | cut -c1-300)
+            [ -n "$err" ] || err=$(grep -v '^[[:space:]]*$' staging.log | tail -n 1 | cut -c1-300)
+            if [ "$n" -ge 3 ]; then
+              cp staging.log "episodes/$EP/staging_error.txt"
+              rm -f "$f"
+              what=$(python -m studio hold "$EP" --note "staging failed $n times (see staging_error.txt): $err $RUN_URL" | tail -n 1)
+              python -m studio notify "Doomsday Map: $EP failed final staging $n times ($err). Episode $what; the next run moves on. $RUN_URL" || true
+            else
+              python -m studio notify "Doomsday Map: $EP failed final staging (attempt $n of 3), so no new episode can be queued until it is fixed. Error: $err $RUN_URL" || true
+            fi
+            exit "$rc"
           fi
-          python -m studio shotlist "$EP"
-          test -f "episodes/$EP/build/thumbnail.png" || python -m studio package "$EP"
+          rm -f "episodes/$EP/staging_failures" "episodes/$EP/staging_error.txt"
           echo "ep=$EP" >> "$GITHUB_OUTPUT"
           if [ -f "episodes/$EP/shorts.json" ]; then echo "shorts=true" >> "$GITHUB_OUTPUT"; else echo "shorts=false" >> "$GITHUB_OUTPUT"; fi
       - name: Save progress

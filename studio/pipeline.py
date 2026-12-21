@@ -105,9 +105,36 @@ def iso(t: dt.datetime) -> str:
 # ------------------------------------------------------------------ build steps
 
 
+def words_stale(ep: Path) -> bool:
+    """True when the narration exists but its word timings are missing or older than the audio."""
+    nar = ep / "narration"
+    wav, words = nar / "narration.wav", nar / "words.json"
+    if not (wav.exists() and (nar / "timing.json").exists()):
+        return False
+    return not words.exists() or words.stat().st_size == 0 or words.stat().st_mtime < wav.stat().st_mtime
+
+
+def ensure_words(ep: Path) -> bool:
+    """Align the narration when words.json is missing or stale. narration/ is git-ignored, so a run that re-narrates
+    an episode authored in an earlier run had timing.json but no words.json, and the director's shotlist.py crashed on
+    max() of an empty list: 034 failed staging on every run from 2026-12-16 to 2026-12-20 and the queue ran dry."""
+    if not words_stale(ep):
+        return False
+    try:
+        import faster_whisper  # noqa: F401
+    except ImportError:
+        raise SystemExit(f"{ep.name}: narration/words.json is missing or older than the audio, and faster-whisper is not "
+                         f"installed here. Run `python -m studio align {ep.name}` where it is (the cloud create job has it).")
+    from .align import align
+    print(f"words.json missing or older than the narration for {ep.name}: aligning")
+    align(ep)
+    return True
+
+
 def shotlist(ep: Path) -> list[str]:
     """Run the episode's shotlist.py, stage episode.json (+ narration) for Remotion and stage the Shorts."""
     from .build import stage as stage_episode, validate
+    ensure_words(ep)
     subprocess.run([sys.executable, str(ep / "shotlist.py")], check=True, cwd=ROOT)
     snap_boundaries(ep)
     stage_episode(ep)
