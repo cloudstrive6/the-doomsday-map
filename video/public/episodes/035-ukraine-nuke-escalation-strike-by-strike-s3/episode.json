@@ -1,0 +1,2009 @@
+{
+ "subtitles": [
+  {
+   "start": 0.033,
+   "end": 0.667,
+   "text": "So what does NATO"
+  },
+  {
+   "start": 0.667,
+   "end": 2.177,
+   "text": "do with 5 hours?"
+  },
+  {
+   "start": 3.123,
+   "end": 4.297,
+   "text": "Hour 5."
+  },
+  {
+   "start": 4.636,
+   "end": 7.007,
+   "text": "Published options for the West include"
+  },
+  {
+   "start": 7.007,
+   "end": 9.757,
+   "text": "a conventional attack on Russian forces,"
+  },
+  {
+   "start": 10.09,
+   "end": 12.087,
+   "text": "and a CNAS analyst wrote in"
+  },
+  {
+   "start": 12.087,
+   "end": 15.027,
+   "text": "2022 that answering in kind"
+  },
+  {
+   "start": 15.027,
+   "end": 19.367,
+   "text": "is \"clearly unwise.\" In our simulation,"
+  },
+  {
+   "start": 19.367,
+   "end": 20.921,
+   "text": "12 cruise missiles,"
+  },
+  {
+   "start": 20.921,
+   "end": 22.917,
+   "text": "assumed to be JASSM-class,"
+  },
+  {
+   "start": 23.135,
+   "end": 24.667,
+   "text": "launch from the Black Sea and"
+  },
+  {
+   "start": 24.667,
+   "end": 27.247,
+   "text": "Romania at the Iskander brigade's home"
+  },
+  {
+   "start": 27.247,
+   "end": 29.997,
+   "text": "base in Russia's Kursk region."
+  },
+  {
+   "start": 30.487,
+   "end": 31.127,
+   "text": "They fly about"
+  },
+  {
+   "start": 31.127,
+   "end": 33.153,
+   "text": "920 km."
+  },
+  {
+   "start": 33.312,
+   "end": 34.637,
+   "text": "65 minutes."
+  },
+  {
+   "start": 34.941,
+   "end": 36.727,
+   "text": "The answer hits the launching unit,"
+  },
+  {
+   "start": 36.727,
+   "end": 37.657,
+   "text": "not a city,"
+  },
+  {
+   "start": 37.817,
+   "end": 39.047,
+   "text": "and no nuclear weapon"
+  },
+  {
+   "start": 39.047,
+   "end": 40.225,
+   "text": "is used in it."
+  },
+  {
+   "start": 40.225,
+   "end": 41.757,
+   "text": "That is a choice we made."
+  }
+ ],
+ "slug": "035-ukraine-nuke-escalation-strike-by-strike-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 41.807,
+ "shots": [
+  {
+   "id": "c3-five",
+   "type": "region",
+   "start": 0.0,
+   "end": 3.11,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     28.0,
+     50.0
+    ],
+    "widthKm": 2678.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      28.0,
+      50.0
+     ],
+     "widthKm": 2678.0
+    },
+    {
+     "t": 1.56,
+     "center": [
+      28.0,
+      50.0
+     ],
+     "widthKm": 2266.0
+    },
+    {
+     "t": 3.11,
+     "center": [
+      28.0,
+      50.0
+     ],
+     "widthKm": 2059.3
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "HOUR 00",
+   "clockLabel": "FIVE HOURS TO DECIDE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      37.98,
+      49.62
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "FIRST STRIKE"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    },
+    {
+     "at": [
+      36.19,
+      51.73
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KURSK"
+    },
+    {
+     "at": [
+      24.03,
+      49.84
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LVIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.38819,
+      53.55743
+     ],
+     "text": "WHAT DOES NATO DO?",
+     "color": "#FFD23F",
+     "t": 0.26
+    },
+    {
+     "at": [
+      37.81062,
+      46.44257
+     ],
+     "text": "FIVE HOURS",
+     "color": "#FFFFFF",
+     "t": 1.02
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-opts",
+   "type": "region",
+   "start": 6.81,
+   "end": 9.94,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     30.0,
+     48.0
+    ],
+    "widthKm": 2472.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      30.0,
+      48.0
+     ],
+     "widthKm": 2472.0
+    },
+    {
+     "t": 1.57,
+     "center": [
+      31.0,
+      48.5
+     ],
+     "widthKm": 2214.5
+    },
+    {
+     "t": 3.13,
+     "center": [
+      32.0,
+      49.0
+     ],
+     "widthKm": 1957.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "HOUR 05",
+   "clockLabel": "SIMULATED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "RUSSIAN FORCES"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    },
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "DNIPRO"
+    },
+    {
+     "at": [
+      24.03,
+      49.84
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LVIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      30.0,
+      52.74324
+     ],
+     "text": "PUBLISHED OPTION",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      30.0,
+      52.2
+     ],
+     "text": "CONVENTIONAL ATTACK",
+     "color": "#6EA8FF",
+     "t": 0.19
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-cnas",
+   "type": "region",
+   "start": 9.94,
+   "end": 17.957,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     28.0,
+     52.0
+    ],
+    "widthKm": 2678.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      28.0,
+      52.0
+     ],
+     "widthKm": 2678.0
+    },
+    {
+     "t": 2.68,
+     "center": [
+      26.6667,
+      52.3333
+     ],
+     "widthKm": 2266.0
+    },
+    {
+     "t": 5.35,
+     "center": [
+      27.3333,
+      52.3333
+     ],
+     "widthKm": 2197.3
+    },
+    {
+     "t": 8.02,
+     "center": [
+      30.0,
+      52.0
+     ],
+     "widthKm": 2472.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "CNAS (Edmonds), 2022-05-16",
+   "clock": "2022",
+   "clockLabel": "A CNAS ANALYST",
+   "clockRate": 0,
+   "caption": "CNAS, 2022: answering in kind is \"clearly unwise\"",
+   "countryLabels": [
+    {
+     "iso": "804",
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.37895,
+      56.54945
+     ],
+     "text": "A CNAS ANALYST, 2022",
+     "color": "#FFFFFF",
+     "t": 0.24
+    },
+    {
+     "at": [
+      22.17972,
+      56.54945
+     ],
+     "text": "ANSWERING IN KIND",
+     "color": "#FFD23F",
+     "t": 3.72
+    },
+    {
+     "at": [
+      20.0,
+      55.9
+     ],
+     "text": "\"CLEARLY UNWISE\"",
+     "color": "#FF3B3B",
+     "t": 5.94
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    },
+    {
+     "at": [
+      36.23,
+      49.99
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KHARKIV"
+    },
+    {
+     "at": [
+      36.59,
+      50.6
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "BELGOROD"
+    }
+   ]
+  },
+  {
+   "id": "c4-twelve",
+   "type": "region",
+   "start": 17.957,
+   "end": 22.985,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     31.0,
+     47.0
+    ],
+    "widthKm": 2575.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      31.0,
+      47.0
+     ],
+     "widthKm": 2575.0
+    },
+    {
+     "t": 2.51,
+     "center": [
+      31.5,
+      47.25
+     ],
+     "widthKm": 2472.0
+    },
+    {
+     "t": 5.03,
+     "center": [
+      32.0,
+      47.5
+     ],
+     "widthKm": 2369.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "HOUR 05",
+   "clockLabel": "SIMULATED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      30.5,
+      44.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "BLACK SEA (SIM)"
+    },
+    {
+     "at": [
+      26.0,
+      45.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ROMANIA"
+    },
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "BRIGADE BASE (SIM)"
+    },
+    {
+     "at": [
+      30.52,
+      50.45
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KYIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.0,
+      44.5
+     ],
+     "text": "12 CRUISE MISSILES",
+     "color": "#FFFFFF",
+     "t": 1.26
+    },
+    {
+     "at": [
+      38.0,
+      43.4
+     ],
+     "text": "ASSUMED: JASSM-CLASS",
+     "color": "#FFD23F",
+     "t": 3.48
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-launch",
+   "type": "region",
+   "start": 22.985,
+   "end": 30.479,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     31.0,
+     47.0
+    ],
+    "widthKm": 2781.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      31.0,
+      47.0
+     ],
+     "widthKm": 2781.0
+    },
+    {
+     "t": 2.5,
+     "center": [
+      31.6667,
+      47.3333
+     ],
+     "widthKm": 2609.3
+    },
+    {
+     "t": 4.99,
+     "center": [
+      32.3333,
+      47.6667
+     ],
+     "widthKm": 2437.7
+    },
+    {
+     "t": 7.49,
+     "center": [
+      33.0,
+      48.0
+     ],
+     "widthKm": 2266.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "FLIGHT, HOUR 5",
+   "clockRate": 324.26,
+   "ships": [
+    {
+     "path": [
+      [
+       29.03333,
+       44.0
+      ],
+      [
+       33.37593,
+       48.56951
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       29.45,
+       44.1
+      ],
+      [
+       33.55787,
+       48.63821
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       29.86667,
+       44.2
+      ],
+      [
+       33.7398,
+       48.70692
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       29.83333,
+       44.3
+      ],
+      [
+       33.75341,
+       48.68172
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.25,
+       44.0
+      ],
+      [
+       33.93534,
+       48.60081
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.66667,
+       44.1
+      ],
+      [
+       34.11727,
+       48.66951
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       30.63333,
+       44.2
+      ],
+      [
+       34.13089,
+       48.64432
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "label": "12 CRUISE MISSILES",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       31.05,
+       44.3
+      ],
+      [
+       34.31282,
+       48.71302
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       31.46667,
+       44.0
+      ],
+      [
+       34.49475,
+       48.63211
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       31.43333,
+       44.1
+      ],
+      [
+       34.50836,
+       48.60692
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       31.85,
+       44.2
+      ],
+      [
+       34.6903,
+       48.67562
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       32.26667,
+       44.3
+      ],
+      [
+       34.87223,
+       48.74432
+      ]
+     ],
+     "t0": 0,
+     "t1": 7.49,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      30.5,
+      44.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "BLACK SEA"
+    },
+    {
+     "at": [
+      26.0,
+      45.0
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "ROMANIA"
+    },
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "HOME BASE (SIM)"
+    },
+    {
+     "at": [
+      24.03,
+      49.84
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "LVIV"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      31.88978,
+      49.04775
+     ],
+     "text": "ISKANDER BRIGADE HOME BASE",
+     "color": "#F2B01E",
+     "t": 3.87
+    },
+    {
+     "at": [
+      31.88978,
+      48.32703
+     ],
+     "text": "RUSSIA'S KURSK REGION",
+     "color": "#FFFFFF",
+     "t": 5.61
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-km",
+   "type": "region",
+   "start": 30.479,
+   "end": 34.957,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     34.0,
+     48.0
+    ],
+    "widthKm": 1863.2
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      34.0,
+      48.0
+     ],
+     "widthKm": 1863.2
+    },
+    {
+     "t": 1.49,
+     "center": [
+      34.3333,
+      48.5
+     ],
+     "widthKm": 1580.9
+    },
+    {
+     "t": 2.99,
+     "center": [
+      34.6667,
+      49.0
+     ],
+     "widthKm": 1298.6
+    },
+    {
+     "t": 4.48,
+     "center": [
+      35.0,
+      49.5
+     ],
+     "widthKm": 1030.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+40:30",
+   "clockLabel": "FLIGHT, HOUR 5",
+   "clockRate": 324.26,
+   "ships": [
+    {
+     "path": [
+      [
+       33.37593,
+       48.56951
+      ],
+      [
+       35.97083,
+       51.3
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       33.55787,
+       48.63821
+      ],
+      [
+       36.0125,
+       51.35
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       33.7398,
+       48.70692
+      ],
+      [
+       36.05417,
+       51.4
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       33.75341,
+       48.68172
+      ],
+      [
+       36.09583,
+       51.3
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       33.93534,
+       48.60081
+      ],
+      [
+       36.1375,
+       51.35
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.11727,
+       48.66951
+      ],
+      [
+       36.17917,
+       51.4
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.13089,
+       48.64432
+      ],
+      [
+       36.22083,
+       51.3
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "label": "12 CRUISE MISSILES",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.31282,
+       48.71302
+      ],
+      [
+       36.2625,
+       51.35
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.49475,
+       48.63211
+      ],
+      [
+       36.30417,
+       51.4
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.50836,
+       48.60692
+      ],
+      [
+       36.34583,
+       51.3
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.6903,
+       48.67562
+      ],
+      [
+       36.3875,
+       51.35
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       34.87223,
+       48.74432
+      ],
+      [
+       36.42917,
+       51.4
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.48,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 16,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      30.5,
+      44.0
+     ],
+     "to": [
+      36.2,
+      51.3
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.5,
+     "t1": 2.1,
+     "width": 3,
+     "label": "ABOUT 920 KM"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "HOME BASE (SIM)"
+    },
+    {
+     "at": [
+      36.23,
+      49.99
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KHARKIV"
+    },
+    {
+     "at": [
+      35.05,
+      48.46
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "DNIPRO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      33.40163,
+      47.52365
+     ],
+     "text": "65 MINUTES",
+     "color": "#FFD23F",
+     "t": 2.68
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-hit",
+   "type": "region",
+   "start": 34.957,
+   "end": 41.807,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     35.6253,
+     50.309
+    ],
+    "widthKm": 802.3
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      35.6253,
+      50.309
+     ],
+     "widthKm": 802.3
+    },
+    {
+     "t": 2.37,
+     "center": [
+      36.0084,
+      50.9697
+     ],
+     "widthKm": 429.3
+    },
+    {
+     "t": 4.73,
+     "center": [
+      36.3916,
+      51.33
+     ],
+     "widthKm": 370.8
+    },
+    {
+     "t": 7.1,
+     "center": [
+      36.7747,
+      51.3901
+     ],
+     "widthKm": 453.2
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "HOUR 06",
+   "clockLabel": "65 MINUTES AFTER LAUNCH",
+   "clockRate": 0,
+   "rings": [
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "km": 14,
+     "color": "#FF3B3B",
+     "t": 0.1,
+     "dashed": false,
+     "label": "12 MISSILES HIT"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      36.2,
+      51.3
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "ISKANDER BASE (SIM)"
+    },
+    {
+     "at": [
+      36.19,
+      51.73
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "KURSK (CITY)"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.45918,
+      51.41576
+     ],
+     "text": "THE LAUNCHING UNIT",
+     "color": "#FFFFFF",
+     "t": 0.8
+    },
+    {
+     "at": [
+      38.06989,
+      51.41576
+     ],
+     "text": "NOT A CITY",
+     "color": "#FFD23F",
+     "t": 1.9
+    },
+    {
+     "at": [
+      38.23374,
+      50.66937
+     ],
+     "text": "NO NUCLEAR WEAPON USED",
+     "color": "#6EA8FF",
+     "t": 3.14
+    },
+    {
+     "at": [
+      34.3731,
+      50.66937
+     ],
+     "text": "OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 5.56
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "12 NATO MISSILES",
+  "NO NUKES USED"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

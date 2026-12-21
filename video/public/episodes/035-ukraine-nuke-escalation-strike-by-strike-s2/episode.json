@@ -1,0 +1,1143 @@
+{
+ "subtitles": [
+  {
+   "start": 0.837,
+   "end": 1.966,
+   "text": "Hour 24."
+  },
+  {
+   "start": 2.658,
+   "end": 4.596,
+   "text": "A US ballistic missile submarine"
+  },
+  {
+   "start": 4.596,
+   "end": 6.966,
+   "text": "in the Norwegian Sea fires,"
+  },
+  {
+   "start": 7.216,
+   "end": 8.666,
+   "text": "in this simulation,"
+  },
+  {
+   "start": 9.2,
+   "end": 10.716,
+   "text": "one Trident missile carrying"
+  },
+  {
+   "start": 10.716,
+   "end": 14.046,
+   "text": "a single W76-2,"
+  },
+  {
+   "start": 14.417,
+   "end": 16.366,
+   "text": "about 5 kilotons,"
+  },
+  {
+   "start": 16.559,
+   "end": 18.126,
+   "text": "with about 50 built,"
+  },
+  {
+   "start": 18.126,
+   "end": 19.366,
+   "text": "by one estimate."
+  },
+  {
+   "start": 19.945,
+   "end": 21.496,
+   "text": "The target is a Russian naval"
+  },
+  {
+   "start": 21.496,
+   "end": 23.726,
+   "text": "group in the open Baltic."
+  },
+  {
+   "start": 24.027,
+   "end": 24.816,
+   "text": "Seven and a half"
+  },
+  {
+   "start": 24.816,
+   "end": 26.346,
+   "text": "minutes after launch,"
+  },
+  {
+   "start": 26.626,
+   "end": 28.456,
+   "text": "the second nuclear warhead of"
+  },
+  {
+   "start": 28.456,
+   "end": 31.226,
+   "text": "the chain explodes at sea,"
+  },
+  {
+   "start": 31.403,
+   "end": 32.706,
+   "text": "away from people."
+  },
+  {
+   "start": 33.452,
+   "end": 34.646,
+   "text": "It is a signal."
+  }
+ ],
+ "slug": "035-ukraine-nuke-escalation-strike-by-strike-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.836,
+ "shots": [
+  {
+   "id": "c4-sub",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.906,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     14.5921,
+     66.6487
+    ],
+    "widthKm": 2678.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      15.5,
+      64.0
+     ],
+     "widthKm": 1600
+    },
+    {
+     "t": 5.91,
+     "center": [
+      15.5,
+      63.6
+     ],
+     "widthKm": 1400
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "578",
+     "text": "NORWAY",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "HOUR 24",
+   "clockLabel": "SIMULATED",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      5.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "US SUBMARINE (SIM)"
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "BALTIC TARGET"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      5.4796,
+      69.26126
+     ],
+     "text": "NORWEGIAN SEA",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      23.85055,
+      62.15225
+     ],
+     "text": "HOUR 24",
+     "color": "#FFD23F"
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       25.83879,
+       59.92703
+      ],
+      [
+       25.91044,
+       59.90901
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.91,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "RUSSIAN NAVAL GROUP",
+     "t": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      5.0,
+      68.0
+     ],
+     "to": [
+      26.0,
+      59.9
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.05,
+     "t1": 0.1,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "id": "c4-trident",
+   "type": "region",
+   "start": 5.906,
+   "end": 14.267,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     10.0,
+     66.0
+    ],
+    "widthKm": 2472.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      10.0,
+      66.0
+     ],
+     "widthKm": 2472.0
+    },
+    {
+     "t": 2.79,
+     "center": [
+      14.0,
+      64.6667
+     ],
+     "widthKm": 2266.0
+    },
+    {
+     "t": 5.57,
+     "center": [
+      18.0,
+      63.3333
+     ],
+     "widthKm": 2060.0
+    },
+    {
+     "t": 8.36,
+     "center": [
+      22.0,
+      62.0
+     ],
+     "widthKm": 1854.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 19.62,
+   "ships": [
+    {
+     "path": [
+      [
+       5.0,
+       68.0
+      ],
+      [
+       12.65392,
+       65.04777
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.36,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "TRIDENT II",
+     "t": 0.05
+    }
+   ],
+   "cities": [],
+   "labels": [
+    {
+     "at": [
+      12.53254,
+      61.25676
+     ],
+     "text": "ONE TRIDENT MISSILE",
+     "color": "#FFFFFF",
+     "t": 3.38
+    },
+    {
+     "at": [
+      12.63476,
+      61.25676
+     ],
+     "text": "ONE W76-2 WARHEAD",
+     "color": "#FFD23F",
+     "t": 5.7
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-kt",
+   "type": "region",
+   "start": 14.267,
+   "end": 19.886,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     22.0,
+     62.0
+    ],
+    "widthKm": 1751.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      22.0,
+      62.0
+     ],
+     "widthKm": 1751.0
+    },
+    {
+     "t": 1.87,
+     "center": [
+      23.0,
+      61.6667
+     ],
+     "widthKm": 1613.7
+    },
+    {
+     "t": 3.75,
+     "center": [
+      24.0,
+      61.3333
+     ],
+     "widthKm": 1476.3
+    },
+    {
+     "t": 5.62,
+     "center": [
+      25.0,
+      61.0
+     ],
+     "widthKm": 1339.0
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+02:44",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 19.62,
+   "ships": [
+    {
+     "path": [
+      [
+       12.65392,
+       65.04777
+      ],
+      [
+       17.79773,
+       63.06373
+      ]
+     ],
+     "t0": 0,
+     "t1": 5.62,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "TRIDENT II",
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      30.34,
+      59.93
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "ST PETERSBURG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.39428,
+      58.6402
+     ],
+     "text": "ABOUT 5 KILOTONS",
+     "color": "#FF3B3B",
+     "t": 0.28
+    },
+    {
+     "at": [
+      34.39428,
+      58.6402
+     ],
+     "text": "ABOUT 50 BUILT (ONE ESTIMATE)",
+     "color": "#FFFFFF",
+     "t": 2.5
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-baltic",
+   "type": "region",
+   "start": 19.886,
+   "end": 28.846,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.3132,
+     60.4405
+    ],
+    "widthKm": 824.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      23.3132,
+      60.4405
+     ],
+     "widthKm": 824.0
+    },
+    {
+     "t": 2.99,
+     "center": [
+      25.2238,
+      60.0802
+     ],
+     "widthKm": 535.6
+    },
+    {
+     "t": 5.97,
+     "center": [
+      26.4777,
+      59.87
+     ],
+     "widthKm": 363.9
+    },
+    {
+     "t": 8.96,
+     "center": [
+      27.0747,
+      59.8099
+     ],
+     "widthKm": 376.5
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+04:34",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 19.62,
+   "ships": [
+    {
+     "path": [
+      [
+       17.79773,
+       63.06373
+      ],
+      [
+       26.0,
+       59.9
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.96,
+     "kind": "pla",
+     "color": "#FF3B3B",
+     "size": 26,
+     "wake": true,
+     "label": "TRIDENT II",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       25.89253,
+       59.91802
+      ],
+      [
+       25.94626,
+       59.90901
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.96,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "RUSSIAN NAVAL GROUP (SIM)",
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       26.05374,
+       59.88198
+      ],
+      [
+       26.01791,
+       59.89099
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.96,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       26.0,
+       59.93604
+      ],
+      [
+       26.0,
+       59.91802
+      ]
+     ],
+     "t0": 0,
+     "t1": 8.96,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 20,
+     "wake": true,
+     "t": 0.05
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "HELSINKI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.35824,
+      59.49459
+     ],
+     "text": "OPEN BALTIC",
+     "color": "#FFFFFF",
+     "t": 2.68
+    },
+    {
+     "at": [
+      25.10439,
+      59.44955
+     ],
+     "text": "7.5 MINUTES AFTER LAUNCH",
+     "color": "#FFD23F",
+     "t": 3.99
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "804",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.1)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.09)"
+    },
+    {
+     "iso": "112",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.06)"
+    },
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "642",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "246",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "792",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "203",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "703",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "348",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    }
+   ]
+  },
+  {
+   "id": "c4-flash2",
+   "type": "region",
+   "start": 28.846,
+   "end": 34.836,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     59.9
+    ],
+    "widthKm": 339.9
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 339.9
+    },
+    {
+     "t": 2.06,
+     "center": [
+      26.0,
+      59.9
+     ],
+     "widthKm": 278.1
+    },
+    {
+     "t": 4.13,
+     "center": [
+      26.1493,
+      59.885
+     ],
+     "widthKm": 260.9
+    },
+    {
+     "t": 6.19,
+     "center": [
+      26.4478,
+      59.855
+     ],
+     "widthKm": 288.4
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "UKRAINE",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+07:30",
+   "clockLabel": "SINCE LAUNCH",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     26.0,
+     59.9
+    ],
+    "t": 0.1,
+    "km": 6,
+    "fade": 5
+   },
+   "countryLabels": [
+    {
+     "iso": "246",
+     "text": "FINLAND",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.75,
+      59.44
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "TALLINN"
+    },
+    {
+     "at": [
+      24.94,
+      60.17
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 6,
+     "label": "HELSINKI"
+    },
+    {
+     "at": [
+      26.0,
+      59.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "SECOND BURST (SIM)",
+     "t": 0.3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       25.83879,
+       59.92703
+      ],
+      [
+       25.91044,
+       59.90901
+      ]
+     ],
+     "t0": 0,
+     "t1": 6.19,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 22,
+     "wake": true,
+     "label": "RUSSIAN NAVAL GROUP (SIM)",
+     "t": 0.05
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      26.53736,
+      60.08018
+     ],
+     "text": "THE SECOND WARHEAD",
+     "color": "#FFFFFF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      26.53736,
+      59.71982
+     ],
+     "text": "OPEN WATER, AWAY FROM PEOPLE",
+     "color": "#FFD23F",
+     "t": 2.41
+    },
+    {
+     "at": [
+      27.07473,
+      59.22432
+     ],
+     "text": "A SIGNAL",
+     "color": "#FF3B3B",
+     "t": 4.86
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE US TRIDENT",
+  "7.5 MIN TO THE BALTIC"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

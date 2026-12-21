@@ -754,7 +754,14 @@ RGD("c4-nato", a, b, [(offp(RZE, 60, 30), 800), (offp(RZE, 5, 3), 420)], step=2.
     ships=[fly(a, b, KRY, RZE, O3_T0, O3_T1, "ORESHNIK", 26, RED, "pla")], rings=[rg(RZE, 10, O3_T1, RED, "IMPACT", False)], countryLabels=[cl("616", "POLAND", BLUE)],
     cities=[mk(RZE, "RZESZOW-JASIONKA", a, BLUE, "target", 9)], labels=[lab(RZE, 60, 55, "FIRST STRIKE ON NATO SOIL", W("p25", "first"), RED)])
 a, b = S("p26"), T4_0
-RGD("c4-sub", a, b, [(offp(SUBP, 400, -150), 2600), (offp(SUBP, 300, -200), 1900)], step=2.8, legend=LEG, countryLabels=[cl("578", "NORWAY", BLUE)], **FIX("HOUR 24", "SIMULATED"),
+# vertical cut (s2): open already framed on the Norwegian Sea to the Baltic, with the sub, the flight line and the naval group
+SHORT_SUB = fixt(a, b, dict(
+    camera=keys_of(a, b, [("s", [15.5, 64.0], 1600), ("e", [15.5, 63.6], 1400)]),
+    cities=[mk(SUBP, "US SUBMARINE (SIM)", None, BLUE, "sub", 9), mk(BALT, "BALTIC TARGET", None, RED, "target", 8)],
+    ships=[ship([offp(BALT, -9, 3), offp(BALT, -5, 1)], a, b, "pla", AMBER, "RUSSIAN NAVAL GROUP", 22, t=a)],
+    lines=[ln(SUBP, BALT, a, a + 0.1, RED, None, True, 3)],
+    labels=[lab(SUBP, 20, 140, "NORWEGIAN SEA", a, WHITE), lab(BALT, -120, 250, "HOUR 24", a, YELLOW)]))
+RGD("c4-sub", a, b, [(offp(SUBP, 400, -150), 2600), (offp(SUBP, 300, -200), 1900)], step=2.8, legend=LEG, countryLabels=[cl("578", "NORWAY", BLUE)], short=SHORT_SUB, **FIX("HOUR 24", "SIMULATED"),
     cities=[mk(SUBP, "US SUBMARINE (SIM)", a + 2.2, BLUE, "sub", 9)], labels=[lab(SUBP, -250, -300, "HOUR 24", W("p26", "twenty-four"), YELLOW), lab(SUBP, 150, 150, "NORWEGIAN SEA", W("p26", "norwegian"), WHITE)])
 a, b = b, W("p26", "about")
 RGD("c4-trident", a, b, [([10.0, 66.0], 2400), ([16.0, 64.0], 2100), ([22.0, 62.0], 1800)], step=3.2, legend=LEG, **cd(a, b, T4_0, T4_1, 450, "SINCE LAUNCH"),
@@ -774,7 +781,8 @@ RG("c4-flash2", a, b, [(BALT, 330), (BALT, 240), (offp(BALT, 25, -5), 280)], ste
    burst=dict(at=BALT, t=a + 0.1, km=6, fade=5), countryLabels=[cl("233", "ESTONIA", BLUE), cl("246", "FINLAND", BLUE)],
    cities=[mk(TALLINN, "TALLINN", a, WHITE, "dot", 6), mk(HELSINKI, "HELSINKI", a, WHITE, "dot", 6), mk(BALT, "SECOND BURST (SIM)", a + 0.3, RED, "target", 9)],
    ships=[ship([offp(BALT, -9, 3), offp(BALT, -5, 1)], a, b, "pla", AMBER, "RUSSIAN NAVAL GROUP (SIM)", 22, t=a)],
-   labels=[lab(BALT, 30, 20, "THE SECOND WARHEAD", a + 0.5, WHITE), lab(BALT, 30, -20, "OPEN WATER, AWAY FROM PEOPLE", W("p26", "away") , YELLOW), lab(BALT, -60, -25, "A SIGNAL", W("p26", "signal"), RED)])
+   labels=[lab(BALT, 30, 20, "THE SECOND WARHEAD", a + 0.5, WHITE), lab(BALT, 30, -20, "OPEN WATER, AWAY FROM PEOPLE", W("p26", "away") , YELLOW), lab(BALT, -60, -25, "A SIGNAL", W("p26", "signal"), RED)],
+   short=dict(countryLabels=[cl("246", "FINLAND", BLUE)], labels=fixt(a, b, dict(labels=[lab(BALT, 30, 20, "THE SECOND WARHEAD", a + 0.5, WHITE), lab(BALT, 30, -20, "OPEN WATER, AWAY FROM PEOPLE", W("p26", "away"), YELLOW), lab(BALT, 60, -75, "A SIGNAL", W("p26", "signal"), RED)]))["labels"]))
 
 
 def FOUR(a, upto=4):

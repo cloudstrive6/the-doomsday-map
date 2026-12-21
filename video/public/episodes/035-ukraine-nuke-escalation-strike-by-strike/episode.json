@@ -12522,6 +12522,105 @@
      "color": "#6EA8FF"
     }
    ],
+   "short": {
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       15.5,
+       64.0
+      ],
+      "widthKm": 1600
+     },
+     {
+      "t": 5.91,
+      "center": [
+       15.5,
+       63.6
+      ],
+      "widthKm": 1400
+     }
+    ],
+    "cities": [
+     {
+      "at": [
+       5.0,
+       68.0
+      ],
+      "kind": "sub",
+      "color": "#6EA8FF",
+      "size": 9,
+      "label": "US SUBMARINE (SIM)"
+     },
+     {
+      "at": [
+       26.0,
+       59.9
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 8,
+      "label": "BALTIC TARGET"
+     }
+    ],
+    "ships": [
+     {
+      "path": [
+       [
+        25.83879,
+        59.92703
+       ],
+       [
+        25.91044,
+        59.90901
+       ]
+      ],
+      "t0": 0,
+      "t1": 5.91,
+      "kind": "pla",
+      "color": "#F2B01E",
+      "size": 22,
+      "wake": true,
+      "label": "RUSSIAN NAVAL GROUP",
+      "t": 0.05
+     }
+    ],
+    "lines": [
+     {
+      "from": [
+       5.0,
+       68.0
+      ],
+      "to": [
+       26.0,
+       59.9
+      ],
+      "color": "#FF3B3B",
+      "dashed": true,
+      "t0": 0.05,
+      "t1": 0.1,
+      "width": 3
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       5.4796,
+       69.26126
+      ],
+      "text": "NORWEGIAN SEA",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       23.85055,
+       62.15225
+      ],
+      "text": "HOUR 24",
+      "color": "#FFD23F"
+     }
+    ]
+   },
    "clock": "HOUR 24",
    "clockLabel": "SIMULATED",
    "clockRate": 0,
@@ -13469,7 +13568,45 @@
      "color": "#FF3B3B",
      "t": 4.86
     }
-   ]
+   ],
+   "short": {
+    "countryLabels": [
+     {
+      "iso": "246",
+      "text": "FINLAND",
+      "color": "#6EA8FF"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       26.53736,
+       60.08018
+      ],
+      "text": "THE SECOND WARHEAD",
+      "color": "#FFFFFF",
+      "t": 0.5
+     },
+     {
+      "at": [
+       26.53736,
+       59.71982
+      ],
+      "text": "OPEN WATER, AWAY FROM PEOPLE",
+      "color": "#FFD23F",
+      "t": 2.41
+     },
+     {
+      "at": [
+       27.07473,
+       59.22432
+      ],
+      "text": "A SIGNAL",
+      "color": "#FF3B3B",
+      "t": 4.86
+     }
+    ]
+   }
   },
   {
    "id": "c4-shape1",
