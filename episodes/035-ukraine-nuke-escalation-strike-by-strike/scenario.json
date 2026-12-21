@@ -1,0 +1,88 @@
+{
+ "slug": "035-ukraine-nuke-escalation-strike-by-strike",
+ "title": "Russia uses one nuclear weapon in Ukraine: the chain, strike by strike (simulation)",
+ "t0_utc": "2027-01-19T10:30:00Z",
+ "sources": [
+  {
+   "claim": "Iskander-M as the battlefield carrier and CFR scenarios",
+   "url": "https://www.cfr.org/article/if-russia-goes-nuclear-three-scenarios-ukraine-war",
+   "publisher": "Council on Foreign Relations"
+  },
+  {
+   "claim": "Western response options",
+   "url": "https://www.cnas.org/",
+   "publisher": "CNAS, Edmonds 2022 (see research A26)"
+  },
+  {
+   "claim": "Blast scaling",
+   "url": "https://nuclearsecrecy.com/nukemap/",
+   "publisher": "NUKEMAP, Alex Wellerstein"
+  }
+ ],
+ "strikes": [
+  {
+   "id": "step1-ru-nuclear",
+   "launch_name": "Russian Iskander-M brigade, Belgorod region (location simulated)",
+   "launch_lat": 50.9,
+   "launch_lon": 36.6,
+   "target_name": "Ukrainian brigade logistics hub, open farmland, eastern Kharkiv region (location simulated)",
+   "target_lat": 49.62,
+   "target_lon": 37.98,
+   "weapon": "Iskander-M (nuclear-armed, assumed)",
+   "weapon_class": "srbm",
+   "yield_kt": 10,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "Step 1. CFR 'battlefield weapon' case (A28); Iskander-M carrier (A12). Yield 10 kt is a simulation choice, no official yield exists (A13); Nagasaki about 21 kt and W76-2 about 5 kt are yardsticks only. Airburst on open farmland, no city or nuclear plant near. Different yield and carrier site from 005 on purpose."
+  },
+  {
+   "id": "step2-nato-conventional",
+   "launch_name": "NATO strike aircraft and cruise missiles, Black Sea and Romania (location simulated)",
+   "launch_lat": 44.0,
+   "launch_lon": 30.5,
+   "target_name": "Russian Iskander-M brigade base, Kursk region (location simulated)",
+   "target_lat": 51.3,
+   "target_lon": 36.2,
+   "weapon": "Conventional cruise missiles (JASSM-class, assumed)",
+   "weapon_class": "cruise",
+   "yield_kt": 0,
+   "burst": "conventional",
+   "warheads": 12,
+   "launch_offset_min": 300,
+   "notes": "Step 2, 5 hours later. Published option: conventional attack on Russian forces (A26, CNAS Edmonds). Simulation choice: the answer hits the launching brigade, not a city. Not a prediction."
+  },
+  {
+   "id": "step3-ru-oreshnik",
+   "launch_name": "Oreshnik battery, Krychau, Belarus (A15)",
+   "launch_lat": 53.72,
+   "launch_lon": 31.72,
+   "target_name": "Rzeszow-Jasionka airport, Poland, NATO aid hub",
+   "target_lat": 50.11,
+   "target_lon": 22.02,
+   "weapon": "Oreshnik (conventional warheads, assumed)",
+   "weapon_class": "irbm",
+   "yield_kt": 0,
+   "burst": "conventional",
+   "warheads": 1,
+   "launch_offset_min": 840,
+   "notes": "Step 3, 14 hours in. Russia answers the answer: conventional Oreshnik at the hub for Ukraine's supplies, first strike on NATO soil. Oreshnik flown conventionally twice already (A16); range inside 1,000 to 1,600 km (A14). Simulation choice."
+  },
+  {
+   "id": "step4-nato-low-yield-sea",
+   "launch_name": "US ballistic missile submarine, Norwegian Sea (location simulated)",
+   "launch_lat": 68.0,
+   "launch_lon": 5.0,
+   "target_name": "Russian naval group, open Baltic Sea (location simulated)",
+   "target_lat": 59.9,
+   "target_lon": 26.0,
+   "weapon": "Trident II D5 with W76-2 low-yield warhead",
+   "weapon_class": "slbm",
+   "yield_kt": 5,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 1440,
+   "notes": "Step 4, 24 hours in. Nuclear answer at sea, away from people: a signal. W76-2 about 5 kt, about 50 built (A23). Published response options include nuclear use against Russian forces (A26). Simulation choice, the chain's last strike; what happens next is left open."
+  }
+ ]
+}

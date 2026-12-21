@@ -62,14 +62,28 @@ Script note: B1 to B10 do not all fit before the trigger. The brief caps real hi
 
 ## C. Simulation assumptions
 
-To be written by the scenario designer. Everything here is a SUGGESTION from the research desk, not a decision, and none of it is a fact. Numbers (blast, burn, fallout, flight times) come only from `python -m studio scenario`.
+Everything in this section is a SIMULATION CHOICE, not a fact and not a prediction. All numbers come from `python -m studio scenario 035-ukraine-nuke-escalation-strike-by-strike` (scenario.computed.json). t0 is the first nuclear launch: a stated hypothetical, 2027-01-19 at 10:30 UTC (daylight over Ukraine, sun overhead near 20 S, 25 E). The script uses "minute zero", "hour five", never a calendar date, and says the date is invented. It is not tied to any real event (see the framing check: no nuclear use has happened, A1).
 
-Suggestions only:
-- First strike type: the CFR "battlefield weapon" case (A28), one low-yield warhead on a Ukrainian military target, because it differs from 005 (single use, Iskander-M) only if the chain after it is the subject. Delivery could be an Iskander-M or Oreshnik (A12, A16). A yield must be chosen and labelled as an assumption (A13): the research desk suggests a range of 5 to 50 kt and that the script says "assumed", with the W76-2 at about 5 kt and Nagasaki at about 21 kt as published yardsticks.
-- Western response: a conventional strike on Russian forces in Ukraine and the Black Sea Fleet, consistent with the published options (A26, B-rows). Must differ from 016 (NATO answer): consider making the second step a Russian reaction rather than the NATO answer.
-- Where the chain could stop or not: the Kaliningrad and Belarus theatre (A3, A15, A31) is the published model's start line (A29 Plan A), so a branch that reaches NATO territory should be labelled as one possibility, never a prediction.
-- Do not put a casualty number on any simulated step unless a published study covers it. Plan A (A29) must not be quoted as a number for this chain.
-- Do not set the crisis on a real upcoming date (see the framing check); leave the date generic ("a winter day") or in a stated hypothetical year.
+**Why this chain differs from 005 and 016.** 005 is one Iskander strike and its first days; 016 is the NATO answer in diplomacy and conventional moves. This episode is the whole ladder in four strikes in 24 hours, each step a published option from A26 to A28, and the viewer sees the chain either stop or not at step 4. Escalation logic: Russian doctrine allows nuclear use only in defined cases (A17, A18) and analysts split on whether early use is "demonstrative" (A19); CFR's "battlefield weapon" case is step 1 (A28); CNAS lists conventional attack on Russian forces and nuclear use against Russian forces as Western options (A26); Plan A (A29) shows how fast a ladder can climb but must not be quoted as a number here.
+
+**Strike groups (4 strikes, 2 nuclear warheads, 0.01 Mt total).**
+
+| Step | When (engine) | What | Engine numbers |
+|---|---|---|---|
+| 1 | minute 0, impact minute 3.0 | Russia fires one nuclear-armed Iskander-M from the Belgorod region (location simulated) at a Ukrainian brigade logistics hub in open farmland, eastern Kharkiv region (location simulated), 173 km | 10 kt airburst (assumed) |
+| 2 | launch hour 5, impact minute 364.7 | NATO answer, conventional: 12 cruise missiles (JASSM-class, assumed) at the Iskander brigade base in the Kursk region (location simulated), 916 km, flight about 65 min | no nuclear effects |
+| 3 | launch hour 14, impact minute 846 | Russia's Oreshnik, conventional, from Krychau, Belarus (A15) at Rzeszow-Jasionka airport, Poland, the aid hub, 776 km, flight 6 min | no nuclear effects |
+| 4 | launch hour 24, impact minute 1,447.5 | US Trident II D5 with one W76-2 (about 5 kt, A23) from the Norwegian Sea (location simulated) at a Russian naval group in the open Baltic (location simulated): a nuclear signal at sea | 5 kt airburst, 1.16 km 5 psi |
+
+Yields and carriers: no official yield exists for Russian tactical warheads (A13); 10 kt is our assumption between the W76-2 (about 5 kt) and Nagasaki (about 21 kt) yardsticks and the script says "assumed". Iskander-M is the carrier analysts name (A12, CFR); the "cannot be told apart in flight" point is our inference. Oreshnik carries conventional warheads here, as in its two real uses (A16). Steps 2 to 4 are invented moves: say "in this simulation" each time. The model does not say the West or Russia would do any of this.
+
+**Hero target: step 1, ring by ring.** 10 kt airburst on open farmland, Kharkiv-region city file `kharkiv-farmland` (60 km wide, centred near the target; target inside it). Engine: fireball radius 0.15 km; 20 psi 0.30 km; 5 psi (most houses collapse) 1.46 km, 6.7 km2; third-degree burns 1.62 km; 1 psi (windows break) 3.95 km. Fallout: airburst, "little local fallout". The wind is a simulation choice: from the west at a moderate speed, carrying any light fallout and the dust toward Russia; the script must say a real plume depends on the day's weather and the burst height, and show it as "one possible direction". Do not claim a distance for the plume that the engine did not compute.
+
+**The day after (what the aftermath chapter may say).** From published, row-backed material only. In the simulation: step 4 is the last strike inside 24 hours and the chain stops open: hotlines (B6 channels, A25 stated red lines) and a conventional front that has now touched Russia, Belarus-based forces, Poland and the Baltic. What stops working, supported by rows: nothing about civilian infrastructure is computed by the engine, so the script says only what the rings cover (no city is inside any ring; no nuclear plant is near, cf. A33 for the real Zaporizhzhia risk). The 5 psi ring at sea is 1.16 km around a ship group: say "ships inside it would be lost" only as a ring fact, no crew numbers. Close on the map of the four impact points and the open question (does a fifth strike come), never on history or statistics. The honest ending: the engine cannot say whether the chain stops; published models disagree (A19, A27, A29).
+
+**What the script must not claim.** Any death, injury or casualty number for any step (no published study covers this chain; D). That Russia, NATO or the US would act this way. A confirmed warhead location in Belarus (A20). Plan A numbers for this chain (D). That the Oreshnik "cannot be intercepted" or reaches Brussels (A14, D). Real dates for the steps. Names of living individuals as victims. Say "it has not happened" in the cold open.
+
+**Hero for the close-up:** step 1 (city file `kharkiv-farmland`). Step 4 may be shown at sea on `open-baltic-sim` as the second ring-by-ring beat (5 kt: fireball 0.12 km, 5 psi 1.16 km, burns 1.22 km, 1 psi 3.13 km, per the engine) and step 3 on `rzeszow-jasionka`. Thumbnail number candidates, from the engine only: 4 strikes, 24 hours (1,447.5 minutes to the last impact), 2 nuclear warheads.
 
 ## D. Figures the script must NOT use
 
