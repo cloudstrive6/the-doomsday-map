@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-20",
-  "latest_snapshot": "2026-12-20",
+  "built": "2026-12-21",
+  "latest_snapshot": "2026-12-21",
   "subscribers": 47,
   "subs_target": [
     50,
@@ -52,8 +52,8 @@
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0448,
-      "n": 9,
+      "median": 0.0434,
+      "n": 10,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 773.0,
-      "n": 20,
+      "median": 545,
+      "n": 23,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 64.69,
-      "n": 20,
+      "median": 62.4,
+      "n": 23,
       "met": false
     }
   },
@@ -1907,8 +1907,15 @@
       "publish_at": "2026-11-23T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-21",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-21",
+      "status": "measured",
+      "views": 243,
+      "avp": 43.84,
+      "avd": 20,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 43
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -1938,8 +1945,15 @@
       "publish_at": "2026-11-23T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-21",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-21",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0307,
+      "impressions": 163
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -1969,8 +1983,15 @@
       "publish_at": "2026-11-23T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-21",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-21",
+      "status": "measured",
+      "views": 635,
+      "avp": 48.36,
+      "avd": 14,
+      "hold": 1.12,
+      "subs": 0,
+      "ctr": 0.0114,
+      "impressions": 88
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -2000,8 +2021,15 @@
       "publish_at": "2026-11-23T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-21",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-21",
+      "status": "measured",
+      "views": 314,
+      "avp": 56.769999999999996,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0047,
+      "impressions": 215
     },
     {
       "episode": "014-oreshnik-belarus-warning-time",
@@ -4137,6 +4165,102 @@
       "publish_at": "2026-12-19T00:00:00Z",
       "horizon": 28,
       "due": "2027-01-16",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "long",
+      "id": "Q92_z1nnNYg",
+      "title": "Cuban Missile Crisis Goes Nuclear: 13 Days, Simulated",
+      "publish_at": "2026-12-22T00:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-29",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "long",
+      "id": "Q92_z1nnNYg",
+      "title": "Cuban Missile Crisis Goes Nuclear: 13 Days, Simulated",
+      "publish_at": "2026-12-22T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-19",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "E47tbmElNz4",
+      "title": "Cuban Missile Crisis Goes Nuclear: 9 Minutes to DC #shorts",
+      "publish_at": "2026-12-22T14:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-29",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "E47tbmElNz4",
+      "title": "Cuban Missile Crisis Goes Nuclear: 9 Minutes to DC #shorts",
+      "publish_at": "2026-12-22T14:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-19",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "No1nlcMEVDI",
+      "title": "Can America Reply in Time? Simulated Cuban Missile Crisis #shorts",
+      "publish_at": "2026-12-22T19:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-29",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "No1nlcMEVDI",
+      "title": "Can America Reply in Time? Simulated Cuban Missile Crisis #shorts",
+      "publish_at": "2026-12-22T19:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-19",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "V8MvQXo9peU",
+      "title": "What One 300 Kiloton Nuke Would Do to the White House #shorts",
+      "publish_at": "2026-12-23T00:00:00Z",
+      "horizon": 7,
+      "due": "2026-12-30",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "034-cuban-missile-crisis-hour-by-hour-today",
+      "num": 34,
+      "kind": "short",
+      "id": "V8MvQXo9peU",
+      "title": "What One 300 Kiloton Nuke Would Do to the White House #shorts",
+      "publish_at": "2026-12-23T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-20",
       "snapshot": null,
       "status": "pending"
     }
