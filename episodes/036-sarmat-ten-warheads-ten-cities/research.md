@@ -63,7 +63,38 @@ Keep real history before the trigger under about 160 s: B1, B3 and B7 plus A1, A
 
 ## C. Simulation assumptions
 
-To be written by the scenario designer. Suggestions only (not facts, label SIMULATION on screen): ten warheads (A8, "up to ten"), a silo launch from Uzhur with the bus release as the hook, targets chosen by the designer with the engine deciding yields, flight times and effects; no death toll (none published); keep the hero city off any live front; no real date. Suggested contrast: 44 interceptors (A25) against ten warheads, with the multiple-interceptors-per-warhead point (A28) framed as "why counts decide", not as a result.
+Everything here is a SIMULATION CHOICE, not a fact and not a prediction. All numbers come from `python -m studio scenario 036-sarmat-ten-warheads-ten-cities` (scenario.computed.json). t0 is an unnamed "minute zero": the engine clock uses a past placeholder (2026-10-15 14:00 UTC) and no calendar date is spoken. The simulation does not borrow the 2026-12-13 combat-duty claim as a trigger.
+
+**The launch.** One Sarmat from a silo at Uzhur, Krasnoyarsk Krai (the first announced Sarmat site, A14; that a loaded missile is there on that day is simulated). Class `icbm`. Up to ten independently targetable warheads is "one estimate" (A8); we use all ten and never more (A9). Warheads are modelled as separate rows (1 warhead each) released from one bus, all with launch offset 0.
+
+**Targets (10 distinct, real, hypothetical, no live front).** Aim points are downtown or district points we chose; the script says "aimed at" and never says why Russia would pick them. All lie in one East Coast and Appalachian footprint of about 1,500 km (Boston to Atlanta), inside the published spread of a MIRV bus (A30, single-source; target spacing is our choice). Order by impact:
+
+| Impact (engine min) | Warhead | Target | Range km (engine) |
+|---|---|---|---|
+| 27.4 | 3 | Boston | 9,006 |
+| 27.8 | 8 | Detroit | 9,138 |
+| 28.0 | 2 | New York City (hero, thumbnail) | 9,230 |
+| 28.0 | 7 | Cleveland | 9,221 |
+| 28.2 | 6 | Pittsburgh | 9,325 |
+| 28.3 | 4 | Philadelphia | 9,328 |
+| 28.6 | 1 | Washington, D.C. | 9,467 |
+| 29.1 | 5 | Norfolk, Virginia | 9,673 |
+| 29.8 | 9 | Charlotte, North Carolina | 9,910 |
+| 30.3 | 10 | Atlanta | 10,098 |
+
+Flight: engine flight time 27.4 to 30.3 minutes (about 3 minutes from first to last impact). The 2026-05-12 test reportedly took about half an hour (A6, A31) as a plausibility check only.
+
+**Yield (simulation choice).** 300 kt per warhead, airburst, 3.0 Mt in total (engine). No published per-warhead Sarmat yield is in this file, so the script must say "assumed" and "a choice we made". Putin's "four times any Western counterpart" (A13) is a claim and is not used. About 10 tonnes of payload (A10, one estimate) over ten warheads is the only published constraint we lean on, and we do not derive a yield from it on screen.
+
+**Engine numbers per warhead (identical, 300 kt air).** Fireball 0.60 km; 20 psi 0.92 km; 5 psi 4.53 km (about 64.5 km2 by the engine ring area); third-degree burns 6.52 km; 1 psi (windows) 12.27 km. Fallout: little local fallout for an airburst. Read these off scenario.computed.json for each city; never type other values.
+
+**Defence argument (labelled SIMULATION assumption).** The shield is the 44 Ground-based Midcourse Defense interceptors (A25), which ACA says is not built for Russia's forces (A26). One missile means ten warheads to count; the real record is multiple interceptors per target (A28). In the simulation we assume no interceptor engages the bus, and we state no ratio (D). The point is "counts decide", not a result.
+
+**Aftermath chapter (the episode ends here).** Only row-backed material: ten simultaneous city strikes inside about three minutes, no time to warn the later cities after the first impact (engine 2.9 min spread); emergency alerts, hotlines and the arms-control state (New START expired 2026-02-05, A21; Shenzhen risk-reduction dialogue with no limits, A23). The Atlanta-to-Boston corridor is a map of ten rings and then a quiet map, not a count of people. Do not end on history or statistics.
+
+**No death toll.** No published study covers this strike pattern; no casualty, injury or fatality figure for any city, and no named living person as a victim. Not a prediction; "it has not happened".
+
+**Hero strike.** Warhead 2, New York City, for the thumbnail and the first flash inside 8 s (the first impact by time is Boston at 27.4 min; the director may open on New York for the visual and cut across). Needs a city file for the aim point via `scripts/fetch-city.mjs`.
 
 ## D. Figures the script must NOT use
 
