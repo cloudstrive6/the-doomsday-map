@@ -1,4 +1,4 @@
-FAIL
+PASS
 
 Round 1 visual screen. Frames are build/stills/f<frame>.png at 60 fps. All fixes are in shotlist.py unless noted.
 
@@ -51,3 +51,65 @@ validate.txt says "ok": 0 `retention:` lines and 0 `pace:` lines. The end slate 
 
 13. f03164 (c1-grid, "BY ONE ESTIMATE" alone at the south tip) and f13951 ("THOSE WAR GAMES", "NO STRIKE LIKE THIS" scattered in open sea): these read as stray notes, not map labels.
     Fix: replace them with one plain label each, for example "TSMC: ABOUT 8% OF POWER" and "WAR GAMES: NO NUCLEAR STRIKE ON HSINCHU". Check that the wording matches the script.
+
+## Round 2
+
+FAIL
+
+Fresh stills: 156 frames, at least one late in every shot, plus the round 1 timestamps. validate.txt is "ok": 0 `retention:` lines, 0 `pace:` lines. End slate tail is correct: last word 681.8 s, end 691.8 s (10 s), and music runs to 691.8 s. No thumbnails or Shorts yet, so none were judged.
+
+### Round 1 findings
+
+1. Fixed. f13950/f13980: TAIPEI and HSINCHU each sit on their own dot, both in frame.
+2. Fixed. f07140/f07380: HSINCHU keeps its dot and stays in frame.
+3. Fixed. f05082/f05090: the dashed line runs HSINCHU to KAOHSIUNG, both named.
+4. Fixed. f28644: centre label is clear of "NORTH DISTRICT" and has a dot; "NOT A FLATTENED CITY" is readable.
+5. Fixed for every shot listed: dots at f19961 (HQ, Fab 20), f25519 (same), f28644 (centre), f03688 (park), and the teal reservoir outline. New dot problems are items 16 to 18 below.
+6. Fixed. f29338: the wind line stops short of its label.
+7. Fixed. f30828 onward shows JAPAN, f31200/f31299 show Arizona and Japan well inside the disc. The bare globe at f30792 lasts under half a second.
+8. Fixed. f38202: Germany outlined and named.
+9. Fixed. c1-need 5.7 s + c1-need2 3.1 s; c1-tsmc 5.9 s + c1-tsmc2 2.3 s. No shot over 8 s in the first 90 s.
+10. Fixed. f02040: the reservoir is large and traced in teal.
+11. Fixed. f07675: no chevron on "SEA ROUTES" or the scale; f39218: the 500 KM scale is clear.
+12. Fixed. f27552, f29677, f31902: nothing crowds the SIMULATION tag.
+13. Fixed. f03171 and f13950 now carry plain statements.
+
+### Blocking (new)
+
+14. f32990 (c6-day1, 549.8 s): "PARK HIT" has no dot. Hsinchu is above the top edge and the clamped red label sits beside the yellow TAICHUNG dot, so Taichung reads as the place that was hit. This is a wrong place (missed in round 1).
+    Fix: `c6-day1` second camera key `([120.6, 23.8], 520)` instead of `([120.6, 23.4], 420)`. Check the first frame of the shot too.
+
+15. f31667 (c5-samsung, 527.8 s): the red HSINCHU target ring is cut in half by the bottom edge; the island is a sliver. The beat is "the blast touches none of these" and the struck point is off the frame.
+    Fix: `c5-samsung` camera `[([125.0, 30.6], 3400), ([125.3, 30.6], 3200)]`. Keep the Samsung dot and label clear of the top edge.
+
+16. f04519 then f04680/f04682 (c1-tsmc, c1-tsmc2, 75 to 78 s): the same dot at the same point (HQ) is labelled "TSMC HEADQUARTERS" and then "TSMC R&D CENTRE". research.md A4 lists them as separate facilities and gives no coordinate for the R&D centre.
+    Fix: `c1-tsmc2`: remove `cities=[mk(HQ, ...)]` and replace the pointed label with one that claims no position, for example "ALSO IN THIS PARK: TSMC R&D CENTRE". Alternatively use a sourced coordinate for the centre.
+
+### Should fix in the same pass
+
+17. f20514 (c4-umc, 341.9 s): two unnamed teal dots (HQ, Fab 20) sit between "SAME PARK: UMC" and "SAME PARK: MEDIATEK", so they read as unidentified UMC or MediaTek sites. f26169 (c5-plant) has one unnamed teal dot.
+    Fix: drop `cities` from `c4-umc`; in `c5-plant` name the dots or drop them.
+
+18. f33540 (c6-quake, 559.0 s): "TSMC, HSINCHU" floats with no dot.
+    Fix: add `cities=[mk(HQ, None, color=TEAL)]` and put the label at `HQ`.
+
+19. f34942 (c6-weeks) and f38440 (c6-replace): an arc leaves the globe into black space and ends in a small hook, because its Taiwan end is behind the globe. It looks like a render fault.
+    Fix: remove that arc, or turn the camera so both ends are on the visible side.
+
+## Round 3 (final)
+
+PASS
+
+Fresh stills from the episode.json written at 05:50:44 (127 shots, 691.8 s), four frames in each of the eight shots that differ from the round 2 screen, start to end. validate.txt is "ok": 0 `retention:` lines, 0 `pace:` lines. No other shot changed, so the round 2 results stand for the rest, including the 10 s end slate. No thumbnails or Shorts exist yet, so none were judged.
+
+14. Fixed. c6-day1: PARK HIT has its own target dot on Hsinchu from the first frame to the last, well apart from TAICHUNG.
+15. Fixed. c5-samsung: the Hsinchu target ring, all of the north of Taiwan, Samsung and Kumamoto are inside the frame throughout.
+16. Fixed. f04577 (c1-tsmc2): no HQ dot; "ALSO IN THIS PARK: TSMC R&D CENTRE" sits clear of the plant blocks and claims no position.
+17. Fixed. c4-umc has no unnamed dots; c5-plant names both (TSMC HQ, FAB 20).
+18. Fixed. c6-quake: "TSMC, HSINCHU" is attached to its dot.
+19. Fixed. c6-weeks has no arc; in c6-replace both ends of the arc are on the visible side (f38462).
+
+### Not blocking (no further round needed)
+
+20. f25611 (c5-plant, first second or so): "TSMC HQ" is clamped under the T+06:00 clock while its dot is still off frame to the upper right. It does not overlap the clock, and the camera pans to the dot. If the shot list is touched again, give that label a `t` of about 1.5 s after the shot starts.
+21. c6-weeks, first frames: the globe carries no marker until "BUYERS LIVE ON STOCK" arrives about 1.4 s in. If the shot list is touched again, bring that marker in at the start.

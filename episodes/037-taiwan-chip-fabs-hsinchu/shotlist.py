@@ -289,10 +289,10 @@ R("open-arrive", a, b, [([118.9, 25.4], 560), ([120.7, 24.9], 280)], "SIMULATION
 a, b = S("p03"), W("p03", "so")
 G("open-world", a, b, [(30, 160, 430), (35, 200, 520)], "SIMULATION", highlight=[{"iso": TW, "color": TEAL}],
   markers=[mk([121.0, 24.8], "TAIWAN", color=TEAL, size=9), mk(CUPERTINO, "PHONES", W("p03", "phones"), WHITE), mk(DETROIT, "CARS", W("p03", "cars"), WHITE),
-           mk([-150.0, 55.0], "AI", W("p03", "artificial"), YELLOW)],
+           mk([-122.3, 47.6], "AI", W("p03", "artificial"), YELLOW)],
   arcs=[{"from": [121.0, 24.8], "to": CUPERTINO, "t0": W("p03", "phones") - 0.3, "t1": W("p03", "phones") + 1.4, "color": TEAL, "width": 3, "loft": 0.25},
         {"from": [121.0, 24.8], "to": DETROIT, "t0": W("p03", "cars") - 0.3, "t1": W("p03", "cars") + 1.6, "color": TEAL, "width": 3, "loft": 0.35},
-        {"from": [121.0, 24.8], "to": [-150.0, 55.0], "t0": W("p03", "artificial"), "t1": b - 0.4, "color": TEAL, "width": 3, "loft": 0.2}])
+        {"from": [121.0, 24.8], "to": [-122.3, 47.6], "t0": W("p03", "artificial"), "t1": b - 0.4, "color": TEAL, "width": 3, "loft": 0.2}])
 a, b = b, S("p04")
 G("open-question", a, b, [(35, 80, 420), (30, 118, 800)], "SIMULATION", highlight=[{"iso": TW, "color": TEAL}],
   markers=[mk([121.0, 24.8], "IF THIS SUPPLY STOPS", color=RED, size=10), mk(STUTTGART, "HOW LONG?", W("p03", "how"), YELLOW, size=9),
@@ -303,7 +303,7 @@ G("open-question", a, b, [(35, 80, 420), (30, 118, 800)], "SIMULATION", highligh
 a = chapter("c1-card", S("p04"), "CHAPTER 01", "Where the chips come from", "REAL DATA")
 b = W("p04", "about")
 C("c1-water", a, b, [([121.038, 24.742], 13), ([121.048, 24.734], 9), ([121.053, 24.7315], 7.0)], "REAL DATA", gz=BAOSHAN, outlines=RES_OUT, **FIX("SPRING 2021", "DROUGHT"),
-  labels=[L(offp(BAOSHAN, 0.2, 1.0), "BAOSHAN NO. 2 RESERVOIR", W("p04", "one") - 0.4, TEAL), L(offp(HQ, -1.0, 0.8), "CHIP PARK", W("p04", "chip"), WHITE),
+  labels=[L(offp(BAOSHAN, 0.2, 1.0), "BAOSHAN NO. 2 RESERVOIR", W("p04", "one") - 0.4, TEAL), L(offp(BAOSHAN, -2.0, 1.4), "CHIP PARK: NORTH-WEST", W("p04", "chip"), WHITE),
           L(offp(BAOSHAN, -1.8, -1.3), "TRUCKS CARRIED WATER", W("p04", "carried"), YELLOW)])
 a, b = b, S("p05")
 CARD("c1-seven", "number", a, b, "REAL DATA", value="7%", label="HSINCHU RESERVOIR LEVEL, APRIL 2021", sub="about seven percent full", color=TEAL, source="BBC; The Register, 2021")
@@ -314,7 +314,7 @@ a, b = b, W("p05", "by")
 C("c1-need2", a, b, [([121.044, 24.737], 11.0), ([121.053, 24.7315], 8.0)], "REAL DATA", gz=BAOSHAN, outlines=RES_OUT,
   labels=[L(offp(BAOSHAN, -1.4, 1.6), "STEADY POWER", None, YELLOW), L(offp(BAOSHAN, 0.2, 1.0), "VERY LARGE AMOUNTS OF WATER", W("p05", "large"), TEAL)])
 a, b = b, W("p05", "eight")
-R("c1-grid", a, b, [([121.0, 24.3], 700), ([120.9, 23.9], 420)], "REAL DATA", highlight=[hl(TW, TEAL, 0.18)],
+R("c1-grid", a, b, [([121.0, 24.3], 700), ([120.9, 24.1], 440)], "REAL DATA", highlight=[hl(TW, TEAL, 0.18)],
   countryLabels=[cl(TW, "TAIWAN", TEAL)], cities=[mk(GZ, "TSMC, HSINCHU", color=TEAL, size=9)],
   labels=[L([121.0, 23.45], "TSMC: ABOUT 8% OF POWER, 2023", W("p05", "estimate"), WHITE)],
   ships=[ship([[118.5, 22.0], [121.5, 21.0]], a, b + 4, "cargo")])
@@ -336,11 +336,11 @@ a, b = S("p07"), W("p07", "research")
 C("c1-tsmc", a, b, [(HQ, 7.0), (HQ, 4.2), (HQ, 3.0)], "REAL DATA", gz=HQ, cities=[mk(HQ, None, color=TEAL)],
   labels=[L(HQ, "TSMC HEADQUARTERS", W("p07", "headquarters"), TEAL), L(offp(HQ, -0.9, 0.55), "WORLD'S BIGGEST CONTRACT CHIPMAKER", W("p07", "biggest"), WHITE)])
 a, b = b, W("p07", "newest") + 0.9
-C("c1-tsmc2", a, b, [(HQ, 9.0), (GZ, 13.0)], "REAL DATA", gz=HQ, cities=[mk(HQ, None, color=TEAL)],
-  labels=[L(HQ, "TSMC R&D CENTRE", None, TEAL)])
+C("c1-tsmc2", a, b, [(HQ, 9.0), (GZ, 13.0)], "REAL DATA",
+  labels=[L(offp(GZ, 0.0, -2.2), "ALSO IN THIS PARK: TSMC R&D CENTRE", None, TEAL)])
 a, b = b, W("p07", "and", 2)
-C("c1-2nm", a, b, [(FAB20, 3.0), (FAB20, 5.5)], "REAL DATA", gz=FAB20,
-  labels=[L(offp(FAB20, 0.0, -0.3), "FAB 20: 2 NANOMETRES", W("p07", "two"), YELLOW), L(offp(FAB20, -0.7, 0.55), "NEWEST PROCESS", a + 0.3)])
+C("c1-2nm", a, b, [(FAB20, 3.0), (FAB20, 5.5)], "REAL DATA", gz=FAB20, cities=[mk(FAB20, None, color=TEAL)],
+  labels=[L(FAB20, "FAB 20: 2 NANOMETRES", W("p07", "two"), YELLOW), L(offp(FAB20, -0.7, 0.55), "NEWEST PROCESS", a + 0.3)])
 a, b = b, S("p08")
 R("c1-kaoh", a, b, [([120.8, 23.9], 520), ([120.7, 23.8], 500)], "REAL DATA", highlight=[hl(TW, TEAL, 0.18)],
   cities=[mk(GZ, "HSINCHU", color=TEAL, size=9), mk(KAOH, "KAOHSIUNG: 2 NM TOO", W("p07", "city"), TEAL, "target", 10)],
@@ -359,14 +359,14 @@ G("c1-phones", a, b, [(25, 135, 650), (30, 175, 520)], "REAL DATA", highlight=[{
   markers=[mk([121.0, 24.8], "TAIWAN", color=TEAL, size=10), mk(CUPERTINO, "MOST HIGH-END PHONE CHIPS", W("p08", "most", 3), YELLOW)],
   arcs=[{"from": [121.0, 24.8], "to": CUPERTINO, "t0": a + 0.2, "t1": b - 0.6, "color": TEAL, "width": 3, "loft": 0.3}])
 a, b = S("p09"), W("p09", "also")
-G("c1-apple", a, b, [(32, -150, 520), (30, 145, 680)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}, {"iso": US, "color": BLUE}],
+G("c1-apple", a, b, [(32, -150, 520), (30, 170, 640)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}, {"iso": US, "color": BLUE}],
   markers=[mk(CUPERTINO, "APPLE: ITS MOST POWERFUL CHIPS", W("p09", "powerful"), BLUE, size=9), mk([121.0, 24.8], "MADE BY TSMC, MOSTLY HERE", W("p09", "made"), TEAL, size=10)],
   arcs=[{"from": [121.0, 24.8], "to": CUPERTINO, "t0": W("p09", "made"), "t1": b - 0.3, "color": TEAL, "width": 3, "loft": 0.3}])
 a, b = b, W("p09", "business")
 CARD("c1-seventy", "number", a, b - 1.3, "REAL DATA", value="7 IN 10", label="CONTRACT CHIPMAKING DOLLARS GO TO TSMC", sub="about seven in ten, or more", color=TEAL,
      source="TrendForce, 2026; Bloomberg Economics")
 a, b = b - 1.3, S("p10")
-G("c1-design", a, b, [(35, 100, 480), (38, 40, 600), (42, -60, 500)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}],
+G("c1-design", a, b, [(35, 100, 480), (55, 40, 560), (72, -20, 520)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}],
   markers=[mk([121.0, 24.8], "TSMC BUILDS", color=TEAL, size=10), mk(CUPERTINO, "OTHERS DESIGN", W("p09", "other"), BLUE), mk(STUTTGART, "OTHERS DESIGN", W("p09", "design"), BLUE)],
   arcs=[{"from": STUTTGART, "to": [121.0, 24.8], "t0": a, "t1": a + 2.0, "color": BLUE, "width": 3, "loft": 0.3},
         {"from": CUPERTINO, "to": [121.0, 24.8], "t0": a + 1.5, "t1": b - 0.5, "color": BLUE, "width": 3, "loft": 0.3}])
@@ -388,17 +388,17 @@ G("c1-reach", a, b, [(25, 121, 800), (30, 160, 430)], "REAL DATA", highlight=[{"
 # ================================================================== chapter 02: three warnings [REAL HISTORY]
 a = chapter("c2-card", S("p11"), "CHAPTER 02", "Three warnings", "REAL HISTORY")
 b = W("p11", "china")
-R("c2-vote", a, b, [(ISLAND, 900), (ISLAND, 620)], "REAL HISTORY", highlight=HLTW, legend=LEG, **FIX("MARCH 1996", "THE FIRST WARNING"),
+R("c2-vote", a, b, [(ISLAND, 900), (ISLAND, 700)], "REAL HISTORY", highlight=HLTW, legend=LEG, **FIX("MARCH 1996", "THE FIRST WARNING"),
   cities=[mk(TAIPEI, "TAIPEI", color=TEAL, size=9)], labels=[L([123.3, 23.6], "FIRST DIRECT PRESIDENTIAL ELECTION", W("p11", "first"), YELLOW)],
   ships=[ship([[124.0, 24.0], [123.0, 21.5]], a, b, "cargo")])
 a, b = b, W("p11", "america")
 SPN, SPS = [122.15, 25.45], [119.85, 22.45]
-R("c2-missiles", a, b, [([119.4, 24.4], 900), ([120.2, 24.0], 720)], "REAL HISTORY", highlight=HLTW, legend=LEG, **FIX("MARCH 1996", "MISSILE TESTS"),
+R("c2-missiles", a, b, [([119.8, 23.9], 1100), ([120.4, 23.9], 1000)], "REAL HISTORY", highlight=HLTW, legend=LEG, **FIX("MARCH 1996", "MISSILE TESTS"),
   lines=[ln([117.8, 27.0], SPN, W("p11", "fired"), W("p11", "fired") + 2.0, AMBER, dashed=True), ln([116.4, 24.8], SPS, W("p11", "missiles"), W("p11", "missiles") + 2.0, AMBER, dashed=True)],
   zones=[zn(circ(SPN, 40), W("p11", "sea"), AMBER), zn(circ(SPS, 40), W("p11", "off"), AMBER)],
-  labels=[L(offp(SPN, 100, 40), "OFF KEELUNG", W("p11", "main"), AMBER), L(offp(SPS, -30, -90), "OFF KAOHSIUNG", W("p11", "ports"), AMBER)])
+  labels=[L(offp(SPN, 115, 0), "OFF KEELUNG", W("p11", "main"), AMBER), L(offp(SPS, -135, 0), "OFF KAOHSIUNG", W("p11", "ports"), AMBER)])
 a, b = b, S("p12")
-R("c2-carrier", a, b, [([124.5, 22.5], 1400), ([123.0, 23.4], 900)], "REAL HISTORY", highlight=HLTW,
+R("c2-carrier", a, b, [([124.5, 22.5], 1400), ([123.0, 23.7], 1060)], "REAL HISTORY", highlight=HLTW,
   legend=LEG + [{"text": "UNITED STATES", "color": BLUE}], **FIX("MARCH 1996", "US RESPONSE"),
   ships=[ship([[129.0, 19.0], [123.4, 22.8]], a, b, "us", "SECOND CARRIER GROUP", 18), ship([[129.4, 24.5], [124.0, 24.4]], a, b, "us", "CARRIER GROUP", 14)],
   zones=[zn(circ(SPN, 40), a - 0.0, AMBER), zn(circ(SPS, 40), a, AMBER)])
@@ -448,7 +448,7 @@ R("c3-war", a, b, [(ISLAND, 1100), (ISLAND, 760)], "SIMULATION", highlight=HLTW,
   ships=[ship([[117.8, 22.8], [119.5, 23.3]], a, b, "pla"), ship([[120.3, 26.8], [121.6, 26.2]], a, b, "pla"), ship([[123.8, 22.0], [122.6, 23.0]], a, b, "pla")])
 a, b = b, S("p16")
 RINGSHIPS = [[119.6, 23.7], [120.9, 26.0], [122.9, 25.0], [122.6, 22.6], [120.6, 21.3], [119.3, 22.2]]
-R("c3-blockade", a, b, [(ISLAND, 700), (ISLAND, 1000)], "SIMULATION", highlight=HLTW, legend=LEG,
+R("c3-blockade", a, b, [(ISLAND, 1050), (ISLAND, 1250)], "SIMULATION", highlight=HLTW, legend=LEG,
   zones=[zn(circ(ISLAND, 250), W("p15", "blockade"), AMBER, fill=0.07)],
   ships=[ship([lerp_pt(p, [p[0] + 1.6, p[1] - 0.8], 0), [p[0] + 0.6 * (-1) ** i, p[1] + 0.5 * (-1) ** (i // 2)]], a, b + 1, "pla") for i, p in enumerate(RINGSHIPS)],
   labels=[L([121.0, 20.6], "A BLOCKADE", W("p15", "blockade"), AMBER), L([116.8, 27.6], "GOING BADLY FOR BEIJING", W("p15", "badly"), RED)],
@@ -481,15 +481,16 @@ a, b = a + 4.0, W("p17", "this")
 G("c3-still", a, b, [(36, 108, 700), (32, 116, 950)], "REAL DATA", highlight=[{"iso": CN, "color": AMBER}],
   markers=[mk(BEIJING, "POLICY UNCHANGED", W("p17", "changed") - 1.0, YELLOW, size=10)], source="China's foreign ministry, December 2026")
 a, b = b, S("p18")
-R("c3-break", a, b, [([114.0, 34.0], 4200), ([118.0, 28.0], 2400)], "SIMULATION", highlight=HLTW, legend=LEG,
+R("c3-break", a, b, [([114.0, 34.0], 4600), ([116.5, 32.8], 3700)], "SIMULATION", highlight=HLTW, legend=LEG,
   cities=[mk(BEIJING, "BEIJING", color=AMBER, size=9)], labels=[L([108.0, 29.0], "OUR SCENARIO: THE POLICY IS BROKEN", W("p17", "break"), RED)],
   lines=[ln(BEIJING, LAUNCH, a + 0.3, b - 0.5, RED, dashed=True)])
 a, b = S("p18"), W("p18", "and")
 CARD("c3-620", "number", a, b + 0.2, "REAL DATA", value="ABOUT 620", label="CHINA'S NUCLEAR WARHEADS", sub="SIPRI and FAS", color=AMBER, countTo=620, prefix="ABOUT ",
      source="SIPRI Yearbook 2026; FAS Nuclear Notebook")
 a, b = b + 0.2, W("p18", "so")
-G("c3-apart", a, b, [(33, 95, 560), (31, 110, 760)], "REAL DATA", highlight=[{"iso": CN, "color": AMBER}], source="FAS; SIPRI",
-  markers=[mk([103.0, 34.0], "WARHEADS STORED", a + 0.1, AMBER, "base", 9), mk(LAUNCH, "MISSILES, APART", W("p18", "apart"), YELLOW, "base", 9)])
+R("c3-apart", a, b, [([106.0, 35.0], 6200), ([110.0, 32.0], 4600)], "REAL DATA", highlight=[hl(CN, AMBER, 0.16)], source="FAS; SIPRI",
+  countryLabels=[cl(CN, "CHINA", AMBER)],
+  labels=[L([98.0, 41.0], "MOST WARHEADS THOUGHT TO BE STORED", a + 0.1, AMBER), L([108.0, 24.5], "APART FROM THEIR MISSILES", W("p18", "apart"), YELLOW)])
 a, b = b, S("p19")
 R("c3-fitted", a, b, [([112.5, 29.0], 1700), ([117.4, 26.0], 700)], "SIMULATION", highlight=HLTW, legend=LEG,
   cities=[mk(LAUNCH, "LAUNCH BRIGADE (SIM)", None, AMBER, "base", 10), mk(LAUNCH, None, W("p18", "fitted"), RED, "target", 16)],
@@ -519,10 +520,10 @@ R("c3-nearest", a, b, [([120.3, 25.1], 460), ([120.4, 25.1], 300)], "SIMULATION"
 a, b = b, W("p20", "its")
 G("c3-df17", a, b, [(28, 112, 900), (26, 118, 1300), (25, 120, 1000)], "REAL DATA", highlight=[{"iso": CN, "color": AMBER}], source="CSIS Missile Threat",
   markers=[mk(LAUNCH, "DF-17", a + 0.1, AMBER, "base", 10), mk([121.0, 24.8], "HYPERSONIC GLIDER", W("p20", "hypersonic"), YELLOW),
-           mk([108.0, 34.0], "CAN CARRY A NUCLEAR WARHEAD", W("p20", "nuclear"), WHITE)],
+           mk(LAUNCH, "CAN CARRY A NUCLEAR WARHEAD", W("p20", "nuclear"), WHITE)],
   arcs=[{"from": LAUNCH, "to": [121.0, 24.8], "t0": W("p20", "hypersonic") - 0.3, "t1": b - 1.0, "color": AMBER, "width": 3, "loft": 0.2}])
 a, b = b, S("p21")
-R("c3-range", a, b, [(LAUNCH, 2400), (LAUNCH, 5600), ([118.5, 25.5], 1400)], "REAL DATA", highlight=HLTW, legend=LEG, source="CSIS Missile Threat",
+R("c3-range", a, b, [(LAUNCH, 2400), (LAUNCH, 7400), ([118.5, 25.5], 1400)], "REAL DATA", highlight=HLTW, legend=LEG, source="CSIS Missile Threat",
   cities=[mk(LAUNCH, "DF-17", color=AMBER, kind="base", size=9), mk(GZ, "HSINCHU", W("p20", "short"), RED, "target", 9)],
   rings=[rg(LAUNCH, 1800, W("p20", "range"), AMBER)], labels=[L([117.4, 37.0], "AT LEAST 1,800 KM", W("p20", "eighteen"), AMBER)])
 a, b = S("p21"), W("p21", "the")
@@ -568,7 +569,6 @@ C("c4-ahead", a, b, [(GZ, 11.0), (HQ, 4.6), ([121.008, 24.77], 3.4)], "SIMULATIO
           L(offp(HQ, -0.9, 0.6), "AHEAD OF THE MISSILE", W("p24", "ground"), YELLOW)])
 a, b = b, S("p25")
 C("c4-umc", a, b, [(GZ, 6.0), (GZ, 3.8), (GZ, 6.5)], "SIMULATION", **TP(a),
-  cities=[mk(HQ, None, color=TEAL, size=10), mk(FAB20, None, color=TEAL, size=10)],
   labels=[L(offp(GZ, -0.7, 0.7), "SAME PARK: UMC", W("p24", "umc"), WHITE), L(offp(GZ, 0.9, -0.6), "SAME PARK: MEDIATEK", W("p24", "mediatek"), WHITE),
           L(offp(GZ, 0.9, 0.7), "SECOND CONTRACT CHIPMAKER", W("p24", "second"), YELLOW)])
 a, b = S("p25"), S("p26")
@@ -623,9 +623,9 @@ C("c5-tsmc", a, b, [(HQ, 4.5), (HQ, 2.6), ([121.006, 24.768], 3.4)], "SIMULATION
   labels=[L(HQ, "TSMC HQ: ABOUT 400 M", W("p33", "headquarters"), TEAL), L(FAB20, "FAB 20: ABOUT 1 KM", W("p33", "newest"), TEAL),
           L(offp(GZ, -0.7, 0.55), "INSIDE THE 5 PSI RING", W("p33", "inside"), RED)])
 a, b = b, S("p35")
-C("c5-plant", a, b, [(FAB20, 2.4), (HQ, 3.0), (GZ, 4.2)], "SIMULATION", rings=[ring("p5", a - 2)], **CK,
+C("c5-plant", a, b, [([121.008, 24.7685], 3.4), ([121.009, 24.769], 4.2), (GZ, 4.9)], "SIMULATION", rings=[ring("p5", a - 2)], **CK,
   cities=[mk(HQ, None, color=TEAL, size=11), mk(FAB20, None, color=TEAL, size=11)],
-  labels=[L(offp(FAB20, 0.0, -0.25), "A CHIP PLANT IS NOT A HOUSE", W("p34", "plant"), WHITE), L(offp(GZ, -0.8, 0.8), "CLEAN ROOMS: NOT KNOWN", W("p34", "clean"), WHITE),
+  labels=[L(HQ, "TSMC HQ", None, TEAL), L(FAB20, "FAB 20", None, TEAL), L(offp(GZ, 0.8, -0.5), "A CHIP PLANT IS NOT A HOUSE", W("p34", "plant"), WHITE), L(offp(GZ, -0.8, 0.8), "CLEAN ROOMS: NOT KNOWN", W("p34", "clean"), WHITE),
           L(offp(GZ, 0.9, 0.4), "ASSUMED: NO RESTART FOR YEARS", W("p34", "assume"), RED)])
 a, b = b, S("p36")
 mid = W("p35", "park")
@@ -667,7 +667,7 @@ R("c5-pull", a, b, [(GZ, 260), ([120.85, 24.0], 520), ([120.7, 23.7], 660)], "SI
   lines=[ln(GZ, TAICHUNG, W("p40", "taichung"), W("p40", "taichung") + 1.2, WHITE, dashed=True), ln(GZ, TAINAN, W("p40", "tainan"), W("p40", "tainan") + 1.4, WHITE, dashed=True)],
   labels=[L([122.7, 23.4], "3 AND 5 NANOMETRE CHIPS", W("p40", "three"), TEAL)])
 a, b = b, S("p41")
-R("c5-kaoh", a, b, [([120.6, 23.1], 420), ([120.7, 23.5], 620)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)],
+R("c5-kaoh", a, b, [([120.65, 23.75], 700), ([120.7, 23.75], 680)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)],
   legend=[{"text": "STRUCK (SIM)", "color": RED}, {"text": "UNTOUCHED BY THE BLAST", "color": TEAL}],
   cities=[mk(GZ, "HSINCHU", color=RED, kind="target", size=11), mk(TAINAN, "TAINAN", color=TEAL, size=11), mk(KAOH, "KAOHSIUNG: 240 KM", a + 0.2, TEAL, "target", 12)],
   lines=[ln(GZ, KAOH, a + 0.3, a + 2.0, WHITE, dashed=True)], labels=[L([122.3, 22.6], "ITS 2 NM LINES STILL STAND", W("p40", "lines") - 0.3, TEAL)])
@@ -677,7 +677,7 @@ G("c5-abroad", a, b, [(34, 135, 900), (35, 170, 500), (35, 172, 540), (35, 178, 
   markers=[mk(KUMAMOTO, "JAPAN", a + 0.2, BLUE, size=10), mk(KUMAMOTO, "PRODUCING, OLDER CHIPS", W("p41", "older") - 0.4, WHITE, size=10), mk(PHOENIX, "ARIZONA: PRODUCING", W("p41", "arizona"), BLUE, size=10)],
   arcs=[{"from": [121.0, 24.8], "to": PHOENIX, "t0": W("p41", "arizona") - 0.5, "t1": b - 0.5, "color": BLUE, "width": 3, "loft": 0.3}])
 a, b = b, W("p41", "so")
-R("c5-samsung", a, b, [([124.5, 31.2], 3300), ([125.5, 31.6], 2800)], "REAL DATA", highlight=[hl("410", BLUE, 0.18), hl(TW, TEAL, 0.18)], source="TrendForce; SIA",
+R("c5-samsung", a, b, [([125.0, 30.9], 3600), ([125.2, 30.9], 3450)], "REAL DATA", highlight=[hl("410", BLUE, 0.18), hl(TW, TEAL, 0.18)], source="TrendForce; SIA",
   cities=[mk(SAMSUNG, "SAMSUNG: ADVANCED LINES", color=BLUE, size=11), mk(GZ, "HSINCHU", color=RED, kind="target", size=10), mk(KUMAMOTO, "KUMAMOTO", color=BLUE, size=9)],
   lines=[ln(GZ, SAMSUNG, W("p41", "blast") - 0.3, W("p41", "blast") + 1.0, WHITE, dashed=True)],
   labels=[L([121.0, 29.0], "THE BLAST TOUCHES NONE OF THESE", W("p41", "none") - 0.4, YELLOW)])
@@ -694,16 +694,16 @@ R("c6-war", a, b, [(ISLAND, 560), (ISLAND, 1100)], "SIMULATION", highlight=HLTW,
   labels=[L([121.0, 21.0], "THE WAR DECIDES", W("p42", "war"), RED)],
   ships=[ship([[118.0, 22.5], [119.4, 23.4]], a, b, "pla"), ship([[122.0, 27.0], [122.3, 25.9]], a, b, "pla")])
 a, b = S("p43"), W("p43", "after")
-R("c6-day1", a, b, [(ISLAND, 620), ([120.6, 23.4], 420)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
+R("c6-day1", a, b, [(ISLAND, 700), ([120.6, 23.75], 640)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
   cities=[mk(GZ, "PARK HIT", color=RED, kind="target", size=10), mk(TAICHUNG, "TAICHUNG: CHECKS", W("p43", "plants"), YELLOW, "ring", 9),
           mk(TAINAN, "TAINAN: CHECKS", W("p43", "stop"), YELLOW, "ring", 9), mk(KAOH, "KAOHSIUNG: CHECKS", W("p43", "check"), YELLOW, "ring", 9)],
   labels=[L([122.6, 23.0], "PROTECT STAFF", W("p43", "staff") - 0.3, WHITE), L([118.8, 23.6], "ASSUMED: PLANTS STOP", W("p43", "assume"), WHITE)])
 a, b = b, W("p43", "that")
 CARD("c6-seventy", "number", a, a + 4.2, "REAL HISTORY", value="OVER 70%", label="OF TSMC TOOLS BACK IN 10 HOURS", sub="after the April 2024 earthquake", color=TEAL, source="Focus Taiwan; The Register, 2024")
-C("c6-quake", a + 4.2, b, [(HQ, 7.0), (HQ, 3.6)], "REAL HISTORY", gz=HQ, **FIX("APRIL 2024", "EARTHQUAKE"),
-  labels=[L(offp(HQ, -0.8, 0.6), "TSMC, HSINCHU", a + 4.4, TEAL), L(offp(HQ, 0.7, -0.6), "WITHIN TEN HOURS", W("p43", "ten"), YELLOW)])
+C("c6-quake", a + 4.2, b, [(HQ, 7.0), (HQ, 3.6)], "REAL HISTORY", gz=HQ, **FIX("APRIL 2024", "EARTHQUAKE"), cities=[mk(HQ, None, color=TEAL, size=11)],
+  labels=[L(HQ, "TSMC, HSINCHU", a + 4.4, TEAL), L(offp(HQ, 0.7, -0.6), "WITHIN TEN HOURS", W("p43", "ten"), YELLOW)])
 a, b = b, S("p44")
-R("c6-intact", a, b, [([121.0, 24.2], 520), ([120.9, 24.0], 300)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
+R("c6-intact", a, b, [([121.0, 24.2], 520), ([120.9, 24.15], 430)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
   cities=[mk(GZ, "THIS TIME: A NUCLEAR BURST", color=RED, kind="target", size=11)],
   labels=[L([120.9, 23.6], "IN 2024, POWER AND TOOLS WERE INTACT", W("p43", "power"), YELLOW)])
 a, b = S("p44"), W("p44", "cargo")
@@ -712,19 +712,18 @@ R("c6-lanes", a, b, [(ISLAND, 1700), (ISLAND, 1200)], "SIMULATION", highlight=HL
          ship([[122.2, 26.0], [128.5, 31.0]], a, b + 1, "cargo", size=14), ship([[119.0, 21.5], [112.0, 17.5]], a, b + 1, "cargo", size=14)],
   labels=[L([122.0, 19.0], "SHIPPING LANES EMPTY", W("p44", "shipping"), YELLOW)])
 a, b = b, W("p44", "plants")
-R("c6-cargo", a, b, [(ISLAND, 1200), (ISLAND, 640)], "SIMULATION", highlight=HLTW, legend=LEG, **FIX("WEEK 1", "SIMULATION"),
+R("c6-cargo", a, b, [(ISLAND, 1350), (ISLAND, 1220)], "SIMULATION", highlight=HLTW, legend=LEG, **FIX("WEEK 1", "SIMULATION"),
   zones=[zn(circ(ISLAND, 280), a, AMBER, fill=0.09)],
   labels=[L([124.0, 25.6], "CARGO FLIGHTS STAY AWAY", a + 0.2, WHITE), L([117.8, 22.8], "CHIP EXPORTS HALT", W("p44", "exports"), YELLOW),
           L([123.8, 22.0], "POWER RATIONED", W("p44", "rationed") - 0.4, YELLOW)])
 a, b = b, S("p45")
-R("c6-rundown", a, b, [([120.6, 23.5], 520), ([120.5, 23.1], 300)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("WEEK 1", "SIMULATION"),
+R("c6-rundown", a, b, [([120.6, 23.45], 560), ([120.5, 23.4], 500)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("WEEK 1", "SIMULATION"),
   cities=[mk(TAICHUNG, "TAICHUNG", color=TEAL, size=10), mk(TAINAN, "TAINAN", color=TEAL, size=10), mk(KAOH, "KAOHSIUNG", color=TEAL, size=10)],
   labels=[L([121.5, 23.2], "NEVER REACHED BY THE BLAST", W("p44", "blast"), WHITE), L([119.6, 23.5], "STILL RUNNING DOWN", W("p44", "run"), YELLOW)])
 a, b = S("p45"), W("p45", "makers")
 G("c6-weeks", a, b, [(30, 150, 520), (35, -160, 440), (40, -110, 560)], "SIMULATION", highlight=[{"iso": TW, "color": TEAL}], **FIX("WEEKS", "SIMULATION"),
-  markers=[mk([121.0, 24.8], "BUYERS LIVE ON STOCK", W("p45", "living"), YELLOW, size=10), mk([-150.0, 55.0], "AI HARDWARE", W("p45", "artificial"), WHITE),
-           mk(CUPERTINO, "PHONES", W("p45", "phones"), WHITE), mk(DETROIT, "CARS", W("p45", "cars"), WHITE)],
-  arcs=[{"from": [121.0, 24.8], "to": CUPERTINO, "t0": a + 0.5, "t1": b - 1.0, "color": MUTED, "width": 2.5, "loft": 0.25}])
+  markers=[mk([121.0, 24.8], "BUYERS LIVE ON STOCK", W("p45", "living"), YELLOW, size=10), mk([-122.3, 47.6], "AI HARDWARE", W("p45", "artificial"), WHITE),
+           mk(CUPERTINO, "PHONES", W("p45", "phones"), WHITE), mk(DETROIT, "CARS", W("p45", "cars"), WHITE)])
 a, b = b, S("p46")
 G("c6-medical", a, b, [(42, -60, 480), (48, 0, 700)], "REAL DATA", highlight=[{"iso": US, "color": BLUE}], source="AdvaMed; US Commerce Department",
   markers=[mk(WASH, "MEDICAL DEVICE MAKERS", W("p45", "medical"), BLUE, size=10), mk(STUTTGART, "COMPETE FOR WHAT IS LEFT", W("p45", "compete"), YELLOW, size=10)])
@@ -755,15 +754,15 @@ CARD("c6-ninety", "number", a, a + 4.2, "REAL HISTORY", value="ABOUT 90%", label
 R("c6-ninety-map", a + 4.2, b, [([-97.5, 31.0], 900), ([-97.0, 32.0], 1800)], "REAL HISTORY", highlight=[hl(US, BLUE, 0.12)],
   cities=[mk(AUSTIN, "AUSTIN, TEXAS", color=BLUE, size=11)], labels=[L([-97.7, 29.2], "WITH NO WAR AT ALL", a + 4.4, YELLOW)], source="Korea Herald; Korea Times, 2021")
 a, b = S("p48"), W("p48", "germany's")
-G("c6-running", a, b, [(36, -112, 700), (40, -160, 460), (34, 140, 650)], "SIMULATION", highlight=[{"iso": US, "color": BLUE}, {"iso": "392", "color": BLUE}],
+G("c6-running", a, b, [(36, -112, 700), (40, -160, 460), (34, 170, 650)], "SIMULATION", highlight=[{"iso": US, "color": BLUE}, {"iso": "392", "color": BLUE}],
   markers=[mk(PHOENIX, "ARIZONA: RUNNING", a + 0.2, BLUE, size=11), mk(KUMAMOTO, "JAPAN: RUNNING", W("p48", "japan"), BLUE, size=11),
-           mk([-160.0, 50.0], "CANNOT FILL THE GAP", W("p48", "cannot"), YELLOW)])
+           mk(PHOENIX, "CANNOT FILL THE GAP", W("p48", "cannot"), YELLOW)])
 a, b = b, S("p49")
 R("c6-dresden", a, b, [([10.5, 50.8], 2000), ([11.5, 50.8], 1400)], "SIMULATION", highlight=[hl("276", BLUE, 0.2)], countryLabels=[cl("276", "GERMANY", BLUE)],
   cities=[mk(DRESDEN, "DRESDEN: NOT YET BUILT", color=YELLOW, kind="ring", size=12)],
   labels=[L([11.0, 49.6], "STILL UNDER CONSTRUCTION", W("p48", "still"), WHITE)])
 a, b = S("p49"), W("p49", "three")
-G("c6-replace", a, b, [(30, 118, 900), (38, 170, 440), (38, -100, 540)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}, {"iso": US, "color": BLUE}],
+G("c6-replace", a, b, [(32, 160, 520), (42, 180, 470), (42, -165, 540)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}, {"iso": US, "color": BLUE}],
   markers=[mk([121.0, 24.8], "REPLACING TAIWAN'S FOUNDRIES", W("p49", "replacing"), TEAL, size=10), mk(PHOENIX, "ELSEWHERE", W("p49", "take"), BLUE, size=10)],
   arcs=[{"from": [121.0, 24.8], "to": PHOENIX, "t0": a + 0.5, "t1": b - 0.5, "color": TEAL, "width": 3, "loft": 0.3}], source="SIA and BCG, 2021")
 a, b = b, S("p50")
@@ -782,16 +781,16 @@ CARD("c6-10t", "number", a, a + 4.6, "REAL DATA", value="$10.6 TRILLION", label=
 G("c6-10t-map", a + 4.6, b, [(35, 150, 440), (30, 121, 700)], "REAL DATA", highlight=[{"iso": TW, "color": TEAL}, {"iso": US, "color": BLUE}, {"iso": CN, "color": AMBER}],
   markers=[mk([121.0, 24.8], "NOT THE COST OF ONE STRIKE", a + 4.8, WHITE, size=10)], source="Bloomberg Economics, February 2026")
 a, b = S("p51"), S("p52")
-R("c6-unknown", a, b, [(ISLAND, 560), (ISLAND, 950)], "SIMULATION", highlight=HLTW, legend=LEG, **FIX("MONTHS", "SIMULATION"),
+R("c6-unknown", a, b, [(ISLAND, 1200), (ISLAND, 1350)], "SIMULATION", highlight=HLTW, legend=LEG, **FIX("MONTHS", "SIMULATION"),
   zones=[zn(circ(ISLAND, 260), a, AMBER, fill=0.09)],
   labels=[L([123.8, 25.2], "HOW MANY DIE: UNKNOWN", W("p51", "many"), WHITE), L([117.9, 23.4], "HOW LONG: UNKNOWN", W("p51", "long"), WHITE),
           L([123.8, 22.0], "HOW IT ENDS: UNKNOWN", W("p51", "war") - 0.6, YELLOW)])
 a, b = S("p52"), S("p53")
-R("c6-south", a, b, [(ISLAND, 820), ([120.45, 23.0], 360)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("MONTHS", "SIMULATION"),
+R("c6-south", a, b, [(ISLAND, 820), ([120.6, 23.75], 640)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("MONTHS", "SIMULATION"),
   cities=[mk(GZ, "HSINCHU PARK", color=RED, kind="target", size=10), mk(TAINAN, "TAINAN: STANDING", W("p52", "plants"), TEAL, size=11),
           mk(KAOH, "KAOHSIUNG: STANDING", W("p52", "standing"), TEAL, size=11)],
   lines=[ln(KAOH, [117.5, 21.0], a + 0.3, a + 1.6, MUTED, dashed=True)],
-  labels=[L([119.2, 22.3], "NO PLANES, NO SHIPS", W("p52", "ships"), YELLOW)])
+  labels=[L([119.2, 22.7], "NO PLANES, NO SHIPS", W("p52", "ships"), YELLOW)])
 
 add(id="end", type="endslate", start=round(S("p53"), 3), end=END, tag="", title="Is it nuclear?", line="The missiles nobody can tell apart.")
 

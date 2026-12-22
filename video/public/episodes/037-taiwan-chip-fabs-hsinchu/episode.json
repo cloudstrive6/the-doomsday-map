@@ -645,8 +645,8 @@
     },
     {
      "at": [
-      -150.0,
-      55.0
+      -122.3,
+      47.6
      ],
      "kind": "dot",
      "color": "#FFD23F",
@@ -692,8 +692,8 @@
       24.8
      ],
      "to": [
-      -150.0,
-      55.0
+      -122.3,
+      47.6
      ],
      "t0": 1.01,
      "t1": 4.32,
@@ -3293,10 +3293,10 @@
     },
     {
      "at": [
-      121.00311,
-      24.78021
+      121.02522,
+      24.74061
      ],
-     "text": "CHIP PARK",
+     "text": "CHIP PARK: NORTH-WEST",
      "color": "#FFFFFF",
      "t": 2.5
     },
@@ -5903,9 +5903,9 @@
      "t": 3.64,
      "center": [
       120.9,
-      23.9
+      24.1
      ],
-     "widthKm": 420
+     "widthKm": 440
     }
    ],
    "highlight": [
@@ -6265,8 +6265,8 @@
    "tag": "REAL DATA",
    "city": "hsinchu",
    "gz": [
-    121.013,
-    24.773
+    121.009,
+    24.772
    ],
    "view": {
     "center": [
@@ -6297,19 +6297,10 @@
    "labels": [
     {
      "at": [
-      121.013,
-      24.773
+      121.009,
+      24.75218
      ],
-     "text": "TSMC R&D CENTRE",
-     "color": "#3ED6C8"
-    }
-   ],
-   "sites": [
-    {
-     "at": [
-      121.013,
-      24.773
-     ],
+     "text": "ALSO IN THIS PARK: TSMC R&D CENTRE",
      "color": "#3ED6C8"
     }
    ]
@@ -6355,7 +6346,7 @@
     {
      "at": [
       121.003,
-      24.7613
+      24.764
      ],
      "text": "FAB 20: 2 NANOMETRES",
      "color": "#FFD23F",
@@ -6369,6 +6360,15 @@
      "text": "NEWEST PROCESS",
      "color": "#FFFFFF",
      "t": 0.3
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "color": "#3ED6C8"
     }
    ]
   },
@@ -6671,8 +6671,8 @@
     {
      "t": 7.57,
      "lat": 30,
-     "lon": 145,
-     "scale": 680
+     "lon": 170,
+     "scale": 640
     }
    ],
    "highlight": [
@@ -6758,15 +6758,15 @@
     },
     {
      "t": 3.33,
-     "lat": 38,
+     "lat": 55,
      "lon": 40,
-     "scale": 600
+     "scale": 560
     },
     {
      "t": 5.98,
-     "lat": 42,
-     "lon": -60,
-     "scale": 500
+     "lat": 72,
+     "lon": -20,
+     "scale": 520
     }
    ],
    "highlight": [
@@ -7193,7 +7193,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 620
+     "widthKm": 700
     }
    ],
    "highlight": [
@@ -7271,27 +7271,27 @@
    "tag": "REAL HISTORY",
    "view": {
     "center": [
-     119.4,
-     24.4
+     119.8,
+     23.9
     ],
-    "widthKm": 900
+    "widthKm": 1100
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      119.4,
-      24.4
+      119.8,
+      23.9
      ],
-     "widthKm": 900
+     "widthKm": 1100
     },
     {
      "t": 4.59,
      "center": [
-      120.2,
-      24.0
+      120.4,
+      23.9
      ],
-     "widthKm": 720
+     "widthKm": 1000
     }
    ],
    "highlight": [
@@ -7696,8 +7696,8 @@
    "labels": [
     {
      "at": [
-      123.14485,
-      25.81036
+      123.29408,
+      25.45
      ],
      "text": "OFF KEELUNG",
      "color": "#F2B01E",
@@ -7705,8 +7705,8 @@
     },
     {
      "at": [
-      119.55841,
-      21.63919
+      118.53784,
+      22.45
      ],
      "text": "OFF KAOHSIUNG",
      "color": "#F2B01E",
@@ -7740,9 +7740,9 @@
      "t": 4.08,
      "center": [
       123.0,
-      23.4
+      23.7
      ],
-     "widthKm": 900
+     "widthKm": 1060
     }
    ],
    "highlight": [
@@ -8907,7 +8907,7 @@
      120.9,
      23.75
     ],
-    "widthKm": 700
+    "widthKm": 1050
    },
    "camera": [
     {
@@ -8916,7 +8916,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 700
+     "widthKm": 1050
     },
     {
      "t": 5.29,
@@ -8924,7 +8924,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 1000
+     "widthKm": 1250
     }
    ],
    "highlight": [
@@ -9743,7 +9743,7 @@
      114.0,
      34.0
     ],
-    "widthKm": 4200
+    "widthKm": 4600
    },
    "camera": [
     {
@@ -9752,15 +9752,15 @@
       114.0,
       34.0
      ],
-     "widthKm": 4200
+     "widthKm": 4600
     },
     {
      "t": 4.07,
      "center": [
-      118.0,
-      28.0
+      116.5,
+      32.8
      ],
-     "widthKm": 2400
+     "widthKm": 3700
     }
    ],
    "highlight": [
@@ -9842,56 +9842,67 @@
   },
   {
    "id": "c3-apart",
-   "type": "globe",
+   "type": "region",
    "start": 250.688,
    "end": 255.786,
    "tag": "REAL DATA",
-   "sun": {
-    "lat": -21.65,
-    "lon": -112.86
+   "view": {
+    "center": [
+     106.0,
+     35.0
+    ],
+    "widthKm": 6200
    },
    "camera": [
     {
      "t": 0.0,
-     "lat": 33,
-     "lon": 95,
-     "scale": 560
+     "center": [
+      106.0,
+      35.0
+     ],
+     "widthKm": 6200
     },
     {
      "t": 5.1,
-     "lat": 31,
-     "lon": 110,
-     "scale": 760
+     "center": [
+      110.0,
+      32.0
+     ],
+     "widthKm": 4600
     }
    ],
    "highlight": [
     {
      "iso": "156",
-     "color": "#F2B01E"
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
     }
    ],
    "source": "FAS; SIPRI",
-   "markers": [
+   "countryLabels": [
+    {
+     "iso": "156",
+     "text": "CHINA",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
     {
      "at": [
-      103.0,
-      34.0
+      98.0,
+      41.0
      ],
-     "kind": "base",
+     "text": "MOST WARHEADS THOUGHT TO BE STORED",
      "color": "#F2B01E",
-     "size": 9,
-     "label": "WARHEADS STORED",
      "t": 0.1
     },
     {
      "at": [
-      117.37,
-      25.97
+      108.0,
+      24.5
      ],
-     "kind": "base",
+     "text": "APART FROM THEIR MISSILES",
      "color": "#FFD23F",
-     "size": 9,
-     "label": "MISSILES, APART",
      "t": 3.06
     }
    ]
@@ -10457,8 +10468,8 @@
     },
     {
      "at": [
-      108.0,
-      34.0
+      117.37,
+      25.97
      ],
      "kind": "dot",
      "color": "#FFFFFF",
@@ -10513,7 +10524,7 @@
       117.37,
       25.97
      ],
-     "widthKm": 5600
+     "widthKm": 7400
     },
     {
      "t": 6.56,
@@ -11063,22 +11074,6 @@
      "text": "SECOND CONTRACT CHIPMAKER",
      "color": "#FFD23F",
      "t": 2.43
-    }
-   ],
-   "sites": [
-    {
-     "at": [
-      121.013,
-      24.773
-     ],
-     "color": "#3ED6C8"
-    },
-    {
-     "at": [
-      121.003,
-      24.764
-     ],
-     "color": "#3ED6C8"
     }
    ]
   },
@@ -12145,27 +12140,27 @@
    ],
    "view": {
     "center": [
-     121.003,
-     24.764
+     121.008,
+     24.7685
     ],
-    "widthKm": 2.4
+    "widthKm": 3.4
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      121.003,
-      24.764
+      121.008,
+      24.7685
      ],
-     "widthKm": 2.4
+     "widthKm": 3.4
     },
     {
      "t": 5.42,
      "center": [
-      121.013,
-      24.773
+      121.009,
+      24.769
      ],
-     "widthKm": 3.0
+     "widthKm": 4.2
     },
     {
      "t": 10.85,
@@ -12173,7 +12168,7 @@
       121.009,
       24.772
      ],
-     "widthKm": 4.2
+     "widthKm": 4.9
     }
    ],
    "rings": [
@@ -12191,8 +12186,24 @@
    "labels": [
     {
      "at": [
+      121.013,
+      24.773
+     ],
+     "text": "TSMC HQ",
+     "color": "#3ED6C8"
+    },
+    {
+     "at": [
       121.003,
-      24.76175
+      24.764
+     ],
+     "text": "FAB 20",
+     "color": "#3ED6C8"
+    },
+    {
+     "at": [
+      121.01691,
+      24.7675
      ],
      "text": "A CHIP PLANT IS NOT A HOUSE",
      "color": "#FFFFFF",
@@ -13016,27 +13027,27 @@
    "tag": "SIMULATION",
    "view": {
     "center": [
-     120.6,
-     23.1
+     120.65,
+     23.75
     ],
-    "widthKm": 420
+    "widthKm": 700
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      120.6,
-      23.1
+      120.65,
+      23.75
      ],
-     "widthKm": 420
+     "widthKm": 700
     },
     {
      "t": 5.91,
      "center": [
       120.7,
-      23.5
+      23.75
      ],
-     "widthKm": 620
+     "widthKm": 680
     }
    ],
    "highlight": [
@@ -13226,27 +13237,27 @@
    "tag": "REAL DATA",
    "view": {
     "center": [
-     124.5,
-     31.2
+     125.0,
+     30.9
     ],
-    "widthKm": 3300
+    "widthKm": 3600
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
-      124.5,
-      31.2
+      125.0,
+      30.9
      ],
-     "widthKm": 3300
+     "widthKm": 3600
     },
     {
      "t": 5.61,
      "center": [
-      125.5,
-      31.6
+      125.2,
+      30.9
      ],
-     "widthKm": 2800
+     "widthKm": 3450
     }
    ],
    "highlight": [
@@ -13700,7 +13711,7 @@
      120.9,
      23.75
     ],
-    "widthKm": 620
+    "widthKm": 700
    },
    "camera": [
     {
@@ -13709,15 +13720,15 @@
       120.9,
       23.75
      ],
-     "widthKm": 620
+     "widthKm": 700
     },
     {
      "t": 7.77,
      "center": [
       120.6,
-      23.4
+      23.75
      ],
-     "widthKm": 420
+     "widthKm": 640
     }
    ],
    "highlight": [
@@ -13851,8 +13862,8 @@
    "labels": [
     {
      "at": [
-      121.00509,
-      24.77841
+      121.013,
+      24.773
      ],
      "text": "TSMC, HSINCHU",
      "color": "#3ED6C8",
@@ -13866,6 +13877,15 @@
      "text": "WITHIN TEN HOURS",
      "color": "#FFD23F",
      "t": 3.54
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "color": "#3ED6C8"
     }
    ]
   },
@@ -13895,9 +13915,9 @@
      "t": 3.86,
      "center": [
       120.9,
-      24.0
+      24.15
      ],
-     "widthKm": 300
+     "widthKm": 430
     }
    ],
    "highlight": [
@@ -14079,7 +14099,7 @@
      120.9,
      23.75
     ],
-    "widthKm": 1200
+    "widthKm": 1350
    },
    "camera": [
     {
@@ -14088,7 +14108,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 1200
+     "widthKm": 1350
     },
     {
      "t": 5.74,
@@ -14096,7 +14116,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 640
+     "widthKm": 1220
     }
    ],
    "highlight": [
@@ -14334,26 +14354,26 @@
    "view": {
     "center": [
      120.6,
-     23.5
+     23.45
     ],
-    "widthKm": 520
+    "widthKm": 560
    },
    "camera": [
     {
      "t": 0.0,
      "center": [
       120.6,
-      23.5
+      23.45
      ],
-     "widthKm": 520
+     "widthKm": 560
     },
     {
      "t": 4.02,
      "center": [
       120.5,
-      23.1
+      23.4
      ],
-     "widthKm": 300
+     "widthKm": 500
     }
    ],
    "highlight": [
@@ -14472,8 +14492,8 @@
     },
     {
      "at": [
-      -150.0,
-      55.0
+      -122.3,
+      47.6
      ],
      "kind": "dot",
      "color": "#FFFFFF",
@@ -14502,23 +14522,6 @@
      "size": 7,
      "label": "CARS",
      "t": 5.58
-    }
-   ],
-   "arcs": [
-    {
-     "from": [
-      121.0,
-      24.8
-     ],
-     "to": [
-      -122.03,
-      37.32
-     ],
-     "t0": 0.5,
-     "t1": 6.44,
-     "color": "#8FA0B5",
-     "width": 2.5,
-     "loft": 0.25
     }
    ]
   },
@@ -15094,7 +15097,7 @@
     {
      "t": 5.68,
      "lat": 34,
-     "lon": 140,
+     "lon": 170,
      "scale": 650
     }
    ],
@@ -15133,8 +15136,8 @@
     },
     {
      "at": [
-      -160.0,
-      50.0
+      -112.07,
+      33.45
      ],
      "kind": "dot",
      "color": "#FFD23F",
@@ -15226,20 +15229,20 @@
    "camera": [
     {
      "t": 0.0,
-     "lat": 30,
-     "lon": 118,
-     "scale": 900
+     "lat": 32,
+     "lon": 160,
+     "scale": 520
     },
     {
      "t": 1.91,
-     "lat": 38,
-     "lon": 170,
-     "scale": 440
+     "lat": 42,
+     "lon": 180,
+     "scale": 470
     },
     {
      "t": 3.82,
-     "lat": 38,
-     "lon": -100,
+     "lat": 42,
+     "lon": -165,
      "scale": 540
     }
    ],
@@ -15547,7 +15550,7 @@
      120.9,
      23.75
     ],
-    "widthKm": 560
+    "widthKm": 1200
    },
    "camera": [
     {
@@ -15556,7 +15559,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 560
+     "widthKm": 1200
     },
     {
      "t": 7.49,
@@ -15564,7 +15567,7 @@
       120.9,
       23.75
      ],
-     "widthKm": 950
+     "widthKm": 1350
     }
    ],
    "highlight": [
@@ -15818,10 +15821,10 @@
     {
      "t": 7.65,
      "center": [
-      120.45,
-      23.0
+      120.6,
+      23.75
      ],
-     "widthKm": 360
+     "widthKm": 640
     }
    ],
    "highlight": [
@@ -15889,7 +15892,7 @@
     {
      "at": [
       119.2,
-      22.3
+      22.7
      ],
      "text": "NO PLANES, NO SHIPS",
      "color": "#FFD23F",
