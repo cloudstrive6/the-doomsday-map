@@ -1,0 +1,38 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "weapon",
+  "palette": "dawn-gold",
+  "line1": "4 MINUTES",
+  "line2": "WHICH WARHEAD?",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal dramatic air-to-air shot at first sunrise: the main subject is one huge ballistic missile, very close to the camera, spanning more than half of the frame width in the lower centre-right: a smooth pale light-grey body with a long pointed nose cone, small fins only at the very tail, no wings and no mid-body fins, flying toward the lower left-centre with an enormous brilliant orange and yellow rocket plume and glowing smoke streaming behind it to the right. Far above it, small, in the upper right corner only, a plain grey twin-tail MiG-31 jet flying away with nothing under its wings. Deep saturated blue upper sky, fire-orange horizon and orange-lit clouds. The upper left half of the frame is empty deep blue sky; the bottom right corner is plain cloud. Bright, crisp, saturated, high contrast, no dark areas. No markings, no stars, no insignia, no letters, no numbers, no faces, no other missiles.",
+  "image": "thumbs/038-a.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "control-room",
+  "palette": "radar-green",
+  "line1": "SAME BLIP",
+  "line2": "TWO WARHEADS?",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal very brightly lit air defence command room: a gigantic wall radar screen filling the right 65 percent of the frame, glowing extremely bright pale green and cyan like a light box, showing only range circles and a grid, one huge thick bright orange curved track ending in a very large glowing orange blip, no land, no coastlines, no map, no writing or numbers. In the lower right, one operator seen from behind with a headset against the screen. The screen floods the whole room, walls, ceiling and consoles with strong bright light, high-key exposure. The left 35 percent is a plain bright mint-teal wall. No dark areas, no black, no faces.",
+  "image": "thumbs/038-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "scale",
+  "palette": "daylight",
+  "line1": "SAME TRACK",
+  "line2": "TWO ENDINGS",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal broad-daylight view across flat green Central European farmland toward a distant military airfield, showing two explosions side by side in one wide landscape: in the centre a small low dirty grey-black conventional explosion with orange fire at its base, and on the right an enormously larger blinding white-orange nuclear air-burst fireball with a towering cloud, several times taller than the small one, filling the upper right. Clear blue sky; the upper left 40 percent is open empty blue sky. Vivid, sharp, high contrast, no dark areas. No ring, no halo, no people, no faces, no writing.",
+  "image": "thumbs/038-c.jpg"
+ }
+]
