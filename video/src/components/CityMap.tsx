@@ -144,6 +144,10 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
     <AbsoluteFill style={{background: '#0D1117'}}>
       <canvas ref={ref} width={W} height={H} style={{width: '100%', height: '100%'}} />
       <svg width={W} height={H} style={{position: 'absolute', inset: 0}}>
+        {(shot.outlines ?? []).map((o, i) => (
+          <path key={`o${i}`} d={'M' + o.points.map((p) => (proj(p) as [number, number]).join(',')).join('L') + 'Z'}
+            fill={(o.color ?? C.teal) + '40'} stroke={o.color ?? C.teal} strokeWidth={3} strokeLinejoin="round" />
+        ))}
         {shot.rings.map((r, i) => {
           const k = easeOut(clamp01((t - r.t) / 0.9));
           if (k <= 0) return null;
@@ -158,6 +162,11 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
           return <circle cx={gzPx[0]} cy={gzPx[1]} r={rr} fill="none" stroke="rgba(255,236,200,1)" strokeOpacity={0.85 * (1 - k)} strokeWidth={Math.max(2, 7 * (1 - k))} />;
         })() : null}
         {gzPx ? <g><line x1={gzPx[0] - 14} y1={gzPx[1]} x2={gzPx[0] + 14} y2={gzPx[1]} stroke={C.white} strokeWidth={1} /><line x1={gzPx[0]} y1={gzPx[1] - 14} x2={gzPx[0]} y2={gzPx[1] + 14} stroke={C.white} strokeWidth={1} /></g> : null}
+        {(shot.sites ?? []).map((s, i) => {
+          const q = proj(s.at) as [number, number] | null;
+          if (!q || (s.t !== undefined && t < s.t)) return null;
+          return <circle key={`s${i}`} cx={q[0]} cy={q[1]} r={9} fill={s.color ?? C.white} stroke="#080A0E" strokeWidth={3} />;
+        })}
       </svg>
       {shot.rings.map((r, i) => {
         // labels fan out along a diagonal from ground zero so small rings do not overlap
