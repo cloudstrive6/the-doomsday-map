@@ -1,0 +1,10873 @@
+{
+ "slug": "037-taiwan-chip-fabs-hsinchu",
+ "fps": 60,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 691.8,
+ "banner": {
+  "start": 3.77,
+  "end": 6.77
+ },
+ "musicPlan": [
+  {
+   "src": "bed_tense.mp3",
+   "from": 0,
+   "to": 29.727,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  },
+  {
+   "src": "bed.mp3",
+   "from": 27.727,
+   "to": 197.423,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 195.423,
+   "to": 691.8,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -14
+  }
+ ],
+ "sfxPlan": [
+  {
+   "src": "impact.mp3",
+   "t": 28.877,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 133.981,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 196.573,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 317.565,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 385.03799999999995,
+   "gain_db": -9
+  },
+  {
+   "src": "impact.mp3",
+   "t": 532.288,
+   "gain_db": -9
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 148.424,
+   "gain_db": -14
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 234.65,
+   "gain_db": -14
+  },
+  {
+   "src": "boom.mp3",
+   "t": 4.17,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 372.75,
+   "gain_db": -4
+  },
+  {
+   "src": "boom.mp3",
+   "t": 386.89,
+   "gain_db": -4
+  }
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated.",
+ "shots": [
+  {
+   "id": "open-in",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.07,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     119.6,
+     25.0
+    ],
+    "widthKm": 650
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      119.6,
+      25.0
+     ],
+     "widthKm": 650
+    },
+    {
+     "t": 4.07,
+     "center": [
+      120.6,
+      24.85
+     ],
+     "widthKm": 260
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "03:46",
+   "clockLabel": "HSINCHU, TAIWAN",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU CHIP PARK"
+    },
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "TAIPEI"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      119.37145,
+      25.3111
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 0.15,
+     "width": 3
+    },
+    {
+     "from": [
+      119.37145,
+      25.3111
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.1,
+     "t1": 4.02,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       119.37145,
+       25.3111
+      ],
+      [
+       121.009,
+       24.772
+      ]
+     ],
+     "t0": 0.1,
+     "t1": 4.02,
+     "kind": "pla",
+     "size": 14,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "open-flash",
+   "type": "city",
+   "start": 4.07,
+   "end": 9.504,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 6.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.72,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 10.5
+    },
+    {
+     "t": 5.43,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": 0.5
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": 1.2
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": 2.6
+    }
+   ],
+   "clock": "03:46",
+   "clockLabel": "HSINCHU, TAIWAN",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.98328,
+      24.79182
+     ],
+     "text": "HSINCHU SCIENCE PARK",
+     "color": "#FFFFFF",
+     "t": 0.9
+    },
+    {
+     "at": [
+      121.03274,
+      24.74858
+     ],
+     "text": "NOT REAL: SIMULATION",
+     "color": "#FF3B3B",
+     "t": 2.62
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "open-launch",
+   "type": "region",
+   "start": 9.504,
+   "end": 13.537,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.37,
+     25.97
+    ],
+    "widthKm": 420
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      117.37,
+      25.97
+     ],
+     "widthKm": 420
+    },
+    {
+     "t": 4.03,
+     "center": [
+      118.6,
+      25.55
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T-06:00",
+   "clockLabel": "SIX MINUTES EARLIER",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "SOUTHERN CHINA (SIM LAUNCH)"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "HSINCHU",
+     "t": 2.29
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      118.4617,
+      25.6106
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 1.71,
+     "t1": 4.03,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.37,
+       25.97
+      ],
+      [
+       118.4617,
+       25.6106
+      ]
+     ],
+     "t0": 1.71,
+     "t1": 4.03,
+     "kind": "pla",
+     "size": 14,
+     "color": "#F2B01E",
+     "label": "ONE MISSILE",
+     "t": 1.71
+    }
+   ]
+  },
+  {
+   "id": "open-arrive",
+   "type": "region",
+   "start": 13.537,
+   "end": 18.617,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     118.9,
+     25.4
+    ],
+    "widthKm": 560
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      118.9,
+      25.4
+     ],
+     "widthKm": 560
+    },
+    {
+     "t": 5.08,
+     "center": [
+      120.7,
+      24.9
+     ],
+     "widthKm": 280
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T-04:30",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "TAIPEI",
+     "t": 2.99
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      118.4617,
+      25.6106
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      118.4617,
+      25.6106
+     ],
+     "to": [
+      120.46315,
+      24.9517
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 5.08,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.4617,
+       25.6106
+      ],
+      [
+       120.46315,
+       24.9517
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.08,
+     "kind": "pla",
+     "size": 14,
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.6,
+      24.35
+     ],
+     "text": "WHERE MANY CHIPS ARE MADE",
+     "color": "#FFD23F",
+     "t": 3.49
+    }
+   ]
+  },
+  {
+   "id": "open-world",
+   "type": "globe",
+   "start": 18.617,
+   "end": 23.342,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 30,
+     "lon": 160,
+     "scale": 430
+    },
+    {
+     "t": 4.72,
+     "lat": 35,
+     "lon": 200,
+     "scale": 520
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "TAIWAN"
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "PHONES"
+    },
+    {
+     "at": [
+      -83.05,
+      42.33
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "CARS",
+     "t": 0.49
+    },
+    {
+     "at": [
+      -150.0,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "AI",
+     "t": 1.01
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 0.0,
+     "t1": 1.25,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.25
+    },
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -83.05,
+      42.33
+     ],
+     "t0": 0.19,
+     "t1": 2.09,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.35
+    },
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -150.0,
+      55.0
+     ],
+     "t0": 1.01,
+     "t1": 4.32,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.2
+    }
+   ]
+  },
+  {
+   "id": "open-question",
+   "type": "globe",
+   "start": 23.342,
+   "end": 28.727,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 35,
+     "lon": 80,
+     "scale": 420
+    },
+    {
+     "t": 5.39,
+     "lat": 30,
+     "lon": 118,
+     "scale": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "IF THIS SUPPLY STOPS"
+    },
+    {
+     "at": [
+      9.18,
+      48.78
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "HOW LONG?",
+     "t": 1.96
+    },
+    {
+     "at": [
+      127.05,
+      37.21
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "UNTIL THE WORLD RUNS SHORT?",
+     "t": 2.33
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      9.18,
+      48.78
+     ],
+     "t0": 0.0,
+     "t1": 4.89,
+     "color": "#FF3B3B",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-card",
+   "type": "chapter",
+   "start": 28.727,
+   "end": 32.127,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 01",
+   "title": "Where the chips come from"
+  },
+  {
+   "id": "c1-water",
+   "type": "city",
+   "start": 32.127,
+   "end": 38.73,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.045,
+    24.728
+   ],
+   "view": {
+    "center": [
+     121.0,
+     24.78
+    ],
+    "widthKm": 24
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.0,
+      24.78
+     ],
+     "widthKm": 24
+    },
+    {
+     "t": 3.3,
+     "center": [
+      121.025,
+      24.745
+     ],
+     "widthKm": 13
+    },
+    {
+     "t": 6.6,
+     "center": [
+      121.04,
+      24.735
+     ],
+     "widthKm": 8
+    }
+   ],
+   "rings": [],
+   "clock": "SPRING 2021",
+   "clockLabel": "DROUGHT",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.04797,
+      24.73341
+     ],
+     "text": "BAOSHAN NO. 2 RESERVOIR",
+     "color": "#3ED6C8",
+     "t": 3.52
+    },
+    {
+     "at": [
+      121.00311,
+      24.78021
+     ],
+     "text": "CHIP PARK",
+     "color": "#FFFFFF",
+     "t": 2.5
+    },
+    {
+     "at": [
+      121.0272,
+      24.71629
+     ],
+     "text": "TRUCKS CARRIED WATER",
+     "color": "#FFD23F",
+     "t": 0.88
+    }
+   ]
+  },
+  {
+   "id": "c1-seven",
+   "type": "number",
+   "start": 38.73,
+   "end": 40.863,
+   "tag": "REAL DATA",
+   "value": "7%",
+   "label": "HSINCHU RESERVOIR LEVEL, APRIL 2021",
+   "sub": "about seven percent full",
+   "color": "#3ED6C8",
+   "source": "BBC; The Register, 2021"
+  },
+  {
+   "id": "c1-need",
+   "type": "city",
+   "start": 40.863,
+   "end": 49.652,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.013,
+    24.773
+   ],
+   "view": {
+    "center": [
+     121.013,
+     24.773
+    ],
+    "widthKm": 5.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 4.39,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 8.79,
+     "center": [
+      121.02,
+      24.75
+     ],
+     "widthKm": 15.0
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      121.00706,
+      24.7775
+     ],
+     "text": "CHIP PLANTS",
+     "color": "#FFFFFF",
+     "t": 1.25
+    },
+    {
+     "at": [
+      121.02483,
+      24.78371
+     ],
+     "text": "STEADY POWER",
+     "color": "#FFD23F",
+     "t": 5.71
+    },
+    {
+     "at": [
+      121.045,
+      24.728
+     ],
+     "text": "VERY LARGE AMOUNTS OF WATER",
+     "color": "#3ED6C8",
+     "t": 7.25
+    }
+   ]
+  },
+  {
+   "id": "c1-grid",
+   "type": "region",
+   "start": 49.652,
+   "end": 53.29,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     121.0,
+     24.3
+    ],
+    "widthKm": 700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.0,
+      24.3
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 3.64,
+     "center": [
+      120.9,
+      23.9
+     ],
+     "widthKm": 420
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "158",
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "TSMC, HSINCHU"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.6,
+      23.0
+     ],
+     "text": "BY ONE ESTIMATE",
+     "color": "#FFFFFF",
+     "t": 0.54
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.5,
+       22.0
+      ],
+      [
+       121.5,
+       21.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 7.64,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c1-eight",
+   "type": "number",
+   "start": 53.29,
+   "end": 57.09,
+   "tag": "REAL DATA",
+   "value": "ABOUT 8%",
+   "label": "OF TAIWAN'S ELECTRICITY WENT TO TSMC",
+   "sub": "one estimate, 2023",
+   "color": "#3ED6C8",
+   "source": "S&P Global via TrendForce"
+  },
+  {
+   "id": "c1-flash-park",
+   "type": "city",
+   "start": 57.09,
+   "end": 62.07,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 16.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 4.98,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      121.0001,
+      24.78011
+     ],
+     "text": "THE PARK UNDER OUR FLASH",
+     "color": "#FFD23F",
+     "t": 1.88
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12
+    }
+   ]
+  },
+  {
+   "id": "c1-taipei",
+   "type": "region",
+   "start": 62.07,
+   "end": 66.814,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     121.2,
+     24.8
+    ],
+    "widthKm": 320
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.2,
+      24.8
+     ],
+     "widthKm": 320
+    },
+    {
+     "t": 4.74,
+     "center": [
+      121.3,
+      24.95
+     ],
+     "widthKm": 190
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "HSINCHU SCIENCE PARK"
+    },
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 9,
+     "label": "TAIPEI",
+     "t": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      121.565,
+      25.035
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 2.16,
+     "t1": 3.8,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.65,
+      24.65
+     ],
+     "text": "ABOUT AN HOUR'S DRIVE",
+     "color": "#FFD23F",
+     "t": 2.7
+    }
+   ]
+  },
+  {
+   "id": "c1-500",
+   "type": "city",
+   "start": 66.814,
+   "end": 70.12,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 12.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 3.31,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      120.99713,
+      24.78011
+     ],
+     "text": "ROUGHLY 500 TECH COMPANIES",
+     "color": "#FFD23F",
+     "t": 0.48
+    },
+    {
+     "at": [
+      121.01889,
+      24.76389
+     ],
+     "text": "ONE PARK",
+     "color": "#FFFFFF",
+     "t": 1.06
+    }
+   ]
+  },
+  {
+   "id": "c1-tsmc",
+   "type": "city",
+   "start": 70.12,
+   "end": 78.31,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.013,
+    24.773
+   ],
+   "view": {
+    "center": [
+     121.013,
+     24.773
+    ],
+    "widthKm": 7.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 7.0
+    },
+    {
+     "t": 4.09,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 4.2
+    },
+    {
+     "t": 8.19,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 3.0
+    }
+   ],
+   "rings": [],
+   "cities": [],
+   "labels": [
+    {
+     "at": [
+      121.01349,
+      24.77408
+     ],
+     "text": "TSMC HEADQUARTERS",
+     "color": "#3ED6C8",
+     "t": 0.29
+    },
+    {
+     "at": [
+      121.0041,
+      24.77795
+     ],
+     "text": "WORLD'S BIGGEST CONTRACT CHIPMAKER",
+     "color": "#FFFFFF",
+     "t": 1.55
+    },
+    {
+     "at": [
+      121.01795,
+      24.76805
+     ],
+     "text": "R&D CENTRE",
+     "color": "#3ED6C8",
+     "t": 5.91
+    }
+   ]
+  },
+  {
+   "id": "c1-2nm",
+   "type": "city",
+   "start": 78.31,
+   "end": 81.982,
+   "tag": "REAL DATA",
+   "city": "hsinchu",
+   "gz": [
+    121.003,
+    24.764
+   ],
+   "view": {
+    "center": [
+     121.003,
+     24.764
+    ],
+    "widthKm": 3.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.003,
+      24.764
+     ],
+     "widthKm": 3.0
+    },
+    {
+     "t": 3.67,
+     "center": [
+      121.003,
+      24.764
+     ],
+     "widthKm": 5.5
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      121.003,
+      24.7613
+     ],
+     "text": "FAB 20: 2 NANOMETRES",
+     "color": "#FFD23F",
+     "t": 0.52
+    },
+    {
+     "at": [
+      120.99608,
+      24.76895
+     ],
+     "text": "NEWEST PROCESS",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-kaoh",
+   "type": "region",
+   "start": 81.982,
+   "end": 85.224,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     120.8,
+     23.9
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.8,
+      23.9
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 3.24,
+     "center": [
+      120.55,
+      23.0
+     ],
+     "widthKm": 340
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "KAOHSIUNG: 2 NM TOO",
+     "t": 0.87
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      120.31,
+      22.72
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 0.0,
+     "t1": 1.6,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "id": "c1-most",
+   "type": "region",
+   "start": 85.224,
+   "end": 90.51,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 800
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 800
+    },
+    {
+     "t": 5.29,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 480
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.25)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "158",
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.4,
+      22.6
+     ],
+     "text": "MOST OF THE MOST ADVANCED CHIPS",
+     "color": "#FFD23F",
+     "t": 2.47
+    },
+    {
+     "at": [
+      118.6,
+      22.4
+     ],
+     "text": "BY MOST COUNTS",
+     "color": "#FFFFFF",
+     "t": 0.2
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       120.0,
+       22.0
+      ],
+      [
+       124.0,
+       20.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 7.29,
+     "kind": "cargo",
+     "size": 11
+    },
+    {
+     "path": [
+      [
+       121.9,
+       25.3
+      ],
+      [
+       125.5,
+       27.0
+      ]
+     ],
+     "t0": 1.0,
+     "t1": 7.29,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c1-bars",
+   "type": "bars",
+   "start": 90.51,
+   "end": 94.31,
+   "tag": "REAL DATA",
+   "title": "TAIWAN'S SHARE OF ADVANCED CHIPS",
+   "sub": "different definitions and years",
+   "source": "SIA and BCG; Bloomberg Economics",
+   "bars": [
+    {
+     "label": "SIA/BCG, 2019 DATA",
+     "value": 92,
+     "display": "92%",
+     "color": "#3ED6C8"
+    },
+    {
+     "label": "SIA/BCG, 2022 DATA",
+     "value": 69,
+     "display": "69%",
+     "color": "#3ED6C8"
+    },
+    {
+     "label": "BLOOMBERG, 2026",
+     "value": 62,
+     "display": "62%",
+     "color": "#3ED6C8"
+    }
+   ]
+  },
+  {
+   "id": "c1-phones",
+   "type": "globe",
+   "start": 94.31,
+   "end": 99.713,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 25,
+     "lon": 135,
+     "scale": 650
+    },
+    {
+     "t": 5.4,
+     "lat": 30,
+     "lon": 175,
+     "scale": 520
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "TAIWAN"
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "MOST HIGH-END PHONE CHIPS"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 0.93,
+     "t1": 4.8,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-apple",
+   "type": "globe",
+   "start": 99.713,
+   "end": 107.278,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 32,
+     "lon": -150,
+     "scale": 520
+    },
+    {
+     "t": 7.57,
+     "lat": 30,
+     "lon": 145,
+     "scale": 680
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "APPLE: ITS MOST POWERFUL CHIPS",
+     "t": 1.1
+    },
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "MADE BY TSMC, MOSTLY HERE",
+     "t": 2.56
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 2.56,
+     "t1": 7.27,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-seventy",
+   "type": "number",
+   "start": 107.278,
+   "end": 111.078,
+   "tag": "REAL DATA",
+   "value": "7 IN 10",
+   "label": "CONTRACT CHIPMAKING DOLLARS GO TO TSMC",
+   "sub": "about seven in ten, or more",
+   "color": "#3ED6C8",
+   "source": "TrendForce, 2026; Bloomberg Economics"
+  },
+  {
+   "id": "c1-design",
+   "type": "globe",
+   "start": 111.078,
+   "end": 117.057,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 35,
+     "lon": 100,
+     "scale": 480
+    },
+    {
+     "t": 3.33,
+     "lat": 38,
+     "lon": 40,
+     "scale": 600
+    },
+    {
+     "t": 5.98,
+     "lat": 42,
+     "lon": -60,
+     "scale": 500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "TSMC BUILDS"
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "OTHERS DESIGN",
+     "t": 3.63
+    },
+    {
+     "at": [
+      9.18,
+      48.78
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "OTHERS DESIGN",
+     "t": 4.43
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      9.18,
+      48.78
+     ],
+     "to": [
+      121.0,
+      24.8
+     ],
+     "t0": 0.69,
+     "t1": 2.69,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.3
+    },
+    {
+     "from": [
+      -122.03,
+      37.32
+     ],
+     "to": [
+      121.0,
+      24.8
+     ],
+     "t0": 2.19,
+     "t1": 5.48,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-south",
+   "type": "region",
+   "start": 117.057,
+   "end": 123.801,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 620
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 620
+    },
+    {
+     "t": 6.74,
+     "center": [
+      120.6,
+      23.6
+     ],
+     "widthKm": 420
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      120.61,
+      24.21
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "TAICHUNG",
+     "t": 3.35
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "TAINAN",
+     "t": 4.53
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "KAOHSIUNG",
+     "t": 5.24
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.6,
+      23.8
+     ],
+     "text": "NOT ALL IN HSINCHU",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c1-routes",
+   "type": "region",
+   "start": 123.801,
+   "end": 128.47,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 4.67,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.2)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "158",
+     "text": "ONE ISLAND",
+     "color": "#3ED6C8"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      120.31,
+      22.72
+     ],
+     "to": [
+      114.2,
+      20.5
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 2.79,
+     "t1": 4.67,
+     "width": 3
+    },
+    {
+     "from": [
+      121.565,
+      25.035
+     ],
+     "to": [
+      129.0,
+      30.5
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 3.53,
+     "t1": 4.67,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      116.0,
+      20.0
+     ],
+     "text": "SEA ROUTES",
+     "color": "#FFFFFF",
+     "t": 2.79
+    },
+    {
+     "at": [
+      127.5,
+      28.8
+     ],
+     "text": "AIR ROUTES",
+     "color": "#FFFFFF",
+     "t": 3.17
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       120.0,
+       22.3
+      ],
+      [
+       114.5,
+       20.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.67,
+     "kind": "cargo",
+     "size": 11
+    },
+    {
+     "path": [
+      [
+       123.0,
+       24.0
+      ],
+      [
+       128.0,
+       20.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.67,
+     "kind": "cargo",
+     "size": 11
+    },
+    {
+     "path": [
+      [
+       122.0,
+       25.5
+      ],
+      [
+       126.0,
+       31.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.67,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c1-reach",
+   "type": "globe",
+   "start": 128.47,
+   "end": 133.831,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 25,
+     "lon": 121,
+     "scale": 800
+    },
+    {
+     "t": 5.36,
+     "lat": 30,
+     "lon": 160,
+     "scale": 430
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "TROUBLE HERE..."
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "...REACHES EVERYONE ELSE?",
+     "t": 2.46
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 0.3,
+     "t1": 5.06,
+     "color": "#FFD23F",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c2-card",
+   "type": "chapter",
+   "start": 133.831,
+   "end": 137.231,
+   "tag": "REAL HISTORY",
+   "kicker": "CHAPTER 02",
+   "title": "Three warnings"
+  },
+  {
+   "id": "c2-vote",
+   "type": "region",
+   "start": 137.231,
+   "end": 140.15,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 2.92,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "MARCH 1996",
+   "clockLabel": "THE FIRST WARNING",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 9,
+     "label": "TAIPEI"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.3,
+      23.6
+     ],
+     "text": "FIRST DIRECT PRESIDENTIAL ELECTION",
+     "color": "#FFD23F",
+     "t": 0.14
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       124.0,
+       24.0
+      ],
+      [
+       123.0,
+       21.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 2.92,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c2-missiles",
+   "type": "region",
+   "start": 140.15,
+   "end": 144.743,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     119.4,
+     24.4
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      119.4,
+      24.4
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 4.59,
+     "center": [
+      120.2,
+      24.0
+     ],
+     "widthKm": 720
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "MARCH 1996",
+   "clockLabel": "MISSILE TESTS",
+   "clockRate": 0,
+   "lines": [
+    {
+     "from": [
+      117.8,
+      27.0
+     ],
+     "to": [
+      122.15,
+      25.45
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.24,
+     "t1": 2.24,
+     "width": 3
+    },
+    {
+     "from": [
+      116.4,
+      24.8
+     ],
+     "to": [
+      119.85,
+      22.45
+     ],
+     "color": "#F2B01E",
+     "dashed": true,
+     "t0": 0.74,
+     "t1": 2.74,
+     "width": 3
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       122.54794,
+       25.45
+      ],
+      [
+       122.54304,
+       25.50637
+      ],
+      [
+       122.52846,
+       25.56136
+      ],
+      [
+       122.50457,
+       25.6136
+      ],
+      [
+       122.47194,
+       25.66181
+      ],
+      [
+       122.43139,
+       25.70481
+      ],
+      [
+       122.3839,
+       25.74154
+      ],
+      [
+       122.33066,
+       25.77108
+      ],
+      [
+       122.27297,
+       25.79272
+      ],
+      [
+       122.21225,
+       25.80592
+      ],
+      [
+       122.15,
+       25.81036
+      ],
+      [
+       122.08775,
+       25.80592
+      ],
+      [
+       122.02703,
+       25.79272
+      ],
+      [
+       121.96934,
+       25.77108
+      ],
+      [
+       121.9161,
+       25.74154
+      ],
+      [
+       121.86861,
+       25.70481
+      ],
+      [
+       121.82806,
+       25.66181
+      ],
+      [
+       121.79543,
+       25.6136
+      ],
+      [
+       121.77154,
+       25.56136
+      ],
+      [
+       121.75696,
+       25.50637
+      ],
+      [
+       121.75206,
+       25.45
+      ],
+      [
+       121.75696,
+       25.39363
+      ],
+      [
+       121.77154,
+       25.33864
+      ],
+      [
+       121.79543,
+       25.2864
+      ],
+      [
+       121.82806,
+       25.23819
+      ],
+      [
+       121.86861,
+       25.19519
+      ],
+      [
+       121.9161,
+       25.15846
+      ],
+      [
+       121.96934,
+       25.12892
+      ],
+      [
+       122.02703,
+       25.10728
+      ],
+      [
+       122.08775,
+       25.09408
+      ],
+      [
+       122.15,
+       25.08964
+      ],
+      [
+       122.21225,
+       25.09408
+      ],
+      [
+       122.27297,
+       25.10728
+      ],
+      [
+       122.33066,
+       25.12892
+      ],
+      [
+       122.3839,
+       25.15846
+      ],
+      [
+       122.43139,
+       25.19519
+      ],
+      [
+       122.47194,
+       25.23819
+      ],
+      [
+       122.50457,
+       25.2864
+      ],
+      [
+       122.52846,
+       25.33864
+      ],
+      [
+       122.54304,
+       25.39363
+      ]
+     ],
+     "color": "#F2B01E",
+     "t": 1.66,
+     "fillOpacity": 0.16,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    },
+    {
+     "points": [
+      [
+       120.23879,
+       22.45
+      ],
+      [
+       120.234,
+       22.50637
+      ],
+      [
+       120.21976,
+       22.56136
+      ],
+      [
+       120.19641,
+       22.6136
+      ],
+      [
+       120.16454,
+       22.66181
+      ],
+      [
+       120.12492,
+       22.70481
+      ],
+      [
+       120.07852,
+       22.74154
+      ],
+      [
+       120.02651,
+       22.77108
+      ],
+      [
+       119.97014,
+       22.79272
+      ],
+      [
+       119.91082,
+       22.80592
+      ],
+      [
+       119.85,
+       22.81036
+      ],
+      [
+       119.78918,
+       22.80592
+      ],
+      [
+       119.72986,
+       22.79272
+      ],
+      [
+       119.67349,
+       22.77108
+      ],
+      [
+       119.62148,
+       22.74154
+      ],
+      [
+       119.57508,
+       22.70481
+      ],
+      [
+       119.53546,
+       22.66181
+      ],
+      [
+       119.50359,
+       22.6136
+      ],
+      [
+       119.48024,
+       22.56136
+      ],
+      [
+       119.466,
+       22.50637
+      ],
+      [
+       119.46121,
+       22.45
+      ],
+      [
+       119.466,
+       22.39363
+      ],
+      [
+       119.48024,
+       22.33864
+      ],
+      [
+       119.50359,
+       22.2864
+      ],
+      [
+       119.53546,
+       22.23819
+      ],
+      [
+       119.57508,
+       22.19519
+      ],
+      [
+       119.62148,
+       22.15846
+      ],
+      [
+       119.67349,
+       22.12892
+      ],
+      [
+       119.72986,
+       22.10728
+      ],
+      [
+       119.78918,
+       22.09408
+      ],
+      [
+       119.85,
+       22.08964
+      ],
+      [
+       119.91082,
+       22.09408
+      ],
+      [
+       119.97014,
+       22.10728
+      ],
+      [
+       120.02651,
+       22.12892
+      ],
+      [
+       120.07852,
+       22.15846
+      ],
+      [
+       120.12492,
+       22.19519
+      ],
+      [
+       120.16454,
+       22.23819
+      ],
+      [
+       120.19641,
+       22.2864
+      ],
+      [
+       120.21976,
+       22.33864
+      ],
+      [
+       120.234,
+       22.39363
+      ]
+     ],
+     "color": "#F2B01E",
+     "t": 1.94,
+     "fillOpacity": 0.16,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.14485,
+      25.81036
+     ],
+     "text": "OFF KEELUNG",
+     "color": "#F2B01E",
+     "t": 2.84
+    },
+    {
+     "at": [
+      119.55841,
+      21.63919
+     ],
+     "text": "OFF KAOHSIUNG",
+     "color": "#F2B01E",
+     "t": 3.06
+    }
+   ]
+  },
+  {
+   "id": "c2-carrier",
+   "type": "region",
+   "start": 144.743,
+   "end": 148.824,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     124.5,
+     22.5
+    ],
+    "widthKm": 1400
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      124.5,
+      22.5
+     ],
+     "widthKm": 1400
+    },
+    {
+     "t": 4.08,
+     "center": [
+      123.0,
+      23.4
+     ],
+     "widthKm": 900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "MARCH 1996",
+   "clockLabel": "US RESPONSE",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       129.0,
+       19.0
+      ],
+      [
+       123.4,
+       22.8
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.08,
+     "kind": "us",
+     "size": 18,
+     "color": "#6EA8FF",
+     "label": "SECOND CARRIER GROUP"
+    },
+    {
+     "path": [
+      [
+       129.4,
+       24.5
+      ],
+      [
+       124.0,
+       24.4
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.08,
+     "kind": "us",
+     "size": 14,
+     "color": "#6EA8FF",
+     "label": "CARRIER GROUP"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       122.54794,
+       25.45
+      ],
+      [
+       122.54304,
+       25.50637
+      ],
+      [
+       122.52846,
+       25.56136
+      ],
+      [
+       122.50457,
+       25.6136
+      ],
+      [
+       122.47194,
+       25.66181
+      ],
+      [
+       122.43139,
+       25.70481
+      ],
+      [
+       122.3839,
+       25.74154
+      ],
+      [
+       122.33066,
+       25.77108
+      ],
+      [
+       122.27297,
+       25.79272
+      ],
+      [
+       122.21225,
+       25.80592
+      ],
+      [
+       122.15,
+       25.81036
+      ],
+      [
+       122.08775,
+       25.80592
+      ],
+      [
+       122.02703,
+       25.79272
+      ],
+      [
+       121.96934,
+       25.77108
+      ],
+      [
+       121.9161,
+       25.74154
+      ],
+      [
+       121.86861,
+       25.70481
+      ],
+      [
+       121.82806,
+       25.66181
+      ],
+      [
+       121.79543,
+       25.6136
+      ],
+      [
+       121.77154,
+       25.56136
+      ],
+      [
+       121.75696,
+       25.50637
+      ],
+      [
+       121.75206,
+       25.45
+      ],
+      [
+       121.75696,
+       25.39363
+      ],
+      [
+       121.77154,
+       25.33864
+      ],
+      [
+       121.79543,
+       25.2864
+      ],
+      [
+       121.82806,
+       25.23819
+      ],
+      [
+       121.86861,
+       25.19519
+      ],
+      [
+       121.9161,
+       25.15846
+      ],
+      [
+       121.96934,
+       25.12892
+      ],
+      [
+       122.02703,
+       25.10728
+      ],
+      [
+       122.08775,
+       25.09408
+      ],
+      [
+       122.15,
+       25.08964
+      ],
+      [
+       122.21225,
+       25.09408
+      ],
+      [
+       122.27297,
+       25.10728
+      ],
+      [
+       122.33066,
+       25.12892
+      ],
+      [
+       122.3839,
+       25.15846
+      ],
+      [
+       122.43139,
+       25.19519
+      ],
+      [
+       122.47194,
+       25.23819
+      ],
+      [
+       122.50457,
+       25.2864
+      ],
+      [
+       122.52846,
+       25.33864
+      ],
+      [
+       122.54304,
+       25.39363
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.16,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    },
+    {
+     "points": [
+      [
+       120.23879,
+       22.45
+      ],
+      [
+       120.234,
+       22.50637
+      ],
+      [
+       120.21976,
+       22.56136
+      ],
+      [
+       120.19641,
+       22.6136
+      ],
+      [
+       120.16454,
+       22.66181
+      ],
+      [
+       120.12492,
+       22.70481
+      ],
+      [
+       120.07852,
+       22.74154
+      ],
+      [
+       120.02651,
+       22.77108
+      ],
+      [
+       119.97014,
+       22.79272
+      ],
+      [
+       119.91082,
+       22.80592
+      ],
+      [
+       119.85,
+       22.81036
+      ],
+      [
+       119.78918,
+       22.80592
+      ],
+      [
+       119.72986,
+       22.79272
+      ],
+      [
+       119.67349,
+       22.77108
+      ],
+      [
+       119.62148,
+       22.74154
+      ],
+      [
+       119.57508,
+       22.70481
+      ],
+      [
+       119.53546,
+       22.66181
+      ],
+      [
+       119.50359,
+       22.6136
+      ],
+      [
+       119.48024,
+       22.56136
+      ],
+      [
+       119.466,
+       22.50637
+      ],
+      [
+       119.46121,
+       22.45
+      ],
+      [
+       119.466,
+       22.39363
+      ],
+      [
+       119.48024,
+       22.33864
+      ],
+      [
+       119.50359,
+       22.2864
+      ],
+      [
+       119.53546,
+       22.23819
+      ],
+      [
+       119.57508,
+       22.19519
+      ],
+      [
+       119.62148,
+       22.15846
+      ],
+      [
+       119.67349,
+       22.12892
+      ],
+      [
+       119.72986,
+       22.10728
+      ],
+      [
+       119.78918,
+       22.09408
+      ],
+      [
+       119.85,
+       22.08964
+      ],
+      [
+       119.91082,
+       22.09408
+      ],
+      [
+       119.97014,
+       22.10728
+      ],
+      [
+       120.02651,
+       22.12892
+      ],
+      [
+       120.07852,
+       22.15846
+      ],
+      [
+       120.12492,
+       22.19519
+      ],
+      [
+       120.16454,
+       22.23819
+      ],
+      [
+       120.19641,
+       22.2864
+      ],
+      [
+       120.21976,
+       22.33864
+      ],
+      [
+       120.234,
+       22.39363
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.16,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "id": "c2-1999",
+   "type": "stamp",
+   "start": 148.824,
+   "end": 152.512,
+   "tag": "REAL HISTORY",
+   "text": "21 SEPTEMBER 1999",
+   "line": "THE CHI-CHI EARTHQUAKE",
+   "color": "#FFFFFF",
+   "source": "USGS; contemporary reports"
+  },
+  {
+   "id": "c2-quake",
+   "type": "region",
+   "start": 152.512,
+   "end": 156.627,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     120.82,
+     23.86
+    ],
+    "widthKm": 560
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.82,
+      23.86
+     ],
+     "widthKm": 560
+    },
+    {
+     "t": 4.12,
+     "center": [
+      120.9,
+      24.3
+     ],
+     "widthKm": 340
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "1999",
+   "clockLabel": "EARTHQUAKE",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      120.82,
+      23.86
+     ],
+     "kind": "target",
+     "color": "#FF7A1A",
+     "size": 10,
+     "label": "EPICENTRE"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "HSINCHU SCIENCE PARK",
+     "t": 2.04
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      120.82,
+      23.86
+     ],
+     "km": 30,
+     "color": "#FF7A1A",
+     "t": 0.4,
+     "dashed": false
+    },
+    {
+     "at": [
+      120.82,
+      23.86
+     ],
+     "km": 65,
+     "color": "#FF7A1A",
+     "t": 1.0,
+     "dashed": true
+    },
+    {
+     "at": [
+      120.82,
+      23.86
+     ],
+     "km": 110,
+     "color": "#FF7A1A",
+     "t": 1.8,
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.4,
+      24.45
+     ],
+     "text": "POWER CUT",
+     "color": "#FFD23F",
+     "t": 1.38
+    }
+   ]
+  },
+  {
+   "id": "c2-price",
+   "type": "number",
+   "start": 156.627,
+   "end": 160.427,
+   "tag": "REAL HISTORY",
+   "value": "$15 TO $16.58",
+   "label": "MEMORY CHIP SPOT PRICE IN ONE DAY",
+   "sub": "by one report, 64-megabit chips",
+   "color": "#FFD23F",
+   "source": "Contemporary trade reports, 1999"
+  },
+  {
+   "id": "c2-six",
+   "type": "city",
+   "start": 160.427,
+   "end": 165.4,
+   "tag": "REAL HISTORY",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 9.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 4.97,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "rings": [],
+   "clock": "27 SEP 1999",
+   "clockLabel": "POWER BACK",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99416,
+      24.78281
+     ],
+     "text": "TSMC POWER SUPPLY BACK",
+     "color": "#3ED6C8",
+     "t": 1.74
+    },
+    {
+     "at": [
+      121.02087,
+      24.76119
+     ],
+     "text": "SIX DAYS LATER",
+     "color": "#FFD23F",
+     "t": 3.22
+    }
+   ]
+  },
+  {
+   "id": "c2-felt",
+   "type": "globe",
+   "start": 165.4,
+   "end": 169.696,
+   "tag": "REAL HISTORY",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 24,
+     "lon": 121,
+     "scale": 900
+    },
+    {
+     "t": 4.3,
+     "lat": 30,
+     "lon": 160,
+     "scale": 420
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 10,
+     "label": "ONE PARK GOES DARK"
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "FELT FAR AWAY",
+     "t": 1.65
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 0.2,
+     "t1": 3.9,
+     "color": "#FF7A1A",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c2-short",
+   "type": "globe",
+   "start": 169.696,
+   "end": 175.79,
+   "tag": "REAL HISTORY",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 25,
+     "lon": 115,
+     "scale": 700
+    },
+    {
+     "t": 6.09,
+     "lat": 35,
+     "lon": 60,
+     "scale": 480
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "2021: CHIP SHORTAGE"
+    },
+    {
+     "at": [
+      9.18,
+      48.78
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "NOBODY ATTACKED TAIWAN",
+     "t": 2.94
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      9.18,
+      48.78
+     ],
+     "t0": 0.3,
+     "t1": 5.59,
+     "color": "#8FA0B5",
+     "width": 2.5,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c2-cars",
+   "type": "globe",
+   "start": 175.79,
+   "end": 178.23,
+   "tag": "REAL HISTORY",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 40,
+     "lon": 20,
+     "scale": 520
+    },
+    {
+     "t": 2.44,
+     "lat": 42,
+     "lon": -70,
+     "scale": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      9.18,
+      48.78
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "CARMAKERS",
+     "t": 0.1
+    },
+    {
+     "at": [
+      -83.05,
+      42.33
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "OUTPUT LOST",
+     "t": 0.94
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      9.18,
+      48.78
+     ],
+     "to": [
+      -83.05,
+      42.33
+     ],
+     "t0": 0.3,
+     "t1": 2.14,
+     "color": "#FFD23F",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c2-77",
+   "type": "number",
+   "start": 178.23,
+   "end": 182.03,
+   "tag": "REAL HISTORY",
+   "value": "7.7 MILLION",
+   "label": "VEHICLES OF OUTPUT LOST IN 2021",
+   "sub": "one estimate, worldwide",
+   "color": "#FFD23F",
+   "countTo": 7.7,
+   "decimals": 1,
+   "suffix": " MILLION",
+   "source": "AlixPartners, 2021"
+  },
+  {
+   "id": "c2-survey",
+   "type": "globe",
+   "start": 182.03,
+   "end": 186.189,
+   "tag": "REAL HISTORY",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 40,
+     "lon": -60,
+     "scale": 450
+    },
+    {
+     "t": 4.16,
+     "lat": 39,
+     "lon": -85,
+     "scale": 750
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "US GOVERNMENT SURVEY",
+     "t": 1.1
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "THE SCARCEST CHIPS",
+     "t": 2.66
+    }
+   ]
+  },
+  {
+   "id": "c2-five",
+   "type": "number",
+   "start": 186.189,
+   "end": 189.989,
+   "tag": "REAL HISTORY",
+   "value": "UNDER 5 DAYS",
+   "label": "TYPICAL STOCK OF THE SCARCEST CHIPS",
+   "sub": "buyers who answered, 2021",
+   "color": "#FFD23F",
+   "source": "US Commerce Department survey, 2022"
+  },
+  {
+   "id": "c2-war",
+   "type": "region",
+   "start": 189.989,
+   "end": 196.423,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 1500
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 6.44,
+     "center": [
+      119.6,
+      24.6
+     ],
+     "widthKm": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "2021",
+   "clockLabel": "ONE BAD YEAR, NOT TODAY",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      123.5,
+      23.0
+     ],
+     "text": "THE NEXT SHOCK: A WAR?",
+     "color": "#FFD23F",
+     "t": 3.71
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.6,
+       23.2
+      ],
+      [
+       119.7,
+       24.0
+      ]
+     ],
+     "t0": 0.55,
+     "t1": 8.44,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       120.0,
+       26.3
+      ],
+      [
+       121.0,
+       26.0
+      ]
+     ],
+     "t0": 0.55,
+     "t1": 8.44,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       124.5,
+       24.5
+      ],
+      [
+       123.0,
+       23.6
+      ]
+     ],
+     "t0": 0.55,
+     "t1": 8.44,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c3-card",
+   "type": "chapter",
+   "start": 196.423,
+   "end": 199.823,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 03",
+   "title": "The trigger"
+  },
+  {
+   "id": "c3-war",
+   "type": "region",
+   "start": 199.823,
+   "end": 202.257,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 1100
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1100
+    },
+    {
+     "t": 2.43,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 760
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.6,
+      24.2
+     ],
+     "text": "CONVENTIONAL WAR",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      116.5,
+      27.5
+     ],
+     "text": "IN OUR SIMULATION",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.8,
+       22.8
+      ],
+      [
+       119.5,
+       23.3
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 2.43,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       120.3,
+       26.8
+      ],
+      [
+       121.6,
+       26.2
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 2.43,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       123.8,
+       22.0
+      ],
+      [
+       122.6,
+       23.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 2.43,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c3-blockade",
+   "type": "region",
+   "start": 202.257,
+   "end": 207.551,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 5.29,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       123.35357,
+       23.75
+      ],
+      [
+       123.32336,
+       24.10233
+      ],
+      [
+       123.23348,
+       24.44598
+      ],
+      [
+       123.08614,
+       24.7725
+      ],
+      [
+       122.88498,
+       25.07384
+      ],
+      [
+       122.63493,
+       25.34258
+      ],
+      [
+       122.34217,
+       25.57211
+      ],
+      [
+       122.0139,
+       25.75677
+      ],
+      [
+       121.65819,
+       25.89202
+      ],
+      [
+       121.28382,
+       25.97452
+      ],
+      [
+       120.9,
+       26.00225
+      ],
+      [
+       120.51618,
+       25.97452
+      ],
+      [
+       120.14181,
+       25.89202
+      ],
+      [
+       119.7861,
+       25.75677
+      ],
+      [
+       119.45783,
+       25.57211
+      ],
+      [
+       119.16507,
+       25.34258
+      ],
+      [
+       118.91502,
+       25.07384
+      ],
+      [
+       118.71386,
+       24.7725
+      ],
+      [
+       118.56652,
+       24.44598
+      ],
+      [
+       118.47664,
+       24.10233
+      ],
+      [
+       118.44643,
+       23.75
+      ],
+      [
+       118.47664,
+       23.39767
+      ],
+      [
+       118.56652,
+       23.05402
+      ],
+      [
+       118.71386,
+       22.7275
+      ],
+      [
+       118.91502,
+       22.42616
+      ],
+      [
+       119.16507,
+       22.15742
+      ],
+      [
+       119.45783,
+       21.92789
+      ],
+      [
+       119.7861,
+       21.74323
+      ],
+      [
+       120.14181,
+       21.60798
+      ],
+      [
+       120.51618,
+       21.52548
+      ],
+      [
+       120.9,
+       21.49775
+      ],
+      [
+       121.28382,
+       21.52548
+      ],
+      [
+       121.65819,
+       21.60798
+      ],
+      [
+       122.0139,
+       21.74323
+      ],
+      [
+       122.34217,
+       21.92789
+      ],
+      [
+       122.63493,
+       22.15742
+      ],
+      [
+       122.88498,
+       22.42616
+      ],
+      [
+       123.08614,
+       22.7275
+      ],
+      [
+       123.23348,
+       23.05402
+      ],
+      [
+       123.32336,
+       23.39767
+      ]
+     ],
+     "color": "#F2B01E",
+     "t": 0.85,
+     "fillOpacity": 0.07,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       119.6,
+       23.7
+      ],
+      [
+       120.19999999999999,
+       24.2
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       120.9,
+       26.0
+      ],
+      [
+       120.30000000000001,
+       26.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       122.9,
+       25.0
+      ],
+      [
+       123.5,
+       24.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       122.6,
+       22.6
+      ],
+      [
+       122.0,
+       22.1
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       120.6,
+       21.3
+      ],
+      [
+       121.19999999999999,
+       21.8
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       119.3,
+       22.2
+      ],
+      [
+       118.7,
+       22.7
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.29,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.0,
+      20.6
+     ],
+     "text": "A BLOCKADE",
+     "color": "#F2B01E",
+     "t": 0.85
+    },
+    {
+     "at": [
+      116.8,
+      27.6
+     ],
+     "text": "GOING BADLY FOR BEIJING",
+     "color": "#FF3B3B",
+     "t": 2.83
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      116.9,
+      27.2
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7
+    }
+   ]
+  },
+  {
+   "id": "c3-csis",
+   "type": "region",
+   "start": 207.551,
+   "end": 213.939,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     122.0,
+     24.5
+    ],
+    "widthKm": 1800
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      122.0,
+      24.5
+     ],
+     "widthKm": 1800
+    },
+    {
+     "t": 6.39,
+     "center": [
+      121.0,
+      24.0
+     ],
+     "widthKm": 1100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "source": "CSIS, The First Battle of the Next War, 2023",
+   "labels": [
+    {
+     "at": [
+      121.0,
+      29.0
+     ],
+     "text": "CLOSEST WAR GAME: AN INVASION",
+     "color": "#FFD23F",
+     "t": 2.44
+    },
+    {
+     "at": [
+      126.0,
+      20.5
+     ],
+     "text": "CSIS, WASHINGTON",
+     "color": "#FFFFFF",
+     "t": 3.64
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      118.3,
+      24.6
+     ],
+     "to": [
+      120.4,
+      24.4
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 2.44,
+     "t1": 6.39,
+     "width": 5
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.5,
+       23.0
+      ],
+      [
+       119.6,
+       23.6
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 7.39,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c3-24",
+   "type": "number",
+   "start": 213.939,
+   "end": 217.376,
+   "tag": "REAL DATA",
+   "value": "24",
+   "label": "WAR GAMES OF A CHINESE INVASION OF TAIWAN",
+   "sub": "run by CSIS, Washington",
+   "color": "#F2B01E",
+   "countTo": 24,
+   "source": "CSIS, 2023"
+  },
+  {
+   "id": "c3-losses",
+   "type": "region",
+   "start": 217.376,
+   "end": 228.76,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     121.5,
+     24.3
+    ],
+    "widthKm": 800
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.5,
+      24.3
+     ],
+     "widthKm": 800
+    },
+    {
+     "t": 11.38,
+     "center": [
+      125.0,
+      24.0
+     ],
+     "widthKm": 1600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "US AND ALLIES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "CSIS, 2023",
+   "labels": [
+    {
+     "at": [
+      121.0,
+      27.8
+     ],
+     "text": "MOST RUNS: INVASION FAILED",
+     "color": "#3ED6C8",
+     "t": 1.67
+    },
+    {
+     "at": [
+      128.5,
+      27.0
+     ],
+     "text": "DOZENS OF SHIPS LOST",
+     "color": "#6EA8FF",
+     "t": 5.31
+    },
+    {
+     "at": [
+      128.5,
+      19.5
+     ],
+     "text": "HUNDREDS OF AIRCRAFT LOST",
+     "color": "#6EA8FF",
+     "t": 6.89
+    },
+    {
+     "at": [
+      121.0,
+      20.0
+     ],
+     "text": "TAIWAN'S ECONOMY DEVASTATED",
+     "color": "#FFD23F",
+     "t": 9.29
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       130.0,
+       24.0
+      ],
+      [
+       125.0,
+       23.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 12.38,
+     "kind": "us",
+     "size": 15,
+     "color": "#6EA8FF"
+    },
+    {
+     "path": [
+      [
+       131.0,
+       27.0
+      ],
+      [
+       126.0,
+       25.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 12.38,
+     "kind": "us",
+     "size": 15,
+     "color": "#6EA8FF"
+    },
+    {
+     "path": [
+      [
+       129.0,
+       20.0
+      ],
+      [
+       124.0,
+       22.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 12.38,
+     "kind": "us",
+     "size": 15,
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c3-economy",
+   "type": "region",
+   "start": 228.76,
+   "end": 233.183,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 760
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 760
+    },
+    {
+     "t": 4.42,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 480
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.2)"
+    }
+   ],
+   "source": "CSIS, 2023",
+   "labels": [
+    {
+     "at": [
+      123.2,
+      24.4
+     ],
+     "text": "THOSE WAR GAMES",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      118.4,
+      22.6
+     ],
+     "text": "CONVENTIONAL ONLY",
+     "color": "#FFFFFF",
+     "t": 0.81
+    },
+    {
+     "at": [
+      123.2,
+      22.4
+     ],
+     "text": "NO STRIKE LIKE THIS",
+     "color": "#FFFFFF",
+     "t": 2.33
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "TAIPEI"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 7,
+     "label": "HSINCHU"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       124.0,
+       21.0
+      ],
+      [
+       122.0,
+       20.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.42,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c3-nfu",
+   "type": "globe",
+   "start": 233.183,
+   "end": 235.05,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 35,
+     "lon": 90,
+     "scale": 420
+    },
+    {
+     "t": 1.87,
+     "lat": 36,
+     "lon": 108,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      116.4,
+      39.9
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "CHINA'S DECLARED POLICY",
+     "t": 0.2
+    }
+   ],
+   "source": "China's 2019 defence white paper"
+  },
+  {
+   "id": "c3-stamp",
+   "type": "stamp",
+   "start": 235.05,
+   "end": 238.85,
+   "tag": "REAL DATA",
+   "text": "NO FIRST USE",
+   "line": "NEVER FIRST, UNDER ANY CIRCUMSTANCES",
+   "color": "#F2B01E",
+   "source": "China's 2019 defence white paper"
+  },
+  {
+   "id": "c3-still",
+   "type": "globe",
+   "start": 238.85,
+   "end": 244.609,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 36,
+     "lon": 108,
+     "scale": 700
+    },
+    {
+     "t": 5.76,
+     "lat": 32,
+     "lon": 116,
+     "scale": 950
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      116.4,
+      39.9
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "POLICY UNCHANGED",
+     "t": 3.62
+    }
+   ],
+   "source": "China's foreign ministry, December 2026"
+  },
+  {
+   "id": "c3-break",
+   "type": "region",
+   "start": 244.609,
+   "end": 248.68,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     114.0,
+     34.0
+    ],
+    "widthKm": 4200
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      114.0,
+      34.0
+     ],
+     "widthKm": 4200
+    },
+    {
+     "t": 4.07,
+     "center": [
+      118.0,
+      28.0
+     ],
+     "widthKm": 2400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      116.4,
+      39.9
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "BEIJING"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      108.0,
+      29.0
+     ],
+     "text": "OUR SCENARIO: THE POLICY IS BROKEN",
+     "color": "#FF3B3B",
+     "t": 2.54
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      117.37,
+      25.97
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 3.57,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "id": "c3-620",
+   "type": "number",
+   "start": 248.68,
+   "end": 250.688,
+   "tag": "REAL DATA",
+   "value": "ABOUT 620",
+   "label": "CHINA'S NUCLEAR WARHEADS",
+   "sub": "SIPRI and FAS",
+   "color": "#F2B01E",
+   "countTo": 620,
+   "prefix": "ABOUT ",
+   "source": "SIPRI Yearbook 2026; FAS Nuclear Notebook"
+  },
+  {
+   "id": "c3-apart",
+   "type": "globe",
+   "start": 250.688,
+   "end": 255.786,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 33,
+     "lon": 95,
+     "scale": 560
+    },
+    {
+     "t": 5.1,
+     "lat": 31,
+     "lon": 110,
+     "scale": 760
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "FAS; SIPRI",
+   "markers": [
+    {
+     "at": [
+      103.0,
+      34.0
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "WARHEADS STORED",
+     "t": 0.1
+    },
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "MISSILES, APART",
+     "t": 3.06
+    }
+   ]
+  },
+  {
+   "id": "c3-fitted",
+   "type": "region",
+   "start": 255.786,
+   "end": 260.984,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     112.5,
+     29.0
+    ],
+    "widthKm": 1700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      112.5,
+      29.0
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 5.2,
+     "center": [
+      117.4,
+      26.0
+     ],
+     "widthKm": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "LAUNCH BRIGADE (SIM)"
+    },
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 16,
+     "t": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      108.0,
+      32.0
+     ],
+     "to": [
+      117.37,
+      25.97
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 0.1,
+     "t1": 3.24,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      117.4,
+      27.3
+     ],
+     "text": "ONE WARHEAD FITTED (ASSUMED)",
+     "color": "#FF3B3B",
+     "t": 2.6
+    },
+    {
+     "at": [
+      117.4,
+      24.4
+     ],
+     "text": "RELEASED FOR USE",
+     "color": "#FF3B3B",
+     "t": 3.24
+    }
+   ]
+  },
+  {
+   "id": "c3-choose",
+   "type": "region",
+   "start": 260.984,
+   "end": 267.581,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.0,
+     24.6
+    ],
+    "widthKm": 420
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.0,
+      24.6
+     ],
+     "widthKm": 420
+    },
+    {
+     "t": 6.6,
+     "center": [
+      121.0,
+      24.7
+     ],
+     "widthKm": 200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "HSINCHU: OUR CHOICE"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      122.6,
+      25.4
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 4.27,
+     "t1": 5.87,
+     "width": 3
+    },
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      119.8,
+      23.7
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 5.13,
+     "t1": 6.73,
+     "width": 3
+    },
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      122.5,
+      24.0
+     ],
+     "color": "#3ED6C8",
+     "dashed": false,
+     "t0": 5.49,
+     "t1": 6.89,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.0,
+      24.35
+     ],
+     "text": "ONE KNOT IN THE SUPPLY CHAIN",
+     "color": "#FFD23F",
+     "t": 4.27
+    }
+   ]
+  },
+  {
+   "id": "c3-nosource",
+   "type": "city",
+   "start": 267.581,
+   "end": 272.952,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 18.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 18.0
+    },
+    {
+     "t": 5.37,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      120.98921,
+      24.78461
+     ],
+     "text": "NO SOURCE SAYS CHINA WOULD",
+     "color": "#FFD23F",
+     "t": 0.21
+    },
+    {
+     "at": [
+      121.02285,
+      24.76029
+     ],
+     "text": "AIM AT CHIP PLANTS",
+     "color": "#FFD23F",
+     "t": 2.91
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12
+    }
+   ]
+  },
+  {
+   "id": "c3-launcher",
+   "type": "region",
+   "start": 272.952,
+   "end": 278.975,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     119.1,
+     25.4
+    ],
+    "widthKm": 760
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      119.1,
+      25.4
+     ],
+     "widthKm": 760
+    },
+    {
+     "t": 6.02,
+     "center": [
+      119.25,
+      25.4
+     ],
+     "widthKm": 530
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "YONG'AN AREA, FUJIAN (SIM)",
+     "t": 1.12
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU PARK",
+     "t": 0.44
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 3.2,
+     "t1": 5.04,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      119.1895,
+      25.371
+     ],
+     "text": "ABOUT 390 KM",
+     "color": "#FFD23F",
+     "t": 4.12
+    }
+   ]
+  },
+  {
+   "id": "c3-nearest",
+   "type": "region",
+   "start": 278.975,
+   "end": 285.811,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.3,
+     25.1
+    ],
+    "widthKm": 460
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.3,
+      25.1
+     ],
+     "widthKm": 460
+    },
+    {
+     "t": 6.84,
+     "center": [
+      120.4,
+      25.1
+     ],
+     "widthKm": 300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      119.79,
+      25.5
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "NEAREST MAINLAND POINT"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      119.79,
+      25.5
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.6,
+     "t1": 2.4,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.3995,
+      25.136
+     ],
+     "text": "ABOUT 150 KM",
+     "color": "#FFFFFF",
+     "t": 4.22
+    }
+   ]
+  },
+  {
+   "id": "c3-df17",
+   "type": "globe",
+   "start": 285.811,
+   "end": 294.493,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 28,
+     "lon": 112,
+     "scale": 900
+    },
+    {
+     "t": 4.34,
+     "lat": 26,
+     "lon": 118,
+     "scale": 1300
+    },
+    {
+     "t": 8.68,
+     "lat": 25,
+     "lon": 120,
+     "scale": 1000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "CSIS Missile Threat",
+   "markers": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "DF-17",
+     "t": 0.1
+    },
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "HYPERSONIC GLIDER",
+     "t": 3.04
+    },
+    {
+     "at": [
+      108.0,
+      34.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "CAN CARRY A NUCLEAR WARHEAD",
+     "t": 6.6
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      121.0,
+      24.8
+     ],
+     "t0": 2.74,
+     "t1": 7.68,
+     "color": "#F2B01E",
+     "width": 3,
+     "loft": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c3-range",
+   "type": "region",
+   "start": 294.493,
+   "end": 301.049,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     117.37,
+     25.97
+    ],
+    "widthKm": 2400
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      117.37,
+      25.97
+     ],
+     "widthKm": 2400
+    },
+    {
+     "t": 3.28,
+     "center": [
+      117.37,
+      25.97
+     ],
+     "widthKm": 5600
+    },
+    {
+     "t": 6.56,
+     "center": [
+      118.5,
+      25.5
+     ],
+     "widthKm": 1400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "source": "CSIS Missile Threat",
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "DF-17"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "HSINCHU",
+     "t": 4.58
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "km": 1800,
+     "color": "#F2B01E",
+     "t": 0.48,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      117.4,
+      37.0
+     ],
+     "text": "AT LEAST 1,800 KM",
+     "color": "#F2B01E",
+     "t": 1.78
+    }
+   ]
+  },
+  {
+   "id": "c3-yield",
+   "type": "number",
+   "start": 301.049,
+   "end": 303.741,
+   "tag": "SIMULATION",
+   "value": "8 KT",
+   "label": "ASSUMED YIELD, ONE WARHEAD",
+   "sub": "our simulation choice",
+   "color": "#FF3B3B"
+  },
+  {
+   "id": "c3-pentagon",
+   "type": "globe",
+   "start": 303.741,
+   "end": 312.625,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 36,
+     "lon": -100,
+     "scale": 500
+    },
+    {
+     "t": 4.44,
+     "lat": 38,
+     "lon": -80,
+     "scale": 620
+    },
+    {
+     "t": 8.88,
+     "lat": 30,
+     "lon": 118,
+     "scale": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "PENTAGON: LOW-YIELD BELOW 10 KT",
+     "t": 1.09
+    },
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "NO SOURCE SAYS THIS MISSILE HAS ONE",
+     "t": 5.63
+    }
+   ],
+   "source": "Pentagon China report via FAS, 2025"
+  },
+  {
+   "id": "c3-one",
+   "type": "region",
+   "start": 312.625,
+   "end": 317.415,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     119.4,
+     25.3
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      119.4,
+      25.3
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 4.79,
+     "center": [
+      119.6,
+      25.2
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "ONE MISSILE"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "ONE WARHEAD",
+     "t": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B",
+     "dashed": true,
+     "t0": 1.93,
+     "t1": 4.69,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      119.1895,
+      25.371
+     ],
+     "text": "HOW LONG?",
+     "color": "#FFD23F",
+     "t": 2.12
+    }
+   ]
+  },
+  {
+   "id": "c4-card",
+   "type": "chapter",
+   "start": 317.415,
+   "end": 320.815,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 04",
+   "title": "Six minutes"
+  },
+  {
+   "id": "c4-lift",
+   "type": "region",
+   "start": 320.815,
+   "end": 325.856,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.37,
+     25.97
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      117.37,
+      25.97
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 5.04,
+     "center": [
+      117.91585,
+      25.7903
+     ],
+     "widthKm": 320
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "LIFT-OFF, FUJIAN",
+     "t": 2.48
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      117.55917,
+      25.90772
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.48,
+     "t1": 5.04,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.37,
+       25.97
+      ],
+      [
+       117.55917,
+       25.90772
+      ]
+     ],
+     "t0": 2.48,
+     "t1": 5.04,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E",
+     "t": 2.48
+    }
+   ],
+   "clock": "03:40",
+   "clockLabel": "TAIWAN TIME (SIM)",
+   "clockRate": 0
+  },
+  {
+   "id": "c4-ahead",
+   "type": "city",
+   "start": 325.856,
+   "end": 338.53,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 11.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 11.0
+    },
+    {
+     "t": 6.34,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 4.6
+    },
+    {
+     "t": 12.67,
+     "center": [
+      121.008,
+      24.77
+     ],
+     "widthKm": 3.4
+    }
+   ],
+   "rings": [],
+   "clock": "T+00:19",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "t": 2.89
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "t": 6.39
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.01399,
+      24.77435
+     ],
+     "text": "TSMC HQ AND FAB 12A",
+     "color": "#3ED6C8",
+     "t": 2.89
+    },
+    {
+     "at": [
+      121.00003,
+      24.7622
+     ],
+     "text": "FAB 20 (2 NM)",
+     "color": "#3ED6C8",
+     "t": 6.39
+    },
+    {
+     "at": [
+      121.0041,
+      24.77841
+     ],
+     "text": "AHEAD OF THE MISSILE",
+     "color": "#FFD23F",
+     "t": 0.51
+    }
+   ]
+  },
+  {
+   "id": "c4-umc",
+   "type": "city",
+   "start": 338.53,
+   "end": 343.032,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 6.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.25,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 3.8
+    },
+    {
+     "t": 4.5,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.5
+    }
+   ],
+   "rings": [],
+   "clock": "T+01:51",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.00207,
+      24.77831
+     ],
+     "text": "SAME PARK: UMC",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      121.0179,
+      24.76659
+     ],
+     "text": "SAME PARK: MEDIATEK",
+     "color": "#FFFFFF",
+     "t": 2.78
+    },
+    {
+     "at": [
+      121.0179,
+      24.77831
+     ],
+     "text": "SECOND CONTRACT CHIPMAKER",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "c4-glide",
+   "type": "region",
+   "start": 343.032,
+   "end": 352.2,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     118.7,
+     25.6
+    ],
+    "widthKm": 650
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      118.7,
+      25.6
+     ],
+     "widthKm": 650
+    },
+    {
+     "t": 4.58,
+     "center": [
+      119.6,
+      25.2
+     ],
+     "widthKm": 440
+    },
+    {
+     "t": 9.17,
+     "center": [
+      120.0,
+      25.0
+     ],
+     "widthKm": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+02:24",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "FUJIAN"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      119.9,
+      26.0
+     ],
+     "text": "GLIDER SEPARATES",
+     "color": "#FFD23F",
+     "t": 0.76
+    },
+    {
+     "at": [
+      119.5,
+      24.1
+     ],
+     "text": "TAIWAN STRAIT",
+     "color": "#FFFFFF",
+     "t": 3.4
+    },
+    {
+     "at": [
+      120.5,
+      24.0
+     ],
+     "text": "ABOUT 6 MINUTES IN OUR MODEL",
+     "color": "#FFFFFF",
+     "t": 7.42
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      118.82545,
+      25.49085
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      118.82545,
+      25.49085
+     ],
+     "to": [
+      119.50135,
+      25.26834
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 9.17,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.82545,
+       25.49085
+      ],
+      [
+       119.50135,
+       25.26834
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 9.17,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c4-city",
+   "type": "region",
+   "start": 352.2,
+   "end": 360.865,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     24.9
+    ],
+    "widthKm": 340
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      24.9
+     ],
+     "widthKm": 340
+    },
+    {
+     "t": 8.67,
+     "center": [
+      121.25,
+      24.95
+     ],
+     "widthKm": 210
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "T+03:31",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "NEARLY HALF A MILLION PEOPLE",
+     "t": 1.37
+    },
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "TAIPEI",
+     "t": 4.98
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "km": 30,
+     "color": "#3ED6C8",
+     "t": 3.57,
+     "dashed": true
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      121.565,
+      25.035
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 4.98,
+     "t1": 6.69,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.55,
+      24.65
+     ],
+     "text": "ABOUT 60 KM",
+     "color": "#FFD23F",
+     "t": 6.09
+    }
+   ]
+  },
+  {
+   "id": "c4-asleep",
+   "type": "city",
+   "start": 360.865,
+   "end": 365.74,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     120.98,
+     24.8
+    ],
+    "widthKm": 17.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.98,
+      24.8
+     ],
+     "widthKm": 17.0
+    },
+    {
+     "t": 4.88,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 9.0
+    }
+   ],
+   "rings": [],
+   "clock": "T+04:34",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "labels": [
+    {
+     "at": [
+      120.98921,
+      24.78551
+     ],
+     "text": "ASSUMED: MOST PEOPLE INDOORS",
+     "color": "#FFFFFF",
+     "t": 1.81
+    },
+    {
+     "at": [
+      121.02483,
+      24.75939
+     ],
+     "text": "ASLEEP, 3:40 AT NIGHT",
+     "color": "#FFD23F",
+     "t": 2.52
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10
+    }
+   ]
+  },
+  {
+   "id": "c4-nowarn",
+   "type": "region",
+   "start": 365.74,
+   "end": 372.65,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.3,
+     24.9
+    ],
+    "widthKm": 420
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.3,
+      24.9
+     ],
+     "widthKm": 420
+    },
+    {
+     "t": 6.91,
+     "center": [
+      120.75,
+      24.85
+     ],
+     "widthKm": 190
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "clock": "T+05:10",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "HSINCHU"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.3,
+      25.2
+     ],
+     "text": "NO WARNING CLAIMED",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      120.9,
+      24.5
+     ],
+     "text": "NO DECISION CLAIMED",
+     "color": "#FFFFFF",
+     "t": 0.31
+    },
+    {
+     "at": [
+      120.5,
+      24.3
+     ],
+     "text": "THE SAME FEW MINUTES",
+     "color": "#FFD23F",
+     "t": 2.99
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      120.49957,
+      24.93971
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      120.49957,
+      24.93971
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 6.91,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       120.49957,
+       24.93971
+      ],
+      [
+       121.009,
+       24.772
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.91,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c4-burst",
+   "type": "city",
+   "start": 372.65,
+   "end": 376.457,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 4.5
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 4.5
+    },
+    {
+     "t": 3.81,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": 0.7
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": 1.5
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "AIR BURST (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99119,
+      24.78822
+     ],
+     "text": "AIR BURST OVER THE PARK",
+     "color": "#FF3B3B",
+     "t": 1.0
+    }
+   ],
+   "flashT": 0.1
+  },
+  {
+   "id": "c4-nagasaki",
+   "type": "region",
+   "start": 376.457,
+   "end": 381.873,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     125.4,
+     28.8
+    ],
+    "widthKm": 2700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      125.4,
+      28.8
+     ],
+     "widthKm": 2700
+    },
+    {
+     "t": 5.42,
+     "center": [
+      125.4,
+      28.6
+     ],
+     "widthKm": 2250
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "HSINCHU (SIMULATION)"
+    },
+    {
+     "at": [
+      129.87,
+      32.75
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "NAGASAKI, 1945",
+     "t": 1.05
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      129.87,
+      32.75
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 1.35,
+     "t1": 4.62,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      128.5,
+      26.0
+     ],
+     "text": "FIRST USE IN WAR SINCE 1945",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-what",
+   "type": "city",
+   "start": 381.873,
+   "end": 384.888,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 15.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 15.0
+    },
+    {
+     "t": 3.01,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 9.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": -2.0
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.98427,
+      24.79002
+     ],
+     "text": "WHAT HAS IT DESTROYED?",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c5-card",
+   "type": "chapter",
+   "start": 384.888,
+   "end": 388.288,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 05",
+   "title": "One warhead, ring by ring"
+  },
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 388.288,
+   "end": 398.424,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 3.4
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 3.4
+    },
+    {
+     "t": 5.07,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.8
+    },
+    {
+     "t": 10.14,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 2.3
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": -1.4
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.00603,
+      24.77398
+     ],
+     "text": "ABOUT 280 M ACROSS",
+     "color": "#FFFFFF",
+     "t": 0.9
+    },
+    {
+     "at": [
+      121.01197,
+      24.76948
+     ],
+     "text": "SMALLER THAN HIROSHIMA",
+     "color": "#FFD23F",
+     "t": 4.04
+    }
+   ],
+   "flashT": -1.4
+  },
+  {
+   "id": "c5-p20",
+   "type": "city",
+   "start": 398.424,
+   "end": 406.304,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 1.7
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.7
+    },
+    {
+     "t": 7.88,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 2.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": 0.49
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.00455,
+      24.76858
+     ],
+     "text": "REINFORCED CONCRETE DESTROYED",
+     "color": "#FF7A1A",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "c5-p5",
+   "type": "city",
+   "start": 406.304,
+   "end": 415.921,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 2.5
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 2.5
+    },
+    {
+     "t": 4.81,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 9.62,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": -2.0
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": 0.83
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99119,
+      24.78371
+     ],
+     "text": "MOST HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 4.77
+    },
+    {
+     "at": [
+      121.02384,
+      24.75849
+     ],
+     "text": "NEARLY 6 SQUARE KM",
+     "color": "#FF3B3B",
+     "t": 6.99
+    }
+   ]
+  },
+  {
+   "id": "c5-tsmc",
+   "type": "city",
+   "start": 415.921,
+   "end": 426.601,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.013,
+     24.773
+    ],
+    "widthKm": 4.5
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 4.5
+    },
+    {
+     "t": 5.34,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 2.6
+    },
+    {
+     "t": 10.68,
+     "center": [
+      121.006,
+      24.768
+     ],
+     "widthKm": 3.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": -2.0
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "t": 6.35
+    }
+   ],
+   "lines": [],
+   "labels": [
+    {
+     "at": [
+      121.01399,
+      24.77462
+     ],
+     "text": "TSMC HQ: ABOUT 400 M",
+     "color": "#3ED6C8",
+     "t": 1.27
+    },
+    {
+     "at": [
+      121.00053,
+      24.76175
+     ],
+     "text": "FAB 20: ABOUT 1 KM",
+     "color": "#3ED6C8",
+     "t": 6.35
+    },
+    {
+     "at": [
+      121.00207,
+      24.77695
+     ],
+     "text": "INSIDE THE 5 PSI RING",
+     "color": "#FF3B3B",
+     "t": 4.49
+    }
+   ]
+  },
+  {
+   "id": "c5-plant",
+   "type": "city",
+   "start": 426.601,
+   "end": 437.449,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.003,
+     24.764
+    ],
+    "widthKm": 2.4
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.003,
+      24.764
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 5.42,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 3.0
+    },
+    {
+     "t": 10.85,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 4.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.003,
+      24.76175
+     ],
+     "text": "A CHIP PLANT IS NOT A HOUSE",
+     "color": "#FFFFFF",
+     "t": 0.73
+    },
+    {
+     "at": [
+      121.00109,
+      24.77921
+     ],
+     "text": "CLEAN ROOMS: NOT KNOWN",
+     "color": "#FFFFFF",
+     "t": 4.33
+    },
+    {
+     "at": [
+      121.0179,
+      24.7756
+     ],
+     "text": "ASSUMED: NO RESTART FOR YEARS",
+     "color": "#FF3B3B",
+     "t": 6.79
+    }
+   ]
+  },
+  {
+   "id": "c5-campus",
+   "type": "city",
+   "start": 437.449,
+   "end": 450.986,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 4.5
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 4.5
+    },
+    {
+     "t": 6.77,
+     "center": [
+      120.99,
+      24.778
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 13.54,
+     "center": [
+      121.005,
+      24.775
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99317,
+      24.78011
+     ],
+     "text": "OTHER COMPANIES ARE CLOSE",
+     "color": "#FFFFFF",
+     "t": 1.54
+    },
+    {
+     "at": [
+      121.02384,
+      24.76299
+     ],
+     "text": "NOT LISTED AS DESTROYED",
+     "color": "#FFD23F",
+     "t": 5.34
+    },
+    {
+     "at": [
+      120.99515,
+      24.75759
+     ],
+     "text": "PARK SPREADS OVER SEVERAL CAMPUSES",
+     "color": "#3ED6C8",
+     "t": 8.76
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 450.986,
+   "end": 460.322,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 6.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 4.67,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 9.34,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 17.5
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    },
+    {
+     "km": 1.476,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "angle": 140,
+     "t": 1.86
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": 5.88
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.98723,
+      24.78641
+     ],
+     "text": "EXPOSED SKIN BURNS: 1.5 KM",
+     "color": "#F2B01E",
+     "t": 2.46
+    },
+    {
+     "at": [
+      121.04363,
+      24.74317
+     ],
+     "text": "GLASS SHATTERS: 3.7 KM",
+     "color": "#FFD23F",
+     "t": 6.18
+    }
+   ]
+  },
+  {
+   "id": "c5-homes",
+   "type": "city",
+   "start": 460.322,
+   "end": 469.826,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.0,
+     24.775
+    ],
+    "widthKm": 10.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.0,
+      24.775
+     ],
+     "widthKm": 10.0
+    },
+    {
+     "t": 9.5,
+     "center": [
+      120.995,
+      24.785
+     ],
+     "widthKm": 7.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    },
+    {
+     "km": 1.476,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "angle": 140,
+     "t": -2.0
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.9902,
+      24.78101
+     ],
+     "text": "HOMES AND STREETS INSIDE",
+     "color": "#FFFFFF",
+     "t": 0.09
+    },
+    {
+     "at": [
+      121.02582,
+      24.76029
+     ],
+     "text": "BURNS AND FLYING GLASS",
+     "color": "#F2B01E",
+     "t": 4.37
+    },
+    {
+     "at": [
+      120.99713,
+      24.75398
+     ],
+     "text": "PEOPLE WHO NEVER MADE A CHIP",
+     "color": "#FFD23F",
+     "t": 6.79
+    }
+   ]
+  },
+  {
+   "id": "c5-centre",
+   "type": "city",
+   "start": 469.826,
+   "end": 478.715,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 11.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 11.0
+    },
+    {
+     "t": 8.89,
+     "center": [
+      120.99,
+      24.792
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    },
+    {
+     "km": 1.476,
+     "label": "BURNS",
+     "color": "#F2B01E",
+     "angle": 140,
+     "t": -2.0
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      120.969,
+      24.807
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 12,
+     "t": 2.18
+    }
+   ],
+   "lines": [],
+   "labels": [
+    {
+     "at": [
+      120.9591,
+      24.81331
+     ],
+     "text": "HSINCHU CENTRE: ABOUT 5.5 KM",
+     "color": "#3ED6C8",
+     "t": 2.18
+    },
+    {
+     "at": [
+      121.03472,
+      24.74677
+     ],
+     "text": "BEYOND THE WINDOW RING",
+     "color": "#FFD23F",
+     "t": 6.4
+    },
+    {
+     "at": [
+      120.97437,
+      24.74317
+     ],
+     "text": "NOT A FLATTENED CITY",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c5-split",
+   "type": "split",
+   "start": 478.715,
+   "end": 482.617,
+   "tag": "SIMULATION",
+   "left": {
+    "title": "AIR BURST",
+    "sub": "used here: little local fallout",
+    "color": "#FF3B3B",
+    "kind": "airburst"
+   },
+   "right": {
+    "title": "GROUND BURST",
+    "sub": "far more fallout: not used",
+    "color": "#8FA0B5",
+    "kind": "groundburst"
+   }
+  },
+  {
+   "id": "c5-wind",
+   "type": "region",
+   "start": 482.617,
+   "end": 489.831,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.4,
+     24.6
+    ],
+    "widthKm": 480
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.4,
+      24.6
+     ],
+     "widthKm": 480
+    },
+    {
+     "t": 7.21,
+     "center": [
+      120.5,
+      24.5
+     ],
+     "widthKm": 320
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.9,
+      25.55
+     ],
+     "to": [
+      121.2,
+      24.95
+     ],
+     "color": "#FFFFFF",
+     "dashed": false,
+     "t0": 2.07,
+     "t1": 3.47,
+     "width": 5
+    },
+    {
+     "from": [
+      120.8,
+      24.62
+     ],
+     "to": [
+      119.9,
+      23.95
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 5.11,
+     "t1": 6.51,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.55,
+      25.55
+     ],
+     "text": "WINTER WIND: FROM THE NORTH-EAST",
+     "color": "#FFFFFF",
+     "t": 3.49
+    },
+    {
+     "at": [
+      119.7,
+      23.9
+     ],
+     "text": "TOWARD THE STRAIT",
+     "color": "#FFFFFF",
+     "t": 5.71
+    }
+   ]
+  },
+  {
+   "id": "c5-notoll",
+   "type": "city",
+   "start": 489.831,
+   "end": 495.275,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 9.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 5.44,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": -2.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.97932,
+      24.79272
+     ],
+     "text": "NO DEATH TOLL GIVEN",
+     "color": "#FFD23F",
+     "t": 0.56
+    },
+    {
+     "at": [
+      121.03373,
+      24.75038
+     ],
+     "text": "NO PUBLISHED STUDY OF THIS STRIKE",
+     "color": "#FFFFFF",
+     "t": 2.92
+    }
+   ]
+  },
+  {
+   "id": "c5-pull",
+   "type": "region",
+   "start": 495.275,
+   "end": 506.936,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 260
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 260
+    },
+    {
+     "t": 5.83,
+     "center": [
+      120.85,
+      24.0
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 11.66,
+     "center": [
+      120.7,
+      23.7
+     ],
+     "widthKm": 660
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "STRUCK (SIM)",
+     "color": "#FF3B3B"
+    },
+    {
+     "text": "UNTOUCHED BY THE BLAST",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      120.61,
+      24.21
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "label": "TAICHUNG: 75 KM",
+     "t": 2.0
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "label": "TAINAN: 200 KM",
+     "t": 5.34
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      120.61,
+      24.21
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 2.0,
+     "t1": 3.19,
+     "width": 3
+    },
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      120.27,
+      23.1
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 5.34,
+     "t1": 6.74,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.7,
+      23.4
+     ],
+     "text": "3 AND 5 NANOMETRE CHIPS",
+     "color": "#3ED6C8",
+     "t": 7.28
+    }
+   ]
+  },
+  {
+   "id": "c5-kaoh",
+   "type": "region",
+   "start": 506.936,
+   "end": 512.843,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.6,
+     23.1
+    ],
+    "widthKm": 420
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.6,
+      23.1
+     ],
+     "widthKm": 420
+    },
+    {
+     "t": 5.91,
+     "center": [
+      120.7,
+      23.5
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "STRUCK (SIM)",
+     "color": "#FF3B3B"
+    },
+    {
+     "text": "UNTOUCHED BY THE BLAST",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "label": "TAINAN"
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 12,
+     "label": "KAOHSIUNG: 240 KM",
+     "t": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      120.31,
+      22.72
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 2.0,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.3,
+      22.6
+     ],
+     "text": "ITS 2 NM LINES STILL STAND",
+     "color": "#3ED6C8",
+     "t": 2.17
+    }
+   ]
+  },
+  {
+   "id": "c5-abroad",
+   "type": "globe",
+   "start": 512.843,
+   "end": 522.855,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 34,
+     "lon": 135,
+     "scale": 900
+    },
+    {
+     "t": 3.34,
+     "lat": 36,
+     "lon": 150,
+     "scale": 620
+    },
+    {
+     "t": 6.67,
+     "lat": 35,
+     "lon": -150,
+     "scale": 460
+    },
+    {
+     "t": 10.01,
+     "lat": 35,
+     "lon": -125,
+     "scale": 600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "392",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "TSMC fab list, 2026",
+   "markers": [
+    {
+     "at": [
+      130.75,
+      32.88
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "JAPAN: PRODUCING, OLDER CHIPS",
+     "t": 2.97
+    },
+    {
+     "at": [
+      -112.07,
+      33.45
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "ARIZONA: PRODUCING",
+     "t": 3.73
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ],
+     "t0": 3.23,
+     "t1": 9.51,
+     "color": "#6EA8FF",
+     "width": 3,
+     "loft": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c5-samsung",
+   "type": "region",
+   "start": 522.855,
+   "end": 528.461,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     124.5,
+     31.2
+    ],
+    "widthKm": 3300
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      124.5,
+      31.2
+     ],
+     "widthKm": 3300
+    },
+    {
+     "t": 5.61,
+     "center": [
+      125.5,
+      31.6
+     ],
+     "widthKm": 2800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "410",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "source": "TrendForce; SIA",
+   "cities": [
+    {
+     "at": [
+      127.05,
+      37.21
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "SAMSUNG: ADVANCED LINES"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    },
+    {
+     "at": [
+      130.75,
+      32.88
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "KUMAMOTO"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      127.05,
+      37.21
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 3.34,
+     "t1": 4.63,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.0,
+      29.0
+     ],
+     "text": "THE BLAST TOUCHES NONE OF THESE",
+     "color": "#FFD23F",
+     "t": 4.0
+    }
+   ]
+  },
+  {
+   "id": "c5-why",
+   "type": "city",
+   "start": 528.461,
+   "end": 532.138,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 8.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 3.68,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    },
+    {
+     "km": 3.666,
+     "label": "WINDOWS",
+     "color": "#FFD23F",
+     "angle": 225,
+     "t": -2.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.97932,
+      24.79182
+     ],
+     "text": "SO WHY WOULD THE WORLD RUN SHORT?",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c6-card",
+   "type": "chapter",
+   "start": 532.138,
+   "end": 535.538,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 06",
+   "title": "The day after"
+  },
+  {
+   "id": "c6-war",
+   "type": "region",
+   "start": 535.538,
+   "end": 542.986,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 560
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 560
+    },
+    {
+     "t": 7.45,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "ONE WARHEAD"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       123.45171,
+       23.75
+      ],
+      [
+       123.42029,
+       24.11642
+      ],
+      [
+       123.32682,
+       24.47382
+      ],
+      [
+       123.17359,
+       24.8134
+      ],
+      [
+       122.96438,
+       25.12679
+      ],
+      [
+       122.70433,
+       25.40629
+      ],
+      [
+       122.39986,
+       25.64499
+      ],
+      [
+       122.05845,
+       25.83704
+      ],
+      [
+       121.68852,
+       25.9777
+      ],
+      [
+       121.29918,
+       26.0635
+      ],
+      [
+       120.9,
+       26.09234
+      ],
+      [
+       120.50082,
+       26.0635
+      ],
+      [
+       120.11148,
+       25.9777
+      ],
+      [
+       119.74155,
+       25.83704
+      ],
+      [
+       119.40014,
+       25.64499
+      ],
+      [
+       119.09567,
+       25.40629
+      ],
+      [
+       118.83562,
+       25.12679
+      ],
+      [
+       118.62641,
+       24.8134
+      ],
+      [
+       118.47318,
+       24.47382
+      ],
+      [
+       118.37971,
+       24.11642
+      ],
+      [
+       118.34829,
+       23.75
+      ],
+      [
+       118.37971,
+       23.38358
+      ],
+      [
+       118.47318,
+       23.02618
+      ],
+      [
+       118.62641,
+       22.6866
+      ],
+      [
+       118.83562,
+       22.37321
+      ],
+      [
+       119.09567,
+       22.09371
+      ],
+      [
+       119.40014,
+       21.85501
+      ],
+      [
+       119.74155,
+       21.66296
+      ],
+      [
+       120.11148,
+       21.5223
+      ],
+      [
+       120.50082,
+       21.4365
+      ],
+      [
+       120.9,
+       21.40766
+      ],
+      [
+       121.29918,
+       21.4365
+      ],
+      [
+       121.68852,
+       21.5223
+      ],
+      [
+       122.05845,
+       21.66296
+      ],
+      [
+       122.39986,
+       21.85501
+      ],
+      [
+       122.70433,
+       22.09371
+      ],
+      [
+       122.96438,
+       22.37321
+      ],
+      [
+       123.17359,
+       22.6866
+      ],
+      [
+       123.32682,
+       23.02618
+      ],
+      [
+       123.42029,
+       23.38358
+      ]
+     ],
+     "color": "#F2B01E",
+     "t": 5.51,
+     "fillOpacity": 0.09,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.0,
+      21.0
+     ],
+     "text": "THE WAR DECIDES",
+     "color": "#FF3B3B",
+     "t": 5.51
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.0,
+       22.5
+      ],
+      [
+       119.4,
+       23.4
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 7.45,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    },
+    {
+     "path": [
+      [
+       122.0,
+       27.0
+      ],
+      [
+       122.3,
+       25.9
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 7.45,
+     "kind": "pla",
+     "size": 11,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c6-day1",
+   "type": "region",
+   "start": 542.986,
+   "end": 550.758,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 620
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 620
+    },
+    {
+     "t": 7.77,
+     "center": [
+      120.6,
+      23.4
+     ],
+     "widthKm": 420
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "DAY 1",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "PARK HIT"
+    },
+    {
+     "at": [
+      120.61,
+      24.21
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "TAICHUNG: CHECKS",
+     "t": 2.68
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "TAINAN: CHECKS",
+     "t": 4.22
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "KAOHSIUNG: CHECKS",
+     "t": 4.92
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.6,
+      23.0
+     ],
+     "text": "PROTECT STAFF",
+     "color": "#FFFFFF",
+     "t": 6.02
+    },
+    {
+     "at": [
+      118.8,
+      23.6
+     ],
+     "text": "ASSUMED: PLANTS STOP",
+     "color": "#FFFFFF",
+     "t": 2.24
+    }
+   ]
+  },
+  {
+   "id": "c6-seventy",
+   "type": "number",
+   "start": 550.758,
+   "end": 554.558,
+   "tag": "REAL HISTORY",
+   "value": "OVER 70%",
+   "label": "OF TSMC TOOLS BACK IN 10 HOURS",
+   "sub": "after the April 2024 earthquake",
+   "color": "#3ED6C8",
+   "source": "Focus Taiwan; The Register, 2024"
+  },
+  {
+   "id": "c6-quake",
+   "type": "city",
+   "start": 554.558,
+   "end": 559.602,
+   "tag": "REAL HISTORY",
+   "city": "hsinchu",
+   "gz": [
+    121.013,
+    24.773
+   ],
+   "view": {
+    "center": [
+     121.013,
+     24.773
+    ],
+    "widthKm": 7.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 7.0
+    },
+    {
+     "t": 5.04,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 3.6
+    }
+   ],
+   "rings": [],
+   "clock": "APRIL 2024",
+   "clockLabel": "EARTHQUAKE",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.00509,
+      24.77841
+     ],
+     "text": "TSMC, HSINCHU",
+     "color": "#3ED6C8",
+     "t": 0.6
+    },
+    {
+     "at": [
+      121.01993,
+      24.76759
+     ],
+     "text": "WITHIN TEN HOURS",
+     "color": "#FFD23F",
+     "t": 3.54
+    }
+   ]
+  },
+  {
+   "id": "c6-intact",
+   "type": "region",
+   "start": 559.602,
+   "end": 563.466,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     121.0,
+     24.2
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.0,
+      24.2
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 3.86,
+     "center": [
+      120.9,
+      24.0
+     ],
+     "widthKm": 300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "DAY 1",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "THIS TIME: A NUCLEAR BURST"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.9,
+      23.6
+     ],
+     "text": "IN 2024, POWER AND TOOLS WERE INTACT",
+     "color": "#FFD23F",
+     "t": 1.09
+    }
+   ]
+  },
+  {
+   "id": "c6-lanes",
+   "type": "region",
+   "start": 563.466,
+   "end": 566.074,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 1700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 2.61,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "WEEK 1",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "ships": [
+    {
+     "path": [
+      [
+       121.0,
+       21.6
+      ],
+      [
+       129.0,
+       16.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 3.61,
+     "kind": "cargo",
+     "size": 14
+    },
+    {
+     "path": [
+      [
+       122.6,
+       24.3
+      ],
+      [
+       131.0,
+       23.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 3.61,
+     "kind": "cargo",
+     "size": 14
+    },
+    {
+     "path": [
+      [
+       122.2,
+       26.0
+      ],
+      [
+       128.5,
+       31.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 3.61,
+     "kind": "cargo",
+     "size": 14
+    },
+    {
+     "path": [
+      [
+       119.0,
+       21.5
+      ],
+      [
+       112.0,
+       17.5
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 3.61,
+     "kind": "cargo",
+     "size": 14
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      122.0,
+      19.0
+     ],
+     "text": "SHIPPING LANES EMPTY",
+     "color": "#FFD23F",
+     "t": 0.98
+    }
+   ]
+  },
+  {
+   "id": "c6-cargo",
+   "type": "region",
+   "start": 566.074,
+   "end": 571.81,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 1200
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1200
+    },
+    {
+     "t": 5.74,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 640
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "WEEK 1",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "zones": [
+    {
+     "points": [
+      [
+       123.64799,
+       23.75
+      ],
+      [
+       123.61416,
+       24.14461
+      ],
+      [
+       123.5135,
+       24.5295
+      ],
+      [
+       123.34848,
+       24.8952
+      ],
+      [
+       123.12317,
+       25.2327
+      ],
+      [
+       122.84313,
+       25.53369
+      ],
+      [
+       122.51523,
+       25.79076
+      ],
+      [
+       122.14756,
+       25.99758
+      ],
+      [
+       121.74918,
+       26.14906
+      ],
+      [
+       121.32988,
+       26.24147
+      ],
+      [
+       120.9,
+       26.27252
+      ],
+      [
+       120.47012,
+       26.24147
+      ],
+      [
+       120.05082,
+       26.14906
+      ],
+      [
+       119.65244,
+       25.99758
+      ],
+      [
+       119.28477,
+       25.79076
+      ],
+      [
+       118.95687,
+       25.53369
+      ],
+      [
+       118.67683,
+       25.2327
+      ],
+      [
+       118.45152,
+       24.8952
+      ],
+      [
+       118.2865,
+       24.5295
+      ],
+      [
+       118.18584,
+       24.14461
+      ],
+      [
+       118.15201,
+       23.75
+      ],
+      [
+       118.18584,
+       23.35539
+      ],
+      [
+       118.2865,
+       22.9705
+      ],
+      [
+       118.45152,
+       22.6048
+      ],
+      [
+       118.67683,
+       22.2673
+      ],
+      [
+       118.95687,
+       21.96631
+      ],
+      [
+       119.28477,
+       21.70924
+      ],
+      [
+       119.65244,
+       21.50242
+      ],
+      [
+       120.05082,
+       21.35094
+      ],
+      [
+       120.47012,
+       21.25853
+      ],
+      [
+       120.9,
+       21.22748
+      ],
+      [
+       121.32988,
+       21.25853
+      ],
+      [
+       121.74918,
+       21.35094
+      ],
+      [
+       122.14756,
+       21.50242
+      ],
+      [
+       122.51523,
+       21.70924
+      ],
+      [
+       122.84313,
+       21.96631
+      ],
+      [
+       123.12317,
+       22.2673
+      ],
+      [
+       123.34848,
+       22.6048
+      ],
+      [
+       123.5135,
+       22.9705
+      ],
+      [
+       123.61416,
+       23.35539
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.09,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      124.0,
+      25.6
+     ],
+     "text": "CARGO FLIGHTS STAY AWAY",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      117.8,
+      22.8
+     ],
+     "text": "CHIP EXPORTS HALT",
+     "color": "#FFD23F",
+     "t": 2.16
+    },
+    {
+     "at": [
+      123.8,
+      22.0
+     ],
+     "text": "POWER RATIONED",
+     "color": "#FFD23F",
+     "t": 3.96
+    }
+   ]
+  },
+  {
+   "id": "c6-rundown",
+   "type": "region",
+   "start": 571.81,
+   "end": 575.827,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.6,
+     23.5
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.6,
+      23.5
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 4.02,
+     "center": [
+      120.5,
+      23.1
+     ],
+     "widthKm": 300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "WEEK 1",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      120.61,
+      24.21
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "TAICHUNG"
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "TAINAN"
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "KAOHSIUNG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.5,
+      23.2
+     ],
+     "text": "NEVER REACHED BY THE BLAST",
+     "color": "#FFFFFF",
+     "t": 0.66
+    },
+    {
+     "at": [
+      119.6,
+      23.5
+     ],
+     "text": "STILL RUNNING DOWN",
+     "color": "#FFD23F",
+     "t": 2.52
+    }
+   ]
+  },
+  {
+   "id": "c6-weeks",
+   "type": "globe",
+   "start": 575.827,
+   "end": 583.266,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 30,
+     "lon": 150,
+     "scale": 520
+    },
+    {
+     "t": 3.72,
+     "lat": 35,
+     "lon": -160,
+     "scale": 440
+    },
+    {
+     "t": 7.44,
+     "lat": 40,
+     "lon": -110,
+     "scale": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "WEEKS",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "BUYERS LIVE ON STOCK",
+     "t": 1.38
+    },
+    {
+     "at": [
+      -150.0,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "AI HARDWARE",
+     "t": 3.47
+    },
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "PHONES",
+     "t": 2.59
+    },
+    {
+     "at": [
+      -83.05,
+      42.33
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "CARS",
+     "t": 5.58
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -122.03,
+      37.32
+     ],
+     "t0": 0.5,
+     "t1": 6.44,
+     "color": "#8FA0B5",
+     "width": 2.5,
+     "loft": 0.25
+    }
+   ]
+  },
+  {
+   "id": "c6-medical",
+   "type": "globe",
+   "start": 583.266,
+   "end": 587.291,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 42,
+     "lon": -60,
+     "scale": 480
+    },
+    {
+     "t": 4.03,
+     "lat": 48,
+     "lon": 0,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "AdvaMed; US Commerce Department",
+   "markers": [
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MEDICAL DEVICE MAKERS",
+     "t": 0.56
+    },
+    {
+     "at": [
+      9.18,
+      48.78
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "COMPETE FOR WHAT IS LEFT",
+     "t": 2.04
+    }
+   ]
+  },
+  {
+   "id": "c6-noanswer",
+   "type": "region",
+   "start": 587.291,
+   "end": 590.79,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 3.5,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 1500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "WEEKS",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.0,
+      29.0
+     ],
+     "text": "NO PUBLISHED DAY-BY-DAY ANSWER",
+     "color": "#FFD23F",
+     "t": 0.44
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       126.0,
+       20.0
+      ],
+      [
+       130.0,
+       17.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.5,
+     "kind": "cargo",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "id": "c6-rand",
+   "type": "globe",
+   "start": 590.79,
+   "end": 597.86,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 36,
+     "lon": -100,
+     "scale": 480
+    },
+    {
+     "t": 3.54,
+     "lat": 34,
+     "lon": -118,
+     "scale": 720
+    },
+    {
+     "t": 7.07,
+     "lat": 35,
+     "lon": -80,
+     "scale": 520
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "RAND, 2023 tabletop exercise",
+   "markers": [
+    {
+     "at": [
+      -122.03,
+      37.32
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "RAND EXERCISE: SUPPLY NEARLY GONE",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -83.05,
+      42.33
+     ],
+     "kind": "dot",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "DAMAGE SEVERE",
+     "t": 5.08
+    },
+    {
+     "at": [
+      -77.04,
+      38.9
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "ALMOST IMMEDIATE",
+     "t": 5.57
+    }
+   ]
+  },
+  {
+   "id": "c6-reading",
+   "type": "number",
+   "start": 597.86,
+   "end": 601.66,
+   "tag": "SIMULATION",
+   "value": "DAYS TO WEEKS",
+   "label": "BEFORE SOME CHIPS RUN SHORT",
+   "sub": "our reading, not a published figure",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "c6-idle",
+   "type": "city",
+   "start": 601.66,
+   "end": 607.903,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 14.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 6.25,
+     "center": [
+      121.0,
+      24.77
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -1.15
+    }
+   ],
+   "clock": "MONTHS",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99119,
+      24.78551
+     ],
+     "text": "MONTHS ON",
+     "color": "#FFFFFF",
+     "t": 1.05
+    },
+    {
+     "at": [
+      121.02186,
+      24.75939
+     ],
+     "text": "IDLE PLANTS HARDER TO RESTART",
+     "color": "#FFD23F",
+     "t": 4.17
+    }
+   ]
+  },
+  {
+   "id": "c6-asml",
+   "type": "region",
+   "start": 607.903,
+   "end": 616.786,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     30.0,
+     48.0
+    ],
+    "widthKm": 6500
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      30.0,
+      48.0
+     ],
+     "widthKm": 6500
+    },
+    {
+     "t": 4.44,
+     "center": [
+      10.0,
+      50.5
+     ],
+     "widthKm": 2600
+    },
+    {
+     "t": 8.88,
+     "center": [
+      5.4,
+      51.41
+     ],
+     "widthKm": 1200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "528",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.2)"
+    }
+   ],
+   "source": "ASML; Taipei Times (Bloomberg), 2024",
+   "cities": [
+    {
+     "at": [
+      5.4,
+      51.41
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 12,
+     "label": "ASML, THE NETHERLANDS",
+     "t": 2.75
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      5.4,
+      51.41
+     ],
+     "to": [
+      60.0,
+      40.0
+     ],
+     "color": "#6EA8FF",
+     "dashed": true,
+     "t0": 6.37,
+     "t1": 8.37,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      8.0,
+      47.0
+     ],
+     "text": "MACHINES FOR THE MOST ADVANCED CHIPS",
+     "color": "#FFFFFF",
+     "t": 1.65
+    },
+    {
+     "at": [
+      14.0,
+      53.5
+     ],
+     "text": "NEED REGULAR SERVICING",
+     "color": "#FFD23F",
+     "t": 6.97
+    }
+   ]
+  },
+  {
+   "id": "c6-texas",
+   "type": "region",
+   "start": 616.786,
+   "end": 621.092,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -96.0,
+     36.0
+    ],
+    "widthKm": 4200
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -96.0,
+      36.0
+     ],
+     "widthKm": 4200
+    },
+    {
+     "t": 4.31,
+     "center": [
+      -97.5,
+      31.0
+     ],
+     "widthKm": 1600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.12)"
+    }
+   ],
+   "clock": "FEB 2021",
+   "clockLabel": "TEXAS",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      -97.74,
+      30.27
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "SAMSUNG PLANT, AUSTIN"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -97.74,
+      30.27
+     ],
+     "km": 220,
+     "color": "#FF7A1A",
+     "t": 1.24,
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -97.7,
+      34.0
+     ],
+     "text": "POWER AND WATER CUT",
+     "color": "#FF7A1A",
+     "t": 0.44
+    }
+   ],
+   "source": "Korea Herald; Korea Times, 2021"
+  },
+  {
+   "id": "c6-ninety",
+   "type": "number",
+   "start": 621.092,
+   "end": 624.892,
+   "tag": "REAL HISTORY",
+   "value": "ABOUT 90%",
+   "label": "BACK, SOME SIX WEEKS LATER",
+   "sub": "Samsung, Austin, 2021",
+   "color": "#3ED6C8",
+   "source": "Korea Herald; Korea Times, 2021"
+  },
+  {
+   "id": "c6-ninety-map",
+   "type": "region",
+   "start": 624.892,
+   "end": 627.636,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -97.5,
+     31.0
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -97.5,
+      31.0
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 2.74,
+     "center": [
+      -97.0,
+      32.0
+     ],
+     "widthKm": 1800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.12)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -97.74,
+      30.27
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "AUSTIN, TEXAS"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -97.7,
+      29.2
+     ],
+     "text": "WITH NO WAR AT ALL",
+     "color": "#FFD23F",
+     "t": 0.6
+    }
+   ],
+   "source": "Korea Herald; Korea Times, 2021"
+  },
+  {
+   "id": "c6-running",
+   "type": "globe",
+   "start": 627.636,
+   "end": 633.314,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 36,
+     "lon": -112,
+     "scale": 700
+    },
+    {
+     "t": 2.84,
+     "lat": 40,
+     "lon": -160,
+     "scale": 460
+    },
+    {
+     "t": 5.68,
+     "lat": 34,
+     "lon": 140,
+     "scale": 650
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "392",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -112.07,
+      33.45
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "ARIZONA: RUNNING",
+     "t": 0.2
+    },
+    {
+     "at": [
+      130.75,
+      32.88
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "JAPAN: RUNNING",
+     "t": 1.65
+    },
+    {
+     "at": [
+      -160.0,
+      50.0
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "CANNOT FILL THE GAP",
+     "t": 3.51
+    }
+   ]
+  },
+  {
+   "id": "c6-dresden",
+   "type": "region",
+   "start": 633.314,
+   "end": 637.308,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     10.0,
+     50.5
+    ],
+    "widthKm": 2000
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      10.0,
+      50.5
+     ],
+     "widthKm": 2000
+    },
+    {
+     "t": 3.99,
+     "center": [
+      13.74,
+      51.05
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.2)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      13.74,
+      51.05
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 12,
+     "label": "DRESDEN: NOT YET BUILT"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      11.0,
+      49.6
+     ],
+     "text": "STILL UNDER CONSTRUCTION",
+     "color": "#FFFFFF",
+     "t": 1.34
+    }
+   ]
+  },
+  {
+   "id": "c6-replace",
+   "type": "globe",
+   "start": 637.308,
+   "end": 641.13,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 30,
+     "lon": 118,
+     "scale": 900
+    },
+    {
+     "t": 1.91,
+     "lat": 38,
+     "lon": 170,
+     "scale": 440
+    },
+    {
+     "t": 3.82,
+     "lat": 38,
+     "lon": -100,
+     "scale": 540
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "REPLACING TAIWAN'S FOUNDRIES",
+     "t": 0.18
+    },
+    {
+     "at": [
+      -112.07,
+      33.45
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "ELSEWHERE",
+     "t": 2.32
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.0,
+      24.8
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ],
+     "t0": 0.5,
+     "t1": 3.32,
+     "color": "#3ED6C8",
+     "width": 3,
+     "loft": 0.3
+    }
+   ],
+   "source": "SIA and BCG, 2021"
+  },
+  {
+   "id": "c6-350",
+   "type": "number",
+   "start": 641.13,
+   "end": 644.93,
+   "tag": "REAL DATA",
+   "value": "$350 BILLION",
+   "label": "AND 3+ YEARS TO REPLACE TAIWAN'S PLANTS",
+   "sub": "one industry study, 2021",
+   "color": "#FFD23F",
+   "countTo": 350,
+   "prefix": "$",
+   "suffix": " BILLION",
+   "source": "SIA and BCG, 2021"
+  },
+  {
+   "id": "c6-study",
+   "type": "globe",
+   "start": 644.93,
+   "end": 650.004,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 32,
+     "lon": -100,
+     "scale": 650
+    },
+    {
+     "t": 5.08,
+     "lat": 40,
+     "lon": 0,
+     "scale": 480
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -112.07,
+      33.45
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "ONE INDUSTRY STUDY, 2021",
+     "t": 1.02
+    }
+   ],
+   "source": "SIA and BCG, 2021"
+  },
+  {
+   "id": "c6-wholewar",
+   "type": "region",
+   "start": 650.004,
+   "end": 654.135,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     135.0,
+     32.0
+    ],
+    "widthKm": 7000
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      135.0,
+      32.0
+     ],
+     "widthKm": 7000
+    },
+    {
+     "t": 4.13,
+     "center": [
+      128.0,
+      28.0
+     ],
+     "widthKm": 4200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.12)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    },
+    {
+     "text": "UNITED STATES",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bloomberg Economics, February 2026",
+   "labels": [
+    {
+     "at": [
+      135.0,
+      34.0
+     ],
+     "text": "A WHOLE WAR, NOT THIS STRIKE",
+     "color": "#FFD23F",
+     "t": 0.57
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       150.0,
+       20.0
+      ],
+      [
+       132.0,
+       21.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.13,
+     "kind": "us",
+     "size": 14,
+     "color": "#6EA8FF"
+    },
+    {
+     "path": [
+      [
+       117.0,
+       20.0
+      ],
+      [
+       122.0,
+       19.0
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.13,
+     "kind": "pla",
+     "size": 14,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c6-10t",
+   "type": "number",
+   "start": 654.135,
+   "end": 657.935,
+   "tag": "REAL DATA",
+   "value": "$10.6 TRILLION",
+   "label": "FIRST-YEAR COST OF A US-CHINA WAR",
+   "sub": "one estimate, a whole war",
+   "color": "#FFD23F",
+   "countTo": 10.6,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " TRILLION",
+   "source": "Bloomberg Economics, February 2026"
+  },
+  {
+   "id": "c6-10t-map",
+   "type": "globe",
+   "start": 657.935,
+   "end": 660.685,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -21.65,
+    "lon": -112.86
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 35,
+     "lon": 150,
+     "scale": 440
+    },
+    {
+     "t": 2.75,
+     "lat": 30,
+     "lon": 121,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      121.0,
+      24.8
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "NOT THE COST OF ONE STRIKE",
+     "t": 1.0
+    }
+   ],
+   "source": "Bloomberg Economics, February 2026"
+  },
+  {
+   "id": "c6-unknown",
+   "type": "region",
+   "start": 660.685,
+   "end": 668.173,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 560
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 560
+    },
+    {
+     "t": 7.49,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 950
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "MONTHS",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "zones": [
+    {
+     "points": [
+      [
+       123.45171,
+       23.75
+      ],
+      [
+       123.42029,
+       24.11642
+      ],
+      [
+       123.32682,
+       24.47382
+      ],
+      [
+       123.17359,
+       24.8134
+      ],
+      [
+       122.96438,
+       25.12679
+      ],
+      [
+       122.70433,
+       25.40629
+      ],
+      [
+       122.39986,
+       25.64499
+      ],
+      [
+       122.05845,
+       25.83704
+      ],
+      [
+       121.68852,
+       25.9777
+      ],
+      [
+       121.29918,
+       26.0635
+      ],
+      [
+       120.9,
+       26.09234
+      ],
+      [
+       120.50082,
+       26.0635
+      ],
+      [
+       120.11148,
+       25.9777
+      ],
+      [
+       119.74155,
+       25.83704
+      ],
+      [
+       119.40014,
+       25.64499
+      ],
+      [
+       119.09567,
+       25.40629
+      ],
+      [
+       118.83562,
+       25.12679
+      ],
+      [
+       118.62641,
+       24.8134
+      ],
+      [
+       118.47318,
+       24.47382
+      ],
+      [
+       118.37971,
+       24.11642
+      ],
+      [
+       118.34829,
+       23.75
+      ],
+      [
+       118.37971,
+       23.38358
+      ],
+      [
+       118.47318,
+       23.02618
+      ],
+      [
+       118.62641,
+       22.6866
+      ],
+      [
+       118.83562,
+       22.37321
+      ],
+      [
+       119.09567,
+       22.09371
+      ],
+      [
+       119.40014,
+       21.85501
+      ],
+      [
+       119.74155,
+       21.66296
+      ],
+      [
+       120.11148,
+       21.5223
+      ],
+      [
+       120.50082,
+       21.4365
+      ],
+      [
+       120.9,
+       21.40766
+      ],
+      [
+       121.29918,
+       21.4365
+      ],
+      [
+       121.68852,
+       21.5223
+      ],
+      [
+       122.05845,
+       21.66296
+      ],
+      [
+       122.39986,
+       21.85501
+      ],
+      [
+       122.70433,
+       22.09371
+      ],
+      [
+       122.96438,
+       22.37321
+      ],
+      [
+       123.17359,
+       22.6866
+      ],
+      [
+       123.32682,
+       23.02618
+      ],
+      [
+       123.42029,
+       23.38358
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.09,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      123.8,
+      25.2
+     ],
+     "text": "HOW MANY DIE: UNKNOWN",
+     "color": "#FFFFFF",
+     "t": 1.03
+    },
+    {
+     "at": [
+      117.9,
+      23.4
+     ],
+     "text": "HOW LONG: UNKNOWN",
+     "color": "#FFFFFF",
+     "t": 2.33
+    },
+    {
+     "at": [
+      123.8,
+      22.0
+     ],
+     "text": "HOW IT ENDS: UNKNOWN",
+     "color": "#FFD23F",
+     "t": 5.07
+    }
+   ]
+  },
+  {
+   "id": "c6-south",
+   "type": "region",
+   "start": 668.173,
+   "end": 675.819,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     23.75
+    ],
+    "widthKm": 820
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      23.75
+     ],
+     "widthKm": 820
+    },
+    {
+     "t": 7.65,
+     "center": [
+      120.45,
+      23.0
+     ],
+     "widthKm": 360
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "MONTHS",
+   "clockLabel": "SIMULATION",
+   "clockRate": 0,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU PARK"
+    },
+    {
+     "at": [
+      120.27,
+      23.1
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "label": "TAINAN: STANDING",
+     "t": 1.12
+    },
+    {
+     "at": [
+      120.31,
+      22.72
+     ],
+     "kind": "dot",
+     "color": "#3ED6C8",
+     "size": 11,
+     "label": "KAOHSIUNG: STANDING",
+     "t": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      120.31,
+      22.72
+     ],
+     "to": [
+      117.5,
+      21.0
+     ],
+     "color": "#8FA0B5",
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 1.6,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      119.2,
+      22.3
+     ],
+     "text": "NO PLANES, NO SHIPS",
+     "color": "#FFD23F",
+     "t": 3.52
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "endslate",
+   "start": 675.819,
+   "end": 691.8,
+   "tag": "",
+   "title": "Is it nuclear?",
+   "line": "The missiles nobody can tell apart."
+  }
+ ]
+}
