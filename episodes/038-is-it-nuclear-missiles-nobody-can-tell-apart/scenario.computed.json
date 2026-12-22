@@ -1,0 +1,98 @@
+{
+ "slug": "038-is-it-nuclear-missiles-nobody-can-tell-apart",
+ "title": "Is it nuclear? The missiles nobody can tell apart",
+ "t0_utc": "2028-01-18T04:30:00+00:00",
+ "sun": {
+  "lat": -20.73,
+  "lon": 115.1
+ },
+ "totals": {
+  "strikes": 2,
+  "warheads": 1,
+  "yield_mt": 0.01,
+  "first_impact_min": 4.2,
+  "last_impact_min": 4.2
+ },
+ "strikes": [
+  {
+   "id": "kinzhal-conventional",
+   "launch_name": "MiG-31K over the Kaliningrad region (location simulated)",
+   "launch_lat": 54.7,
+   "launch_lon": 20.6,
+   "target_name": "Lask air base, central Poland",
+   "target_lat": 51.5517,
+   "target_lon": 19.1792,
+   "weapon": "Kh-47M2 Kinzhal (conventional)",
+   "weapon_class": "srbm",
+   "yield_kt": 0,
+   "burst": "conventional",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "Ending one. ALTERNATIVE to kinzhal-nuclear: the same single missile and track, never both. Warhead section about 480 kg (A2); conventional use is the only combat use known (A4, B7). No engine blast rings.",
+   "distance_km": 362.7,
+   "bearing_deg": 195.7,
+   "flight_min": 4.2,
+   "launch_min": 0,
+   "impact_min": 4.2,
+   "effects": null,
+   "area_psi5_km2": null
+  },
+  {
+   "id": "kinzhal-nuclear",
+   "launch_name": "MiG-31K over the Kaliningrad region (location simulated)",
+   "launch_lat": 54.7,
+   "launch_lon": 20.6,
+   "target_name": "Lask air base, central Poland",
+   "target_lat": 51.5517,
+   "target_lon": 19.1792,
+   "weapon": "Kh-47M2 Kinzhal (nuclear, assumed)",
+   "weapon_class": "srbm",
+   "yield_kt": 10,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "Ending two, the hero strike. ALTERNATIVE to kinzhal-conventional. 10 kt is our assumption, inside the 5 to 50 kt Kinzhal estimates (A7) and the 10 to 100 kt FAS Iskander range (A6). Airburst. Can carry, never carries (A4).",
+   "distance_km": 362.7,
+   "bearing_deg": 195.7,
+   "flight_min": 4.2,
+   "launch_min": 0,
+   "impact_min": 4.2,
+   "effects": {
+    "yield_kt": 10,
+    "burst": "air",
+    "fireball_km": 0.153,
+    "psi20_km": 0.297,
+    "psi5_km": 1.459,
+    "psi1_km": 3.949,
+    "thermal3_km": 1.617,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 6.7
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kinzhal range after release about 460 to 500 km; dual-capable",
+   "url": "https://www.csis.org/analysis/strengthening-russias-nuclear-forces-arctic-case-kinzhal-missile",
+   "publisher": "CSIS",
+   "date": "2021-09-14"
+  },
+  {
+   "claim": "Kinzhal carriers moved to Chkalovsk, Kaliningrad",
+   "url": "https://www.aljazeera.com/news/2022/8/18/russia-says-it-moved-hypersonic-missiles-to-kaliningrad-region",
+   "publisher": "Al Jazeera",
+   "date": "2022-08-18"
+  },
+  {
+   "claim": "Lask air base location",
+   "url": "https://en.wikipedia.org/wiki/%C5%81ask_Air_Base",
+   "publisher": "Wikipedia"
+  },
+  {
+   "claim": "Blast scaling",
+   "url": "https://nuclearsecrecy.com/nukemap/",
+   "publisher": "NUKEMAP, Alex Wellerstein"
+  }
+ ],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}

@@ -1,0 +1,167 @@
+# Episode 038 research: Is it nuclear? The missiles nobody can tell apart
+
+Compiled 2026-12-22. Every claim the script uses is listed with its sources. Two reputable, independent sources per fact is the rule; single-source items and our own inferences are marked and must be softened in the script or cut. Claims are rounded for speech. Distances marked "our calculation" are great-circle distances from the listed coordinates.
+
+**Framing check, read first.** As of 2026-12-22 we found NO nuclear use and NO Russian missile strike aimed at a NATO base. The scenario stays a what-if. But the place is hot, and several things from the last 60 days change how it must be framed:
+
+- 2026-11-20: two Russian missiles and a suspected drone came down in south-eastern Poland during a large strike on Ukraine; one missile was a Kh-101 cruise missile (A32).
+- 2026-12-02 to 2026-12-04: Poland asked NATO to consider shooting down Russian missiles over Ukraine; NATO said there was no consensus; the Kremlin warned of symmetrical action (A32).
+- 2026-12-10: Putin said Russia would strengthen Kaliningrad's defence and boasted of its nuclear stockpile (A33).
+- 2026-12-11: a commentator in Russia's government newspaper claimed nuclear warheads for Iskander are now in Kaliningrad. UNVERIFIED, no official Russian confirmation. Poland's foreign minister said the same day that Russia stores tactical nuclear weapons there (A34). Do not state the claim as fact.
+- 2026-11-24 to 2026-11-25: Ukraine struck Savasleyka, a base for Kinzhal carriers; reported aircraft losses are not independently verified (A35).
+
+Upcoming real dates to stay away from: the war anniversary (2027-02-24), the French presidential vote (2027-04-18 and 2027-05-02), Poland's parliamentary election (no date yet, by 2027-11-11 at the latest; SINGLE-SOURCE). Set no date in the simulation. Sources: Jakarta Post, 2026-07-01 (https://www.thejakartapost.com/world/2026/07/01/french-presidential-vote-to-be-held-on-april-18-and-may-2-next-year); https://en.wikipedia.org/wiki/2027_French_presidential_election; https://en.wikipedia.org/wiki/Next_Polish_parliamentary_election. Re-check the news on the day of upload, above all Kaliningrad and Polish airspace.
+
+**Is the proposed launch plausible? Yes, with conditions.** The famous "2,000 km Kinzhal" includes the aircraft's flight. After release the missile reaches roughly what an Iskander does, about 460 to 500 km (A9). So the MiG-31K must release within that distance of Lask: over the Kaliningrad region (about 320 to 380 km) or over western Belarus (Grodno about 390 km; Minsk region, about 620 km, is too far). Kinzhal carriers have flown from both areas (A11). Three caveats the script must respect: nothing public shows a deployed Kinzhal with a nuclear warhead on it (A4); Lask holds no nuclear weapons (A29); Russian warheads are stored apart from launchers, so the nuclear ending needs an earlier decision to fetch and fit one (A16).
+
+## A. Real data (REAL DATA tag)
+
+| # | Claim | Sources |
+|---|---|---|
+| A1 | A dual-capable missile can carry either a conventional or a nuclear warhead. Nearly every Russian shorter-range ("non-strategic") delivery system is dual-capable, including Iskander and Kinzhal | FAS authors, Russian nuclear weapons 2026, Bulletin (https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/); J. Acton, Is It a Nuke?, Carnegie 2020 (https://carnegieendowment.org/files/Acton_NukeorNot_final.pdf) |
+| A2 | Kinzhal ("Dagger", Kh-47M2) is a ballistic missile dropped from a fast jet, mainly the MiG-31K. It is widely described as an adapted Iskander, about 4.3 tonnes, with about a 480 kg warhead section; each MiG-31K carries one | CSIS Missile Threat (https://missilethreat.csis.org/missile/kinzhal/); NTI, Hruby, Russia's New Nuclear Weapon Delivery Systems, 2019 (https://media.nti.org/pdfs/NTI-Hruby_FINAL.PDF); Kyiv Independent, 2023-05-25 (https://kyivindependent.com/russias-kinzhal-missile-is-not-hypersonic-nor-is-it-invincible) |
+| A3 | Russia declares Kinzhal dual-capable: conventional or nuclear | NTI 2019 (https://media.nti.org/pdfs/NTI-Hruby_FINAL.PDF); Acton 2020, citing Putin (https://carnegieendowment.org/files/Acton_NukeorNot_final.pdf); CSIS (https://missilethreat.csis.org/missile/kinzhal/) |
+| A4 | Every Kinzhal known to have been used in combat was conventional. NTI in 2019 found no specific reporting of deployed Kinzhals carrying a nuclear warhead. Say "can carry", never "carries" | Kyiv Independent (https://kyivindependent.com/russias-kinzhal-missile-is-not-hypersonic-nor-is-it-invincible); NTI 2019 (https://media.nti.org/pdfs/NTI-Hruby_FINAL.PDF) |
+| A5 | Iskander-M (SS-26) is a road-mobile ground-launched ballistic missile, range about 350 to 500 km (FAS says 350, CSIS 400 to 500), payload about 480 to 700 kg, conventional or nuclear | CSIS (https://missilethreat.csis.org/missile/ss-26-2/); Bulletin 2026 forces table (https://thebulletin.org/wp-content/uploads/2026/05/rbul_a_2659527_t0001-full.pdf); https://en.wikipedia.org/wiki/9K720_Iskander |
+| A6 | Iskander nuclear yield estimates: 10 to 100 kilotons (FAS table) or 5 to 50 kilotons (other open sources). No official figure | Bulletin 2026 table (https://thebulletin.org/wp-content/uploads/2026/05/rbul_a_2659527_t0001-full.pdf); https://en.wikipedia.org/wiki/9K720_Iskander |
+| A7 | Kinzhal nuclear yield: open sources say about 5 to 50 kilotons. These may share one origin, and FAS gives none. Say "estimates" | https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal; National Security Journal, 2025-06-06 (https://nationalsecurityjournal.org/putin-has-options-russia-could-start-a-nightmare-nuclear-war-over-ukraine/) |
+| A8 | Russia claims Kinzhal reaches about 2,000 km from a MiG-31K and 3,000 km from a Tu-22M3 bomber | CSIS analysis, Lavikainen, 2021-09-14 (https://www.csis.org/analysis/strengthening-russias-nuclear-forces-arctic-case-kinzhal-missile); Bulletin 2026 (https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/) |
+| A9 | Those figures include the plane. The missile's own range after release is comparable to Iskander: about 460 to 500 km | CSIS analysis 2021 (https://www.csis.org/analysis/strengthening-russias-nuclear-forces-arctic-case-kinzhal-missile); https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal (460 to 480 km); CSIS Iskander (https://missilethreat.csis.org/missile/ss-26-2/) |
+| A10 | The jet releases it high (about 15 km) and fast. Russia claims up to Mach 10; outside estimates are nearer Mach 6 to 7. It follows a mostly ballistic path with some manoeuvring. Ukraine first shot one down with a Patriot on 2023-05-04 | Kyiv Independent (https://kyivindependent.com/russias-kinzhal-missile-is-not-hypersonic-nor-is-it-invincible); CSIS (https://missilethreat.csis.org/missile/kinzhal/); https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal |
+| A11 | Basing: Russia moved three Kinzhal-armed MiG-31s to Chkalovsk, Kaliningrad, on 2022-08-18. In November 2022 a monitoring group photographed a MiG-31K flying with a Kinzhal over Belarus from Baranovichi (Belarus part SINGLE-SOURCE). Current basing there is not established | Al Jazeera, 2022-08-18 (https://www.aljazeera.com/news/2022/8/18/russia-says-it-moved-hypersonic-missiles-to-kaliningrad-region); Moscow Times (https://www.themoscowtimes.com/2022/08/18/russia-deploys-hypersonic-missiles-to-kaliningrad-a78605); Ukrainska Pravda via Yahoo, 2022-11-13 (https://news.yahoo.com/russian-mig-31k-interceptor-jet-120852885.html) |
+| A12 | Ukraine sounds a missile alert over the WHOLE country when a MiG-31K takes off, because a Kinzhal could reach any region from where the jet can fly | Kyiv Post, 2026-05-29 (https://www.kyivpost.com/post/77066); Ukrainska Pravda, 2023-11-14 (https://www.pravda.com.ua/eng/news/2023/11/14/7428722); Obozrevatel, 2023-11-05 (https://eng.obozrevatel.com/section-war/news-as-much-as-2-5-hours-ukrainian-air-force-spokesman-explained-why-the-air-raid-alarm-over-the-occupiers-mig-31k-was-so-prolonged-05-11-2023.html) |
+| A13 | Ukraine often cannot tell whether the jet even has a missile: "sometimes with a missile, sometimes without, sometimes there is no such information" (Air Force spokesman, 2023-11-22). Alerts have lasted more than two and a half hours. Quote is one outlet; the long alerts are two | New Voice of Ukraine, 2023-11-22 (https://english.nv.ua/nation/air-force-explains-need-for-warnings-despite-frequent-russian-mig-31-takeoff-alerts-50370431.html); Ukrainska Pravda, 2023-11-14 (https://www.pravda.com.ua/eng/news/2023/11/14/7428722) |
+| A14 | Early-warning satellites (US SBIRS) see the heat of a rocket launch and can estimate missile type, trajectory and impact point | CSIS Missile Threat, SBIRS (https://missilethreat.csis.org/defsys/sbirs/); Air & Space Forces Magazine (https://www.airandspaceforces.com/weapons-platforms/sbirs/) |
+| A15 | They cannot read the warhead. Heat and radar track show a missile and where it is going; with a dual-capable missile that does not show what is inside, and the country watching may not know until it lands. INFERENCE from the sources, worded as analysts put it: "may not know" | CRS R41464, 2021 (Russia "might not know whether the missile carried a nuclear warhead or a conventional warhead") (https://www.everycrsreport.com/reports/R41464.html); Acton 2020 on post-launch warhead ambiguity (https://carnegieendowment.org/research/2020/04/is-it-a-nuke-pre-launch-ambiguity-and-inadvertent-escalation) |
+| A16 | Russia's non-strategic nuclear warheads are believed to be kept in storage, not on the launchers, though stores sit close enough to move them on short notice. Kaliningrad has a suspected storage site | Bulletin 2026 forces table, note z (https://thebulletin.org/wp-content/uploads/2026/05/rbul_a_2659527_t0001-full.pdf); russianforces.org, 2022 (https://russianforces.org/blog/2022/10/non-strategic_weapons_storage_.shtml) |
+| A17 | Russia has about 1,800 non-strategic warheads by FAS's estimate (US government range: 1,000 to 2,000) | Bulletin 2026 (https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/); Bulletin 2026 table (https://thebulletin.org/wp-content/uploads/2026/05/rbul_a_2659527_t0001-full.pdf) |
+| A18 | China's DF-26: road-mobile, range about 4,000 km, dual-capable; the Pentagon says it is built so crews can swap nuclear and conventional warheads | CSIS Missile Threat (https://missilethreat.csis.org/missile/dong-feng-26-df-26/); FAS authors, Chinese nuclear weapons 2026 (https://thebulletin.org/premium/2026-07/chinese-nuclear-weapons-2026/); Acton 2020 (https://carnegieendowment.org/files/Acton_NukeorNot_final.pdf) |
+| A19 | DF-26 numbers: about 300 launchers and about 550 missiles (Pentagon 2025 figure); FAS estimates only about 100 warheads for the force. SINGLE-SOURCE (the Bulletin article relaying both) | Bulletin, Chinese nuclear weapons 2026 (https://thebulletin.org/premium/2026-07/chinese-nuclear-weapons-2026/) |
+| A20 | The problem is not only Russia and China: all US and NATO aircraft that carry US nuclear bombs also have conventional roles. A US plan to put conventional warheads on Trident submarine missiles was dropped partly over this confusion risk | Acton 2020 (https://carnegieendowment.org/files/Acton_NukeorNot_final.pdf); CRS R41464 (https://www.everycrsreport.com/reports/R41464.html) |
+| A21 | Carnegie's "Is It a Nuke?" (James Acton, April 2020) warns the confusion can feed accidental escalation, and argues the danger BEFORE launch is even greater than after it, because it lasts longer | Carnegie (https://carnegieendowment.org/research/2020/04/is-it-a-nuke-pre-launch-ambiguity-and-inadvertent-escalation); PDF (https://carnegieendowment.org/files/Acton_NukeorNot_final.pdf). One study, two formats: attribute it to Acton |
+| A22 | Russia's 2024 doctrine says reliable information that ballistic missiles have been launched at Russia or its allies can be grounds for nuclear use (a condition, not automatic), and that conventional attack posing a "critical threat" to sovereignty can be too | Arms Control Association, 2024-12 (https://www.armscontrol.org/act/2024-12/news/russia-revises-nuclear-use-doctrine); TASS factbox seen in search only, so this row is SINGLE-SOURCE (ACA) |
+| A23 | Russia has also fired the nuclear-capable Oreshnik with non-nuclear payloads: Dnipro (2024-11-21) and Lviv region (January 2026). Belarus hosts it too since December 2025 | Meduza (https://meduza.io/en/news/2024/11/21/russia-pre-notified-washington-about-missile-strike-on-dnipro-through-nuclear-risk-reduction-channels); Al Jazeera, 2026-01-10 (https://www.aljazeera.com/news/2026/1/10/russia-hits-ukraine-with-oreshnik-hypersonic-missile-why-it-matters); Al Jazeera, 2025-12-31 (https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions) |
+| A24 | Lask air base (32nd Tactical Air Base) sits in central Poland at 51.5517 N, 19.1792 E, about 30 km south-west of Lodz, with a 3,000 m runway and Polish F-16s. Coordinates SINGLE-SOURCE (public reference), checked against A25 | https://en.wikipedia.org/wiki/%C5%81ask_Air_Base; FAS, 2014 (https://fas.org/publication/steadfastnoon/) for the F-16 wing |
+| A25 | Lask is under 300 km from Belarus and about 320 km from the Kaliningrad border (FAS: 286 and 324 km). Our calculation: Warsaw 150 km, Grodno 390 km, Kaliningrad's Chkalovsk airfield 370 km, Brest 320 km | FAS (https://fas.org/publication/steadfastnoon/); our calculation |
+| A26 | Poland's first three F-35s landed at Lask on 2026-05-22, the first on NATO's eastern flank; Poland ordered 32 | DVIDS (https://www.dvidshub.net/news/567773/first-f-35as-officially-arrive-poland); Notes from Poland (https://notesfrompoland.com/2026/05/22/first-of-polands-f-35-stealth-fighters-arrive-from-us/) |
+| A27 | The US has kept an Air Force aviation detachment at Lask since 2012, and US squadrons rotate through | https://en.wikipedia.org/wiki/%C5%81ask_Air_Base; FAS (https://fas.org/publication/steadfastnoon/) |
+| A28 | Human stakes: Lodz, about 30 km away, has about 640,000 people; Lask town, next to the base, about 17,000 (town figure SINGLE-SOURCE) | https://en.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA; City Population (https://www.citypopulation.de/en/poland/cities/); https://en.wikipedia.org/wiki/%C5%81ask |
+| A29 | Poland hosts no US nuclear weapons and has denied plans to. There has been talk of a bigger Polish role in NATO nuclear deterrence | PBS/AP, 2026-06-03 (https://www.pbs.org/newshour/world/poland-and-lithuania-explore-playing-bigger-role-in-natos-nuclear-deterrence); FAS (https://fas.org/publication/steadfastnoon/, older) |
+| A30 | Ukraine's Air Force counts dozens of Kinzhals fired at it since 2022 (86 as of 2026-02-24). Figure SINGLE-SOURCE; say "dozens" | Kyiv Independent, 2026-04-29 (https://kyivindependent.com/patriots-or-no-patriots-ukraine-may-have-solved-the-problem-of-russias-kinzhal-missiles/) |
+| A31 | Ukraine struck plants in December 2026 that it says make Iskander and Kinzhal parts (Ukrainian claim, context only) | Kyiv Independent (https://kyivindependent.com/ukraine-strikes-russian-plant-supplying-iskander-kinzhal-missile-components-general-staff-says/); Defense Post, 2026-12-13 (https://thedefensepost.com/2026/12/13/ukraine-says-it-hit-russian-plant-making-iskander-kinzhal-missile-electronics/) |
+| A32 | 2026-11-20: Russian missiles came down in Poland (one a Kh-101, about 50 km inside). Poland called it an intentional provocation; Russia denied it. In early December Poland asked NATO to consider shoot-downs over Ukraine; no consensus | PBS (https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace); Al Jazeera (https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond); NBC/AP (https://www.nbcnews.com/world/europe/poland-urges-nato-destroy-russian-missiles-drones-land-europe-rcna612328); France 24 (https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace) |
+| A33 | 2026-12-10: Putin vowed to strengthen Kaliningrad's defence and claimed a stockpile "many times larger" than all NATO's combined (his claim; see D) | Euronews (https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference); Malay Mail/AFP (https://malaymail.com/news/world/2026/12/10/putin-gives-no-timeline-for-ukraine-war-to-end-vows-to-bolster-kaliningrad-defences-and-nuclear-arsenal/246744) |
+| A34 | 2026-12-11: a Rossiyskaya Gazeta commentator claimed nuclear warheads for Iskander are in Kaliningrad. Unconfirmed. Sikorski said Russia stores tactical nuclear weapons there. Script option: "one Russian commentator claims" or leave out | Militarnyi (https://militarnyi.com/en/news/nuclear-weapons-reportedly-deployed-in-kaliningrad-region-to-deter-europe/); Euromaidan Press, 2026-12-13 (https://euromaidanpress.com/2026/12/13/russian-state-papers-pundit-claims-nuclear-warheads-in-kaliningrad-the-exclave-a-fake-franco-british-call-said-russia-should-lose/); Moscow Times Russian (https://ru.themoscowtimes.com/2026/12/13/pravitelstvennaya-gazeta-obyavila-o-dostavke-v-kaliningrad-yadernyh-boegolovok-a814202) |
+| A35 | 2026-11-24 to 2026-11-25: Ukraine says it hit MiG-31s at Savasleyka, a Kinzhal carrier base; losses not independently verified | Militarnyi, 2026-12-05 (https://militarnyi.com/en/news/russia-loses-three-mig-31i-and-su-34-savasleyka-airbase/); Euromaidan Press, 2026-12-06 (https://euromaidanpress.com/2026/12/06/hangars-were-meant-to-protect-russias-kinzhal-carriers-at-savasleyka-they-burned-reportedly-with-the-aircraft-still-inside/) |
+
+## B. Real history (REAL HISTORY tag)
+
+| # | Claim | Sources |
+|---|---|---|
+| B1 | 1983-09-26: a Soviet early-warning satellite system reported incoming US missiles (one, then four more). Duty officer Stanislav Petrov judged it a false alarm. It was: the sensors had been fooled by sunlight on clouds (cause SINGLE-SOURCE) | BBC, 2013-09-26 (https://www.bbc.com/news/world-europe-24280831); https://en.wikipedia.org/wiki/Stanislav_Petrov |
+| B2 | 1995-01-25: Russian radar took a Norwegian-US science rocket for a possible US submarine missile. Yeltsin's nuclear briefcase was activated; within minutes it was clear the rocket was heading away. Norway had given notice, but it never reached the radar crews | https://en.wikipedia.org/wiki/Norwegian_rocket_incident; Center for Arms Control and Non-Proliferation (https://armscontrolcenter.org/the-norwegian-rocket-incident-the-black-brant-scare/) |
+| B3 | 2020-01-08: Iranian air defence shot down Ukraine International Airlines flight PS752 six minutes after take-off from Tehran; Iran blamed human error: the missile crew wrongly identified the airliner as a hostile target. A misread track, not a warhead case | Al Jazeera, 2021-03-17 (https://www.aljazeera.com/news/2021/3/17/human-error-inside-irans-report-on-the-downing-of-flight-ps75); Government of Canada, forensic team factual analysis (https://www.international.gc.ca/gac-amc/assets/pdfs/publications/flight-vol-ps752/factual_analysis-analyse_faits-en.pdf) |
+| B4 | 2022-03-09: India accidentally fired a missile (very probably a BrahMos cruise missile) into Pakistan. It flew under seven minutes (6 min 46 s by Pakistan's account), was unarmed, hurt nobody; India used no hotline and spoke publicly two days later. Three officers were later sacked | FAS, 2022-04 (https://fas.org/publication/flying-under-the-radar-a-missile-accident-in-south-asia/); Al Jazeera, 2022-08-23 (https://www.aljazeera.com/news/2022/8/23/india-fires-officers-for-accidental-missile-launch-into-pakistan) |
+| B5 | 2022-11-15: a missile killed two people at Przewodow, Poland. Early fears pointed to Russia; it was a Ukrainian air-defence missile (Poland's prosecutors, September 2023) | https://en.wikipedia.org/wiki/2022_missile_explosion_in_Poland; Kyiv Independent (https://kyivindependent.com/polish-official-there-is-evidence-that-ukrainian-air-defense-missile-fell-in-przewodow); OSW, 2022-11-18 (https://www.osw.waw.pl/en/publikacje/analyses/2022-11-18/deficiencies-ukraines-air-defence-267th-day-war) |
+| B6 | 2024-11-21: before firing the new Oreshnik at Dnipro with a non-nuclear payload, Russia sent the US an automatic notice through nuclear risk-reduction channels, about 30 minutes ahead. Ukraine at first suspected an intercontinental missile | Meduza (https://meduza.io/en/news/2024/11/21/russia-pre-notified-washington-about-missile-strike-on-dnipro-through-nuclear-risk-reduction-channels); NPR (https://www.npr.org/2024/11/21/nx-s1-5199704/russia-ukraine-war-ballistic-missile); Ukrainska Pravda (https://www.pravda.com.ua/eng/news/2024/11/21/7485721) |
+| B7 | 2022-03-18: Russia's first claimed Kinzhal combat strike; since then Kinzhals used against Ukraine have been conventional | Kyiv Independent (https://kyivindependent.com/russias-kinzhal-missile-is-not-hypersonic-nor-is-it-invincible); https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal |
+| B8 | 2023-11-14: one MiG-31K take-off put all of Ukraine under missile alert for about two hours forty minutes | Ukrainska Pravda (https://www.pravda.com.ua/eng/news/2023/11/14/7428722); New Voice of Ukraine on the alert policy, 2023-11-22 (https://english.nv.ua/nation/air-force-explains-need-for-warnings-despite-frequent-russian-mig-31-takeoff-alerts-50370431.html) |
+| B9 | 1962: during the Cuban Missile Crisis, US intelligence assessed Soviet cruise missiles in Cuba as conventional; they had been sent with nuclear warheads. SINGLE-SOURCE (Acton): say "one study notes" | Acton, Carnegie 2020 (https://carnegieendowment.org/research/2020/04/is-it-a-nuke-pre-launch-ambiguity-and-inadvertent-escalation) |
+
+## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
+
+Decided 2026-12-22 by the scenario designer. Engine numbers come from `scenario.computed.json` (studio/scenario.py). This is a what-if, not a forecast: it has not happened.
+
+### C1. Sources added for section C
+
+| # | Claim | Sources |
+|---|---|---|
+| C1a | One dated example of the alert timeline: on 2023-12-14 Ukraine's air-raid warning for a MiG-31K take-off was issued at 14:09, launches and a Kinzhal strike in Khmelnytskyi region followed at about 14:20. SINGLE-SOURCE, one case, not a typical figure. It is warning to impact, not take-off to release | Ukrainska Pravda, 2023-12-14 (https://www.pravda.com.ua/eng/news/2023/12/14/7433065/) |
+| C1b | The US keeps nuclear-detonation sensors on GPS satellites that fix the location, time and yield of a nuclear explosion | NNSA (https://www.energy.gov/nnsa/articles/nnsa-delivers-next-generation-global-burst-detector-space-force-gps-satellite); Sandia, 2025-09-18 (https://www.sandia.gov/labnews/2025/09/18/space-based-nuclear-detonation-detection-mission-endures/) |
+| C1c | North Atlantic Treaty: Article 4, consultations when an ally's security is threatened; Article 5, an armed attack on one is considered an attack on all, and each ally takes "such action as it deems necessary" | NATO, treaty text (https://www.nato.int/cps/en/natohq/official_texts_17120.htm); NATO, collective defence (https://www.nato.int/cps/en/natohq/topics_110496.htm) |
+| C1d | NATO's Nuclear Planning Group is its senior body on nuclear deterrence | NATO (https://www.nato.int/cps/en/natohq/topics_50069.htm); https://en.wikipedia.org/wiki/NATO_Nuclear_Planning_Group |
+| C1e | Lask town centre is at 51.590 N, 19.133 E (our calculation: about 5.3 km north-west of the base point in A24). Coordinates SINGLE-SOURCE | https://en.wikipedia.org/wiki/%C5%81ask |
+
+### C2. The launch
+
+- One Kinzhal, one MiG-31K (A2). Release over the Kaliningrad region at 54.70 N, 20.60 E (location simulated), heading about 196 degrees to Lask (51.5517 N, 19.1792 E, A24).
+- Why Kaliningrad: the distance is 363 km (engine), about 100 to 140 km inside the 460 to 500 km post-release reach (A9); Kinzhal carriers were moved to Chkalovsk (A11, two sources), while the only sighting over Belarus (from Baranovichi) is single-source, and a release near Grodno would be about 390 km out (A25); Kaliningrad has a suspected warhead storage site (A16), which the nuclear ending needs. Current Kinzhal basing in Kaliningrad is NOT established (A11): say "in our simulation".
+- Why Lask: a real air base with Polish F-16s and F-35s and a US aviation detachment (A24, A26, A27), far from any claim of stored nuclear weapons (A29).
+- Why anyone would do it is deliberately thin: the simulation opens in an unnamed, undated NATO-Russia crisis over strikes and airspace near Poland. Do not tie it to the 2026-11-20 incident or predict it. A limited strike on an air base is the kind of case where the warhead question decides the reply (A15, A21).
+- Clock: t0 is 2028-01-18 04:30 UTC (05:30 in Poland), chosen only for a pre-dawn night (the sun is below the horizon). No date on screen; say "minute zero".
+
+### C3. Timeline
+
+| Sim time | What happens | Basis |
+|---|---|---|
+| Before, only in the nuclear branch | A warhead is taken from storage and fitted. Watchers may or may not notice | A16, A21; simulation |
+| About minute minus 10 | The MiG-31K takes off from Chkalovsk (location simulated). Poland and NATO see a jet, not a warhead, and may not know whether it carries a missile | Ten minutes is our choice, loosely in line with the one case in C1a; A12, A13 |
+| Minute 0 | Release at altitude | A10 |
+| Minute 0 to 4 | A ballistic track heading for central Poland. Satellites and radar can show a missile and its course, not its contents | A14, A15 |
+| Minute 4.2 | Impact or detonation | Engine |
+
+- Say "about four minutes" from release to impact. Thumbnail number: 4 minutes. Do not use "six minutes".
+- **What the engine models:** `srbm`, a straight-line fit (2 minutes plus 6 minutes per 1,000 km, floor 3 minutes) to short-range ballistic missiles of about 5 minutes over 500 km. It is not a Kinzhal trajectory model: it does not model air launch, altitude, speed or manoeuvres. `hypersonic_glide` was rejected (Kinzhal is mostly ballistic, A10; that class has a 6-minute floor).
+- **Sanity check:** 363 km in 4.2 minutes is an average of about 1.4 km per second, very roughly Mach 5. Outside peak estimates are about Mach 6 to 7 (A10), and an average sits below a peak, so it is plausible. A constant Mach 6 to 7 would give about 3 minutes, so the real time could be shorter. Treat "about four minutes" as an estimate. Open-source city figures of about 3 minutes are unexplained calculations and are not used.
+- No interceptor is shown. That is a simulation choice; we did not research air defence at Lask, and Patriot has shot Kinzhals down (A10). The script must not say it cannot be stopped.
+
+### C4. Ending one: conventional (`kinzhal-conventional`)
+
+- Same release, same track, same 4.2 minutes. Warhead section about 480 kg (A2); this is the section's weight, not an explosive weight.
+- The engine gives NO blast rings for conventional strikes. Show a strike marker on the base only. No radius, crater size or damage count. "Damage is local to the base" is the simulation's choice.
+- The defenders learn which it was only when it lands.
+
+### C5. Ending two: nuclear (`kinzhal-nuclear`, the hero strike; city map `video/public/city/lask.json`)
+
+- 10 kilotons: our assumption, inside the 5 to 50 kt Kinzhal estimates (A7) and FAS's 10 to 100 kt for Iskander (A6). The low end is the case for a "limited" use. Russia has not said this is what it would do.
+- Airburst, not ground burst: the targets on an air base (aircraft, hangars, buildings) are exposed to blast over a wider area, and an airburst leaves little local fallout, which fits a strike meant to stay limited, upwind of a city and near Russia's own region. This reasoning is ours. A ground burst at the same yield was considered (engine function, not in the computed file: smaller blast rings, heavy local fallout) and rejected. Do not quote its numbers.
+
+| Ring (engine) | Radius from ground zero | What the script may say |
+|---|---|---|
+| Fireball | 0.153 km (about 300 m across) | a fireball about three hundred metres wide |
+| 20 psi | 0.297 km | heavy blast: even reinforced concrete buildings destroyed |
+| 5 psi | 1.459 km (area 6.7 square km) | would collapse most residential-type buildings; the runway is 3,000 m long (A24), so a burst over its middle would put roughly its whole length inside this ring |
+| Third-degree burns | 1.617 km | severe burns to exposed skin |
+| 1 psi | 3.949 km | windows shatter, injuries from glass |
+| Fallout | little local fallout | no fallout plume on the map |
+
+- Lask town centre (about 5.3 km away, C1e) is outside the 1 psi ring by the engine's estimate; say at most "the ring stops short of the town centre". Homes and villages nearer the base were not counted: do not say nobody lives inside the rings. Lodz, about 30 km north-east (A28), is far outside every ring.
+- The engine does not model initial radiation or electromagnetic pulse. Claim neither.
+
+### C6. The day after (the ending of the episode)
+
+- **Wind (our choice):** from the south-west, carrying smoke from the base north-east toward Lodz. With an airburst the engine gives little local fallout, so draw no plume and do not say Lodz is irradiated.
+- **First minutes, nuclear ending:** the flash answers the question. US satellite sensors can fix place, time and yield (C1b). The not-knowing lasted from take-off to detonation.
+- **First hours (simulation choices):** allies meet; Poland invokes Article 4 and raises Article 5 (C1c); NATO's nuclear planners convene (C1d). The simulation stops before any decision. The open choices are a nuclear reply, a conventional reply, or diplomacy; the script picks none.
+- **First hours, conventional ending:** a serious armed attack on an ally, the same treaty question (C1c), but no nuclear threshold has been crossed. It is not "nothing happened".
+- **What stops working (simulation):** the Lask base is out of use; in the nuclear ending, within the rings above. Airspace closures around central Poland are our assumption. No claim about national power, phones, banking or markets.
+- **The lasting problem:** the next MiG-31K take-off, and the next ballistic launch, look the same as this one did (A12, A15). Russia's doctrine also treats reliable information of a ballistic missile launch against it as a condition that permits, not requires, nuclear use (A22), so a NATO reply with a dual-capable or ballistic weapon raises the same question from the other side (this last step is our inference; say "could").
+
+### C7. What the script must not claim
+
+- No death toll or injury count for either ending.
+- No outcome after the meetings: no retaliation, no war's course, no Russian intent stated as fact.
+- Not that Russia has a nuclear Kinzhal deployed, has warheads in Kaliningrad, or bases Kinzhals there today (A4, A11, A34).
+- Not that the two endings happen together: they are two branches of one launch (the computed file lists both; its warhead total of 1 counts the nuclear branch only).
+- Not that nothing could ever have given it away: warhead movements before launch might (A21).
+- Not that Lask holds nuclear weapons (A29). No named living individuals.
+
+## D. Figures the script must NOT use
+
+| Do not say | Say instead |
+|---|---|
+| "Kinzhal has a 2,000 km range" (as the missile alone) | 2,000 km is Russia's figure including the plane; the missile itself about 460 to 500 km (A8, A9) |
+| "Mach 10, impossible to stop" | Russia claims up to Mach 10; Patriot has shot Kinzhals down (A10) |
+| "Kinzhal carries a 500 kiloton warhead" (19FortyFive outlier) | Estimates about 5 to 50 kt (A7) |
+| "Russian missiles are carrying nuclear warheads" / "nuclear Kinzhals are deployed" | "Can carry"; warheads believed stored apart (A4, A16) |
+| "Russia has confirmed nuclear warheads in Kaliningrad" | One commentator's unverified claim (A34) |
+| "Lask is a US nuclear base" or "hosts nuclear bombs"; "Poland's F-35s carry nuclear bombs" | Poland hosts no US nuclear weapons (A29). FAS noted rotating US squadrons include nuclear-capable types; that is not weapons storage |
+| "Nobody can ever tell" | Before launch there can be clues (warhead convoys, different missile variants). After launch, the track alone does not show the warhead (A15, A21) |
+| "Every DF-26 is nuclear" | Dual-capable; FAS estimates about 100 warheads for about 300 launchers (A19) |
+| "Every MiG-31K take-off means a launch" | Many take-offs end with no launch, and some carry no missile (A13) |
+| "Six minutes to decide" (as a general fact) | Use the engine's flight time, labelled SIMULATION. The 6 min 46 s figure belongs to the 2022 India case only |
+| "Russia's tactical arsenal is bigger than..." stated as fact from Putin's speech | Attribute it to him; FAS estimates about 1,800 non-strategic warheads (A17) |
+| "Russian doctrine means an automatic nuclear reply to any missile launch" | It is a stated condition that permits use, not an automatic response (A22) |
+| "Ukraine destroyed three Kinzhal carriers" | Ukraine says it hit them; not independently verified (A35) |
+| "A Russian missile killed two people in Poland in 2022" | It was a Ukrainian air-defence missile (B5) |
+| "The 2022 BrahMos was a nuclear-capable missile" | No public evidence it can carry nuclear weapons (B4) |
