@@ -172,20 +172,20 @@
    },
    "camera": [
     {
-     "t": 0.0,
+     "t": 0,
      "center": [
-      117.37,
-      25.97
+      119.2,
+      25.35
      ],
-     "widthKm": 520
+     "widthKm": 620
     },
     {
-     "t": 5.04,
+     "t": 8.44,
      "center": [
-      117.91585,
-      25.7903
+      119.4,
+      25.3
      ],
-     "widthKm": 320
+     "widthKm": 600
     }
    ],
    "highlight": [
@@ -219,8 +219,17 @@
      "kind": "base",
      "color": "#F2B01E",
      "size": 10,
-     "label": "LIFT-OFF, FUJIAN",
-     "t": 2.48
+     "label": "LAUNCH SITE (SIM)"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "HSINCHU CHIP PARK"
     }
    ],
    "lines": [
@@ -235,8 +244,8 @@
      ],
      "color": "#FF3B3B",
      "dashed": false,
-     "t0": 2.48,
-     "t1": 5.04,
+     "t0": 5.88,
+     "t1": 8.44,
      "width": 3
     }
    ],
@@ -252,12 +261,12 @@
        25.90772
       ]
      ],
-     "t0": 2.48,
-     "t1": 5.04,
+     "t0": 5.88,
+     "t1": 8.44,
      "kind": "pla",
      "size": 15,
      "color": "#F2B01E",
-     "t": 2.48
+     "t": 5.88
     }
    ],
    "clock": "03:40",
@@ -977,8 +986,8 @@
    "labels": [
     {
      "at": [
-      120.99119,
-      24.78822
+      121.009,
+      24.76299
      ],
      "text": "AIR BURST OVER THE PARK",
      "color": "#FF3B3B",

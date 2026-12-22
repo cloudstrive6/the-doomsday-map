@@ -561,7 +561,9 @@ a = chapter("c4-card", S("p23"), "CHAPTER 04", "Six minutes", "SIMULATION")
 b = S("p24")
 R("c4-lift", a, b, [(LAUNCH, 520), (lerp_pt(LAUNCH, GZ, 0.15), 320)], "SIMULATION", highlight=HLTW, legend=LEG,
   cities=[mk(LAUNCH, "LIFT-OFF, FUJIAN", TL, AMBER, "base", 10)], lines=[ln(LAUNCH, fpos(b), TL, b, RED)],
-  ships=[ship([LAUNCH, fpos(b)], TL, b, "pla", size=15, t=TL)], clock="03:40", clockLabel="TAIWAN TIME (SIM)", clockRate=0)
+  ships=[ship([LAUNCH, fpos(b)], TL, b, "pla", size=15, t=TL)], clock="03:40", clockLabel="TAIWAN TIME (SIM)", clockRate=0,
+  short={"camera": [{"t": 0, "center": [119.2, 25.35], "widthKm": 620}, {"t": 8.44, "center": [119.4, 25.3], "widthKm": 600}],
+         "cities": [mk(LAUNCH, "LAUNCH SITE (SIM)", color=AMBER, kind="base", size=10), mk(GZ, "HSINCHU CHIP PARK", color=RED, kind="target", size=11)]})
 a, b = b, W("p24", "the", 2)
 C("c4-ahead", a, b, [(GZ, 11.0), (HQ, 4.6), ([121.008, 24.77], 3.4)], "SIMULATION", **TP(a),
   cities=[mk(HQ, None, W("p24", "headquarters"), TEAL, size=10), mk(FAB20, None, W("p24", "important"), TEAL, size=10)],
@@ -594,7 +596,8 @@ R("c4-nowarn", a, b, [([120.3, 24.9], 420), ([120.75, 24.85], 190)], "SIMULATION
   **flight(a, b))
 a, b = TB, S("p29")
 C("c4-burst", a, b, [(GZ, 4.5), (GZ, 8.0)], "SIMULATION", flash=a + 0.1, clock="T+06:00", clockLabel="AIR BURST (SIM)", clockRate=0,
-  rings=[ring("fire", a + 0.7), ring("p5", a + 1.5)], labels=[L(offp(GZ, -1.8, 1.8), "AIR BURST OVER THE PARK", a + 1.0, RED)])
+  rings=[ring("fire", a + 0.7), ring("p5", a + 1.5)], labels=[L(offp(GZ, -1.8, 1.8), "AIR BURST OVER THE PARK", a + 1.0, RED)],
+  short={"labels": [L(offp(GZ, 0, -1.0), "AIR BURST OVER THE PARK", 1.0, RED)]})
 a, b = S("p29"), W("p29", "what")
 R("c4-nagasaki", a, b, [([125.4, 28.8], 2700), ([125.4, 28.6], 2250)], "SIMULATION", highlight=HLTW,
   cities=[mk(GZ, "HSINCHU (SIMULATION)", color=RED, kind="target", size=11), mk(NAGASAKI, "NAGASAKI, 1945", W("p29", "nagasaki"), WHITE, size=10)],
@@ -609,7 +612,10 @@ a = chapter("c5-card", S("p30"), "CHAPTER 05", "One warhead, ring by ring", "SIM
 CK = FIX("T+06:00", "RING BY RING")
 b = S("p31")
 C("c5-fire", a, b, [(GZ, 3.4), (GZ, 1.8), (GZ, 2.3)], "SIMULATION", flash=W("p30", "fireball"), rings=[ring("fire", W("p30", "fireball"))], **CK,
-  labels=[L(offp(GZ, -0.3, 0.22), "ABOUT 280 M ACROSS", W("p30", "eighty"), WHITE), L(offp(GZ, 0.3, -0.28), "SMALLER THAN HIROSHIMA", W("p30", "smaller"), YELLOW)])
+  labels=[L(offp(GZ, -0.3, 0.22), "ABOUT 280 M ACROSS", W("p30", "eighty"), WHITE), L(offp(GZ, 0.3, -0.28), "SMALLER THAN HIROSHIMA", W("p30", "smaller"), YELLOW)],
+  short={"sites": [{"at": GZ, "color": RED}],
+         "labels": [L(offp(GZ, 0, 0.35), "AIM POINT: CHIP PARK", color=RED, until=2.0), L(offp(GZ, -0.3, 0.22), "ABOUT 280 M ACROSS", 4.3, WHITE),
+                    L(offp(GZ, 0.3, -0.28), "SMALLER THAN HIROSHIMA", 7.44, YELLOW)]})
 a, b = b, S("p32")
 C("c5-p20", a, b, [(GZ, 1.7), (GZ, 2.2)], "SIMULATION", rings=[ring("p20", W("p31", "about"))], **CK,
   labels=[L(offp(GZ, -0.45, -0.38), "REINFORCED CONCRETE DESTROYED", W("p31", "reinforced"), ORANGE)])
@@ -621,7 +627,10 @@ C("c5-tsmc", a, b, [(HQ, 4.5), (HQ, 2.6), ([121.006, 24.768], 3.4)], "SIMULATION
   cities=[mk(HQ, None, color=TEAL, size=11), mk(FAB20, None, W("p33", "newest"), TEAL, size=11)],
   lines=[] if False else [],
   labels=[L(HQ, "TSMC HQ: ABOUT 400 M", W("p33", "headquarters"), TEAL), L(FAB20, "FAB 20: ABOUT 1 KM", W("p33", "newest"), TEAL),
-          L(offp(GZ, -0.7, 0.55), "INSIDE THE 5 PSI RING", W("p33", "inside"), RED)])
+          L(offp(GZ, -0.7, 0.55), "INSIDE THE 5 PSI RING", W("p33", "inside"), RED)],
+  short={"rings": [dict(ring("p20", 0), t=-2.0), dict(ring("p5", 0), t=-2.0, angle=180)],
+         "labels": [L(HQ, "TSMC HQ: ABOUT 400 M", 1.27, TEAL), L(FAB20, "FAB 20: ABOUT 1 KM", 6.35, TEAL),
+                    L(offp(GZ, 0, 0.4), "INSIDE THE 5 PSI RING", 4.49, RED, until=7.2)]})
 a, b = b, S("p35")
 C("c5-plant", a, b, [([121.008, 24.7685], 3.4), ([121.009, 24.769], 4.2), (GZ, 4.9)], "SIMULATION", rings=[ring("p5", a - 2)], **CK,
   cities=[mk(HQ, None, color=TEAL, size=11), mk(FAB20, None, color=TEAL, size=11)],
@@ -705,7 +714,9 @@ C("c6-quake", a + 4.2, b, [(HQ, 7.0), (HQ, 3.6)], "REAL HISTORY", gz=HQ, **FIX("
 a, b = b, S("p44")
 R("c6-intact", a, b, [([121.0, 24.2], 520), ([120.9, 24.15], 430)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
   cities=[mk(GZ, "THIS TIME: A NUCLEAR BURST", color=RED, kind="target", size=11)],
-  labels=[L([120.9, 23.6], "IN 2024, POWER AND TOOLS WERE INTACT", W("p43", "power"), YELLOW)])
+  labels=[L([120.9, 23.6], "IN 2024, POWER AND TOOLS WERE INTACT", W("p43", "power"), YELLOW)],
+  short={"cities": [mk(GZ, color=RED, kind="target", size=11)],
+         "labels": [L([121.0, 25.45], "THIS TIME: A NUCLEAR BURST", color=RED), L([120.9, 23.6], "IN 2024, POWER AND TOOLS WERE INTACT", 1.09, YELLOW)]})
 a, b = S("p44"), W("p44", "cargo")
 R("c6-lanes", a, b, [(ISLAND, 1700), (ISLAND, 1200)], "SIMULATION", highlight=HLTW, legend=LEG, **FIX("WEEK 1", "SIMULATION"),
   ships=[ship([[121.0, 21.6], [129.0, 16.5]], a, b + 1, "cargo", size=14), ship([[122.6, 24.3], [131.0, 23.0]], a, b + 1, "cargo", size=14),

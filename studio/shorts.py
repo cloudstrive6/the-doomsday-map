@@ -21,6 +21,21 @@ def specs(ep: Path) -> list[dict]:
     return json.loads((ep / "shorts.json").read_text(encoding="utf-8"))
 
 
+def _delay(shot: dict, lead: float) -> None:
+    """Push a shot's internal times back by `lead` when its start is pulled earlier, so each event keeps its place
+    against the narration. Left alone: 0 (there from the start), -2 and below (already drawn) and lines drawn at once."""
+    items = [it for v in shot.values() if isinstance(v, list) for it in v if isinstance(it, dict)]
+    items += [shot[k] for k in ("burst", "plume") if shot.get(k)]
+    for it in items:
+        if it.get("t1") is not None and it["t1"] <= 0.05:
+            continue
+        for f in ("t", "t0", "t1", "until", "sunkAt"):
+            if it.get(f) and it[f] > -2:
+                it[f] = round(it[f] + lead, 3)
+    if shot.get("flashT") is not None:
+        shot["flashT"] = round(shot["flashT"] + lead, 3)
+
+
 def shot_list(ep: Path, spec: dict) -> dict:
     src = json.loads((ep / "episode.json").read_text(encoding="utf-8"))
     cfg = load_config()["shorts"]
@@ -33,6 +48,8 @@ def shot_list(ep: Path, spec: dict) -> dict:
         if s["start"] < a - 0.05:
             raise SystemExit(f"{spec['id']}: window starts inside shot {s['id']}; move the start to a shot boundary")
         s["start"], s["end"] = round(s["start"] - a, 3), round(min(s["end"], b) - a, 3)
+        if not shots and s["start"] > 0:   # a dropped chapter card: this shot is stretched back to 0 below
+            _delay(s, s["start"])
         for k, v in (s.pop("short", None) or {}).items():   # per-shot overrides for the vertical cut (None removes a key)
             if v is None:
                 s.pop(k, None)

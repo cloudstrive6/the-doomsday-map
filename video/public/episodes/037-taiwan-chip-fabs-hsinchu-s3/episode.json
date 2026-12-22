@@ -145,7 +145,7 @@
      "widthKm": 2.72
     },
     {
-     "t": 5.07,
+     "t": 8.47,
      "center": [
       121.009,
       24.772
@@ -153,7 +153,7 @@
      "widthKm": 1.44
     },
     {
-     "t": 10.14,
+     "t": 13.54,
      "center": [
       121.009,
       24.772
@@ -167,7 +167,7 @@
      "label": "FIREBALL",
      "color": "#FFFFFF",
      "angle": 300,
-     "t": -1.4
+     "t": 2.0
     }
    ],
    "clock": "T+06:00",
@@ -176,12 +176,21 @@
    "labels": [
     {
      "at": [
+      121.009,
+      24.77515
+     ],
+     "text": "AIM POINT: CHIP PARK",
+     "color": "#FF3B3B",
+     "until": 2.0
+    },
+    {
+     "at": [
       121.00603,
       24.77398
      ],
      "text": "ABOUT 280 M ACROSS",
      "color": "#FFFFFF",
-     "t": 0.9
+     "t": 4.3
     },
     {
      "at": [
@@ -190,10 +199,19 @@
      ],
      "text": "SMALLER THAN HIROSHIMA",
      "color": "#FFD23F",
-     "t": 4.04
+     "t": 7.44
     }
    ],
-   "flashT": -1.4
+   "flashT": 2.0,
+   "sites": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B"
+    }
+   ]
   },
   {
    "id": "c5-p20",
@@ -395,7 +413,7 @@
      "km": 1.354,
      "label": "5 PSI",
      "color": "#FF3B3B",
-     "angle": 75,
+     "angle": 180,
      "t": -2.0
     }
    ],
@@ -424,12 +442,13 @@
     },
     {
      "at": [
-      121.00207,
-      24.77695
+      121.009,
+      24.7756
      ],
      "text": "INSIDE THE 5 PSI RING",
      "color": "#FF3B3B",
-     "t": 4.49
+     "t": 4.49,
+     "until": 7.2
     }
    ],
    "sites": [

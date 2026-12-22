@@ -10901,7 +10901,49 @@
    ],
    "clock": "03:40",
    "clockLabel": "TAIWAN TIME (SIM)",
-   "clockRate": 0
+   "clockRate": 0,
+   "short": {
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       119.2,
+       25.35
+      ],
+      "widthKm": 620
+     },
+     {
+      "t": 8.44,
+      "center": [
+       119.4,
+       25.3
+      ],
+      "widthKm": 600
+     }
+    ],
+    "cities": [
+     {
+      "at": [
+       117.37,
+       25.97
+      ],
+      "kind": "base",
+      "color": "#F2B01E",
+      "size": 10,
+      "label": "LAUNCH SITE (SIM)"
+     },
+     {
+      "at": [
+       121.009,
+       24.772
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 11,
+      "label": "HSINCHU CHIP PARK"
+     }
+    ]
+   }
   },
   {
    "id": "c4-ahead",
@@ -11624,6 +11666,19 @@
      "t": 1.0
     }
    ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       121.009,
+       24.76299
+      ],
+      "text": "AIR BURST OVER THE PARK",
+      "color": "#FF3B3B",
+      "t": 1.0
+     }
+    ]
+   },
    "flashT": 0.1
   },
   {
@@ -11870,6 +11925,46 @@
      "t": 4.04
     }
    ],
+   "short": {
+    "sites": [
+     {
+      "at": [
+       121.009,
+       24.772
+      ],
+      "color": "#FF3B3B"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       121.009,
+       24.77515
+      ],
+      "text": "AIM POINT: CHIP PARK",
+      "color": "#FF3B3B",
+      "until": 2.0
+     },
+     {
+      "at": [
+       121.00603,
+       24.77398
+      ],
+      "text": "ABOUT 280 M ACROSS",
+      "color": "#FFFFFF",
+      "t": 4.3
+     },
+     {
+      "at": [
+       121.01197,
+       24.76948
+      ],
+      "text": "SMALLER THAN HIROSHIMA",
+      "color": "#FFD23F",
+      "t": 7.44
+     }
+    ]
+   },
    "flashT": -1.4
   },
   {
@@ -12109,6 +12204,54 @@
      "t": 4.49
     }
    ],
+   "short": {
+    "rings": [
+     {
+      "km": 0.276,
+      "label": "20 PSI",
+      "color": "#FF7A1A",
+      "angle": 55,
+      "t": -2.0
+     },
+     {
+      "km": 1.354,
+      "label": "5 PSI",
+      "color": "#FF3B3B",
+      "angle": 180,
+      "t": -2.0
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       121.013,
+       24.773
+      ],
+      "text": "TSMC HQ: ABOUT 400 M",
+      "color": "#3ED6C8",
+      "t": 1.27
+     },
+     {
+      "at": [
+       121.003,
+       24.764
+      ],
+      "text": "FAB 20: ABOUT 1 KM",
+      "color": "#3ED6C8",
+      "t": 6.35
+     },
+     {
+      "at": [
+       121.009,
+       24.7756
+      ],
+      "text": "INSIDE THE 5 PSI RING",
+      "color": "#FF3B3B",
+      "t": 4.49,
+      "until": 7.2
+     }
+    ]
+   },
    "sites": [
     {
      "at": [
@@ -13952,7 +14095,39 @@
      "color": "#FFD23F",
      "t": 1.09
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       121.009,
+       24.772
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 11
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       121.0,
+       25.45
+      ],
+      "text": "THIS TIME: A NUCLEAR BURST",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       120.9,
+       23.6
+      ],
+      "text": "IN 2024, POWER AND TOOLS WERE INTACT",
+      "color": "#FFD23F",
+      "t": 1.09
+     }
+    ]
+   }
   },
   {
    "id": "c6-lanes",

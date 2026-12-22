@@ -191,8 +191,8 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
       })}
       {(shot.labels ?? []).map((l, i) => {
         const q = proj(l.at) as [number, number] | null;
-        if (!q) return null;
-        return <SafeLabel key={`l${i}`} x={q[0]} y={q[1]} text={l.text} color={l.color ?? C.text} caption={!!shot.caption} a={l.t === undefined ? 1 : t < l.t ? 0 : ease(clamp01((t - l.t) / 0.4))} />;
+        if (!q || (l.until !== undefined && t > l.until + 0.3)) return null;
+        return <SafeLabel key={`l${i}`} x={q[0]} y={q[1]} text={l.text} color={l.color ?? C.text} caption={!!shot.caption} a={(l.t === undefined ? 1 : t < l.t ? 0 : ease(clamp01((t - l.t) / 0.4))) * (l.until === undefined ? 1 : 1 - clamp01((t - l.until) / 0.3))} />;
       })}
       {shot.legend?.length ? (
         <div style={{position: 'absolute', left: 48, bottom: 120, background: 'rgba(8,10,14,0.7)', padding: '12px 16px', border: '1px solid rgba(236,239,242,0.1)'}}>

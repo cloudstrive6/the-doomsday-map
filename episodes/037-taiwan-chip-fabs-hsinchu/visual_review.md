@@ -1,4 +1,4 @@
-PASS
+FAIL
 
 Round 1 visual screen. Frames are build/stills/f<frame>.png at 60 fps. All fixes are in shotlist.py unless noted.
 
@@ -113,3 +113,52 @@ Fresh stills from the episode.json written at 05:50:44 (127 shots, 691.8 s), fou
 
 20. f25611 (c5-plant, first second or so): "TSMC HQ" is clamped under the T+06:00 clock while its dot is still off frame to the upper right. It does not overlap the clock, and the camera pans to the dot. If the shot list is touched again, give that label a `t` of about 1.5 s after the shot starts.
 21. c6-weeks, first frames: the globe carries no marker until "BUYERS LIVE ON STOCK" arrives about 1.4 s in. If the shot list is touched again, bring that marker in at the start.
+
+## Shorts, round 1 (2026-12-22)
+
+FAIL
+
+The long-video verdict (round 3, PASS) stands; the first line now reads FAIL because of the Shorts. Vertical stills are in build/stills_shorts/s1, s2, s3 (first 3 s, two per shot, last 3 s). Frame names are at 60 fps.
+
+Windows: s1 55.0 s, s2 58.9 s, s3 41.5 s, all inside 30 to 60 s. All start on a paragraph (p42, p23, p30) and end at a paragraph end on a payoff (p45 buyers and device makers, p28 the burst, p33 TSMC inside the ring). s1 and s2 are longer than the craft guide's 30 to 45 s; CLAUDE.md allows 60, so this is not blocking.
+
+Packager concerns. s3: the chapter card is not shown (shorts.py drops chapter shots), but the concern holds because the flash is lost, see S1. s1: the first line "How long until the world runs short?" is clear under the title "ONE NUKE ON HSINCHU / THEN CHIPS RUN SHORT?". No change.
+
+### Blocking
+
+S1. All three, first shot (s1 c6-war, s2 c4-lift, s3 c5-fire): the dropped chapter card stretches the shot back to 0, but its relative times are not moved, so everything in it runs about 3.4 s before the narration. s3 has flashT -1.4: no flash anywhere in the Short (f00000 to f00180 show a fireball already burning, no white frame at f00129), while the sound mix has the boom at about 2.0 s. s2 f00180 shows "LIFT-OFF, FUJIAN" under "Taiwan time", about 3 s before "lifts off". s1 "THE WAR DECIDES" appears at 5.5 s, spoken at about 9 s.
+    Fix in studio/shorts.py, shot_list(), right after s["start"] and s["end"] are made relative and before the `short` overrides are applied:
+
+        lead = s["start"] if not shots else 0
+        if lead > 0:
+            for k in s.get("camera") or []:
+                if k["t"] > 0: k["t"] = round(k["t"] + lead, 2)
+            for key in ("labels", "cities", "sites", "rings", "zones", "markers", "ships", "lines", "arcs"):
+                for it in s.get(key) or []:
+                    for f in ("t", "t0", "t1", "until"):
+                        if it.get(f): it[f] = round(it[f] + lead, 2)
+            if s.get("flashT") is not None:
+                s["flashT"] = round(s["flashT"] + lead, 2)
+
+    This gives s3 a flash at 2.0 s, in step with the boom. No window in shorts.json needs to move.
+
+S2. s2 f00000 to f00120: a dim map with only the China coastline; no target, launch point or Taiwan island (s2 opens on neither the strike nor the named target). With S1 applied, lift-off moves to about 5.9 s, so this needs its own fix.
+    Fix in shotlist.py, add to c4-lift: short={"camera": [{"t": 0, "center": [119.2, 25.35], "widthKm": 620}, {"t": 8.44, "center": [119.4, 25.3], "widthKm": 600}], "cities": [{"at": LAUNCH, "kind": "base", "color": AMBER, "size": 10, "label": "LAUNCH SITE (SIM)"}, {"at": GZ, "kind": "target", "color": RED, "size": 11, "label": "HSINCHU CHIP PARK"}]}. Both points must be in frame and both labels inside it at f00000.
+
+S3. s3 frame 0 after S1: the fireball and its label will not arrive until 2.0 s, leaving an unmarked city map.
+    Fix, add to c5-fire: short={"sites": [{"at": GZ, "color": RED}], "labels": [{"at": offp(GZ, 0, 0.35), "text": "AIM POINT: CHIP PARK", "color": RED, "until": 2.0}, {"at": offp(GZ, -0.3, 0.22), "text": "ABOUT 280 M ACROSS", "color": WHITE, "t": 4.3}, {"at": offp(GZ, 0.3, -0.28), "text": "SMALLER THAN HIROSHIMA", "color": YELLOW, "t": 7.44}]}.
+
+S4. s2 f03289 to f03530: the "FULL SIMULATION ON THE CHANNEL" pill is printed over "AIR BURST OVER THE PARK" (the label is unreadable; only "AIR" shows at f03289).
+    Fix, add to c4-burst: short={"labels": [{"at": offp(GZ, 0, -1.0), "text": "AIR BURST OVER THE PARK", "color": RED, "t": 1.0}]}.
+
+S5. s3 f02311 to f02488: the same pill is printed over "5 PSI · 1.354 KM" (only "354 KM" shows).
+    Fix, add to c5-tsmc: short={"rings": [dict(ring("p20", 0), t=-2.0), dict(ring("p5", 0), t=-2.0, angle=180)]}, so the 5 PSI label sits at the bottom of the ring. Check it stays clear of the subtitle.
+
+### Should fix in the same pass
+
+S6. s1 f01231 to f01849 (c6-intact): the "THIS TIME: A NUCLEAR BURST" plate covers the Hsinchu target dot it names.
+    Fix, add to c6-intact: short={"cities": [{"at": GZ, "kind": "target", "color": RED, "size": 11}], "labels": [{"at": [121.0, 25.45], "text": "THIS TIME: A NUCLEAR BURST", "color": RED}, {"at": [120.9, 23.6], "text": "IN 2024, POWER AND TOOLS WERE INTACT", "color": YELLOW, "t": 1.09}]}.
+
+### After the fix
+
+Run `python -m studio shotlist 037-taiwan-chip-fabs-hsinchu`, render the three Shorts stills again and re-screen. Check s3 frames at 0, 2.0 and 3 s, s2 at 0 s, and the last 3 s of s2 and s3. The `short` keys do not change the long video.

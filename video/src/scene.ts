@@ -76,7 +76,7 @@ export interface CityShot extends ShotBase {
   gz: LonLat;                 // ground zero
   rings: { km: number; label: string; color?: string; t: number; angle?: number }[];
   flashT?: number;
-  labels?: { at: LonLat; text: string; color?: string; t?: number }[];
+  labels?: { at: LonLat; text: string; color?: string; t?: number; until?: number }[];
   sites?: { at: LonLat; color?: string; t?: number }[];   // solid dots on named places
   outlines?: { points: LonLat[]; color?: string }[];      // a traced shape, e.g. a reservoir
   legend?: { text: string; color?: string }[];

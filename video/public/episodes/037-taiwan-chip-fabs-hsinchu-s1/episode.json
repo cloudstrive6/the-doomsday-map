@@ -170,7 +170,7 @@
      "widthKm": 560
     },
     {
-     "t": 7.45,
+     "t": 10.85,
      "center": [
       120.9,
       23.75
@@ -377,7 +377,7 @@
       ]
      ],
      "color": "#F2B01E",
-     "t": 5.51,
+     "t": 8.91,
      "fillOpacity": 0.09,
      "strokeWidth": 2.4,
      "solid": true,
@@ -392,7 +392,7 @@
      ],
      "text": "THE WAR DECIDES",
      "color": "#FF3B3B",
-     "t": 5.51
+     "t": 8.91
     }
    ],
    "ships": [
@@ -408,7 +408,7 @@
       ]
      ],
      "t0": 0.0,
-     "t1": 7.45,
+     "t1": 10.85,
      "kind": "pla",
      "size": 11,
      "color": "#F2B01E"
@@ -425,7 +425,7 @@
       ]
      ],
      "t0": 0.0,
-     "t1": 7.45,
+     "t1": 10.85,
      "kind": "pla",
      "size": 11,
      "color": "#F2B01E"
@@ -670,11 +670,18 @@
      ],
      "kind": "target",
      "color": "#FF3B3B",
-     "size": 11,
-     "label": "THIS TIME: A NUCLEAR BURST"
+     "size": 11
     }
    ],
    "labels": [
+    {
+     "at": [
+      121.0,
+      25.45
+     ],
+     "text": "THIS TIME: A NUCLEAR BURST",
+     "color": "#FF3B3B"
+    },
     {
      "at": [
       120.9,
