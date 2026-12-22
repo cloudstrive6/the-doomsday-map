@@ -1,4 +1,4 @@
-FAIL
+PASS
 
 Round 1 visual screen. Frames are build/stills/f<frame>.png at 60 fps. All fixes are in shotlist.py unless noted.
 
@@ -162,3 +162,38 @@ S6. s1 f01231 to f01849 (c6-intact): the "THIS TIME: A NUCLEAR BURST" plate cove
 ### After the fix
 
 Run `python -m studio shotlist 037-taiwan-chip-fabs-hsinchu`, render the three Shorts stills again and re-screen. Check s3 frames at 0, 2.0 and 3 s, s2 at 0 s, and the last 3 s of s2 and s3. The `short` keys do not change the long video.
+
+## Shorts, round 2 (2026-12-22)
+
+FAIL
+
+S1 to S6 are all fixed. One wrong label placement in s1, missed in round 1, still blocks. Fresh vertical stills of all three Shorts from the staged episode.json (which matches what studio/shorts.py builds from the current source): first 3 s, start, middle and end of every shot, last 3 s.
+
+### Round 1 findings
+
+S1. Fixed. s3 flashes white at f00120 (2.0 s), with an unburnt map before it and the fireball after. s2 carries no early lift-off text. s1 "THE WAR DECIDES" is on screen at f00570 with "The war does."
+S2. Fixed. s2 f00000: launch site, Taiwan and "HSINCHU CHIP PARK" all in frame and labelled.
+S3. Fixed. s3 f00000 to f00060: "AIM POINT: CHIP PARK" with a red dot.
+S4. Fixed. s2 f03435 to f03530: "AIR BURST OVER THE PARK" is clear of the pill and subtitle.
+S5. Fixed. s3 f02401 to f02488: "5 PSI · 1.354 KM" reads in full, below the pill.
+S6. Fixed. s1 f01666 to f01874: the Hsinchu dot is visible below "THIS TIME: A NUCLEAR BURST".
+
+Long video: with the `short` keys removed, all 127 shots and the top-level fields of episode.json are identical to the visual-approved commit (1b08f95). Sample stills (250, 300, 325, 374, 395, 420, 540, 565 s) show no new fault. The long-video PASS (round 3) stands.
+
+### Blocking
+
+S7. s1 c6-day1, about f00946 to f01116 (15.8 to 18.6 s; seen at f01020 and f01111): "KAOHSIUNG: CHECKS" is stacked above "TAINAN: CHECKS", well north of its city. The southern dot, which is Kaohsiung, has no label, so Kaohsiung reads as lying north of Tainan. This is a wrong place. Cause: the dot sits below the Shorts label safe box (SafeLabel.tsx, bottom edge y = 1150), so the label is pushed upward. The long video places it correctly (548.5 s).
+    Fix in shotlist.py, add to c6-day1: short={"camera": [{"t": 0, "center": [120.9, 23.2], "widthKm": 700}, {"t": 7.77, "center": [120.6, 23.2], "widthKm": 640}]}. Tested on a temporary copy of the s1 shot list: all four city labels sit on their own dots and "PROTECT STAFF" stays clear. Then run `python -m studio shotlist 037-taiwan-chip-fabs-hsinchu` and re-check s1 f00660, f01020 and f01105. Do not use a separate `labels` entry for Kaohsiung: tested, it stacks further north.
+
+### Not blocking
+
+- s2 f00000 to f00500: the opening map holds for 8.4 s with only a slow zoom and the subtitles changing. If c4-lift is touched again, use a stronger push toward the launch site.
+- s1 f03295: the "MEDICAL DEVICE MAKERS" dot has drifted to the left edge and its halo is slightly clipped; the text is whole.
+
+## Shorts, round 3 (2026-12-22, S7 only)
+
+PASS
+
+Re-rendered s1 vertical stills f00660, f01020 and f01105 (build/stills_shorts/s1_s7) from the staged s1 episode.json with the c6-day1 `short` camera. Scope was S7 only; the round 2 results stand for everything else.
+
+S7. Fixed. f01020 and f01105: PARK HIT, TAICHUNG, TAINAN and KAOHSIUNG each sit beside their own dot, in north to south order, with Kaohsiung below Tainan. All labels are inside the frame and clear of each other, the title band, the SIMULATION tag, the DAY 1 clock and the subtitle. f00660: PARK HIT is on Hsinchu, with Taiwan fully in frame. At f01020 "PROTECT STAFF" is still fading in; it is fully readable at f01105.

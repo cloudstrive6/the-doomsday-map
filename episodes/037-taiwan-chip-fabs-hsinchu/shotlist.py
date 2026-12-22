@@ -706,7 +706,8 @@ a, b = S("p43"), W("p43", "after")
 R("c6-day1", a, b, [(ISLAND, 700), ([120.6, 23.75], 640)], "SIMULATION", highlight=[hl(TW, TEAL, 0.18)], **FIX("DAY 1", "SIMULATION"),
   cities=[mk(GZ, "PARK HIT", color=RED, kind="target", size=10), mk(TAICHUNG, "TAICHUNG: CHECKS", W("p43", "plants"), YELLOW, "ring", 9),
           mk(TAINAN, "TAINAN: CHECKS", W("p43", "stop"), YELLOW, "ring", 9), mk(KAOH, "KAOHSIUNG: CHECKS", W("p43", "check"), YELLOW, "ring", 9)],
-  labels=[L([122.6, 23.0], "PROTECT STAFF", W("p43", "staff") - 0.3, WHITE), L([118.8, 23.6], "ASSUMED: PLANTS STOP", W("p43", "assume"), WHITE)])
+  labels=[L([122.6, 23.0], "PROTECT STAFF", W("p43", "staff") - 0.3, WHITE), L([118.8, 23.6], "ASSUMED: PLANTS STOP", W("p43", "assume"), WHITE)],
+  short={"camera": [{"t": 0, "center": [120.9, 23.2], "widthKm": 700}, {"t": 7.77, "center": [120.6, 23.2], "widthKm": 640}]})
 a, b = b, W("p43", "that")
 CARD("c6-seventy", "number", a, a + 4.2, "REAL HISTORY", value="OVER 70%", label="OF TSMC TOOLS BACK IN 10 HOURS", sub="after the April 2024 earthquake", color=TEAL, source="Focus Taiwan; The Register, 2024")
 C("c6-quake", a + 4.2, b, [(HQ, 7.0), (HQ, 3.6)], "REAL HISTORY", gz=HQ, **FIX("APRIL 2024", "EARTHQUAKE"), cities=[mk(HQ, None, color=TEAL, size=11)],
