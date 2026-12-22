@@ -1,0 +1,18 @@
+{
+  "slug": "037-taiwan-chip-fabs-hsinchu",
+  "title": "What if a nuclear weapon hit Taiwan's chip city? A Hsinchu simulation",
+  "t0_utc": "2027-01-12T19:40:00Z",
+  "strikes": [
+    {"id": "df17-hsinchu", "launch_name": "PLA Rocket Force brigade, Yong'an area, Fujian (location simulated)", "launch_lat": 25.97, "launch_lon": 117.37,
+     "target_name": "Hsinchu Science Park, Taiwan", "target_lat": 24.772, "target_lon": 121.009,
+     "weapon": "DF-17 (assumed low-yield nuclear warhead)", "weapon_class": "hypersonic_glide",
+     "yield_kt": 8, "burst": "air", "warheads": 1, "launch_offset_min": 0,
+     "notes": "Hero strike, simulation choice. A30: Yong'an brigade with DF-11A or DF-17, about 390 km. A29: CSIS lists DF-17 as able to carry a nuclear warhead. A31: Pentagon puts China's low-yield warheads below 10 kt, so 8 kt is assumed; no source says a DF-17 carries this warhead. A1: aim point in the park core, about 0.4 km from TSMC headquarters. Declared policy is no first use (A31); the scenario assumes it is broken."}
+  ],
+  "sources": [
+    {"claim": "DF-17 range and nuclear capability", "url": "https://missilethreat.csis.org/missile/df-17/", "publisher": "CSIS Missile Threat"},
+    {"claim": "DF-17 brigade at Yong'an, Fujian", "url": "https://globaltaiwan.org/2026/01/fujians-strategic-role-in-a-taiwan-contingency/", "publisher": "Global Taiwan Institute", "date": "2026-01"},
+    {"claim": "China low-yield warheads below 10 kt (Pentagon estimate)", "url": "https://fas.org/publication/the-pentagons-slimmed-down-2025-china-military-power-report/", "publisher": "Federation of American Scientists"},
+    {"claim": "Blast scaling", "url": "https://nuclearsecrecy.com/nukemap/", "publisher": "NUKEMAP, Alex Wellerstein"}
+  ]
+}

@@ -64,18 +64,85 @@ Compiled 2026-12-22. Two reputable, independent sources per fact is the rule. SI
 | B8 | **2025-01-21**: a magnitude 6.4 quake in southern Taiwan scrapped wafers in progress; TSMC booked about 5.3 billion New Taiwan dollars (about 160 million US dollars) of losses | TSMC, 2025-02-10 (https://pr.tsmc.com/english/news/3204); Taipei Times, 2025-02-11 (URL in A7) |
 | B9 | **2025-12-27, 23:05**: a magnitude 7.0 quake off Yilan; some Hsinchu facilities met evacuation thresholds, staff returned after checks | Taipei Times, 2025-12-28 (https://www.taipeitimes.com/News/front/archives/2025/12/28/2003849653); Tom's Hardware (URL in A25, which gives it as 7.0 on Taiwan's scale) |
 
-## C. Simulation assumptions
+## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-12-22 by the scenario designer. Blast, burn, fallout class and flight numbers come from `scenario.computed.json` (studio/scenario.py). Distances marked "our calculation" are great-circle distances between listed or approximate coordinates, not engine output. A scenario is a scenario: nothing here is a forecast.
 
-**Suggestions only (not sourced facts; label all of it SIMULATION):**
-- Aim point: the park core near TSMC headquarters, about 24.775 N, 121.010 E (A1). One airburst, launched from the mainland.
-- Launch site and missile: a DF-17 from a simulated Yong'an area brigade (about 390 km), or a DF-26 from further inland. Both are listed as able to carry a nuclear warhead (A29). A short-range DF-15 or DF-16 with a nuclear warhead is weaker ground (A29 caveat).
-- Yield: if the warhead is "low-yield", stay under the Pentagon's below-10-kiloton estimate (A31). A larger yield is possible but then do not call it low-yield.
-- Say once that China's declared policy is no first use (A31) and that this scenario assumes it is broken. No real trigger date.
-- Knock-on: keep three layers apart on screen. (1) What the blast and fire reach (engine only). (2) What the strike does not reach: Taichung, Tainan, Kaohsiung and overseas fabs (A7, A8). (3) Assumed island-wide effects (shipping and insurance stop, exports halt, power rationing, EUV support withdrawn). Only layer 3 produces a world shortage, so it must be stated as an assumption.
-- "How long until the world runs out?": the honest answer is "no one has published a day-by-day answer". Use A20 (stocks of the scarcest chips were under five days in the 2021 shortage) and A23 (years to replace), worded as such.
-- No death toll (no published study supplies one for this strike).
+**Clock.** "Minute zero" is the launch; then "day one", "day six", "month three". No calendar date is shown or spoken. The engine clock (2027-01-12 19:40 UTC, 03:40 in Taiwan, night, winter) exists only for the sun position and the monsoon season.
+
+**Escalation logic and why.**
+- Trigger: a conventional war around Taiwan that starts as a blockade and goes badly for Beijing. The November 2026 activity (A32) is the real starting picture, but the step from it to war is invented. Keep the trigger to a few sentences and give it no date.
+- Why a nuclear weapon: the simulation assumes China's leaders, facing a setback, break their declared no-first-use policy (A31). Say that the policy exists, that it has not changed, and that this scenario assumes it is broken. There is no source that China plans or would do this.
+- Why Hsinchu: it is where the headquarters, research and newest 2 nanometre lines sit (A1, A4, A6). The choice of target is ours, to show what one warhead does to one node of the supply chain. No source says China would target fabs, so the script must not say or imply it.
+- After the burst: no further nuclear use, by assumption.
+
+**Strike (the only one): the hero.**
+
+| Item | Value | Basis |
+|---|---|---|
+| Launch | simulated PLA Rocket Force brigade, Yong'an area, Fujian, about 25.97 N, 117.37 E (location simulated) | A30 (the one launch area with two sources; equipment is analysts' estimate) |
+| Missile | DF-17 hypersonic glide vehicle | A29 (CSIS: 1,800 to 2,500 km class, able to carry a nuclear warhead), A30 |
+| Warhead | 8 kilotons, assumed | A31: Pentagon's first estimate for China's low-yield warheads is below 10 kt. No source says a DF-17 carries such a warhead |
+| Burst | air burst | simulation choice |
+| Aim point | 24.772 N, 121.009 E, park core | A1; about 0.4 km from TSMC headquarters and Fab 12A, about 1.1 km from Fab 20 (our calculation, coordinates approximate) |
+| Distance and flight | 389 km, about 6 minutes (engine; this is the model's minimum for this class) | engine |
+
+A DF-17 is fired here well inside its listed range; that is a simplification, so say "about six minutes in our model" and do not discuss the trajectory.
+
+**Why 8 kilotons.** It stays under the only published ceiling we have for a low-yield Chinese warhead (A31), so it does not inflate the damage. It is about half the Hiroshima bomb (about 15 kt, the engine's calibration case; if the script compares, add a two-source row or say "smaller than the Hiroshima bomb"). A larger warhead is possible, but it would not be low-yield and the rings would be wider.
+
+**Engine numbers, ring by ring (8 kt, air burst).**
+
+| Ring | Radius | What the engine's ring means |
+|---|---|---|
+| Fireball | 0.14 km (about 280 m across) | maximum fireball radius |
+| 20 psi | 0.276 km | heavy blast: reinforced concrete buildings destroyed |
+| 5 psi | 1.354 km, area 5.8 km2 | moderate blast: most residential buildings collapse |
+| Third-degree burns | 1.476 km | to exposed skin; at 03:40 most people are indoors (assumption) |
+| 1 psi | 3.666 km | windows shatter, injuries from glass |
+| Fallout | "little local fallout" | air burst; no plume on the map |
+
+**What the rings reach (our calculation against approximate coordinates).**
+- TSMC headquarters and Fab 12A (about 0.4 km) and Fab 20 (about 1.1 km) fall inside the 5 psi ring. They are outside the 20 psi ring. A fab is not a house: the 5 psi ring is defined for residential buildings, and no source says how a fab structure or cleanroom behaves. Say "inside the ring that collapses most homes". The simulation then assumes these lines do not restart for years (A23 is about replacing Taiwan's foundries, not these buildings).
+- Other park tenants (UMC, others, A5) are nearby, but we have no coordinates for individual buildings. Say "much of the park's core", not a list of destroyed fabs. The park is about 1,400 ha in spread-out campuses (A2), so do not say the whole park is destroyed.
+- Central Hsinchu (about 24.805 N, 120.969 E) is about 5.5 km away, outside the 1 psi ring. Do not say the city is flattened. Homes and streets near the park are inside the rings.
+
+**What the strike does NOT reach (REAL DATA for the locations, SIMULATION for the rings).**
+
+| Site | Distance from the aim point (our calculation) | Row |
+|---|---|---|
+| Taipei | about 63 km | A1 |
+| Taichung, Fab 15 | about 75 km | A7 |
+| Tainan, Fab 14 and Fab 18 (main 3 and 5 nm) | about 200 km | A7 |
+| Kaohsiung, Fab 22 (also 2 nm) | about 240 km | A6, A7 |
+| Kumamoto, Japan | about 1,300 km | A8 |
+| Phoenix, Arizona | about 11,400 km | A8 |
+
+None of these is damaged by the burst. Kaohsiung also makes 2 nm chips (A6), so the newest process is not gone. This is the scene to show straight after the rings.
+
+**Wind and fallout.** Season chosen: winter, when Hsinchu has a strong northeast monsoon (Wikipedia, Hsinchu, https://en.wikipedia.org/wiki/Hsinchu; Hsinchu tourism page, https://tripo.wingzero.tw/en/region/9, a weak second source). The assumed wind is from the north-east, so whatever radioactive material and smoke drifts would move south-west, toward the coast and the Taiwan Strait. This is a general direction only: the engine models no wind, plume, dose or area. Draw no fallout plume or contaminated zone. The safe line: "an air burst leaves little local fallout; in winter the wind here blows from the north-east."
+
+**Knock-on, three layers kept apart on screen.**
+1. Blast and fire: engine rings only.
+2. Untouched by the burst: the other fabs and the overseas sites (table above).
+3. The island-wide stoppage: **assumption**. War stops sea and air cargo and exports, insurers withdraw, power is rationed, and outside equipment support ends. Only this layer produces a world shortage, and the script must say that the war does it, not the one warhead.
+
+**Day by day (what is assumed, and the anchor that shows it is plausible).**
+
+| When | In the simulation (assumption unless a row is named) | Sourced anchor, and its limit | Map change |
+|---|---|---|---|
+| Minute 0 to 6 | launch and burst; no warning time is claimed for Taiwan or the US | engine flight time | arc from Fujian, flash, rings |
+| Day 1 | emergency response: fire and rescue around the park, evacuation, Taiwan's military on full alert; fabs elsewhere stop work to check tools and protect staff. China's statement and the US answer are not sourced | A25: after the 2024 quake over 70 percent of tools were back in 10 hours, with power and tools intact. A contrast, not a timeline for this | pull back to Taichung, Tainan, Kaohsiung, shown intact |
+| Days 2 to 7 | ships and cargo flights avoid the island; chip exports halt; power is rationed. Southern fabs run down or idle | A27 (fabs need steady power and large amounts of water); B2 (1999 quake: science park power cut, full allocation back in six days) | shipping lanes empty, export arrows stop |
+| Weeks | buyers live on stock. Phones, AI hardware and car makers are first in line to feel it | A15 (phone chips), A17 (AI), A18 (about a third of car microcontrollers, one estimate), A19 (medical devices struggle to compete for supply). A20: stocks of the scarcest chips were under five days in the 2021 shortage, a snapshot of that year, not today's level | arrows to the world fade, sector labels |
+| Months | even undamaged plants are hard to restart without supplies and support | A26 (Austin fab after a power and water cut: about 90 percent after six weeks; Renesas after a fire: about three months). A28: EUV machines need ASML servicing; the remote switch-off is one anonymous report, so leave it out or say "reportedly" | overseas fabs light up as the only ones running |
+| Years | new capacity elsewhere takes years | A23 (at least three years and about 350 billion dollars, SIA/BCG, for replacing Taiwan's foundries), A23 RAND two to five years, A24 | Arizona, Kumamoto, Dresden (A8, A9) marked as partial |
+
+**"How long until the world runs out?"** The answer the script gives: nobody has published a day-by-day answer. In the 2021 shortage some buyers had under five days of the scarcest chips (A20); replacing what Taiwan makes would take years (A23). "Some chips within days to weeks, replacement in years" is the simulation's reading, and is labelled as such. Nothing "runs out" on a named day.
+
+**Response and ending.** The episode ends on the aftermath map: a damaged park, intact fabs to the south that are cut off in the scenario, and the overseas plants carrying what they can. The simulation assumes no nuclear reply and no further nuclear use. It does not choose a winner, a ceasefire or a US decision. Money figures (A21, 10.6 trillion dollars) are Bloomberg Economics' estimate for a whole US-China war, and must be named as that, never as the cost of this strike. A22 and A23 are blockade and one-year disruption studies, also not this strike.
+
+**What the script must not claim.** No death toll or injury count (no published study supplies one for this strike). No claim that China plans, would, or can be expected to do this, or that it targets fabs. No claim that a DF-17 is known to carry an 8 kt warhead. No "the fabs are vaporised", no "the world's chips are gone", no run-out date. No statement of how many fabs or wafers are lost. No damage to Taipei, Taichung, Tainan or Kaohsiung from the burst. No fallout plume. No invented warning time, US decision, or named people. No real calendar date for the crisis. Unknown and to be said as unknown: casualties, how long the island stays cut off, and how the war ends.
 
 ## D. Figures the script must NOT use
 
