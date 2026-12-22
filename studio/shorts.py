@@ -141,7 +141,7 @@ def subtitle_cues(ep: Path, spec: dict, max_words: int = 6) -> list[tuple[float,
     a, b = spec["start"], spec["end"]
     words = [dict(w, start=max(0.0, w["start"] - a), end=min(w["end"], b) - a)
              for w in json.loads(wpath.read_text(encoding="utf-8")) if w["unit"] in ids]
-    return [(x, min(y, b - a), t) for x, y, t in word_cues(win, words, max_words)]
+    return [(x, min(y, b - a), t) for x, y, t in word_cues(win, words, max_words) if x < min(y, b - a)]
 
 
 def captions_for(ep: Path, spec: dict) -> str:

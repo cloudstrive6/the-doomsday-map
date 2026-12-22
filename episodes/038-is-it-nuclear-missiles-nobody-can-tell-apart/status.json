@@ -44,7 +44,17 @@
       "stage": "visual_approved",
       "note": "visual screen round 3 PASS",
       "at": "2026-12-22T18:01:22+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "metadata, thumbs (reviewer PASS), shorts",
+      "at": "2026-12-22T18:05:55+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "all gates passed",
+      "at": "2026-12-22T18:20:09+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }

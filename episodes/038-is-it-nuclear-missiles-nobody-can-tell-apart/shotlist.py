@@ -837,6 +837,67 @@ R("c6-shelter", a, b, [([32.0, 50.0], 1800), ([31.5, 50.3], 1400)], "REAL DATA",
 
 add(id="end", type="endslate", start=round(S("p48"), 3), end=END, tag="", title="The warhead that fails", line="A dud in a Baltic bog. Does it still count as nuclear?")
 
+# ------------------------------------------------------------ Shorts only (vertical cut): per-shot overrides, the long video ignores them
+BY = {s["id"]: s for s in shots}
+
+
+def short(sid, **kw):
+    BY[sid].setdefault("short", {}).update(kw)
+
+
+def vmap(sid, cam, **kw):
+    """swap a shot for a region map in the Short; times in kw are shot-local"""
+    sh = BY[sid]
+    ks = keys_for(sh["start"], sh["end"], cam)
+    short(sid, type="region", view={"center": ks[0]["center"], "widthKm": ks[0]["widthKm"]}, camera=ks, highlight=HLPR, **kw)
+
+
+def dur(sid):
+    return round(BY[sid]["end"] - BY[sid]["start"], 2)
+
+
+short("open-same", camera=keys_for(BY["open-same"]["start"], BY["open-same"]["end"], [([19.8, 52.3], 750), ([19.9, 52.3], 820)]),
+      view={"center": [19.8, 52.3], "widthKm": 750})
+for sid in ("open-south", "c4-distance"):   # edge plates read as places inside Poland on a vertical frame
+    short(sid, cities=[c for c in BY[sid]["cities"] if c.get("label") not in ("VILNIUS", "KALININGRAD")])
+
+# s3 opens on the named target
+rel = BY["c4-release"]
+rel_keys = [(rel["start"], [19.8, 53.0], 950), (rel["start"] + 4.3, [20.0, 52.75], 750), (rel["end"], [20.1, 52.7], 650)]
+short("c4-release", view={"center": [19.8, 53.0], "widthKm": 950}, camera=keys_for(rel["start"], rel["end"], rel_keys),
+      cities=[mk(GZ, "LASK AIR BASE", color=RED, kind="target", size=12), mk(LAUNCH, "RELEASE", color=AMBER, kind="base", size=11)])
+vmap("c4-radar1", [([19.9, 53.2], 850), ([19.7, 53.0], 750)], legend=LEG,
+     cities=[mk(LAUNCH, "RELEASE", color=AMBER, kind="base", size=9), mk(GZ, "LASK", color=RED, kind="target", size=11)],
+     lines=[ln(LAUNCH, pos(60), 0, 0.05, AMBER, width=4), ln(pos(60), pos(80), 0, dur("c4-radar1"), AMBER, width=4)],
+     ships=[ship([pos(60), pos(80)], 0, dur("c4-radar1"), AMBER)],
+     labels=[L(offp(pos(60), -110, 0), "SENSORS: A MISSILE", color=AMBER), L(offp(pos(200), 100, 0), "WARHEAD: UNKNOWN", 1.2, YELLOW)],
+     title=None, tracks=None, big=None, bigColor=None)
+
+# s2 opens on the named target, not a stamp on black
+vmap("e1-card", [([19.5, 52.8], 1000), ([19.4, 52.5], 900)], **FIX("05:34"),
+     cities=[mk(GZ, "LASK AIR BASE", color=ORANGE, kind="target", size=12)],
+     lines=[ln(LAUNCH, pos(222), 0, 0.05, AMBER, width=4), ln(pos(222), pos(225), 0, dur("e1-card"), AMBER, width=4)],
+     ships=[ship([pos(222), pos(225)], 0, dur("e1-card"), AMBER)],
+     labels=[L([19.5, 53.5], "ENDING ONE: CONVENTIONAL (SIM)", color=ORANGE)], text=None, line=None, color=None)
+# a larger impact marker so ending one reads on a phone (a site marker, not a damage ring)
+SPOT = [{"points": circ(GZ, 0.12), "color": ORANGE}] * 2
+short("e1-hit", outlines=RWY + [dict(o) for o in SPOT], sites=[{"at": GZ, "color": ORANGE, "t": round(W("p29", "strikes") - BY["e1-hit"]["start"], 2)}])
+# the dot for "NOW THEY KNOW" goes on the base, not on an arbitrary point; e1-local's marker appears once the shot is wide enough
+short("e1-local", outlines=RWY + [dict(o) for o in SPOT])
+short("e1-know", view={"center": [19.3, 52.0], "widthKm": 700},
+      camera=keys_for(BY["e1-know"]["start"], BY["e1-know"]["end"], [([19.3, 52.0], 700), ([19.8, 52.3], 900)]),
+      cities=[mk(GZ, "LASK: NOW THEY KNOW", color=ORANGE, kind="target", size=12)])
+short("e2-flash", rings=[])
+for sid, names in (("e2-rewind", ("VILNIUS",)), ("open-same", ("GDANSK",))):   # border plate; plate under the closing pill
+    short(sid, cities=[c for c in BY[sid]["cities"] if c.get("label") not in names])
+# a 360 km track is invisible on a globe: the Short keeps the map
+vmap("e2-track", [([19.5, 52.8], 1000), ([19.5, 52.6], 850)], **FIX("05:34"),
+     cities=[mk(GZ, "COULD ANYONE TELL?", color=YELLOW, kind="target", size=11)],
+     lines=[ln(LAUNCH, GZ, 0, dur("e2-track") - 0.3, AMBER, width=5)],
+     labels=[L(offp(pos(90), -130, 0), "NOT FROM THE TRACK", round(W("p31", "not") - BY["e2-track"]["start"], 2), WHITE)],
+     markers=None, arcs=None, sun=None)
+short("e2-answer", labels=BY["e2-answer"]["labels"][:1])   # "what does it do" would end the Short on a cliffhanger
+
 # ------------------------------------------------------------------ output
 shots.sort(key=lambda s: s["start"])
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)

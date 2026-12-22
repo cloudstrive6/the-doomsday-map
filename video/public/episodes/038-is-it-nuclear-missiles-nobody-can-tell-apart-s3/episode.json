@@ -1,0 +1,1310 @@
+{
+ "subtitles": [
+  {
+   "start": 0.231,
+   "end": 2.683,
+   "text": "5:30. Minute 0."
+  },
+  {
+   "start": 3.065,
+   "end": 5.693,
+   "text": "Over the Kaliningrad region, high up,"
+  },
+  {
+   "start": 5.693,
+   "end": 6.873,
+   "text": "the missile drops away"
+  },
+  {
+   "start": 6.873,
+   "end": 8.243,
+   "text": "and its motor lights."
+  },
+  {
+   "start": 8.742,
+   "end": 9.653,
+   "text": "Lask is about"
+  },
+  {
+   "start": 9.653,
+   "end": 11.593,
+   "text": "360 km to"
+  },
+  {
+   "start": 11.593,
+   "end": 13.123,
+   "text": "the south-south-west."
+  },
+  {
+   "start": 14.36,
+   "end": 15.323,
+   "text": "Minute 1."
+  },
+  {
+   "start": 15.702,
+   "end": 17.623,
+   "text": "Sensors now have a missile."
+  },
+  {
+   "start": 17.803,
+   "end": 18.653,
+   "text": "It climbs on a"
+  },
+  {
+   "start": 18.653,
+   "end": 20.395,
+   "text": "mostly ballistic path,"
+  },
+  {
+   "start": 20.395,
+   "end": 21.453,
+   "text": "and its course points"
+  },
+  {
+   "start": 21.453,
+   "end": 22.863,
+   "text": "into central Poland."
+  },
+  {
+   "start": 23.895,
+   "end": 26.433,
+   "text": "Minute 2. The track is clearer,"
+  },
+  {
+   "start": 26.433,
+   "end": 28.223,
+   "text": "and so is the likely target."
+  },
+  {
+   "start": 28.797,
+   "end": 30.533,
+   "text": "A conventional Kinzhal and a"
+  },
+  {
+   "start": 30.533,
+   "end": 32.073,
+   "text": "nuclear one would draw this"
+  },
+  {
+   "start": 32.073,
+   "end": 33.603,
+   "text": "same line on the map."
+  },
+  {
+   "start": 33.948,
+   "end": 34.983,
+   "text": "Minute 3."
+  },
+  {
+   "start": 35.514,
+   "end": 37.473,
+   "text": "We assume no answer goes"
+  },
+  {
+   "start": 37.473,
+   "end": 39.023,
+   "text": "back to Russia yet."
+  },
+  {
+   "start": 39.272,
+   "end": 41.213,
+   "text": "A reply chosen now would rest"
+  },
+  {
+   "start": 41.213,
+   "end": 43.203,
+   "text": "on a guess about the warhead."
+  }
+ ],
+ "slug": "038-is-it-nuclear-missiles-nobody-can-tell-apart-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.353,
+ "shots": [
+  {
+   "id": "c4-release",
+   "type": "region",
+   "start": 0.0,
+   "end": 8.592,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.8,
+     53.0
+    ],
+    "widthKm": 950
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.8,
+      53.0
+     ],
+     "widthKm": 950
+    },
+    {
+     "t": 4.3,
+     "center": [
+      20.0,
+      52.75
+     ],
+     "widthKm": 750
+    },
+    {
+     "t": 8.59,
+     "center": [
+      20.1,
+      52.7
+     ],
+     "widthKm": 650
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 2.33,
+   "cities": [
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "LASK AIR BASE"
+    },
+    {
+     "at": [
+      20.6,
+      54.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 11,
+     "label": "RELEASE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      20.6,
+      54.98
+     ],
+     "text": "MINUTE ZERO",
+     "color": "#FFD23F",
+     "t": 1.72
+    },
+    {
+     "at": [
+      19.90045,
+      54.47477
+     ],
+     "text": "MOTOR LIGHTS",
+     "color": "#FFFFFF",
+     "t": 7.14
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      20.43086,
+      54.3252
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 6.0,
+     "t1": 8.59,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       20.6,
+       54.7
+      ],
+      [
+       20.43086,
+       54.3252
+      ]
+     ],
+     "t0": 6.0,
+     "t1": 8.59,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15,
+     "label": "KINZHAL",
+     "t": 6.0
+    }
+   ]
+  },
+  {
+   "id": "c4-distance",
+   "type": "region",
+   "start": 8.592,
+   "end": 13.649,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     20.0,
+     53.2
+    ],
+    "widthKm": 800
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      20.0,
+      53.2
+     ],
+     "widthKm": 800
+    },
+    {
+     "t": 5.06,
+     "center": [
+      19.8,
+      53.1
+     ],
+     "widthKm": 950
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+00:20",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 7.91,
+   "cities": [
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "LASK"
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "WARSAW",
+     "t": 0.6
+    },
+    {
+     "at": [
+      18.65,
+      54.35
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "GDANSK"
+    },
+    {
+     "at": [
+      16.93,
+      52.41
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "POZNAN"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.1792,
+      51.5517
+     ],
+     "color": "#8FA0B5",
+     "dashed": true,
+     "t0": 0.0,
+     "t1": 1.2,
+     "width": 2
+    },
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      20.26171,
+      53.9504
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 5.06,
+     "width": 4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      19.81856,
+      52.96843
+     ],
+     "text": "ABOUT 360 KM, SOUTH-SOUTH-WEST",
+     "color": "#FFD23F",
+     "t": 0.91
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       20.48724,
+       54.45013
+      ],
+      [
+       20.26171,
+       53.9504
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.06,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  },
+  {
+   "id": "c4-radar1",
+   "type": "region",
+   "start": 13.649,
+   "end": 17.653,
+   "tag": "SIMULATION",
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      20.26171,
+      53.9504
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      20.26171,
+      53.9504
+     ],
+     "to": [
+      20.14895,
+      53.70054
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 4.0,
+     "width": 4
+    }
+   ],
+   "clock": "T+01:00",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 5.0,
+   "view": {
+    "center": [
+     19.9,
+     53.2
+    ],
+    "widthKm": 850
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.9,
+      53.2
+     ],
+     "widthKm": 850
+    },
+    {
+     "t": 4.0,
+     "center": [
+      19.7,
+      53.0
+     ],
+     "widthKm": 750
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      20.6,
+      54.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "RELEASE"
+    },
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 11,
+     "label": "LASK"
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       20.26171,
+       53.9504
+      ],
+      [
+       20.14895,
+       53.70054
+      ]
+     ],
+     "t0": 0,
+     "t1": 4.0,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      18.58258,
+      53.9504
+     ],
+     "text": "SENSORS: A MISSILE",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      20.93808,
+      52.20135
+     ],
+     "text": "WARHEAD: UNKNOWN",
+     "color": "#FFD23F",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c4-ballistic",
+   "type": "globe",
+   "start": 17.653,
+   "end": 23.489,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -20.73,
+    "lon": 115.1
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 54,
+     "lon": 10,
+     "scale": 2200
+    },
+    {
+     "t": 5.84,
+     "lat": 52.5,
+     "lon": 20,
+     "scale": 3600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+01:20",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 6.85,
+   "markers": [
+    {
+     "at": [
+      20.6,
+      54.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "BALLISTIC PATH",
+     "t": 0.2
+    },
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "CENTRAL POLAND",
+     "t": 3.91
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.1792,
+      51.5517
+     ],
+     "t0": 0.3,
+     "t1": 5.54,
+     "color": "#F2B01E",
+     "width": 4,
+     "loft": 0.45
+    }
+   ]
+  },
+  {
+   "id": "c4-min2",
+   "type": "region",
+   "start": 23.489,
+   "end": 28.647,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     20.2,
+     53.4
+    ],
+    "widthKm": 1100
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      20.2,
+      53.4
+     ],
+     "widthKm": 1100
+    },
+    {
+     "t": 5.16,
+     "center": [
+      19.6,
+      52.7
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+02:00",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 4.85,
+   "cities": [
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "LIKELY TARGET: LASK",
+     "t": 3.81
+    },
+    {
+     "at": [
+      19.457,
+      51.769
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "LODZ",
+     "t": 0.4
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      18.65,
+      54.35
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "GDANSK"
+    },
+    {
+     "at": [
+      16.93,
+      52.41
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "POZNAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      20.03619,
+      53.45067
+     ],
+     "text": "TRACK IS CLEARER",
+     "color": "#FFFFFF",
+     "t": 2.17
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.92343,
+      53.20081
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      19.92343,
+      53.20081
+     ],
+     "to": [
+      19.78248,
+      52.88848
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 5.16,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       19.92343,
+       53.20081
+      ],
+      [
+       19.78248,
+       52.88848
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.16,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  },
+  {
+   "id": "c4-two-lines",
+   "type": "region",
+   "start": 28.647,
+   "end": 33.945,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.9,
+     53.1
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.9,
+      53.1
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 5.3,
+     "center": [
+      19.7,
+      53.0
+     ],
+     "widthKm": 740
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "clock": "T+02:25",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 6.61,
+   "cities": [
+    {
+     "at": [
+      20.6,
+      54.7
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "RELEASE"
+    },
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "LASK"
+    },
+    {
+     "at": [
+      18.65,
+      54.35
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "GDANSK"
+    },
+    {
+     "at": [
+      16.93,
+      52.41
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "POZNAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      18.88224,
+      53.57561
+     ],
+     "text": "CONVENTIONAL?",
+     "color": "#FF7A1A",
+     "t": 0.1
+    },
+    {
+     "at": [
+      21.27312,
+      53.20081
+     ],
+     "text": "NUCLEAR?",
+     "color": "#FF3B3B",
+     "t": 1.74
+    },
+    {
+     "at": [
+      21.02887,
+      52.29866
+     ],
+     "text": "SAME LINE ON THE MAP",
+     "color": "#FFD23F",
+     "t": 3.28
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.78248,
+      52.88848
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      19.78248,
+      52.88848
+     ],
+     "to": [
+      19.58514,
+      52.45121
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 5.3,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       19.78248,
+       52.88848
+      ],
+      [
+       19.58514,
+       52.45121
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.3,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  },
+  {
+   "id": "c4-noanswer",
+   "type": "region",
+   "start": 33.945,
+   "end": 39.122,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     21.0,
+     53.5
+    ],
+    "widthKm": 1500
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      21.0,
+      53.5
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 5.18,
+     "center": [
+      20.0,
+      52.8
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "POLAND AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+03:00",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 2.9,
+   "cities": [
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "LASK"
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      18.65,
+      54.35
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "GDANSK"
+    },
+    {
+     "at": [
+      16.93,
+      52.41
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "POZNAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.3,
+      55.0
+     ],
+     "text": "NO ANSWER SENT BACK (ASSUMED)",
+     "color": "#FFD23F",
+     "t": 2.56
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.58514,
+      52.45121
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      19.58514,
+      52.45121
+     ],
+     "to": [
+      19.50057,
+      52.26382
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 5.18,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       19.58514,
+       52.45121
+      ],
+      [
+       19.50057,
+       52.26382
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 5.18,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  },
+  {
+   "id": "c4-guess",
+   "type": "region",
+   "start": 39.122,
+   "end": 43.353,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     19.6,
+     52.6
+    ],
+    "widthKm": 1100
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      19.6,
+      52.6
+     ],
+     "widthKm": 1100
+    },
+    {
+     "t": 4.38,
+     "center": [
+      19.5,
+      52.3
+     ],
+     "widthKm": 900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "616",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.14)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.16)"
+    }
+   ],
+   "clock": "T+03:15",
+   "clockLabel": "SINCE RELEASE (SIM)",
+   "clockRate": 2.28,
+   "cities": [
+    {
+     "at": [
+      19.1792,
+      51.5517
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "LASK"
+    },
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "WARSAW"
+    },
+    {
+     "at": [
+      16.93,
+      52.41
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 4,
+     "label": "POZNAN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      19.75707,
+      51.86702
+     ],
+     "text": "A GUESS ABOUT THE WARHEAD",
+     "color": "#FFD23F",
+     "t": 2.24
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      20.6,
+      54.7
+     ],
+     "to": [
+      19.50057,
+      52.26382
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      19.50057,
+      52.26382
+     ],
+     "to": [
+      19.44419,
+      52.13888
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 4.38,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       19.50057,
+       52.26382
+      ],
+      [
+       19.44419,
+       52.13888
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.38,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "4 MINUTES TO POLAND",
+  "IS IT A NUKE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
