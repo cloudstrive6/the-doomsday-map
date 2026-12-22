@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-21",
-  "latest_snapshot": "2026-12-21",
+  "built": "2026-12-22",
+  "latest_snapshot": "2026-12-22",
   "subscribers": 48,
   "subs_target": [
     50,
@@ -11,7 +11,7 @@
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.026,
-      "n": 23,
+      "n": 24,
       "met": false
     },
     "C2@7d": {
@@ -39,21 +39,21 @@
       "label": "Shorts views",
       "target": 300,
       "median": 289,
-      "n": 57,
+      "n": 59,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.6,
-      "n": 57,
+      "median": 60.67,
+      "n": 59,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0434,
-      "n": 10,
+      "median": 0.0448,
+      "n": 11,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 545,
-      "n": 23,
+      "median": 433,
+      "n": 25,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
       "median": 62.4,
-      "n": 23,
+      "n": 25,
       "met": false
     }
   },
@@ -2059,8 +2059,15 @@
       "publish_at": "2026-11-24T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 60
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -2083,8 +2090,15 @@
       "publish_at": "2026-11-24T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0503,
+      "impressions": 199
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -2114,8 +2128,15 @@
       "publish_at": "2026-11-24T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": 210,
+      "avp": 63.47999999999999,
+      "avd": 19,
+      "hold": null,
+      "subs": 2,
+      "ctr": 0.0,
+      "impressions": 82
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -2138,8 +2159,15 @@
       "publish_at": "2026-11-24T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": 50,
+      "avp": 52.300000000000004,
+      "avd": 23,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.004,
+      "impressions": 248
     },
     {
       "episode": "015-china-strikes-guam-pacific-bases",
@@ -3793,8 +3821,15 @@
       "publish_at": "2026-12-15T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.012,
+      "impressions": 250
     },
     {
       "episode": "029-baltic-sealed-gulf-of-finland-danish-straits",
@@ -3817,8 +3852,15 @@
       "publish_at": "2026-12-15T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": 147,
+      "avp": 222.37,
+      "avd": 102,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.02,
+      "impressions": 50
     },
     {
       "episode": "029-baltic-sealed-gulf-of-finland-danish-straits",
@@ -3841,8 +3883,15 @@
       "publish_at": "2026-12-15T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-22",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-22",
+      "status": "measured",
+      "views": 1039,
+      "avp": 104.34,
+      "avd": 36,
+      "hold": 1.594,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 26
     },
     {
       "episode": "029-baltic-sealed-gulf-of-finland-danish-straits",

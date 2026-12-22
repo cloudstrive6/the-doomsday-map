@@ -1,4 +1,4 @@
-# Scorecard (2026-12-21, latest snapshot 2026-12-21)
+# Scorecard (2026-12-22, latest snapshot 2026-12-22)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,18 +8,18 @@ Subscribers: 48 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.6% | 23 | no |
+| C1 Long CTR | 7d | 5.0% | 2.6% | 24 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 289 | 57 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 57 | no |
-| C1 Long CTR | 28d | 5.0% | 4.3% | 10 | no |
+| C5a Shorts views | 7d | 300 | 289 | 59 | no |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 59 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 11 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 545 | 23 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 62% | 23 | no |
+| C5a Shorts views | 28d | 300 | 433 | 25 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 62% | 25 | no |
 
 ## Long videos
 
@@ -52,7 +52,7 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 014 | MHcEaOzJxHk | 7 | measured | - | 4.2% | 71 | - | - | - |
 | 014 | MHcEaOzJxHk | 28 | measured | - | 3.1% | 163 | - | - | - |
 | 015 | ZMWCRJiL-iU | 7 | missing | - | - | - | - | - | - |
-| 015 | ZMWCRJiL-iU | 28 | due 2026-12-22 | - | - | - | - | - | - |
+| 015 | ZMWCRJiL-iU | 28 | measured | - | 5.0% | 199 | - | - | - |
 | 016 | JtzdHxpsX6M | 7 | measured | - | 5.1% | 334 | - | - | - |
 | 016 | JtzdHxpsX6M | 28 | due 2026-12-23 | - | - | - | - | - | - |
 | 017 | 93qjGcMzvsw | 7 | measured | - | 0.5% | 182 | - | - | - |
@@ -79,7 +79,7 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 027 | Sx2Ve3qyhp0 | 28 | due 2027-01-07 | - | - | - | - | - | - |
 | 028 | Ag3olLmKzlY | 7 | measured | - | 1.6% | 191 | - | - | - |
 | 028 | Ag3olLmKzlY | 28 | due 2027-01-08 | - | - | - | - | - | - |
-| 029 | oJ1YJQAh3aI | 7 | due 2026-12-22 | - | - | - | - | - | - |
+| 029 | oJ1YJQAh3aI | 7 | measured | - | 1.2% | 250 | - | - | - |
 | 029 | oJ1YJQAh3aI | 28 | due 2027-01-12 | - | - | - | - | - | - |
 | 030 | KxRpk_fCedc | 7 | due 2026-12-23 | - | - | - | - | - | - |
 | 030 | KxRpk_fCedc | 28 | due 2027-01-13 | - | - | - | - | - | - |
@@ -175,11 +175,11 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 014 | lnLiWO1YJz8 | 7 | measured | 311 | 57% | 21 |
 | 014 | lnLiWO1YJz8 | 28 | measured | 314 | 57% | 21 |
 | 014 | fz72MisdI4s | 7 | measured | 1,071 | 103% | 41 |
-| 014 | fz72MisdI4s | 28 | due 2026-12-22 | - | - | - |
+| 014 | fz72MisdI4s | 28 | measured | - | - | - |
 | 015 | _1B_du-kjmc | 7 | measured | 209 | 64% | 19 |
-| 015 | _1B_du-kjmc | 28 | due 2026-12-22 | - | - | - |
+| 015 | _1B_du-kjmc | 28 | measured | 210 | 63% | 19 |
 | 015 | 3FE2cKJi9eA | 7 | missing | - | - | - |
-| 015 | 3FE2cKJi9eA | 28 | due 2026-12-22 | - | - | - |
+| 015 | 3FE2cKJi9eA | 28 | measured | 50 | 52% | 23 |
 | 015 | m8LckkDhJdc | 7 | measured | - | - | - |
 | 015 | m8LckkDhJdc | 28 | due 2026-12-23 | - | - | - |
 | 016 | vFA1xrw4EN4 | 7 | measured | - | - | - |
@@ -260,9 +260,9 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 028 | R039FcV7bWc | 28 | due 2027-01-08 | - | - | - |
 | 028 | as_v5E2NXwc | 7 | measured | 1,095 | 60% | 23 |
 | 028 | as_v5E2NXwc | 28 | due 2027-01-09 | - | - | - |
-| 029 | qPHh131c2N4 | 7 | due 2026-12-22 | - | - | - |
+| 029 | qPHh131c2N4 | 7 | measured | 147 | 222% | 102 |
 | 029 | qPHh131c2N4 | 28 | due 2027-01-12 | - | - | - |
-| 029 | jyPrjzSKCNA | 7 | due 2026-12-22 | - | - | - |
+| 029 | jyPrjzSKCNA | 7 | measured | 1,039 | 104% | 36 |
 | 029 | jyPrjzSKCNA | 28 | due 2027-01-12 | - | - | - |
 | 029 | kt4dpAyqIDg | 7 | due 2026-12-23 | - | - | - |
 | 029 | kt4dpAyqIDg | 28 | due 2027-01-13 | - | - | - |
