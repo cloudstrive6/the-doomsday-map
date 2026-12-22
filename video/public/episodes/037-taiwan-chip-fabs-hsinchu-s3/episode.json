@@ -1,0 +1,459 @@
+{
+ "subtitles": [
+  {
+   "start": 0.49,
+   "end": 1.822,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 2.075,
+   "end": 3.732,
+   "text": "the fireball grows to about"
+  },
+  {
+   "start": 3.732,
+   "end": 6.022,
+   "text": "280 m across."
+  },
+  {
+   "start": 6.511,
+   "end": 8.112,
+   "text": "8 kilotons is smaller"
+  },
+  {
+   "start": 8.112,
+   "end": 9.782,
+   "text": "than the Hiroshima bomb,"
+  },
+  {
+   "start": 9.974,
+   "end": 11.032,
+   "text": "but its damage still"
+  },
+  {
+   "start": 11.032,
+   "end": 12.562,
+   "text": "reaches for kilometres."
+  },
+  {
+   "start": 13.745,
+   "end": 14.452,
+   "text": "Out to about"
+  },
+  {
+   "start": 14.452,
+   "end": 15.972,
+   "text": "280 m from"
+  },
+  {
+   "start": 15.972,
+   "end": 16.822,
+   "text": "the centre,"
+  },
+  {
+   "start": 16.822,
+   "end": 18.012,
+   "text": "the blast is strong enough"
+  },
+  {
+   "start": 18.012,
+   "end": 21.002,
+   "text": "to destroy reinforced concrete buildings."
+  },
+  {
+   "start": 21.705,
+   "end": 23.112,
+   "text": "The next ring reaches about"
+  },
+  {
+   "start": 23.112,
+   "end": 25.342,
+   "text": "1.35 km."
+  },
+  {
+   "start": 25.763,
+   "end": 27.562,
+   "text": "Here most homes collapse."
+  },
+  {
+   "start": 27.761,
+   "end": 30.322,
+   "text": "It covers nearly six square kilometres."
+  },
+  {
+   "start": 31.772,
+   "end": 33.092,
+   "text": "TSMC's headquarters,"
+  },
+  {
+   "start": 33.092,
+   "end": 34.332,
+   "text": "about 400 m"
+  },
+  {
+   "start": 34.332,
+   "end": 35.512,
+   "text": "from our aim point,"
+  },
+  {
+   "start": 35.512,
+   "end": 36.904,
+   "text": "is inside it."
+  },
+  {
+   "start": 36.904,
+   "end": 39.349,
+   "text": "So is its newest Hsinchu plant,"
+  },
+  {
+   "start": 39.349,
+   "end": 41.062,
+   "text": "about 1 km away."
+  }
+ ],
+ "slug": "037-taiwan-chip-fabs-hsinchu-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 41.512,
+ "shots": [
+  {
+   "id": "c5-fire",
+   "type": "city",
+   "start": 0.0,
+   "end": 13.536,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 2.72
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 2.72
+    },
+    {
+     "t": 5.07,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.44
+    },
+    {
+     "t": 10.14,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.84
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": -1.4
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.00603,
+      24.77398
+     ],
+     "text": "ABOUT 280 M ACROSS",
+     "color": "#FFFFFF",
+     "t": 0.9
+    },
+    {
+     "at": [
+      121.01197,
+      24.76948
+     ],
+     "text": "SMALLER THAN HIROSHIMA",
+     "color": "#FFD23F",
+     "t": 4.04
+    }
+   ],
+   "flashT": -1.4
+  },
+  {
+   "id": "c5-p20",
+   "type": "city",
+   "start": 13.536,
+   "end": 21.416,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 1.36
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.36
+    },
+    {
+     "t": 7.88,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 1.76
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": 0.49
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      121.00455,
+      24.76858
+     ],
+     "text": "REINFORCED CONCRETE DESTROYED",
+     "color": "#FF7A1A",
+     "t": 4.91
+    }
+   ]
+  },
+  {
+   "id": "c5-p5",
+   "type": "city",
+   "start": 21.416,
+   "end": 31.033,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 2.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 2.0
+    },
+    {
+     "t": 4.81,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 5.12
+    },
+    {
+     "t": 9.62,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 5.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": -2.0
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": 0.83
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99119,
+      24.78371
+     ],
+     "text": "MOST HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 4.77
+    },
+    {
+     "at": [
+      121.02384,
+      24.75849
+     ],
+     "text": "NEARLY 6 SQUARE KM",
+     "color": "#FF3B3B",
+     "t": 6.99
+    }
+   ]
+  },
+  {
+   "id": "c5-tsmc",
+   "type": "city",
+   "start": 31.033,
+   "end": 41.512,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.013,
+     24.773
+    ],
+    "widthKm": 3.6
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 5.34,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 2.08
+    },
+    {
+     "t": 10.68,
+     "center": [
+      121.006,
+      24.768
+     ],
+     "widthKm": 2.72
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.276,
+     "label": "20 PSI",
+     "color": "#FF7A1A",
+     "angle": 55,
+     "t": -2.0
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": -2.0
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "RING BY RING",
+   "clockRate": 0,
+   "lines": [],
+   "labels": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "text": "TSMC HQ: ABOUT 400 M",
+     "color": "#3ED6C8",
+     "t": 1.27
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "text": "FAB 20: ABOUT 1 KM",
+     "color": "#3ED6C8",
+     "t": 6.35
+    },
+    {
+     "at": [
+      121.00207,
+      24.77695
+     ],
+     "text": "INSIDE THE 5 PSI RING",
+     "color": "#FF3B3B",
+     "t": 4.49
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "color": "#3ED6C8"
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "color": "#3ED6C8",
+     "t": 6.35
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE 8 KT NUKE",
+  "ON HSINCHU"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

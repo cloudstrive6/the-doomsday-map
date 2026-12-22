@@ -1,0 +1,996 @@
+{
+ "subtitles": [
+  {
+   "start": 0.245,
+   "end": 2.155,
+   "text": "3:40 in the morning,"
+  },
+  {
+   "start": 2.331,
+   "end": 5.295,
+   "text": "Taiwan time. In our simulation,"
+  },
+  {
+   "start": 5.626,
+   "end": 7.895,
+   "text": "the missile lifts off from Fujian."
+  },
+  {
+   "start": 8.85,
+   "end": 10.065,
+   "text": "On the ground ahead of it"
+  },
+  {
+   "start": 10.065,
+   "end": 13.105,
+   "text": "are TSMC's headquarters and two of"
+  },
+  {
+   "start": 13.105,
+   "end": 15.755,
+   "text": "its most important Hsinchu plants."
+  },
+  {
+   "start": 16.351,
+   "end": 18.107,
+   "text": "The home of UMC,"
+  },
+  {
+   "start": 18.107,
+   "end": 21.009,
+   "text": "Taiwan's second big contract chipmaker,"
+  },
+  {
+   "start": 21.009,
+   "end": 22.548,
+   "text": "is in the same park,"
+  },
+  {
+   "start": 22.548,
+   "end": 23.285,
+   "text": "and so is the"
+  },
+  {
+   "start": 23.285,
+   "end": 25.195,
+   "text": "chip designer MediaTek."
+  },
+  {
+   "start": 26.035,
+   "end": 28.584,
+   "text": "The glider separates and heads east,"
+  },
+  {
+   "start": 28.584,
+   "end": 30.315,
+   "text": "across the Taiwan Strait."
+  },
+  {
+   "start": 30.73,
+   "end": 31.873,
+   "text": "In our model,"
+  },
+  {
+   "start": 31.873,
+   "end": 32.905,
+   "text": "the whole flight takes"
+  },
+  {
+   "start": 32.905,
+   "end": 34.215,
+   "text": "about 6 minutes."
+  },
+  {
+   "start": 34.834,
+   "end": 36.145,
+   "text": "Around the park is a city"
+  },
+  {
+   "start": 36.145,
+   "end": 38.278,
+   "text": "of nearly half 1 million people,"
+  },
+  {
+   "start": 38.278,
+   "end": 39.675,
+   "text": "and a county with more."
+  },
+  {
+   "start": 39.913,
+   "end": 41.025,
+   "text": "Taipei lies about"
+  },
+  {
+   "start": 41.025,
+   "end": 43.015,
+   "text": "60 km to the north-east."
+  },
+  {
+   "start": 43.476,
+   "end": 44.945,
+   "text": "We assume most people around the"
+  },
+  {
+   "start": 44.945,
+   "end": 46.726,
+   "text": "park are indoors and asleep."
+  },
+  {
+   "start": 46.726,
+   "end": 48.475,
+   "text": "We claim no warning for them,"
+  },
+  {
+   "start": 48.475,
+   "end": 50.085,
+   "text": "and no decision by anyone in"
+  },
+  {
+   "start": 50.085,
+   "end": 52.395,
+   "text": "Taipei or Washington in those minutes."
+  },
+  {
+   "start": 53.265,
+   "end": 54.375,
+   "text": "3:46."
+  },
+  {
+   "start": 54.744,
+   "end": 56.065,
+   "text": "The warhead bursts in the"
+  },
+  {
+   "start": 56.065,
+   "end": 57.225,
+   "text": "air above the core of"
+  },
+  {
+   "start": 57.225,
+   "end": 58.475,
+   "text": "the science park."
+  }
+ ],
+ "slug": "037-taiwan-chip-fabs-hsinchu-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 58.885,
+ "shots": [
+  {
+   "id": "c4-lift",
+   "type": "region",
+   "start": 0.0,
+   "end": 8.441,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     117.37,
+     25.97
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      117.37,
+      25.97
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 5.04,
+     "center": [
+      117.91585,
+      25.7903
+     ],
+     "widthKm": 320
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "LIFT-OFF, FUJIAN",
+     "t": 2.48
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      117.55917,
+      25.90772
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 2.48,
+     "t1": 5.04,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       117.37,
+       25.97
+      ],
+      [
+       117.55917,
+       25.90772
+      ]
+     ],
+     "t0": 2.48,
+     "t1": 5.04,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E",
+     "t": 2.48
+    }
+   ],
+   "clock": "03:40",
+   "clockLabel": "TAIWAN TIME (SIM)",
+   "clockRate": 0
+  },
+  {
+   "id": "c4-ahead",
+   "type": "city",
+   "start": 8.441,
+   "end": 16.201,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 8.8
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 8.8
+    },
+    {
+     "t": 3.88,
+     "center": [
+      121.013,
+      24.773
+     ],
+     "widthKm": 3.68
+    },
+    {
+     "t": 7.76,
+     "center": [
+      121.008,
+      24.77
+     ],
+     "widthKm": 2.72
+    }
+   ],
+   "rings": [],
+   "clock": "T+00:19",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "labels": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "text": "TSMC HQ AND FAB 12A",
+     "color": "#3ED6C8",
+     "t": 2.89
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "text": "FAB 20 (2 NM)",
+     "color": "#3ED6C8",
+     "t": 4.97
+    },
+    {
+     "at": [
+      121.0041,
+      24.77841
+     ],
+     "text": "AHEAD OF THE MISSILE",
+     "color": "#FFD23F",
+     "t": 0.51
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      121.013,
+      24.773
+     ],
+     "color": "#3ED6C8",
+     "t": 2.89
+    },
+    {
+     "at": [
+      121.003,
+      24.764
+     ],
+     "color": "#3ED6C8",
+     "t": 4.97
+    }
+   ]
+  },
+  {
+   "id": "c4-umc",
+   "type": "city",
+   "start": 16.201,
+   "end": 25.617,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 4.8
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 4.71,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 3.04
+    },
+    {
+     "t": 9.42,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 5.2
+    }
+   ],
+   "rings": [],
+   "clock": "T+01:15",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "labels": [
+    {
+     "at": [
+      121.00207,
+      24.77831
+     ],
+     "text": "SAME PARK: UMC",
+     "color": "#FFFFFF",
+     "t": 0.59
+    },
+    {
+     "at": [
+      121.0179,
+      24.76659
+     ],
+     "text": "SAME PARK: MEDIATEK",
+     "color": "#FFFFFF",
+     "t": 7.69
+    },
+    {
+     "at": [
+      121.0179,
+      24.77831
+     ],
+     "text": "SECOND CONTRACT CHIPMAKER",
+     "color": "#FFD23F",
+     "t": 2.43
+    }
+   ]
+  },
+  {
+   "id": "c4-glide",
+   "type": "region",
+   "start": 25.617,
+   "end": 34.785,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     118.7,
+     25.6
+    ],
+    "widthKm": 650
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      118.7,
+      25.6
+     ],
+     "widthKm": 650
+    },
+    {
+     "t": 4.58,
+     "center": [
+      119.6,
+      25.2
+     ],
+     "widthKm": 440
+    },
+    {
+     "t": 9.17,
+     "center": [
+      120.0,
+      25.0
+     ],
+     "widthKm": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "legend": [
+    {
+     "text": "CHINA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "TAIWAN",
+     "color": "#3ED6C8"
+    }
+   ],
+   "clock": "T+02:24",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      117.37,
+      25.97
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "FUJIAN"
+    },
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 10,
+     "label": "HSINCHU"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      119.9,
+      26.0
+     ],
+     "text": "GLIDER SEPARATES",
+     "color": "#FFD23F",
+     "t": 0.76
+    },
+    {
+     "at": [
+      119.5,
+      24.1
+     ],
+     "text": "TAIWAN STRAIT",
+     "color": "#FFFFFF",
+     "t": 3.4
+    },
+    {
+     "at": [
+      120.5,
+      24.0
+     ],
+     "text": "ABOUT 6 MINUTES IN OUR MODEL",
+     "color": "#FFFFFF",
+     "t": 7.42
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      118.82545,
+      25.49085
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      118.82545,
+      25.49085
+     ],
+     "to": [
+      119.50135,
+      25.26834
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 9.17,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       118.82545,
+       25.49085
+      ],
+      [
+       119.50135,
+       25.26834
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 9.17,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c4-city",
+   "type": "region",
+   "start": 34.785,
+   "end": 43.45,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.9,
+     24.9
+    ],
+    "widthKm": 340
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.9,
+      24.9
+     ],
+     "widthKm": 340
+    },
+    {
+     "t": 8.67,
+     "center": [
+      121.25,
+      24.95
+     ],
+     "widthKm": 210
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    }
+   ],
+   "clock": "T+03:31",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#3ED6C8",
+     "size": 10,
+     "label": "NEARLY HALF A MILLION PEOPLE",
+     "t": 1.37
+    },
+    {
+     "at": [
+      121.565,
+      25.035
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "TAIPEI",
+     "t": 4.98
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "km": 30,
+     "color": "#3ED6C8",
+     "t": 3.57,
+     "dashed": true
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      121.009,
+      24.772
+     ],
+     "to": [
+      121.565,
+      25.035
+     ],
+     "color": "#FFD23F",
+     "dashed": true,
+     "t0": 4.98,
+     "t1": 6.69,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      121.55,
+      24.65
+     ],
+     "text": "ABOUT 60 KM",
+     "color": "#FFD23F",
+     "t": 6.09
+    }
+   ]
+  },
+  {
+   "id": "c4-asleep",
+   "type": "city",
+   "start": 43.45,
+   "end": 48.325,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     120.98,
+     24.8
+    ],
+    "widthKm": 13.6
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.98,
+      24.8
+     ],
+     "widthKm": 13.6
+    },
+    {
+     "t": 4.88,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 7.2
+    }
+   ],
+   "rings": [],
+   "clock": "T+04:34",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "labels": [
+    {
+     "at": [
+      120.98921,
+      24.78551
+     ],
+     "text": "ASSUMED: MOST PEOPLE INDOORS",
+     "color": "#FFFFFF",
+     "t": 1.81
+    },
+    {
+     "at": [
+      121.02483,
+      24.75939
+     ],
+     "text": "ASLEEP, 3:40 AT NIGHT",
+     "color": "#FFD23F",
+     "t": 2.52
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "c4-nowarn",
+   "type": "region",
+   "start": 48.325,
+   "end": 55.235,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     120.3,
+     24.9
+    ],
+    "widthKm": 420
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      120.3,
+      24.9
+     ],
+     "widthKm": 420
+    },
+    {
+     "t": 6.91,
+     "center": [
+      120.75,
+      24.85
+     ],
+     "widthKm": 190
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#3ED6C8",
+     "fill": "rgba(62,214,200,0.18)"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.1)"
+    }
+   ],
+   "clock": "T+05:10",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 7.293,
+   "cities": [
+    {
+     "at": [
+      121.009,
+      24.772
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "HSINCHU"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      120.3,
+      25.2
+     ],
+     "text": "NO WARNING CLAIMED",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      120.9,
+      24.5
+     ],
+     "text": "NO DECISION CLAIMED",
+     "color": "#FFFFFF",
+     "t": 0.31
+    },
+    {
+     "at": [
+      120.5,
+      24.3
+     ],
+     "text": "THE SAME FEW MINUTES",
+     "color": "#FFD23F",
+     "t": 2.99
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      120.49957,
+      24.93971
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 3
+    },
+    {
+     "from": [
+      120.49957,
+      24.93971
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#FF3B3B",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 6.91,
+     "width": 3
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       120.49957,
+       24.93971
+      ],
+      [
+       121.009,
+       24.772
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.91,
+     "kind": "pla",
+     "size": 15,
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c4-burst",
+   "type": "city",
+   "start": 55.235,
+   "end": 58.885,
+   "tag": "SIMULATION",
+   "city": "hsinchu",
+   "gz": [
+    121.009,
+    24.772
+   ],
+   "view": {
+    "center": [
+     121.009,
+     24.772
+    ],
+    "widthKm": 3.6
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 3.81,
+     "center": [
+      121.009,
+      24.772
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.14,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "angle": 300,
+     "t": 0.7
+    },
+    {
+     "km": 1.354,
+     "label": "5 PSI",
+     "color": "#FF3B3B",
+     "angle": 75,
+     "t": 1.5
+    }
+   ],
+   "clock": "T+06:00",
+   "clockLabel": "AIR BURST (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      120.99119,
+      24.78822
+     ],
+     "text": "AIR BURST OVER THE PARK",
+     "color": "#FF3B3B",
+     "t": 1.0
+    }
+   ],
+   "flashT": 0.1
+  }
+ ],
+ "shortTitle": [
+  "ONE MISSILE, 6 MINUTES",
+  "TO TAIWAN'S CHIP CITY"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
