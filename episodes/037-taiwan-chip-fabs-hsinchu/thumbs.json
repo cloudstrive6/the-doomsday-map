@@ -1,0 +1,79 @@
+[
+ {
+  "id": "a",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "62%",
+  "line2": "ONE ISLAND",
+  "tag": "MOST ADVANCED CHIPS",
+  "align": "right",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     122.55,
+     24.0
+    ],
+    "widthKm": 920
+   },
+   "highlight": [
+    {
+     "iso": "158",
+     "color": "#E8641E",
+     "fill": "rgba(255,150,40,0.55)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      117.37,
+      25.97
+     ],
+     "to": [
+      121.009,
+      24.772
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 1,
+     "width": 16
+    }
+   ],
+   "burst": {
+    "at": [
+     121.009,
+     24.772
+    ],
+    "t": 27.8,
+    "km": 52,
+    "fade": 1000
+   }
+  }
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "witness",
+  "palette": "fire-night",
+  "line1": "8 KILOTONS",
+  "line2": "ONE WARHEAD",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal pre-dawn view from a green hillside above a dense modern East Asian city with large flat-roofed white factory buildings of a technology park: one small lone figure seen from behind, silhouetted in the lower right, watching a huge blinding white-orange air-burst fireball hanging above the factory buildings, the fireball filling nearly half the frame height with a thick saturated orange and yellow edge, lighting the whole city, the hillside and the clouds in vivid orange. The fireball sits in the right 60 percent of the frame; the left 40 percent is open glowing orange and blue sky. The glow lights the whole scene, no dark areas. No ring, no halo, no mountains shaped like landmarks, no neon signs.",
+  "image": "thumbs/037-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "aftermath",
+  "palette": "daylight",
+  "line1": "ONE WEEK",
+  "line2": "NOTHING SHIPS",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal aerial view in bright midday sun of a completely deserted large container port : tall idle red-and-white gantry cranes, big dense stacks of vivid red, orange and yellow shipping containers filling the lower right half of the frame, no aircraft anywhere, completely empty quays, deep saturated cobalt-blue sea with no ships at all, green mountains on the far horizon, clear deep-blue sky. Crisp, sunny, highly saturated, no haze, no grey, no dark areas. The containers and cranes are large and sit in the right 60 percent of the frame; the left 40 percent is open blue sea and sky. No smoke, no fire, no writing on the containers.",
+  "image": "thumbs/037-c.jpg"
+ }
+]
