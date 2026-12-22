@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 48 (target 50 by 2026-12-10)
+Subscribers: 49 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -93,6 +93,10 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 7 | due 2026-12-31 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
+| 037 | asAiI_zBAfw | 7 | due 2027-01-01 | - | - | - | - | - | - |
+| 037 | asAiI_zBAfw | 28 | due 2027-01-22 | - | - | - | - | - | - |
+| 038 | co72k-5xhT0 | 7 | due 2027-01-02 | - | - | - | - | - | - |
+| 038 | co72k-5xhT0 | 28 | due 2027-01-23 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -262,7 +266,7 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 028 | as_v5E2NXwc | 28 | due 2027-01-09 | - | - | - |
 | 029 | qPHh131c2N4 | 7 | measured | 147 | 222% | 102 |
 | 029 | qPHh131c2N4 | 28 | due 2027-01-12 | - | - | - |
-| 029 | jyPrjzSKCNA | 7 | measured | 1,039 | 104% | 36 |
+| 029 | jyPrjzSKCNA | 7 | measured | 1,040 | 104% | 36 |
 | 029 | jyPrjzSKCNA | 28 | due 2027-01-12 | - | - | - |
 | 029 | kt4dpAyqIDg | 7 | due 2026-12-23 | - | - | - |
 | 029 | kt4dpAyqIDg | 28 | due 2027-01-13 | - | - | - |
@@ -302,3 +306,15 @@ Subscribers: 48 (target 50 by 2026-12-10)
 | 036 | syZbG0qUR3A | 28 | due 2027-01-21 | - | - | - |
 | 036 | plUVhsubdmM | 7 | due 2027-01-01 | - | - | - |
 | 036 | plUVhsubdmM | 28 | due 2027-01-22 | - | - | - |
+| 037 | MovZPLJPgpk | 7 | due 2027-01-01 | - | - | - |
+| 037 | MovZPLJPgpk | 28 | due 2027-01-22 | - | - | - |
+| 037 | GnC-LXEGjzA | 7 | due 2027-01-01 | - | - | - |
+| 037 | GnC-LXEGjzA | 28 | due 2027-01-22 | - | - | - |
+| 037 | N1GiAn4Ws1I | 7 | due 2027-01-02 | - | - | - |
+| 037 | N1GiAn4Ws1I | 28 | due 2027-01-23 | - | - | - |
+| 038 | F0CTUv9Qv5g | 7 | due 2027-01-02 | - | - | - |
+| 038 | F0CTUv9Qv5g | 28 | due 2027-01-23 | - | - | - |
+| 038 | 836y57YeBCQ | 7 | due 2027-01-02 | - | - | - |
+| 038 | 836y57YeBCQ | 28 | due 2027-01-23 | - | - | - |
+| 038 | HBwUPjSDQ-A | 7 | due 2027-01-03 | - | - | - |
+| 038 | HBwUPjSDQ-A | 28 | due 2027-01-24 | - | - | - |
