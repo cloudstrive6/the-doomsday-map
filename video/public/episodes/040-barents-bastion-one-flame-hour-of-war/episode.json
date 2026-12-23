@@ -4374,7 +4374,43 @@
      "t1": 4.13,
      "width": 3
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       38.0,
+       73.0
+      ],
+      "kind": "ring",
+      "color": "#FFD23F",
+      "size": 16,
+      "label": "SUBMARINE SILENT"
+     },
+     {
+      "at": [
+       37.6,
+       55.75
+      ],
+      "kind": "target",
+      "color": "#F2B01E",
+      "size": 12,
+      "label": "MOSCOW'S CONCLUSION",
+      "t": 2.23
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       38.0,
+       70.0
+      ],
+      "text": "CAUSE: UNKNOWN",
+      "color": "#FFFFFF",
+      "t": 1.2
+     }
+    ]
+   }
   },
   {
    "id": "c3-hunted",
@@ -4536,7 +4572,73 @@
    "end": 274.583,
    "tag": "REAL DATA",
    "text": "LATE 2024",
-   "line": "RUSSIA'S PUBLISHED DOCTRINE"
+   "line": "RUSSIA'S PUBLISHED DOCTRINE",
+   "short": {
+    "text": null,
+    "line": null,
+    "color": null,
+    "lines": null,
+    "size": null,
+    "title": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "type": "region",
+    "view": {
+     "center": [
+      45.0,
+      60.0
+     ],
+     "widthKm": 5200
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       45.0,
+       60.0
+      ],
+      "widthKm": 5200
+     }
+    ],
+    "highlight": [
+     {
+      "iso": "578",
+      "color": "#6EA8FF",
+      "fill": "rgba(110,168,255,0.18)"
+     },
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.18)"
+     }
+    ],
+    "countryLabels": [
+     {
+      "iso": "643",
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       45.0,
+       70.0
+      ],
+      "text": "LATE 2024",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       45.0,
+       53.0
+      ],
+      "text": "PUBLISHED NUCLEAR DOCTRINE",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c3-doctrine",
@@ -4550,7 +4652,84 @@
     "a \"critical threat\"."
    ],
    "size": 58,
-   "source": "Arms Control Today; Carnegie, 2024"
+   "source": "Arms Control Today; Carnegie, 2024",
+   "short": {
+    "text": null,
+    "line": null,
+    "color": null,
+    "lines": null,
+    "size": null,
+    "title": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "type": "region",
+    "view": {
+     "center": [
+      45.0,
+      60.0
+     ],
+     "widthKm": 5200
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       45.0,
+       60.0
+      ],
+      "widthKm": 5200
+     }
+    ],
+    "highlight": [
+     {
+      "iso": "578",
+      "color": "#6EA8FF",
+      "fill": "rgba(110,168,255,0.18)"
+     },
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.18)"
+     }
+    ],
+    "countryLabels": [
+     {
+      "iso": "643",
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     }
+    ],
+    "source": "Arms Control Today; Carnegie, 2024",
+    "labels": [
+     {
+      "at": [
+       45.0,
+       70.0
+      ],
+      "text": "NUCLEAR USE ALLOWED",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       45.0,
+       62.0
+      ],
+      "text": "AGAINST CONVENTIONAL ATTACK",
+      "color": "#FFFFFF",
+      "t": 1.4
+     },
+     {
+      "at": [
+       45.0,
+       56.0
+      ],
+      "text": "IF A \"CRITICAL THREAT\"",
+      "color": "#FFD23F",
+      "t": 3.4
+     }
+    ]
+   }
   },
   {
    "id": "c3-threat",
@@ -4769,7 +4948,34 @@
      "color": "#FF3B3B",
      "t": 5.19
     }
-   ]
+   ],
+   "short": {
+    "legend": null,
+    "cities": [
+     {
+      "at": [
+       38.0,
+       73.0
+      ],
+      "kind": "ring",
+      "color": "#FFD23F",
+      "size": 16,
+      "label": "SUBMARINE LOST",
+      "t": 2.29
+     },
+     {
+      "at": [
+       33.08,
+       68.97
+      ],
+      "kind": "target",
+      "color": "#FF7A1A",
+      "size": 12,
+      "label": "KOLA UNDER ATTACK",
+      "t": 3.47
+     }
+    ]
+   }
   },
   {
    "id": "c3-one",
@@ -5613,7 +5819,43 @@
      "label": "POLAR NIGHT",
      "t": 3.52
     }
-   ]
+   ],
+   "short": {
+    "markers": [
+     {
+      "at": [
+       16.678,
+       68.491
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 12,
+      "label": "TARGET: NORWAY (SIM)"
+     },
+     {
+      "at": [
+       35.0,
+       71.2
+      ],
+      "kind": "target",
+      "color": "#FFD23F",
+      "size": 12,
+      "label": "MISSILE AWAY",
+      "t": 5.4
+     },
+     {
+      "at": [
+       20.0,
+       76.0
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 8,
+      "label": "POLAR NIGHT",
+      "t": 6.92
+     }
+    ]
+   }
   },
   {
    "id": "c4-distance",
@@ -5921,7 +6163,99 @@
    "bigColor": "#FFD23F",
    "clock": "05:16",
    "clockLabel": "NORWAY TIME (SIM)",
-   "clockRate": 1
+   "clockRate": 1,
+   "short": {
+    "text": null,
+    "line": null,
+    "color": null,
+    "lines": null,
+    "size": null,
+    "title": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "type": "region",
+    "view": {
+     "center": [
+      27.0,
+      69.5
+     ],
+     "widthKm": 1900
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       27.0,
+       69.5
+      ],
+      "widthKm": 1900
+     }
+    ],
+    "highlight": [
+     {
+      "iso": "578",
+      "color": "#6EA8FF",
+      "fill": "rgba(110,168,255,0.18)"
+     },
+     {
+      "iso": "643",
+      "color": "#F2B01E",
+      "fill": "rgba(242,176,30,0.18)"
+     }
+    ],
+    "source": null,
+    "cities": [
+     {
+      "at": [
+       35.0,
+       71.2
+      ],
+      "kind": "sub",
+      "color": "#F2B01E",
+      "size": 14,
+      "label": "LAUNCH (SIM)"
+     },
+     {
+      "at": [
+       16.678,
+       68.491
+      ],
+      "kind": "target",
+      "color": "#6EA8FF",
+      "size": 13,
+      "label": "EVENES"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       27.0,
+       74.5
+      ],
+      "text": "KALIBR FAMILY",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       27.0,
+       65.5
+      ],
+      "text": "WARHEAD: POSSIBLY NUCLEAR",
+      "color": "#FFD23F",
+      "t": 1.2
+     },
+     {
+      "at": [
+       27.0,
+       63.5
+      ],
+      "text": "NUCLEAR OR NOT?",
+      "color": "#FFD23F",
+      "t": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "c4-nobody",
@@ -6558,7 +6892,27 @@
      "text": "EVENES AIR STATION",
      "color": "#6EA8FF"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       16.6731,
+       68.4955
+      ],
+      "text": "EVENES AIR STATION",
+      "color": "#6EA8FF"
+     },
+     {
+      "at": [
+       16.678,
+       68.47929
+      ],
+      "text": "THE MISSILE ARRIVES (SIM)",
+      "color": "#FFD23F"
+     }
+    ]
+   }
   },
   {
    "id": "c4-flash",
@@ -6719,7 +7073,10 @@
      "color": "#FF3B3B",
      "t": 3.11
     }
-   ]
+   ],
+   "short": {
+    "legend": null
+   }
   },
   {
    "id": "c4-yield",
@@ -6793,7 +7150,10 @@
      "color": "#FFD23F",
      "t": 1.24
     }
-   ]
+   ],
+   "short": {
+    "end": 19.735
+   }
   },
   {
    "id": "c5-card",

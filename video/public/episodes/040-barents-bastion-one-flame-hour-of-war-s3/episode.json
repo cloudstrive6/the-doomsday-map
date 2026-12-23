@@ -1,0 +1,881 @@
+{
+ "subtitles": [
+  {
+   "start": 0.623,
+   "end": 2.808,
+   "text": "The cause is never established."
+  },
+  {
+   "start": 3.081,
+   "end": 5.488,
+   "text": "Moscow draws its own conclusion:"
+  },
+  {
+   "start": 6.092,
+   "end": 7.518,
+   "text": "its most protected weapons"
+  },
+  {
+   "start": 7.518,
+   "end": 8.808,
+   "text": "are being hunted."
+  },
+  {
+   "start": 9.569,
+   "end": 10.708,
+   "text": "Seen from there,"
+  },
+  {
+   "start": 10.878,
+   "end": 12.478,
+   "text": "the bastion is failing while the"
+  },
+  {
+   "start": 12.478,
+   "end": 14.708,
+   "text": "peninsula behind it is under fire."
+  },
+  {
+   "start": 15.248,
+   "end": 17.008,
+   "text": "Since late 2024,"
+  },
+  {
+   "start": 17.651,
+   "end": 20.178,
+   "text": "Russia's published doctrine has allowed nuclear"
+  },
+  {
+   "start": 20.178,
+   "end": 23.418,
+   "text": "use against a conventional attack that"
+  },
+  {
+   "start": 23.418,
+   "end": 25.478,
+   "text": "creates a critical threat to its"
+  },
+  {
+   "start": 25.478,
+   "end": 27.388,
+   "text": "sovereignty or territory."
+  },
+  {
+   "start": 27.812,
+   "end": 29.808,
+   "text": "That text does not name submarines."
+  },
+  {
+   "start": 30.052,
+   "end": 31.131,
+   "text": "In our story,"
+  },
+  {
+   "start": 31.131,
+   "end": 33.365,
+   "text": "the leadership decides that losing them,"
+  },
+  {
+   "start": 33.365,
+   "end": 35.068,
+   "text": "while Kola is under attack,"
+  },
+  {
+   "start": 35.327,
+   "end": 36.408,
+   "text": "meets the test."
+  },
+  {
+   "start": 36.734,
+   "end": 39.368,
+   "text": "It chooses one low-yield warhead,"
+  },
+  {
+   "start": 39.667,
+   "end": 40.678,
+   "text": "on a base and"
+  },
+  {
+   "start": 40.678,
+   "end": 41.768,
+   "text": "not a city,"
+  },
+  {
+   "start": 41.948,
+   "end": 43.868,
+   "text": "as a signal to stop."
+  },
+  {
+   "start": 44.395,
+   "end": 46.608,
+   "text": "The base it picks is Evenes,"
+  },
+  {
+   "start": 46.911,
+   "end": 48.275,
+   "text": "where Norway's hunters live."
+  }
+ ],
+ "slug": "040-barents-bastion-one-flame-hour-of-war-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 48.275,
+ "shots": [
+  {
+   "id": "c3-cause",
+   "type": "region",
+   "start": 0.0,
+   "end": 3.828,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     37.0,
+     64.5
+    ],
+    "widthKm": 4900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      37.0,
+      64.5
+     ],
+     "widthKm": 4900
+    },
+    {
+     "t": 3.83,
+     "center": [
+      37.0,
+      64.0
+     ],
+     "widthKm": 4500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      38.0,
+      73.0
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 16,
+     "label": "SUBMARINE SILENT"
+    },
+    {
+     "at": [
+      37.6,
+      55.75
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 12,
+     "label": "MOSCOW'S CONCLUSION",
+     "t": 2.23
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      38.0,
+      73.0
+     ],
+     "to": [
+      37.6,
+      55.75
+     ],
+     "color": "#8FA0B5",
+     "dashed": true,
+     "t0": 2.93,
+     "t1": 4.13,
+     "width": 3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.0,
+      70.0
+     ],
+     "text": "CAUSE: UNKNOWN",
+     "color": "#FFFFFF",
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c3-hunted",
+   "type": "text",
+   "start": 3.828,
+   "end": 9.419,
+   "tag": "SIMULATION",
+   "lines": [
+    "\"Our most protected weapons",
+    "are being hunted.\""
+   ],
+   "size": 64,
+   "color": "#F2B01E",
+   "source": "Simulated reasoning, not a quote"
+  },
+  {
+   "id": "c3-failing",
+   "type": "region",
+   "start": 9.419,
+   "end": 15.216,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     36.0,
+     71.0
+    ],
+    "widthKm": 1900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      36.0,
+      71.0
+     ],
+     "widthKm": 1900
+    },
+    {
+     "t": 5.8,
+     "center": [
+      35.0,
+      69.4
+     ],
+     "widthKm": 1300
+    }
+   ],
+   "legend": [
+    {
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "text": "NORWAY AND NATO",
+     "color": "#6EA8FF"
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       24.0,
+       70.9
+      ],
+      [
+       27.0,
+       73.6
+      ],
+      [
+       36.0,
+       75.0
+      ],
+      [
+       46.0,
+       73.6
+      ],
+      [
+       46.0,
+       69.8
+      ],
+      [
+       38.0,
+       69.0
+      ],
+      [
+       33.5,
+       69.6
+      ],
+      [
+       28.0,
+       71.2
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.1,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      33.47,
+      68.15
+     ],
+     "kind": "target",
+     "color": "#FF7A1A",
+     "size": 13,
+     "t": 2.91
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "target",
+     "color": "#FF7A1A",
+     "size": 13,
+     "t": 4.19
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.0,
+      73.2
+     ],
+     "text": "BASTION FAILING?",
+     "color": "#FFD23F",
+     "t": 2.09
+    },
+    {
+     "at": [
+      37.0,
+      67.0
+     ],
+     "text": "KOLA UNDER FIRE",
+     "color": "#FF7A1A",
+     "t": 3.89
+    }
+   ]
+  },
+  {
+   "id": "c3-late2024",
+   "type": "region",
+   "start": 15.216,
+   "end": 17.501,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     45.0,
+     60.0
+    ],
+    "widthKm": 5200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      45.0,
+      60.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      45.0,
+      70.0
+     ],
+     "text": "LATE 2024",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      45.0,
+      53.0
+     ],
+     "text": "PUBLISHED NUCLEAR DOCTRINE",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c3-doctrine",
+   "type": "region",
+   "start": 17.501,
+   "end": 23.301,
+   "tag": "REAL DATA",
+   "source": "Arms Control Today; Carnegie, 2024",
+   "view": {
+    "center": [
+     45.0,
+     60.0
+    ],
+    "widthKm": 5200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      45.0,
+      60.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      45.0,
+      70.0
+     ],
+     "text": "NUCLEAR USE ALLOWED",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      45.0,
+      62.0
+     ],
+     "text": "AGAINST CONVENTIONAL ATTACK",
+     "color": "#FFFFFF",
+     "t": 1.4
+    },
+    {
+     "at": [
+      45.0,
+      56.0
+     ],
+     "text": "IF A \"CRITICAL THREAT\"",
+     "color": "#FFD23F",
+     "t": 3.4
+    }
+   ]
+  },
+  {
+   "id": "c3-threat",
+   "type": "region",
+   "start": 23.301,
+   "end": 27.801,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     45.0,
+     60.0
+    ],
+    "widthKm": 5600
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      45.0,
+      60.0
+     ],
+     "widthKm": 5600
+    },
+    {
+     "t": 4.5,
+     "center": [
+      40.0,
+      62.0
+     ],
+     "widthKm": 4000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.24)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "643",
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Arms Control Today; Carnegie, 2024",
+   "labels": [
+    {
+     "at": [
+      60.0,
+      68.0
+     ],
+     "text": "SOVEREIGNTY",
+     "color": "#FFFFFF",
+     "t": 2.03
+    },
+    {
+     "at": [
+      55.0,
+      54.0
+     ],
+     "text": "TERRITORY",
+     "color": "#FFFFFF",
+     "t": 2.9
+    }
+   ]
+  },
+  {
+   "id": "c3-nosubs",
+   "type": "stamp",
+   "start": 27.801,
+   "end": 29.902,
+   "tag": "REAL DATA",
+   "text": "NOT NAMED",
+   "line": "SUBMARINES ARE NOT IN THE TEXT",
+   "color": "#FFFFFF"
+  },
+  {
+   "id": "c3-meets",
+   "type": "region",
+   "start": 29.902,
+   "end": 36.689,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     36.0,
+     70.5
+    ],
+    "widthKm": 2000
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      36.0,
+      70.5
+     ],
+     "widthKm": 2000
+    },
+    {
+     "t": 6.79,
+     "center": [
+      33.0,
+      69.0
+     ],
+     "widthKm": 1200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "zones": [
+    {
+     "points": [
+      [
+       24.0,
+       70.9
+      ],
+      [
+       27.0,
+       73.6
+      ],
+      [
+       36.0,
+       75.0
+      ],
+      [
+       46.0,
+       73.6
+      ],
+      [
+       46.0,
+       69.8
+      ],
+      [
+       38.0,
+       69.0
+      ],
+      [
+       33.5,
+       69.6
+      ],
+      [
+       28.0,
+       71.2
+      ]
+     ],
+     "color": "#F2B01E",
+     "fillOpacity": 0.08,
+     "strokeWidth": 2.4,
+     "solid": true,
+     "pulse": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      38.0,
+      73.0
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 16,
+     "label": "SUBMARINE LOST",
+     "t": 2.29
+    },
+    {
+     "at": [
+      33.08,
+      68.97
+     ],
+     "kind": "target",
+     "color": "#FF7A1A",
+     "size": 12,
+     "label": "KOLA UNDER ATTACK",
+     "t": 3.47
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      31.0,
+      71.3
+     ],
+     "text": "THE TEST IS MET (SIM)",
+     "color": "#FF3B3B",
+     "t": 5.19
+    }
+   ]
+  },
+  {
+   "id": "c3-one",
+   "type": "number",
+   "start": 36.689,
+   "end": 39.517,
+   "tag": "SIMULATION",
+   "value": "1",
+   "label": "LOW-YIELD WARHEAD",
+   "color": "#FF3B3B",
+   "sub": "simulation choice"
+  },
+  {
+   "id": "c3-notcity",
+   "type": "region",
+   "start": 39.517,
+   "end": 44.245,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     20.0,
+     63.0
+    ],
+    "widthKm": 3200
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      20.0,
+      63.0
+     ],
+     "widthKm": 3200
+    },
+    {
+     "t": 4.73,
+     "center": [
+      16.0,
+      66.0
+     ],
+     "widthKm": 2000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "578",
+     "text": "NORWAY",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      10.75,
+      59.91
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 11,
+     "label": "NOT A CITY",
+     "t": 1.09
+    },
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 13,
+     "label": "A BASE",
+     "t": 0.29
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      4.0,
+      72.0
+     ],
+     "text": "A SIGNAL TO STOP",
+     "color": "#FFFFFF",
+     "t": 2.65
+    }
+   ]
+  },
+  {
+   "id": "c3-pick",
+   "type": "city",
+   "start": 44.245,
+   "end": 48.275,
+   "tag": "SIMULATION",
+   "city": "evenes",
+   "gz": [
+    16.678,
+    68.491
+   ],
+   "view": {
+    "center": [
+     16.678,
+     68.491
+    ],
+    "widthKm": 24.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      16.678,
+      68.491
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 4.58,
+     "center": [
+      16.678,
+      68.491
+     ],
+     "widthKm": 8.8
+    }
+   ],
+   "rings": [],
+   "labels": [
+    {
+     "at": [
+      16.6731,
+      68.4955
+     ],
+     "text": "EVENES AIR STATION",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      16.678,
+      68.47929
+     ],
+     "text": "THE TARGET (SIM)",
+     "color": "#FF3B3B",
+     "t": 1.38
+    },
+    {
+     "at": [
+      16.6927,
+      68.46397
+     ],
+     "text": "NORWAY'S HUNTERS",
+     "color": "#FFFFFF",
+     "t": 2.64
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "WOULD RUSSIA GO NUCLEAR",
+  "OVER ITS SUBMARINES?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

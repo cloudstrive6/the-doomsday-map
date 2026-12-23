@@ -1,0 +1,641 @@
+{
+ "subtitles": [
+  {
+   "start": 0.256,
+   "end": 2.032,
+   "text": "5:10 in the morning,"
+  },
+  {
+   "start": 2.032,
+   "end": 5.166,
+   "text": "Norwegian time. In our simulation,"
+  },
+  {
+   "start": 5.166,
+   "end": 6.426,
+   "text": "the missile leaves the water"
+  },
+  {
+   "start": 6.426,
+   "end": 8.356,
+   "text": "in full winter darkness."
+  },
+  {
+   "start": 9.58,
+   "end": 10.886,
+   "text": "In a straight line,"
+  },
+  {
+   "start": 10.886,
+   "end": 11.786,
+   "text": "Evenes is about"
+  },
+  {
+   "start": 11.786,
+   "end": 14.496,
+   "text": "760 km away."
+  },
+  {
+   "start": 14.747,
+   "end": 16.756,
+   "text": "That is a measure of distance,"
+  },
+  {
+   "start": 16.932,
+   "end": 18.536,
+   "text": "not a flight path."
+  },
+  {
+   "start": 18.894,
+   "end": 20.286,
+   "text": "We do not model the route"
+  },
+  {
+   "start": 20.286,
+   "end": 21.916,
+   "text": "such a missile would fly."
+  },
+  {
+   "start": 22.741,
+   "end": 25.166,
+   "text": "It flies more slowly than sound,"
+  },
+  {
+   "start": 25.166,
+   "end": 25.986,
+   "text": "so the trip takes"
+  },
+  {
+   "start": 25.986,
+   "end": 27.596,
+   "text": "about 54 minutes."
+  },
+  {
+   "start": 27.77,
+   "end": 29.106,
+   "text": "A ballistic missile would"
+  },
+  {
+   "start": 29.106,
+   "end": 30.296,
+   "text": "be far quicker."
+  },
+  {
+   "start": 30.556,
+   "end": 32.216,
+   "text": "This one leaves time,"
+  },
+  {
+   "start": 32.372,
+   "end": 34.356,
+   "text": "and time does not mean certainty."
+  },
+  {
+   "start": 34.902,
+   "end": 36.406,
+   "text": "The missile belongs to a"
+  },
+  {
+   "start": 36.406,
+   "end": 38.676,
+   "text": "family that is possibly nuclear,"
+  },
+  {
+   "start": 38.89,
+   "end": 40.696,
+   "text": "and possibly is the problem."
+  },
+  {
+   "start": 41.225,
+   "end": 42.53,
+   "text": "In this story,"
+  },
+  {
+   "start": 42.53,
+   "end": 44.566,
+   "text": "nobody defending Norway can be"
+  },
+  {
+   "start": 44.566,
+   "end": 46.484,
+   "text": "sure what this one carries."
+  }
+ ],
+ "slug": "040-barents-bastion-one-flame-hour-of-war-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 46.484,
+ "shots": [
+  {
+   "id": "c4-dark",
+   "type": "globe",
+   "start": 0.0,
+   "end": 9.057,
+   "tag": "SIMULATION",
+   "sun": {
+    "lat": -20.55,
+    "lon": 120.18
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 72,
+     "lon": 40,
+     "scale": 1800
+    },
+    {
+     "t": 9.06,
+     "lat": 70,
+     "lon": 26,
+     "scale": 1300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "05:10",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "markers": [
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 12,
+     "label": "TARGET: NORWAY (SIM)"
+    },
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 12,
+     "label": "MISSILE AWAY",
+     "t": 5.4
+    },
+    {
+     "at": [
+      20.0,
+      76.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "POLAR NIGHT",
+     "t": 6.92
+    }
+   ]
+  },
+  {
+   "id": "c4-distance",
+   "type": "region",
+   "start": 9.057,
+   "end": 14.597,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     27.0,
+     70.0
+    ],
+    "widthKm": 2000
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      27.0,
+      70.0
+     ],
+     "widthKm": 2000
+    },
+    {
+     "t": 5.54,
+     "center": [
+      26.0,
+      70.2
+     ],
+     "widthKm": 2300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "clock": "05:11",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 12,
+     "label": "LAUNCH (SIM)"
+    },
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "EVENES"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "km": 760,
+     "color": "#FFD23F",
+     "t": 2.18,
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      35.0,
+      65.5
+     ],
+     "text": "ABOUT 760 KM",
+     "color": "#FFD23F",
+     "t": 2.58
+    }
+   ]
+  },
+  {
+   "id": "c4-notroute",
+   "type": "region",
+   "start": 14.597,
+   "end": 22.481,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     26.0,
+     70.2
+    ],
+    "widthKm": 2300
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      26.0,
+      70.2
+     ],
+     "widthKm": 2300
+    },
+    {
+     "t": 7.88,
+     "center": [
+      22.0,
+      70.0
+     ],
+     "widthKm": 1700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "clock": "05:11",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 12,
+     "label": "LAUNCH (SIM)"
+    },
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "EVENES"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "km": 760,
+     "color": "#FFD23F",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.0,
+      74.2
+     ],
+     "text": "A DISTANCE, NOT A PATH",
+     "color": "#FFFFFF",
+     "t": 0.66
+    },
+    {
+     "at": [
+      24.0,
+      66.5
+     ],
+     "text": "ROUTE NOT MODELLED",
+     "color": "#FFD23F",
+     "t": 4.74
+    }
+   ]
+  },
+  {
+   "id": "c4-time",
+   "type": "number",
+   "start": 22.481,
+   "end": 27.62,
+   "tag": "SIMULATION",
+   "value": "54 MIN",
+   "label": "CRUISE MISSILE IN FLIGHT",
+   "color": "#F2B01E",
+   "clock": "05:12",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1
+  },
+  {
+   "id": "c4-ballistic",
+   "type": "region",
+   "start": 27.62,
+   "end": 34.897,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     20.0,
+     68.0
+    ],
+    "widthKm": 1500
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      20.0,
+      68.0
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 7.28,
+     "center": [
+      22.0,
+      69.0
+     ],
+     "widthKm": 2300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "clock": "05:13",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "EVENES"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22.0,
+      72.0
+     ],
+     "text": "BALLISTIC: FAR QUICKER",
+     "color": "#FFFFFF",
+     "t": 0.12
+    },
+    {
+     "at": [
+      22.0,
+      66.0
+     ],
+     "text": "TIME, BUT NO CERTAINTY",
+     "color": "#FFD23F",
+     "t": 4.9
+    }
+   ]
+  },
+  {
+   "id": "c4-what",
+   "type": "region",
+   "start": 34.897,
+   "end": 41.075,
+   "tag": "SIMULATION",
+   "clock": "05:16",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "view": {
+    "center": [
+     27.0,
+     69.5
+    ],
+    "widthKm": 1900
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      27.0,
+      69.5
+     ],
+     "widthKm": 1900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.18)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 14,
+     "label": "LAUNCH (SIM)"
+    },
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 13,
+     "label": "EVENES"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      27.0,
+      74.5
+     ],
+     "text": "KALIBR FAMILY",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      27.0,
+      65.5
+     ],
+     "text": "WARHEAD: POSSIBLY NUCLEAR",
+     "color": "#FFD23F",
+     "t": 1.2
+    },
+    {
+     "at": [
+      27.0,
+      63.5
+     ],
+     "text": "NUCLEAR OR NOT?",
+     "color": "#FFD23F",
+     "t": 3.0
+    }
+   ]
+  },
+  {
+   "id": "c4-nobody",
+   "type": "city",
+   "start": 41.075,
+   "end": 46.484,
+   "tag": "SIMULATION",
+   "city": "evenes",
+   "gz": [
+    16.678,
+    68.491
+   ],
+   "view": {
+    "center": [
+     16.66575,
+     68.491
+    ],
+    "widthKm": 32.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      16.66575,
+      68.491
+     ],
+     "widthKm": 32.0
+    },
+    {
+     "t": 5.96,
+     "center": [
+      16.678,
+      68.491
+     ],
+     "widthKm": 14.4
+    }
+   ],
+   "rings": [],
+   "clock": "05:20",
+   "clockLabel": "NORWAY TIME (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      16.6731,
+      68.4955
+     ],
+     "text": "EVENES AIR STATION",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      16.678,
+      68.46938
+     ],
+     "text": "NUCLEAR OR NOT? NOBODY KNOWS",
+     "color": "#FFD23F",
+     "t": 1.31
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE MISSILE AT NORWAY",
+  "IS IT NUCLEAR?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

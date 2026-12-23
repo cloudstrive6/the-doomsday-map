@@ -1,0 +1,91 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "witness",
+  "palette": "fire-night",
+  "line1": "NATO HIT",
+  "line2": "NOW WHAT?",
+  "tag": "",
+  "align": "right",
+  "image_prompt": "Photoreal polar-night view over a flat snowy field: one small soldier seen from behind in the left foreground watching a huge white-orange nuclear fireball and cloud on the horizon, filling half the frame height, orange light on the snow, deep blue sky. The fireball sits in the left 55 percent; the right 40 percent is open deep blue sky. No ring, no halo, no writing.",
+  "image": "thumbs/040-e.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "launch",
+  "palette": "fire-night",
+  "line1": "FROM UNDER",
+  "line2": "THE SEA",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal polar-night view of the Barents Sea: a sea-launched cruise missile bursting out of dark blue water on a brilliant orange-yellow booster flame and a huge glowing cloud of spray, the missile and plume filling the right 60 percent of the frame and most of its height, snowy coast far on the horizon, deep blue sky, the left 40 percent open sky. No submarine interior, no people, no writing.",
+  "image": "thumbs/040-d.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "760 KM",
+  "line2": "TO TARGET",
+  "tag": "",
+  "align": "right",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     30.0,
+     71.6
+    ],
+    "widthKm": 2200
+   },
+   "highlight": [
+    {
+     "iso": "578",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.40)"
+    },
+    {
+     "iso": "643",
+     "color": "#FFB020",
+     "fill": "rgba(255,176,32,0.40)"
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "km": 760,
+     "color": "#E01E1E",
+     "t": 0,
+     "dashed": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.0,
+      71.2
+     ],
+     "kind": "dot",
+     "color": "#FFB020",
+     "size": 34
+    },
+    {
+     "at": [
+      16.678,
+      68.491
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 34
+    }
+   ]
+  }
+ }
+]

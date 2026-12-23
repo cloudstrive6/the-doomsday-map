@@ -797,6 +797,41 @@ C("c6-quiet", a, b, [(GZ, 8.0), (GZ, 18.0)], "SIMULATION", labels=[BASE, L(offp(
 add(id="end", type="endslate", start=round(S("p62"), 3), end=END, tag="", title="Japan and Korea vs a North Korean salvo",
     line="Can their interceptors stop it?")
 
+# ------------------------------------------------------------------ Shorts-only overrides (vertical cuts in shorts.json)
+BY = {s["id"]: s for s in shots}
+
+
+def vmap(sid, center, km, **kw):
+    """Vertical replacement for a card: a region map. The card's own keys are removed."""
+    BY[sid]["short"] = dict({k: None for k in ("text", "line", "color", "lines", "size", "title", "tracks", "big", "bigColor")},
+                            type="region", view={"center": center, "widthKm": km},
+                            camera=[{"t": 0, "center": center, "widthKm": km}], highlight=HN, **kw)
+
+
+W1 = 341.074   # s1 window start: c4-dark is stretched back over the dropped chapter card
+BY["c4-dark"]["short"] = {"markers": [mk(GZ, "TARGET: NORWAY (SIM)", None, RED, "target", 12),
+                                     mk(LAUNCH, "MISSILE AWAY", round(LEAVE - W1, 2), YELLOW, "target", 12),
+                                     mk([20.0, 76.0], "POLAR NIGHT", round(W("p32", "winter") - W1, 2), WHITE)]}
+vmap("c4-what", [27.0, 69.5], 1900, source=None,
+     cities=[mk(LAUNCH, "LAUNCH (SIM)", None, AMBER, "sub", 14), mk(GZ, "EVENES", None, BLUE, "target", 13)],
+     labels=[L([27.0, 74.5], "KALIBR FAMILY", color=WHITE), L([27.0, 65.5], "WARHEAD: POSSIBLY NUCLEAR", 1.2, YELLOW),
+             L([27.0, 63.5], "NUCLEAR OR NOT?", 3.0, YELLOW)])
+BY["c4-before"]["short"] = {"labels": [BASE, L(offp(GZ, 0.0, -1.3), "THE MISSILE ARRIVES (SIM)", color=YELLOW)]}
+BY["c4-member"]["short"] = {"legend": None}
+# s2 drops the chapter card c5-card: hold c4-reach until c5-fireball starts (Short-relative), no black gap
+BY["c4-reach"]["short"] = {"end": round(BY["c5-fireball"]["start"] - S("p40"), 3)}
+# Moscow is outside the vertical crop and its label was clamped onto the Kola coast: drop it in the Short
+BY["c3-meets"]["short"] = {"legend": None, "cities": [c for c in BY["c3-meets"]["cities"] if c.get("label") != "MOSCOW"]}
+# s3 opens here: the silent submarine is on screen from frame 0
+BY["c3-cause"]["short"] = {"cities": [mk([38.0, 73.0], "SUBMARINE SILENT", None, YELLOW, "ring", 16)]
+                                     + [c for c in BY["c3-cause"]["cities"] if c.get("label") != "CAUSE: UNKNOWN"],
+                           "labels": [L([38.0, 70.0], "CAUSE: UNKNOWN", 1.2, WHITE)]}
+vmap("c3-late2024", [45.0, 60.0], 5200, countryLabels=[cl(RUSSIA, "RUSSIA", AMBER)],
+     labels=[L([45.0, 70.0], "LATE 2024", color=RED), L([45.0, 53.0], "PUBLISHED NUCLEAR DOCTRINE", color=WHITE)])
+vmap("c3-doctrine", [45.0, 60.0], 5200, countryLabels=[cl(RUSSIA, "RUSSIA", AMBER)], source="Arms Control Today; Carnegie, 2024",
+     labels=[L([45.0, 70.0], "NUCLEAR USE ALLOWED", color=RED), L([45.0, 62.0], "AGAINST CONVENTIONAL ATTACK", 1.4, WHITE),
+             L([45.0, 56.0], "IF A \"CRITICAL THREAT\"", 3.4, YELLOW)])
+
 # ------------------------------------------------------------------ output
 shots.sort(key=lambda s: s["start"])
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
