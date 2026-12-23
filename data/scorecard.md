@@ -1,4 +1,4 @@
-# Scorecard (2026-12-22, latest snapshot 2026-12-22)
+# Scorecard (2026-12-23, latest snapshot 2026-12-23)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,18 +8,18 @@ Subscribers: 49 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.6% | 24 | no |
+| C1 Long CTR | 7d | 5.0% | 2.6% | 25 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 289 | 59 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 59 | no |
-| C1 Long CTR | 28d | 5.0% | 4.5% | 11 | no |
+| C5a Shorts views | 7d | 300 | 284 | 61 | no |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 61 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 12 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 433 | 25 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 62% | 25 | no |
+| C5a Shorts views | 28d | 300 | 428.0 | 26 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 62% | 26 | no |
 
 ## Long videos
 
@@ -54,7 +54,7 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 015 | ZMWCRJiL-iU | 7 | missing | - | - | - | - | - | - |
 | 015 | ZMWCRJiL-iU | 28 | measured | - | 5.0% | 199 | - | - | - |
 | 016 | JtzdHxpsX6M | 7 | measured | - | 5.1% | 334 | - | - | - |
-| 016 | JtzdHxpsX6M | 28 | due 2026-12-23 | - | - | - | - | - | - |
+| 016 | JtzdHxpsX6M | 28 | measured | - | 4.5% | 396 | - | - | - |
 | 017 | 93qjGcMzvsw | 7 | measured | - | 0.5% | 182 | - | - | - |
 | 017 | 93qjGcMzvsw | 28 | due 2026-12-24 | - | - | - | - | - | - |
 | 018 | ADelaz-Rb-A | 7 | measured | - | 2.6% | 886 | - | - | - |
@@ -81,7 +81,7 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 028 | Ag3olLmKzlY | 28 | due 2027-01-08 | - | - | - | - | - | - |
 | 029 | oJ1YJQAh3aI | 7 | measured | - | 1.2% | 250 | - | - | - |
 | 029 | oJ1YJQAh3aI | 28 | due 2027-01-12 | - | - | - | - | - | - |
-| 030 | KxRpk_fCedc | 7 | due 2026-12-23 | - | - | - | - | - | - |
+| 030 | KxRpk_fCedc | 7 | measured | - | 2.7% | 335 | - | - | - |
 | 030 | KxRpk_fCedc | 28 | due 2027-01-13 | - | - | - | - | - | - |
 | 032 | kr0iHa_CFvw | 7 | due 2026-12-24 | - | - | - | - | - | - |
 | 032 | kr0iHa_CFvw | 28 | due 2027-01-14 | - | - | - | - | - | - |
@@ -185,11 +185,11 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 015 | 3FE2cKJi9eA | 7 | missing | - | - | - |
 | 015 | 3FE2cKJi9eA | 28 | measured | 50 | 52% | 23 |
 | 015 | m8LckkDhJdc | 7 | measured | - | - | - |
-| 015 | m8LckkDhJdc | 28 | due 2026-12-23 | - | - | - |
+| 015 | m8LckkDhJdc | 28 | measured | - | - | - |
 | 016 | vFA1xrw4EN4 | 7 | measured | - | - | - |
-| 016 | vFA1xrw4EN4 | 28 | due 2026-12-23 | - | - | - |
+| 016 | vFA1xrw4EN4 | 28 | measured | 46 | 57% | 19 |
 | 016 | uwrXqsBlPVI | 7 | measured | - | - | - |
-| 016 | uwrXqsBlPVI | 28 | due 2026-12-23 | - | - | - |
+| 016 | uwrXqsBlPVI | 28 | measured | - | - | - |
 | 016 | us9V1XiOxZo | 7 | measured | 481 | 54% | 17 |
 | 016 | us9V1XiOxZo | 28 | due 2026-12-24 | - | - | - |
 | 017 | -i_nMhoozwc | 7 | measured | - | - | - |
@@ -268,11 +268,11 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 029 | qPHh131c2N4 | 28 | due 2027-01-12 | - | - | - |
 | 029 | jyPrjzSKCNA | 7 | measured | 1,040 | 104% | 36 |
 | 029 | jyPrjzSKCNA | 28 | due 2027-01-12 | - | - | - |
-| 029 | kt4dpAyqIDg | 7 | due 2026-12-23 | - | - | - |
+| 029 | kt4dpAyqIDg | 7 | measured | 154 | 59% | 22 |
 | 029 | kt4dpAyqIDg | 28 | due 2027-01-13 | - | - | - |
-| 030 | E5ycFF98qTM | 7 | due 2026-12-23 | - | - | - |
+| 030 | E5ycFF98qTM | 7 | measured | 92 | 46% | 24 |
 | 030 | E5ycFF98qTM | 28 | due 2027-01-13 | - | - | - |
-| 030 | C6APKjPVkyk | 7 | due 2026-12-23 | - | - | - |
+| 030 | C6APKjPVkyk | 7 | measured | - | - | - |
 | 030 | C6APKjPVkyk | 28 | due 2027-01-13 | - | - | - |
 | 030 | pzxX9qx3Q-0 | 7 | due 2026-12-24 | - | - | - |
 | 030 | pzxX9qx3Q-0 | 28 | due 2027-01-14 | - | - | - |

@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-22",
-  "latest_snapshot": "2026-12-22",
+  "built": "2026-12-23",
+  "latest_snapshot": "2026-12-23",
   "subscribers": 49,
   "subs_target": [
     50,
@@ -11,7 +11,7 @@
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.026,
-      "n": 24,
+      "n": 25,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 289,
-      "n": 59,
+      "median": 284,
+      "n": 61,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.67,
-      "n": 59,
+      "median": 60.6,
+      "n": 61,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.0448,
-      "n": 11,
+      "n": 12,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 433,
-      "n": 25,
+      "median": 428.0,
+      "n": 26,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 62.4,
-      "n": 25,
+      "median": 61.575,
+      "n": 26,
       "met": false
     }
   },
@@ -2197,8 +2197,15 @@
       "publish_at": "2026-11-25T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0234,
+      "impressions": 128
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -2228,8 +2235,15 @@
       "publish_at": "2026-11-25T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0455,
+      "impressions": 396
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -2259,8 +2273,15 @@
       "publish_at": "2026-11-25T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": 46,
+      "avp": 56.74,
+      "avd": 19,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0092,
+      "impressions": 109
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -2290,8 +2311,15 @@
       "publish_at": "2026-11-25T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0192,
+      "impressions": 52
     },
     {
       "episode": "016-nato-answer-russian-nuke-ukraine",
@@ -3914,8 +3942,15 @@
       "publish_at": "2026-12-16T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": 154,
+      "avp": 58.52,
+      "avd": 22,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0217,
+      "impressions": 138
     },
     {
       "episode": "029-baltic-sealed-gulf-of-finland-danish-straits",
@@ -3938,8 +3973,15 @@
       "publish_at": "2026-12-16T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0269,
+      "impressions": 335
     },
     {
       "episode": "030-tokyo-north-korea-japan-ten-minutes",
@@ -3962,8 +4004,15 @@
       "publish_at": "2026-12-16T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": 92,
+      "avp": 45.73,
+      "avd": 24,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 28
     },
     {
       "episode": "030-tokyo-north-korea-japan-ten-minutes",
@@ -3986,8 +4035,15 @@
       "publish_at": "2026-12-16T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-23",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-23",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 71
     },
     {
       "episode": "030-tokyo-north-korea-japan-ten-minutes",
