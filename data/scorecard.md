@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 49 (target 50 by 2026-12-10)
+Subscribers: 50 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -97,6 +97,10 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 037 | asAiI_zBAfw | 28 | due 2027-01-22 | - | - | - | - | - | - |
 | 038 | co72k-5xhT0 | 7 | due 2027-01-02 | - | - | - | - | - | - |
 | 038 | co72k-5xhT0 | 28 | due 2027-01-23 | - | - | - | - | - | - |
+| 039 | QQXz2zkbzJs | 7 | due 2027-01-03 | - | - | - | - | - | - |
+| 039 | QQXz2zkbzJs | 28 | due 2027-01-24 | - | - | - | - | - | - |
+| 040 | 99ElcnLKHbA | 7 | due 2027-01-04 | - | - | - | - | - | - |
+| 040 | 99ElcnLKHbA | 28 | due 2027-01-25 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -268,7 +272,7 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 029 | qPHh131c2N4 | 28 | due 2027-01-12 | - | - | - |
 | 029 | jyPrjzSKCNA | 7 | measured | 1,040 | 104% | 36 |
 | 029 | jyPrjzSKCNA | 28 | due 2027-01-12 | - | - | - |
-| 029 | kt4dpAyqIDg | 7 | measured | 154 | 59% | 22 |
+| 029 | kt4dpAyqIDg | 7 | measured | 154 | 59% | 23 |
 | 029 | kt4dpAyqIDg | 28 | due 2027-01-13 | - | - | - |
 | 030 | E5ycFF98qTM | 7 | measured | 92 | 46% | 24 |
 | 030 | E5ycFF98qTM | 28 | due 2027-01-13 | - | - | - |
@@ -318,3 +322,15 @@ Subscribers: 49 (target 50 by 2026-12-10)
 | 038 | 836y57YeBCQ | 28 | due 2027-01-23 | - | - | - |
 | 038 | HBwUPjSDQ-A | 7 | due 2027-01-03 | - | - | - |
 | 038 | HBwUPjSDQ-A | 28 | due 2027-01-24 | - | - | - |
+| 039 | rxg-9w-drWQ | 7 | due 2027-01-03 | - | - | - |
+| 039 | rxg-9w-drWQ | 28 | due 2027-01-24 | - | - | - |
+| 039 | GZC7EIfPXus | 7 | due 2027-01-03 | - | - | - |
+| 039 | GZC7EIfPXus | 28 | due 2027-01-24 | - | - | - |
+| 039 | 1C2BLmkVLeQ | 7 | due 2027-01-04 | - | - | - |
+| 039 | 1C2BLmkVLeQ | 28 | due 2027-01-25 | - | - | - |
+| 040 | pCLgBr1lLbw | 7 | due 2027-01-04 | - | - | - |
+| 040 | pCLgBr1lLbw | 28 | due 2027-01-25 | - | - | - |
+| 040 | KPV0IlC-Aqo | 7 | due 2027-01-04 | - | - | - |
+| 040 | KPV0IlC-Aqo | 28 | due 2027-01-25 | - | - | - |
+| 040 | W1TAeVRBwvU | 7 | due 2027-01-05 | - | - | - |
+| 040 | W1TAeVRBwvU | 28 | due 2027-01-26 | - | - | - |
