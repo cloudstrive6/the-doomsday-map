@@ -1,0 +1,102 @@
+{
+ "slug": "039-warhead-that-fails-baltic-bog",
+ "title": "A nuclear warhead fails in a Latvian bog: the first hour, simulated",
+ "t0_utc": "2027-03-09T02:12:00+00:00",
+ "sun": {
+  "lat": -5.26,
+  "lon": 149.81
+ },
+ "totals": {
+  "strikes": 2,
+  "warheads": 1,
+  "yield_mt": 0.01,
+  "first_impact_min": 3.8,
+  "last_impact_min": 3.8
+ },
+ "strikes": [
+  {
+   "id": "designed-lielvarde",
+   "launch_name": "Chernyakhovsk area, Kaliningrad (location simulated)",
+   "launch_lat": 54.63,
+   "launch_lon": 21.81,
+   "target_name": "Lielvārde air base, Latvia",
+   "target_lat": 56.778,
+   "target_lon": 24.853,
+   "weapon": "Iskander-M (as designed, comparison only)",
+   "weapon_class": "srbm",
+   "yield_kt": 10,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "COMPARISON ONLY, it does not happen. Iskander-M is nuclear-capable (A1), range inside 350 to 500 km (A2), 10 kt is an assumption inside the outside estimates (A3), launch area from A5, target from A21",
+   "distance_km": 305.6,
+   "bearing_deg": 37.3,
+   "flight_min": 3.8,
+   "launch_min": 0,
+   "impact_min": 3.8,
+   "effects": {
+    "yield_kt": 10,
+    "burst": "air",
+    "fireball_km": 0.153,
+    "psi20_km": 0.297,
+    "psi5_km": 1.459,
+    "psi1_km": 3.949,
+    "thermal3_km": 1.617,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 6.7
+  },
+  {
+   "id": "failed-bog",
+   "launch_name": "Chernyakhovsk area, Kaliningrad (location simulated)",
+   "launch_lat": 54.63,
+   "launch_lon": 21.81,
+   "target_name": "Bog near Rembate, short of Lielvārde air base",
+   "target_lat": 56.7634,
+   "target_lon": 24.7926,
+   "weapon": "Iskander-M (warhead fails)",
+   "weapon_class": "srbm",
+   "yield_kt": 0,
+   "burst": "conventional",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "THE SIMULATED EVENT: the same single launch as designed-lielvarde. No nuclear yield (A10). Falls about 4 km short of the base, far outside published accuracy (A4), no cause given. Bog is OpenStreetMap way 150718929 (natural=wetland, wetland=bog), about 0.8 km across",
+   "distance_km": 302.0,
+   "bearing_deg": 37.0,
+   "flight_min": 3.8,
+   "launch_min": 0,
+   "impact_min": 3.8,
+   "effects": null,
+   "area_psi5_km2": null
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Iskander-M is nuclear-capable; range and warhead",
+   "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+   "publisher": "CSIS Missile Threat"
+  },
+  {
+   "claim": "Iskander-M range and Russian non-strategic warheads",
+   "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+   "publisher": "Bulletin of the Atomic Scientists",
+   "date": "2026-05"
+  },
+  {
+   "claim": "Lielvārde air base",
+   "url": "https://en.wikipedia.org/wiki/Lielv%C4%81rde_Air_Base",
+   "publisher": "Wikipedia"
+  },
+  {
+   "claim": "Mapped bog west of the air base",
+   "url": "https://www.openstreetmap.org/way/150718929",
+   "publisher": "OpenStreetMap contributors"
+  },
+  {
+   "claim": "Blast scaling",
+   "url": "https://nuclearsecrecy.com/nukemap/",
+   "publisher": "NUKEMAP, Alex Wellerstein"
+  }
+ ],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
