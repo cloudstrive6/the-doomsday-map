@@ -1,0 +1,91 @@
+{
+ "slug": "040-barents-bastion-one-flame-hour-of-war",
+ "title": "An hour of war in the Arctic: the Barents bastion, simulated",
+ "t0_utc": "2027-01-19T04:10:00+00:00",
+ "sun": {
+  "lat": -20.55,
+  "lon": 120.18
+ },
+ "totals": {
+  "strikes": 1,
+  "warheads": 1,
+  "yield_mt": 0.01,
+  "first_impact_min": 53.7,
+  "last_impact_min": 53.7
+ },
+ "strikes": [
+  {
+   "id": "slcm-evenes",
+   "launch_name": "Russian attack submarine, Barents Sea (location simulated)",
+   "launch_lat": 71.2,
+   "launch_lon": 35.0,
+   "target_name": "Evenes Air Station, Norway",
+   "target_lat": 68.491,
+   "target_lon": 16.678,
+   "weapon": "Kalibr-class sea-launched cruise missile (nuclear version)",
+   "weapon_class": "cruise",
+   "yield_kt": 10,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "THE HERO STRIKE, simulation choice. Base role: A11, A12. Shared civilian airport: A13. Weapon: a sea-launched cruise missile reported as possibly nuclear, range about 1,500 to 2,500 km (A25); naval short-range warheads exist in Russian service (A10). Iskander is out of range (A26). The 10 kt yield is an assumption, no row gives one. Airburst is a simulation choice. Launch point is simulated, inside the bastion (A6)",
+   "distance_km": 760.0,
+   "bearing_deg": 255.6,
+   "flight_min": 53.7,
+   "launch_min": 0,
+   "impact_min": 53.7,
+   "effects": {
+    "yield_kt": 10,
+    "burst": "air",
+    "fireball_km": 0.153,
+    "psi20_km": 0.297,
+    "psi5_km": 1.459,
+    "psi1_km": 3.949,
+    "thermal3_km": 1.617,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 6.7
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Kalibr range and possible nuclear version",
+   "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+   "publisher": "CSIS Missile Threat"
+  },
+  {
+   "claim": "Russian naval non-strategic warheads, dual-capable Kalibr",
+   "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+   "publisher": "Bulletin of the Atomic Scientists",
+   "date": "2026-05"
+  },
+  {
+   "claim": "Evenes air station",
+   "url": "https://en.wikipedia.org/wiki/Evenes_Air_Station",
+   "publisher": "Wikipedia"
+  },
+  {
+   "claim": "Harstad/Narvik civilian airport",
+   "url": "https://en.wikipedia.org/wiki/Harstad/Narvik_Airport",
+   "publisher": "Wikipedia"
+  },
+  {
+   "claim": "North Atlantic Treaty, Article 5",
+   "url": "https://www.nato.int/cps/en/natolive/official_texts_17120.htm",
+   "publisher": "NATO",
+   "date": "1949-04-04"
+  },
+  {
+   "claim": "North Atlantic Treaty, Article 5",
+   "url": "https://avalon.law.yale.edu/20th_century/nato.asp",
+   "publisher": "Yale Law School, Avalon Project",
+   "date": "1949-04-04"
+  },
+  {
+   "claim": "Blast scaling",
+   "url": "https://nuclearsecrecy.com/nukemap/",
+   "publisher": "NUKEMAP, Alex Wellerstein"
+  }
+ ],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
