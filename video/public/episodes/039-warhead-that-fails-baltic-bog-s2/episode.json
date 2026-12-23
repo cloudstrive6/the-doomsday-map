@@ -1,0 +1,1541 @@
+{
+ "subtitles": [
+  {
+   "start": 0.0,
+   "end": 1.069,
+   "text": "4:13."
+  },
+  {
+   "start": 1.839,
+   "end": 3.459,
+   "text": "Radars pick up a short-range"
+  },
+  {
+   "start": 3.459,
+   "end": 6.109,
+   "text": "ballistic track heading into Latvia."
+  },
+  {
+   "start": 6.275,
+   "end": 8.169,
+   "text": "Nuclear or conventional,"
+  },
+  {
+   "start": 8.43,
+   "end": 10.149,
+   "text": "it draws the same line."
+  },
+  {
+   "start": 10.798,
+   "end": 13.969,
+   "text": "4:16. The track ends."
+  },
+  {
+   "start": 14.126,
+   "end": 16.137,
+   "text": "Watchers look for the double flash."
+  },
+  {
+   "start": 16.137,
+   "end": 17.229,
+   "text": "None comes."
+  },
+  {
+   "start": 18.122,
+   "end": 19.299,
+   "text": "The missile has fallen"
+  },
+  {
+   "start": 19.299,
+   "end": 21.264,
+   "text": "about 4 km short,"
+  },
+  {
+   "start": 21.264,
+   "end": 22.339,
+   "text": "into a small bog"
+  },
+  {
+   "start": 22.339,
+   "end": 23.829,
+   "text": "west of the base."
+  },
+  {
+   "start": 24.291,
+   "end": 26.239,
+   "text": "One estimate puts an Iskander's"
+  },
+  {
+   "start": 26.239,
+   "end": 28.169,
+   "text": "accuracy at tens of metres,"
+  },
+  {
+   "start": 28.364,
+   "end": 29.199,
+   "text": "so this flight has"
+  },
+  {
+   "start": 29.199,
+   "end": 30.569,
+   "text": "gone badly wrong."
+  },
+  {
+   "start": 31.079,
+   "end": 32.699,
+   "text": "About a kilometre away is"
+  },
+  {
+   "start": 32.699,
+   "end": 34.149,
+   "text": "the village of Rembate."
+  },
+  {
+   "start": 34.748,
+   "end": 36.371,
+   "text": "For the people in this story,"
+  },
+  {
+   "start": 36.371,
+   "end": 37.909,
+   "text": "two explanations fit."
+  },
+  {
+   "start": 38.133,
+   "end": 40.069,
+   "text": "A conventional warhead failed,"
+  },
+  {
+   "start": 40.24,
+   "end": 41.689,
+   "text": "or a nuclear one did."
+  },
+  {
+   "start": 42.08,
+   "end": 42.719,
+   "text": "From a distance,"
+  },
+  {
+   "start": 42.719,
+   "end": 44.389,
+   "text": "the two can look alike."
+  }
+ ],
+ "slug": "039-warhead-that-fails-baltic-bog-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 44.579,
+ "shots": [
+  {
+   "id": "c4-radar",
+   "type": "region",
+   "start": 0.0,
+   "end": 6.125,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.4,
+     55.8
+    ],
+    "widthKm": 700
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      23.4,
+      55.8
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 6.12,
+     "center": [
+      23.7,
+      55.9
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.24)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "legend": [],
+   "clock": "T+01:00",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      21.81,
+      54.63
+     ],
+     "kind": "base",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "LAUNCH"
+    },
+    {
+     "at": [
+      24.105,
+      56.946
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 5,
+     "label": "RIGA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.55,
+      54.95
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      25.9,
+      57.1
+     ],
+     "text": "LATVIA",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      22.70478,
+      55.27002
+     ],
+     "text": "04:13: RADAR TRACK",
+     "color": "#FFD23F",
+     "t": 1.69
+    },
+    {
+     "at": [
+      24.04695,
+      56.23005
+     ],
+     "text": "HEADING INTO LATVIA",
+     "color": "#FFFFFF",
+     "t": 4.12
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      21.81,
+      54.63
+     ],
+     "to": [
+      22.40652,
+      55.05668
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      22.40652,
+      55.05668
+     ],
+     "to": [
+      23.65921,
+      55.95271
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 6.12,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       22.40652,
+       55.05668
+      ],
+      [
+       23.65921,
+       55.95271
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 6.12,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ]
+  },
+  {
+   "id": "c4-sameline",
+   "type": "region",
+   "start": 6.125,
+   "end": 10.4,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.5,
+     55.8
+    ],
+    "widthKm": 620
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      23.5,
+      55.8
+     ],
+     "widthKm": 620
+    },
+    {
+     "t": 4.27,
+     "center": [
+      23.4,
+      55.8
+     ],
+     "widthKm": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.24)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "legend": [],
+   "clock": "T+02:00",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      21.55,
+      54.95
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      25.9,
+      57.1
+     ],
+     "text": "LATVIA",
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      21.90529,
+      55.60192
+     ],
+     "text": "NUCLEAR?",
+     "color": "#FF3B3B",
+     "t": 0.1
+    },
+    {
+     "at": [
+      24.71297,
+      55.83653
+     ],
+     "text": "CONVENTIONAL?",
+     "color": "#FF7A1A",
+     "t": 0.86
+    },
+    {
+     "at": [
+      23.52565,
+      56.64966
+     ],
+     "text": "SAME LINE",
+     "color": "#FFD23F",
+     "t": 2.27
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      21.81,
+      54.63
+     ],
+     "to": [
+      23.65921,
+      55.95271
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      23.65921,
+      55.95271
+     ],
+     "to": [
+      24.25573,
+      56.37939
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 4.27,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       23.65921,
+       55.95271
+      ],
+      [
+       24.25573,
+       56.37939
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 4.27,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      24.105,
+      56.946
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 5,
+     "label": "RIGA"
+    }
+   ]
+  },
+  {
+   "id": "c4-ends",
+   "type": "region",
+   "start": 10.4,
+   "end": 13.976,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     23.8,
+     56.1
+    ],
+    "widthKm": 650
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      23.8,
+      56.1
+     ],
+     "widthKm": 650
+    },
+    {
+     "t": 3.58,
+     "center": [
+      24.2,
+      56.25
+     ],
+     "widthKm": 580
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.24)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "legend": [],
+   "countryLabels": [],
+   "clock": "T+04:00",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 12,
+     "label": "04:16: TRACK ENDS",
+     "t": 1.58
+    },
+    {
+     "at": [
+      24.105,
+      56.946
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 5,
+     "label": "RIGA"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      21.81,
+      54.63
+     ],
+     "to": [
+      24.37504,
+      56.46472
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0,
+     "t1": 0.05,
+     "width": 4
+    },
+    {
+     "from": [
+      24.37504,
+      56.46472
+     ],
+     "to": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#F2B01E",
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 3.01,
+     "width": 4
+    }
+   ],
+   "ships": [
+    {
+     "path": [
+      [
+       24.37504,
+       56.46472
+      ],
+      [
+       24.7926,
+       56.7634
+      ]
+     ],
+     "t0": 0.0,
+     "t1": 3.01,
+     "kind": "pla",
+     "color": "#F2B01E",
+     "size": 15
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      21.55,
+      54.95
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      26.2,
+      57.15
+     ],
+     "text": "LATVIA",
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c4-noflash",
+   "type": "city",
+   "start": 13.976,
+   "end": 17.832,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.81978,
+     56.77267
+    ],
+    "widthKm": 8.8
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.81978,
+      56.77267
+     ],
+     "widthKm": 8.8
+    },
+    {
+     "t": 3.86,
+     "center": [
+      24.81676,
+      56.76924
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      24.78393,
+      56.75522
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "clock": "T+04:04",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      24.7926,
+      56.77016
+     ],
+     "text": "DOUBLE FLASH?",
+     "color": "#FFFFFF",
+     "t": 0.95
+    },
+    {
+     "at": [
+      24.7926,
+      56.74989
+     ],
+     "text": "NONE",
+     "color": "#FFD23F",
+     "t": 1.86
+    },
+    {
+     "at": [
+      24.84808,
+      56.7735
+     ],
+     "text": "THE BASE",
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c4-short",
+   "type": "city",
+   "start": 17.832,
+   "end": 24.141,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.8228,
+     56.7707
+    ],
+    "widthKm": 6.4
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.8228,
+      56.7707
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 3.15,
+     "center": [
+      24.8228,
+      56.7707
+     ],
+     "widthKm": 8.8
+    },
+    {
+     "t": 6.31,
+     "center": [
+      24.81676,
+      56.76924
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    }
+   ],
+   "clock": "T+04:08",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      24.8228,
+      56.7707
+     ],
+     "text": "ABOUT 4 KM SHORT",
+     "color": "#FFD23F",
+     "t": 1.58
+    },
+    {
+     "at": [
+      24.78604,
+      56.77061
+     ],
+     "text": "A SMALL BOG",
+     "color": "#FFFFFF",
+     "t": 3.92
+    },
+    {
+     "at": [
+      24.853,
+      56.7753
+     ],
+     "text": "THE BASE",
+     "color": "#6EA8FF",
+     "t": 4.31
+    }
+   ]
+  },
+  {
+   "id": "c4-accuracy",
+   "type": "city",
+   "start": 24.141,
+   "end": 30.929,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.853,
+     56.778
+    ],
+    "widthKm": 2.4
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.853,
+      56.778
+     ],
+     "widthKm": 2.4
+    },
+    {
+     "t": 6.79,
+     "center": [
+      24.8228,
+      56.7707
+     ],
+     "widthKm": 7.2
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "CSIS Missile Threat (one estimate)",
+   "clock": "T+04:15",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      24.853,
+      56.78025
+     ],
+     "text": "ACCURACY: TENS OF METRES",
+     "color": "#6EA8FF",
+     "t": 1.95
+    },
+    {
+     "at": [
+      24.83311,
+      56.77365
+     ],
+     "text": "BADLY WRONG",
+     "color": "#FFD23F",
+     "t": 4.79
+    }
+   ]
+  },
+  {
+   "id": "c4-rembate",
+   "type": "city",
+   "start": 30.929,
+   "end": 34.729,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.80166,
+     56.76018
+    ],
+    "widthKm": 4.8
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.80166,
+      56.76018
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 3.8,
+     "center": [
+      24.80468,
+      56.76001
+     ],
+     "widthKm": 5.92
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      24.78393,
+      56.75522
+     ],
+     "color": "#FFD23F",
+     "t": 1.74
+    }
+   ],
+   "clock": "T+04:22",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      24.78393,
+      56.75252
+     ],
+     "text": "REMBATE, ABOUT 1 KM",
+     "color": "#FFD23F",
+     "t": 1.72
+    },
+    {
+     "at": [
+      24.84273,
+      56.76944
+     ],
+     "text": "THE BASE",
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c4-two",
+   "type": "city",
+   "start": 34.729,
+   "end": 38.729,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.7926,
+      56.77421
+     ],
+     "text": "TWO EXPLANATIONS",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      24.7926,
+      56.77016
+     ],
+     "text": "CONVENTIONAL, FAILED?",
+     "color": "#FF7A1A",
+     "t": 1.4
+    },
+    {
+     "at": [
+      24.7926,
+      56.75709
+     ],
+     "text": "NUCLEAR, FAILED?",
+     "color": "#FF3B3B",
+     "t": 2.2
+    }
+   ],
+   "view": {
+    "center": [
+     24.7926,
+     56.7634
+    ],
+    "widthKm": 4.8
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 4.0,
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 3.6
+    }
+   ]
+  },
+  {
+   "id": "c4-alike",
+   "type": "region",
+   "start": 38.729,
+   "end": 44.579,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     25.4,
+     56.8
+    ],
+    "widthKm": 600
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      25.4,
+      56.8
+     ],
+     "widthKm": 600
+    },
+    {
+     "t": 5.9,
+     "center": [
+      25.0,
+      56.6
+     ],
+     "widthKm": 750
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "428",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.24)"
+    },
+    {
+     "iso": "440",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "233",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.08)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.18)"
+    }
+   ],
+   "legend": [],
+   "countryLabels": [],
+   "clock": "T+06:00",
+   "clockLabel": "SINCE LAUNCH (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 11,
+     "label": "FROM A DISTANCE"
+    },
+    {
+     "at": [
+      24.105,
+      56.946
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 5,
+     "label": "RIGA"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      24.8,
+      56.25
+     ],
+     "text": "THE TWO CAN LOOK ALIKE",
+     "color": "#FFD23F",
+     "t": 3.9
+    },
+    {
+     "at": [
+      28.5,
+      57.0
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      26.2,
+      57.35
+     ],
+     "text": "LATVIA",
+     "color": "#6EA8FF"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ONE MISSILE TO LATVIA",
+  "NUKE OR DUD?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

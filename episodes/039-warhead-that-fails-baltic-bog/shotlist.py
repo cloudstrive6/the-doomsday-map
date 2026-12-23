@@ -863,6 +863,133 @@ for s in shots:
         t0 = math.ceil(max(int(m) * 60 + int(sec), ticked))
         s["clock"] = f"T+{t0 // 60:02d}:{t0 % 60:02d}"
         ticked = t0 + (s["end"] - s["start"])
+# Shorts only (vertical 1080x1920). The long video ignores the "short" key; all times here are shot-local.
+# City widths are multiplied by 0.8 in the vertical cut; map text must sit between y 548 and 1150.
+BYID = {s["id"]: s for s in shots}
+CARDKEYS = dict.fromkeys(("title", "lines", "tracks", "big", "bigColor", "footer"))   # None removes a radar card key
+
+
+def loc(sid, at):
+    return round(max(0.0, at - BYID[sid]["start"]), 2)
+
+
+def short(sid, **kw):
+    BYID[sid].setdefault("short", {}).update(kw)
+
+
+def keys(sid, *views):
+    d = BYID[sid]["end"] - BYID[sid]["start"]
+    ks = [{"t": round(d * i / (len(views) - 1), 2), "center": c, "widthKm": w} for i, (c, w) in enumerate(views)]
+    return {"view": {"center": views[0][0], "widthKm": views[0][1]}, "camera": ks}
+
+
+def texts(sid):
+    """the shot's own labels by text, to reuse their timing"""
+    return {x["text"]: x for x in BYID[sid].get("labels", [])}
+
+
+def card_to_bog(sid, width, labels, **kw):
+    short(sid, type="city", city="lielvarde", gz=GZ, rings=[], outlines=[BOGO], sites=[{"at": BOG, "color": WHITE}],
+          labels=labels, **keys(sid, (BOG, width[0]), (BOG, width[1])), **CARDKEYS, **kw)
+
+
+# close bog views: the REMBATE label lands on the bog polygon, so drop it and move the lower caption clear
+for sid in ("c1-looks", "c1-weak", "c4-noflash"):
+    short(sid, labels=[dict(x, at=offp(BOG, 0.0, -1.5)) if x["at"][1] < BOG[1] else x
+                       for x in BYID[sid]["labels"] if x["text"] != "REMBATE"])
+
+# s1 --------------------------------------------------------------
+t = texts("c4-police")
+short("c4-police", labels=[L(offp(BOG, 0.0, 0.75), "04:30: POLICE AND SOLDIERS", color=BLUE), L(offp(BOG, 0.0, 0.2), "SMALL BOG"),
+                           L(offp(BOG, 0.0, -0.75), "NOBODY WALKS IN", t["NOBODY WALKS IN"].get("t"), YELLOW)])
+t = texts("c4-crater")
+short("c4-crater", labels=[L(offp(BOG, 0.0, 0.55), "SMALL BOG"),
+                           L(offp(BOG, 0.0, -0.55), "04:45: CRATER FOUND", t["04:45: CRATER FOUND"].get("t"), YELLOW),
+                           L(offp(BOG, 0.0, 1.75), "CORDON: ABOUT 2 KM", t["CORDON: ABOUT 2 KM"].get("t"))],
+      **keys("c4-crater", (BOG, 7.5), (BOG, 8.5), (BOG, 10.0)))
+t = texts("c4-road")
+short("c4-road", sites=BYID["c4-road"]["sites"] + [{"at": LVTOWN, "color": WHITE}],
+      labels=[t["REMBATE CLEARED"], t["ROAD FROM OGRESGALS SHUT"],
+              L(offp(LVTOWN, -2.0, 0.45), "TO LIELVARDE: CLOSED", t["TO LIELVARDE: CLOSED"].get("t"))],
+      **keys("c4-road", ([24.775, 56.758], 20.0), ([24.775, 56.757], 21.0)))
+short("c4-noblast", labels=[L(offp(BOG, 0.0, 0.75), "NO EXPLOSION SEEN", texts("c4-noblast")["NO EXPLOSION SEEN"].get("t")),
+                            L(offp(BOG, 0.0, -0.55), "SMALL BOG")],
+      **keys("c4-noblast", (BOG, 8.2), (BOG, 7.6)))
+card_to_bog("c4-verdict", (7.0, 4.5), [L(offp(BOG, 0.0, 0.7), "05:12: ONE HOUR IN"), L(offp(BOG, 0.0, 0.25), "OBJECT IN THE BOG", 1.0),
+                                       L(offp(BOG, 0.0, -0.7), "NO DETONATION", 2.2, YELLOW)], **FIX("05:12"))
+
+# the drone map: only Riga as a reference place
+short("c4-drone", cities=[mk(RIGA, "RIGA", color=MUTED, size=5)])
+
+# s1, s2 region maps: no legend (it sits under the Shorts overlay), countries named in the middle band ------------
+RU_K = L([21.55, 54.95], "RUSSIA", color=AMBER)      # on the Kaliningrad region
+LV = L([25.9, 57.1], "LATVIA", color=BLUE)
+RIGA_M = mk(RIGA, "RIGA", color=MUTED, size=5)
+short("c4-radar", legend=[], cities=[mk(LAUNCH, "LAUNCH", color=AMBER, kind="base", size=9), RIGA_M],
+      labels=[RU_K, LV] + BYID["c4-radar"]["labels"], **keys("c4-radar", ([23.4, 55.8], 700), ([23.7, 55.9], 620)))
+short("c4-sameline", legend=[], cities=[RIGA_M], labels=[RU_K, LV] + BYID["c4-sameline"]["labels"],
+      **keys("c4-sameline", ([23.5, 55.8], 620), ([23.4, 55.8], 560)))
+short("c4-ends", legend=[], countryLabels=[], cities=BYID["c4-ends"]["cities"][:1] + [RIGA_M],
+      labels=[RU_K, L([26.2, 57.15], "LATVIA", color=BLUE)], **keys("c4-ends", ([23.8, 56.1], 650), ([24.2, 56.25], 580)))
+short("c4-alike", legend=[], countryLabels=[], cities=BYID["c4-alike"]["cities"][:1] + [RIGA_M],
+      labels=BYID["c4-alike"]["labels"] + [L([28.5, 57.0], "RUSSIA", color=AMBER), L([26.2, 57.35], "LATVIA", color=BLUE)])
+short("c4-attempt", legend=[], cities=BYID["c4-attempt"]["cities"][:1] + [RIGA_M],
+      labels=BYID["c4-attempt"]["labels"] + [RU_K, LV])
+card_to_bog("c4-two", (6.0, 4.5), [L(offp(BOG, 0.0, 1.2), "TWO EXPLANATIONS", color=YELLOW),
+                                   L(offp(BOG, 0.0, 0.75), "CONVENTIONAL, FAILED?", 1.4, ORANGE),
+                                   L(offp(BOG, 0.0, -0.7), "NUCLEAR, FAILED?", 2.2, RED)])
+
+
+# s3 --------------------------------------------------------------
+def unproject(cam, x, y, r):
+    """lon/lat under screen point (x, y) of a vertical globe of radius r centred on cam (lat, lon)"""
+    vx, vy = (x - 540) / r, (960 - y) / r
+    vz = math.sqrt(max(0.0, 1 - vx * vx - vy * vy))
+    p0 = math.radians(cam[0])
+    lat = math.asin(vy * math.cos(p0) + vz * math.sin(p0))
+    lon = cam[1] + math.degrees(math.atan2(vx, vz * math.cos(p0) - vy * math.sin(p0)))
+    return [round((lon + 180) % 360 - 180, 3), round(math.degrees(lat), 3)]
+
+
+def tag(cam, r, y, text, t=None, color=WHITE):
+    """a text-only globe marker (size 0: no dot on the ground), centred on the screen at height y"""
+    w = len(text) * 23.1 + 26                 # 36 px mono plate
+    return mk(unproject(cam, 540 - w / 2 - 24, y + 20, r), text, t, color, size=0)
+
+
+def globe(sid, cam0, cam1, r, **kw):
+    d = BYID[sid]["end"] - BYID[sid]["start"]
+    short(sid, type="globe", sun=SUN, camera=[{"t": 0, "lat": cam0[0], "lon": cam0[1], "scale": r},
+                                              {"t": round(d, 2), "lat": cam1[0], "lon": cam1[1], "scale": r * 1.03}], **kw)
+
+
+# the flash card becomes the Earth with a two-peak flash on an unnamed ocean point, visible on frame 0
+C0 = (35, -35)
+FP = unproject(C0, 540, 960, 430)
+globe("c1-flashcard", C0, (35, -31), 430,
+      markers=[tag(C0, 430, 640, "ILLUSTRATION: A BURST"), tag(C0, 430, 1100, "TWO FLASHES OF LIGHT", 0.6, YELLOW)],
+      flashes=[{"at": FP, "t": 0.0, "radius": 150, "hold": 1.2}, {"at": FP, "t": 1.4, "radius": 230, "hold": 2.6}], **CARDKEYS)
+globe("c1-hide", C0, (35, -29), 430, markers=[tag(C0, 430, 1080, "HARD TO HIDE", color=YELLOW)],
+      flashes=[{"at": FP, "t": 0.2, "radius": 110, "hold": 2.6}])
+C1 = (20, -40)
+gp = BYID["c1-gps"]
+gd = gp["end"] - gp["start"]
+tm = {m.get("label"): m.get("t") for m in gp["markers"]}
+globe("c1-gps", C1, (20, -28), 350, highlight=[{"iso": USA, "color": BLUE}],
+      markers=[tag(C1, 350, 665, "20,000 KM UP", tm["ABOUT 20,000 KM UP"], YELLOW),
+               tag(C1, 350, 770, "US SENSORS ON GPS", tm["ON GPS SATELLITES"], BLUE),
+               tag(C1, 350, 990, "WHOLE GLOBE", tm["WHOLE GLOBE"]),
+               tag(C1, 350, 1090, "AROUND THE CLOCK", tm["AROUND THE CLOCK"])],
+      # the lofted orbit: drawn slowly, so its bright head stays near the top of the orbit
+      arcs=[arc([-110.0, 62.0], [40.0, 62.0], -14.0, gd + 9.0, BLUE, 0.5, 7)])
+C2 = (30, 10)
+d_ims = lambda w: loc("c1-ims", w)
+globe("c1-ims", C2, (30, 18), 450,
+      markers=[tag(C2, 450, 620, "LISTENING STATIONS", color=YELLOW),
+               tag(C2, 450, 730, "ROCK: SEISMIC", d_ims(W("p10", "rock"))),
+               tag(C2, 450, 850, "WATER: SOUND", d_ims(W("p10", "water"))),
+               tag(C2, 450, 970, "AIR: INFRASOUND", d_ims(W("p10", "air"))),
+               tag(C2, 450, 1090, "DUST: RADIOACTIVE", 3.2)], **CARDKEYS)
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 b0 = round(min(FL - 0.3, W("p01", "simulation") - 0.3), 2)
 episode = {"slug": EP.name, "fps": 60, "width": 1920, "height": 1080, "durationSeconds": END,

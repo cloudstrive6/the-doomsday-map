@@ -23,3 +23,30 @@ Visual screen round 2, 2026-12-23. Fresh stills: one at 80% of each of the 131 s
 
 1. f32898 (`c5-town`): the Lielvarde dot sits on the base map's faint "LIELVARDE" name. The labels are clear of it, so no change is required.
 2. f00294 (`open-flash`): the faint base map name "GLAZSKUNIS" shows through the SIMULATION banner behind its small second line. The banner text stays readable.
+
+## Shorts
+
+PASS
+
+Round 2, 2026-12-23. Fresh vertical stills from the staged Shorts (frames 0 and 60, 10%, 75% and 98% of each shot, last frame): s1 27, s2 30, s3 27. Frame names are `s<n>/f<frame>`. No text cut off at an edge, over the tag, clock, title band, caption or end pill, or over another label in the stills checked; no legend or radar card left.
+
+Windows: s1 363.138 to 414.316 (51.2 s) starts on p32 and ends after p35 ("Nobody can yet say"); s2 307.721 to 352.3 (44.6 s) starts on p27 and ends after p30 ("can look alike"); s3 81.121 to 124.5 (43.4 s) starts on p09 and ends after p11 ("lost in natural background"). All start on a paragraph and end on a payoff. Openings: s1 the bog with police, s2 the launch at Latvia, s3 a flash on a globe.
+
+### Round 1 items
+
+1. s2 `c4-ends`: fixed, only RIGA, LATVIA, RUSSIA and the track-end marker.
+2. s2 `c4-radar`, `c4-sameline`: fixed, extra cities gone, LATVIA and RUSSIA labelled from frame 0.
+3. Legends: fixed, removed; both sides are labelled in the middle band.
+4. s3 frame 0: fixed, globe with a visible flash and "A NUCLEAR BURST".
+5. Radar cards: fixed, replaced by maps and globes in vertical.
+6. `c4-questions`: fixed, outside the new s1 window.
+7. s1 `c4-road`: fixed, "TO LIELVARDE: CLOSED" sits below the cordon by the town dot.
+8. s1 cordon: fixed, whole ring in frame with "SMALL BOG".
+9. s1 opening: fixed, starts "Four thirty. Latvian police and soldiers..."; title "A WARHEAD FAILS IN LATVIA".
+10. s3 `c1-hide`, `c1-gps`: fixed, no surface marker dots.
+
+### Optional, not blocking
+
+1. s3/f00000 to f00430 (`c1-flashcard`, `c1-hide`): the illustrative flash in the mid-Atlantic is tagged REAL DATA and could be read as a real event. A label such as "ILLUSTRATION: A NUCLEAR BURST" in the `c1-flashcard` `short` override would remove the doubt.
+2. s2/f00276 (`c4-radar`): "HEADING INTO LATVIA" and "04:13: RADAR TRACK" sit across the upper part of the short missile line. Both read correctly; moving them east of the line would show more of the track.
+3. s2/f01489 (`c4-accuracy`): the shot opens on the runway alone, with the bog out of the vertical frame until the camera moves.

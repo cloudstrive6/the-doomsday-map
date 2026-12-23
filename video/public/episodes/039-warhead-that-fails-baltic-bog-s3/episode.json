@@ -1,0 +1,903 @@
+{
+ "subtitles": [
+  {
+   "start": 0.408,
+   "end": 1.699,
+   "text": "A nuclear explosion is"
+  },
+  {
+   "start": 1.699,
+   "end": 3.009,
+   "text": "hard to hide."
+  },
+  {
+   "start": 3.377,
+   "end": 4.179,
+   "text": "In the air,"
+  },
+  {
+   "start": 4.179,
+   "end": 4.979,
+   "text": "it gives off a"
+  },
+  {
+   "start": 4.979,
+   "end": 6.809,
+   "text": "distinctive double flash."
+  },
+  {
+   "start": 7.384,
+   "end": 11.089,
+   "text": "American sensors riding on GPS satellites,"
+  },
+  {
+   "start": 11.351,
+   "end": 13.678,
+   "text": "about 20,000 km up,"
+  },
+  {
+   "start": 13.678,
+   "end": 15.159,
+   "text": "watch the whole globe"
+  },
+  {
+   "start": 15.159,
+   "end": 16.619,
+   "text": "for nuclear explosions,"
+  },
+  {
+   "start": 16.619,
+   "end": 17.889,
+   "text": "around the clock."
+  },
+  {
+   "start": 18.913,
+   "end": 20.069,
+   "text": "On the ground,"
+  },
+  {
+   "start": 20.263,
+   "end": 21.609,
+   "text": "a treaty network,"
+  },
+  {
+   "start": 21.776,
+   "end": 23.849,
+   "text": "planned at hundreds of stations,"
+  },
+  {
+   "start": 24.057,
+   "end": 25.684,
+   "text": "listens through rock,"
+  },
+  {
+   "start": 25.684,
+   "end": 27.109,
+   "text": "water and air,"
+  },
+  {
+   "start": 27.273,
+   "end": 30.269,
+   "text": "and sniffs for radioactive traces."
+  },
+  {
+   "start": 31.274,
+   "end": 32.039,
+   "text": "All of that looks"
+  },
+  {
+   "start": 32.039,
+   "end": 33.189,
+   "text": "for an explosion."
+  },
+  {
+   "start": 33.61,
+   "end": 35.559,
+   "text": "An intact weapon lying still gives"
+  },
+  {
+   "start": 35.559,
+   "end": 38.098,
+   "text": "off only a weak radiation signal,"
+  },
+  {
+   "start": 38.098,
+   "end": 40.129,
+   "text": "one RAND analysis notes,"
+  },
+  {
+   "start": 40.465,
+   "end": 43.149,
+   "text": "easily lost in natural background."
+  }
+ ],
+ "slug": "039-warhead-that-fails-baltic-bog-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.379,
+ "shots": [
+  {
+   "id": "c1-flashcard",
+   "type": "globe",
+   "start": 0.0,
+   "end": 4.0,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 35,
+     "lon": -35,
+     "scale": 430
+    },
+    {
+     "t": 4.0,
+     "lat": 35,
+     "lon": -31,
+     "scale": 442.90000000000003
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -138.294,
+      48.086
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "ILLUSTRATION: A BURST"
+    },
+    {
+     "at": [
+      -73.739,
+      5.147
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 0,
+     "label": "TWO FLASHES OF LIGHT",
+     "t": 0.6
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      -35.0,
+      35.0
+     ],
+     "t": 0.0,
+     "radius": 150,
+     "hold": 1.2
+    },
+    {
+     "at": [
+      -35.0,
+      35.0
+     ],
+     "t": 1.4,
+     "radius": 230,
+     "hold": 2.6
+    }
+   ]
+  },
+  {
+   "id": "c1-hide",
+   "type": "globe",
+   "start": 4.0,
+   "end": 7.234,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 35,
+     "lon": -35,
+     "scale": 430
+    },
+    {
+     "t": 3.23,
+     "lat": 35,
+     "lon": -29,
+     "scale": 442.90000000000003
+    }
+   ],
+   "source": "US Department of Energy, NNSA",
+   "markers": [
+    {
+     "at": [
+      -59.763,
+      12.852
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 0,
+     "label": "HARD TO HIDE"
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      -35.0,
+      35.0
+     ],
+     "t": 0.2,
+     "radius": 110,
+     "hold": 2.6
+    }
+   ]
+  },
+  {
+   "id": "c1-gps",
+   "type": "globe",
+   "start": 7.234,
+   "end": 18.408,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 20,
+     "lon": -40,
+     "scale": 350
+    },
+    {
+     "t": 11.17,
+     "lat": 20,
+     "lon": -28,
+     "scale": 360.5
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "US Department of Energy, NNSA",
+   "markers": [
+    {
+     "at": [
+      -121.912,
+      59.552
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 0,
+     "label": "20,000 KM UP",
+     "t": 4.23
+    },
+    {
+     "at": [
+      -101.295,
+      40.524
+     ],
+     "kind": "dot",
+     "color": "#6EA8FF",
+     "size": 0,
+     "label": "US SENSORS ON GPS",
+     "t": 1.88
+    },
+    {
+     "at": [
+      -68.368,
+      9.434
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "WHOLE GLOBE",
+     "t": 6.88
+    },
+    {
+     "at": [
+      -80.131,
+      -10.513
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "AROUND THE CLOCK",
+     "t": 9.17
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -110.0,
+      62.0
+     ],
+     "to": [
+      40.0,
+      62.0
+     ],
+     "t0": -14.0,
+     "t1": 20.173999999999992,
+     "color": "#6EA8FF",
+     "width": 7,
+     "loft": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c1-treaty",
+   "type": "globe",
+   "start": 18.408,
+   "end": 23.907,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 20,
+     "lon": 0,
+     "scale": 430
+    },
+    {
+     "t": 5.5,
+     "lat": 35,
+     "lon": 30,
+     "scale": 620
+    }
+   ],
+   "source": "Test-ban monitoring system (IMS)",
+   "markers": [
+    {
+     "at": [
+      10.0,
+      50.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "A TREATY NETWORK",
+     "t": 1.84
+    },
+    {
+     "at": [
+      30.0,
+      0.0
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "HUNDREDS OF STATIONS",
+     "t": 3.5
+    },
+    {
+     "at": [
+      -5.0,
+      25.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 0.3
+    },
+    {
+     "at": [
+      55.0,
+      30.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 0.6
+    },
+    {
+     "at": [
+      80.0,
+      50.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 0.9
+    },
+    {
+     "at": [
+      20.0,
+      65.0
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "c1-ims",
+   "type": "globe",
+   "start": 23.907,
+   "end": 27.907,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0,
+     "lat": 30,
+     "lon": 10,
+     "scale": 450
+    },
+    {
+     "t": 4.0,
+     "lat": 30,
+     "lon": 18,
+     "scale": 463.5
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -76.851,
+      56.972
+     ],
+     "kind": "dot",
+     "color": "#FFD23F",
+     "size": 0,
+     "label": "LISTENING STATIONS"
+    },
+    {
+     "at": [
+      -33.215,
+      52.601
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "ROCK: SEISMIC",
+     "t": 0.68
+    },
+    {
+     "at": [
+      -19.911,
+      38.504
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "WATER: SOUND",
+     "t": 1.63
+    },
+    {
+     "at": [
+      -20.385,
+      22.524
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "AIR: INFRASOUND",
+     "t": 2.3
+    },
+    {
+     "at": [
+      -21.429,
+      6.028
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 0,
+     "label": "DUST: RADIOACTIVE",
+     "t": 3.2
+    }
+   ]
+  },
+  {
+   "id": "c1-sniff",
+   "type": "globe",
+   "start": 27.907,
+   "end": 31.272,
+   "tag": "REAL DATA",
+   "sun": {
+    "lat": -5.26,
+    "lon": 149.81
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 50,
+     "lon": 25,
+     "scale": 900
+    },
+    {
+     "t": 3.36,
+     "lat": 55,
+     "lon": 30,
+     "scale": 1300
+    }
+   ],
+   "source": "Test-ban monitoring system (IMS)",
+   "markers": [
+    {
+     "at": [
+      25.0,
+      57.0
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 10,
+     "label": "TRACES IN THE AIR",
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c1-looks",
+   "type": "city",
+   "start": 31.272,
+   "end": 35.629,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.8228,
+     56.7725
+    ],
+    "widthKm": 8.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.8228,
+      56.7725
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 4.36,
+     "center": [
+      24.81676,
+      56.76924
+     ],
+     "widthKm": 6.08
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      24.78393,
+      56.75522
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "clock": "04:16",
+   "clockLabel": "LATVIA TIME (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      24.7926,
+      56.77016
+     ],
+     "text": "NO EXPLOSION TO DETECT",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      24.7926,
+      56.74989
+     ],
+     "text": "LYING STILL",
+     "color": "#FFFFFF",
+     "t": 2.36
+    },
+    {
+     "at": [
+      24.84808,
+      56.7735
+     ],
+     "text": "THE BASE",
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c1-weak",
+   "type": "city",
+   "start": 35.629,
+   "end": 43.379,
+   "tag": "SIMULATION",
+   "city": "lielvarde",
+   "gz": [
+    24.853,
+    56.778
+   ],
+   "view": {
+    "center": [
+     24.80468,
+     56.76182
+    ],
+    "widthKm": 5.76
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      24.80468,
+      56.76182
+     ],
+     "widthKm": 5.76
+    },
+    {
+     "t": 3.89,
+     "center": [
+      24.80166,
+      56.76289
+     ],
+     "widthKm": 4.8
+    },
+    {
+     "t": 7.78,
+     "center": [
+      24.81676,
+      56.76924
+     ],
+     "widthKm": 6.72
+    }
+   ],
+   "rings": [],
+   "outlines": [
+    {
+     "points": [
+      [
+       24.79375,
+       56.76333
+      ],
+      [
+       24.79437,
+       56.7631
+      ],
+      [
+       24.79615,
+       56.76343
+      ],
+      [
+       24.79942,
+       56.76095
+      ],
+      [
+       24.79481,
+       56.75903
+      ],
+      [
+       24.79435,
+       56.75947
+      ],
+      [
+       24.79265,
+       56.76203
+      ],
+      [
+       24.78919,
+       56.76265
+      ],
+      [
+       24.78823,
+       56.7634
+      ],
+      [
+       24.78737,
+       56.76451
+      ],
+      [
+       24.78756,
+       56.76514
+      ],
+      [
+       24.78914,
+       56.76567
+      ],
+      [
+       24.79061,
+       56.76603
+      ],
+      [
+       24.79288,
+       56.76648
+      ],
+      [
+       24.79474,
+       56.76567
+      ],
+      [
+       24.79481,
+       56.76418
+      ],
+      [
+       24.79375,
+       56.76333
+      ]
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       24.8567,
+       56.79154
+      ],
+      [
+       24.85105,
+       56.7666
+      ]
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      24.7926,
+      56.7634
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      24.78393,
+      56.75522
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "source": "RAND commentary, 2016",
+   "clock": "04:16",
+   "clockLabel": "LATVIA TIME (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      24.7926,
+      56.77016
+     ],
+     "text": "A WEAK SIGNAL",
+     "color": "#FFD23F",
+     "t": 0.48
+    },
+    {
+     "at": [
+      24.7926,
+      56.74989
+     ],
+     "text": "LOST IN THE BACKGROUND",
+     "color": "#FFFFFF",
+     "t": 5.06
+    },
+    {
+     "at": [
+      24.84274,
+      56.77215
+     ],
+     "text": "THE BASE",
+     "color": "#6EA8FF"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "CAN A NUKE HIDE?",
+  "WATCHED FROM 20,000 KM"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

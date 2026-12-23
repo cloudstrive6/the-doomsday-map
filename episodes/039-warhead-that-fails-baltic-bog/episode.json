@@ -2583,7 +2583,77 @@
    ],
    "tracks": 0,
    "big": "DOUBLE FLASH",
-   "bigColor": "#FFD23F"
+   "bigColor": "#FFD23F",
+   "short": {
+    "type": "globe",
+    "sun": {
+     "lat": -5.26,
+     "lon": 149.81
+    },
+    "camera": [
+     {
+      "t": 0,
+      "lat": 35,
+      "lon": -35,
+      "scale": 430
+     },
+     {
+      "t": 4.0,
+      "lat": 35,
+      "lon": -31,
+      "scale": 442.90000000000003
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -138.294,
+       48.086
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "ILLUSTRATION: A BURST"
+     },
+     {
+      "at": [
+       -73.739,
+       5.147
+      ],
+      "kind": "dot",
+      "color": "#FFD23F",
+      "size": 0,
+      "label": "TWO FLASHES OF LIGHT",
+      "t": 0.6
+     }
+    ],
+    "flashes": [
+     {
+      "at": [
+       -35.0,
+       35.0
+      ],
+      "t": 0.0,
+      "radius": 150,
+      "hold": 1.2
+     },
+     {
+      "at": [
+       -35.0,
+       35.0
+      ],
+      "t": 1.4,
+      "radius": 230,
+      "hold": 2.6
+     }
+    ],
+    "title": null,
+    "lines": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "footer": null
+   }
   },
   {
    "id": "c1-hide",
@@ -2622,7 +2692,51 @@
      "label": "HARD TO HIDE",
      "t": 0.1
     }
-   ]
+   ],
+   "short": {
+    "type": "globe",
+    "sun": {
+     "lat": -5.26,
+     "lon": 149.81
+    },
+    "camera": [
+     {
+      "t": 0,
+      "lat": 35,
+      "lon": -35,
+      "scale": 430
+     },
+     {
+      "t": 3.23,
+      "lat": 35,
+      "lon": -29,
+      "scale": 442.90000000000003
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -59.763,
+       12.852
+      ],
+      "kind": "dot",
+      "color": "#FFD23F",
+      "size": 0,
+      "label": "HARD TO HIDE"
+     }
+    ],
+    "flashes": [
+     {
+      "at": [
+       -35.0,
+       35.0
+      ],
+      "t": 0.2,
+      "radius": 110,
+      "hold": 2.6
+     }
+    ]
+   }
   },
   {
    "id": "c1-gps",
@@ -2749,7 +2863,97 @@
      "width": 3,
      "loft": 0.4
     }
-   ]
+   ],
+   "short": {
+    "type": "globe",
+    "sun": {
+     "lat": -5.26,
+     "lon": 149.81
+    },
+    "camera": [
+     {
+      "t": 0,
+      "lat": 20,
+      "lon": -40,
+      "scale": 350
+     },
+     {
+      "t": 11.17,
+      "lat": 20,
+      "lon": -28,
+      "scale": 360.5
+     }
+    ],
+    "highlight": [
+     {
+      "iso": "840",
+      "color": "#6EA8FF"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -121.912,
+       59.552
+      ],
+      "kind": "dot",
+      "color": "#FFD23F",
+      "size": 0,
+      "label": "20,000 KM UP",
+      "t": 4.23
+     },
+     {
+      "at": [
+       -101.295,
+       40.524
+      ],
+      "kind": "dot",
+      "color": "#6EA8FF",
+      "size": 0,
+      "label": "US SENSORS ON GPS",
+      "t": 1.88
+     },
+     {
+      "at": [
+       -68.368,
+       9.434
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "WHOLE GLOBE",
+      "t": 6.88
+     },
+     {
+      "at": [
+       -80.131,
+       -10.513
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "AROUND THE CLOCK",
+      "t": 9.17
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -110.0,
+       62.0
+      ],
+      "to": [
+       40.0,
+       62.0
+      ],
+      "t0": -14.0,
+      "t1": 20.173999999999992,
+      "color": "#6EA8FF",
+      "width": 7,
+      "loft": 0.5
+     }
+    ]
+   }
   },
   {
    "id": "c1-treaty",
@@ -2868,7 +3072,90 @@
    ],
    "tracks": 0,
    "big": "LISTENING",
-   "bigColor": "#FFD23F"
+   "bigColor": "#FFD23F",
+   "short": {
+    "type": "globe",
+    "sun": {
+     "lat": -5.26,
+     "lon": 149.81
+    },
+    "camera": [
+     {
+      "t": 0,
+      "lat": 30,
+      "lon": 10,
+      "scale": 450
+     },
+     {
+      "t": 4.0,
+      "lat": 30,
+      "lon": 18,
+      "scale": 463.5
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -76.851,
+       56.972
+      ],
+      "kind": "dot",
+      "color": "#FFD23F",
+      "size": 0,
+      "label": "LISTENING STATIONS"
+     },
+     {
+      "at": [
+       -33.215,
+       52.601
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "ROCK: SEISMIC",
+      "t": 0.68
+     },
+     {
+      "at": [
+       -19.911,
+       38.504
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "WATER: SOUND",
+      "t": 1.63
+     },
+     {
+      "at": [
+       -20.385,
+       22.524
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "AIR: INFRASOUND",
+      "t": 2.3
+     },
+     {
+      "at": [
+       -21.429,
+       6.028
+      ],
+      "kind": "dot",
+      "color": "#FFFFFF",
+      "size": 0,
+      "label": "DUST: RADIOACTIVE",
+      "t": 3.2
+     }
+    ],
+    "title": null,
+    "lines": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "footer": null
+   }
   },
   {
    "id": "c1-sniff",
@@ -3088,7 +3375,37 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "NO EXPLOSION TO DETECT",
+      "color": "#FFD23F",
+      "t": 0.3
+     },
+     {
+      "at": [
+       24.7926,
+       56.74989
+      ],
+      "text": "LYING STILL",
+      "color": "#FFFFFF",
+      "t": 2.36
+     },
+     {
+      "at": [
+       24.84808,
+       56.7735
+      ],
+      "text": "THE BASE",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c1-weak",
@@ -3278,7 +3595,37 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "A WEAK SIGNAL",
+      "color": "#FFD23F",
+      "t": 0.48
+     },
+     {
+      "at": [
+       24.7926,
+       56.74989
+      ],
+      "text": "LOST IN THE BACKGROUND",
+      "color": "#FFFFFF",
+      "t": 5.06
+     },
+     {
+      "at": [
+       24.84274,
+       56.77215
+      ],
+      "text": "THE BASE",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c1-before",
@@ -6410,7 +6757,93 @@
      "color": "#F2B01E",
      "size": 15
     }
-   ]
+   ],
+   "short": {
+    "legend": [],
+    "cities": [
+     {
+      "at": [
+       21.81,
+       54.63
+      ],
+      "kind": "base",
+      "color": "#F2B01E",
+      "size": 9,
+      "label": "LAUNCH"
+     },
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       21.55,
+       54.95
+      ],
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       25.9,
+       57.1
+      ],
+      "text": "LATVIA",
+      "color": "#6EA8FF"
+     },
+     {
+      "at": [
+       22.70478,
+       55.27002
+      ],
+      "text": "04:13: RADAR TRACK",
+      "color": "#FFD23F",
+      "t": 1.69
+     },
+     {
+      "at": [
+       24.04695,
+       56.23005
+      ],
+      "text": "HEADING INTO LATVIA",
+      "color": "#FFFFFF",
+      "t": 4.12
+     }
+    ],
+    "view": {
+     "center": [
+      23.4,
+      55.8
+     ],
+     "widthKm": 700
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       23.4,
+       55.8
+      ],
+      "widthKm": 700
+     },
+     {
+      "t": 6.12,
+      "center": [
+       23.7,
+       55.9
+      ],
+      "widthKm": 620
+     }
+    ]
+   }
   },
   {
    "id": "c4-sameline",
@@ -6589,7 +7022,92 @@
      "size": 4,
      "label": "KAUNAS"
     }
-   ]
+   ],
+   "short": {
+    "legend": [],
+    "cities": [
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       21.55,
+       54.95
+      ],
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       25.9,
+       57.1
+      ],
+      "text": "LATVIA",
+      "color": "#6EA8FF"
+     },
+     {
+      "at": [
+       21.90529,
+       55.60192
+      ],
+      "text": "NUCLEAR?",
+      "color": "#FF3B3B",
+      "t": 0.1
+     },
+     {
+      "at": [
+       24.71297,
+       55.83653
+      ],
+      "text": "CONVENTIONAL?",
+      "color": "#FF7A1A",
+      "t": 0.86
+     },
+     {
+      "at": [
+       23.52565,
+       56.64966
+      ],
+      "text": "SAME LINE",
+      "color": "#FFD23F",
+      "t": 2.27
+     }
+    ],
+    "view": {
+     "center": [
+      23.5,
+      55.8
+     ],
+     "widthKm": 620
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       23.5,
+       55.8
+      ],
+      "widthKm": 620
+     },
+     {
+      "t": 4.27,
+      "center": [
+       23.4,
+       55.8
+      ],
+      "widthKm": 560
+     }
+    ]
+   }
   },
   {
    "id": "c4-ends",
@@ -6787,7 +7305,77 @@
      "color": "#F2B01E",
      "size": 15
     }
-   ]
+   ],
+   "short": {
+    "legend": [],
+    "countryLabels": [],
+    "cities": [
+     {
+      "at": [
+       24.7926,
+       56.7634
+      ],
+      "kind": "target",
+      "color": "#FFD23F",
+      "size": 12,
+      "label": "04:16: TRACK ENDS",
+      "t": 1.58
+     },
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       21.55,
+       54.95
+      ],
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       26.2,
+       57.15
+      ],
+      "text": "LATVIA",
+      "color": "#6EA8FF"
+     }
+    ],
+    "view": {
+     "center": [
+      23.8,
+      56.1
+     ],
+     "widthKm": 650
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       23.8,
+       56.1
+      ],
+      "widthKm": 650
+     },
+     {
+      "t": 3.58,
+      "center": [
+       24.2,
+       56.25
+      ],
+      "widthKm": 580
+     }
+    ]
+   }
   },
   {
    "id": "c4-noflash",
@@ -6968,7 +7556,37 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "DOUBLE FLASH?",
+      "color": "#FFFFFF",
+      "t": 0.95
+     },
+     {
+      "at": [
+       24.7926,
+       56.74989
+      ],
+      "text": "NONE",
+      "color": "#FFD23F",
+      "t": 1.86
+     },
+     {
+      "at": [
+       24.84808,
+       56.7735
+      ],
+      "text": "THE BASE",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c4-short",
@@ -7479,7 +8097,159 @@
    ],
    "tracks": 0,
    "big": "WHICH?",
-   "bigColor": "#FFD23F"
+   "bigColor": "#FFD23F",
+   "short": {
+    "type": "city",
+    "city": "lielvarde",
+    "gz": [
+     24.853,
+     56.778
+    ],
+    "rings": [],
+    "outlines": [
+     {
+      "points": [
+       [
+        24.79375,
+        56.76333
+       ],
+       [
+        24.79437,
+        56.7631
+       ],
+       [
+        24.79615,
+        56.76343
+       ],
+       [
+        24.79942,
+        56.76095
+       ],
+       [
+        24.79481,
+        56.75903
+       ],
+       [
+        24.79435,
+        56.75947
+       ],
+       [
+        24.79265,
+        56.76203
+       ],
+       [
+        24.78919,
+        56.76265
+       ],
+       [
+        24.78823,
+        56.7634
+       ],
+       [
+        24.78737,
+        56.76451
+       ],
+       [
+        24.78756,
+        56.76514
+       ],
+       [
+        24.78914,
+        56.76567
+       ],
+       [
+        24.79061,
+        56.76603
+       ],
+       [
+        24.79288,
+        56.76648
+       ],
+       [
+        24.79474,
+        56.76567
+       ],
+       [
+        24.79481,
+        56.76418
+       ],
+       [
+        24.79375,
+        56.76333
+       ]
+      ],
+      "color": "#FFFFFF"
+     }
+    ],
+    "sites": [
+     {
+      "at": [
+       24.7926,
+       56.7634
+      ],
+      "color": "#FFFFFF"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77421
+      ],
+      "text": "TWO EXPLANATIONS",
+      "color": "#FFD23F"
+     },
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "CONVENTIONAL, FAILED?",
+      "color": "#FF7A1A",
+      "t": 1.4
+     },
+     {
+      "at": [
+       24.7926,
+       56.75709
+      ],
+      "text": "NUCLEAR, FAILED?",
+      "color": "#FF3B3B",
+      "t": 2.2
+     }
+    ],
+    "view": {
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 6.0
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 6.0
+     },
+     {
+      "t": 4.0,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 4.5
+     }
+    ],
+    "title": null,
+    "lines": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "footer": null
+   }
   },
   {
    "id": "c4-alike",
@@ -7647,7 +8417,60 @@
      "color": "#FFD23F",
      "t": 3.9
     }
-   ]
+   ],
+   "short": {
+    "legend": [],
+    "countryLabels": [],
+    "cities": [
+     {
+      "at": [
+       24.7926,
+       56.7634
+      ],
+      "kind": "target",
+      "color": "#FFFFFF",
+      "size": 11,
+      "label": "FROM A DISTANCE"
+     },
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       24.8,
+       56.25
+      ],
+      "text": "THE TWO CAN LOOK ALIKE",
+      "color": "#FFD23F",
+      "t": 3.9
+     },
+     {
+      "at": [
+       28.5,
+       57.0
+      ],
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       26.2,
+       57.35
+      ],
+      "text": "LATVIA",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c4-seismic",
@@ -8143,7 +8966,36 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "04:30: POLICE AND SOLDIERS",
+      "color": "#6EA8FF"
+     },
+     {
+      "at": [
+       24.7926,
+       56.7652
+      ],
+      "text": "SMALL BOG",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       24.7926,
+       56.75664
+      ],
+      "text": "NOBODY WALKS IN",
+      "color": "#FFD23F",
+      "t": 6.21
+     }
+    ]
+   }
   },
   {
    "id": "c4-drone",
@@ -8296,7 +9148,21 @@
      "size": 4,
      "label": "JELGAVA"
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ]
+   }
   },
   {
    "id": "c4-crater",
@@ -8691,7 +9557,70 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.76835
+      ],
+      "text": "SMALL BOG",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       24.7926,
+       56.75845
+      ],
+      "text": "04:45: CRATER FOUND",
+      "color": "#FFD23F",
+      "t": 2.05
+     },
+     {
+      "at": [
+       24.7926,
+       56.77917
+      ],
+      "text": "CORDON: ABOUT 2 KM",
+      "color": "#FFFFFF",
+      "t": 5.31
+     }
+    ],
+    "view": {
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 7.5
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 7.5
+     },
+     {
+      "t": 3.98,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 8.5
+     },
+     {
+      "t": 7.96,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 10.0
+     }
+    ]
+   }
   },
   {
    "id": "c4-road",
@@ -9058,7 +9987,87 @@
      "color": "#FFFFFF",
      "t": 3.62
     }
-   ]
+   ],
+   "short": {
+    "sites": [
+     {
+      "at": [
+       24.78393,
+       56.75522
+      ],
+      "color": "#FFD23F"
+     },
+     {
+      "at": [
+       24.73377,
+       56.8066
+      ],
+      "color": "#FF3B3B",
+      "t": 1.96
+     },
+     {
+      "at": [
+       24.79589,
+       56.72637
+      ],
+      "color": "#FFFFFF"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       24.78065,
+       56.75679
+      ],
+      "text": "REMBATE CLEARED",
+      "color": "#FFD23F",
+      "t": 0.1
+     },
+     {
+      "at": [
+       24.73705,
+       56.8047
+      ],
+      "text": "ROAD FROM OGRESGALS SHUT",
+      "color": "#FF3B3B",
+      "t": 1.96
+     },
+     {
+      "at": [
+       24.76314,
+       56.73042
+      ],
+      "text": "TO LIELVARDE: CLOSED",
+      "color": "#FFFFFF",
+      "t": 3.62
+     }
+    ],
+    "view": {
+     "center": [
+      24.775,
+      56.758
+     ],
+     "widthKm": 20.0
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       24.775,
+       56.758
+      ],
+      "widthKm": 20.0
+     },
+     {
+      "t": 6.02,
+      "center": [
+       24.775,
+       56.757
+      ],
+      "widthKm": 21.0
+     }
+    ]
+   }
   },
   {
    "id": "c4-noblast",
@@ -9427,7 +10436,53 @@
      "text": "REMBATE",
      "color": "#8FA0B5"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.77016
+      ],
+      "text": "NO EXPLOSION SEEN",
+      "color": "#FFFFFF",
+      "t": 0.2
+     },
+     {
+      "at": [
+       24.7926,
+       56.75845
+      ],
+      "text": "SMALL BOG",
+      "color": "#FFFFFF"
+     }
+    ],
+    "view": {
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 8.2
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 8.2
+     },
+     {
+      "t": 2.6,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 7.6
+     }
+    ]
+   }
   },
   {
    "id": "c4-escaped",
@@ -9629,7 +10684,162 @@
    ],
    "tracks": 0,
    "big": "NO DETONATION",
-   "bigColor": "#FFD23F"
+   "bigColor": "#FFD23F",
+   "short": {
+    "type": "city",
+    "city": "lielvarde",
+    "gz": [
+     24.853,
+     56.778
+    ],
+    "rings": [],
+    "outlines": [
+     {
+      "points": [
+       [
+        24.79375,
+        56.76333
+       ],
+       [
+        24.79437,
+        56.7631
+       ],
+       [
+        24.79615,
+        56.76343
+       ],
+       [
+        24.79942,
+        56.76095
+       ],
+       [
+        24.79481,
+        56.75903
+       ],
+       [
+        24.79435,
+        56.75947
+       ],
+       [
+        24.79265,
+        56.76203
+       ],
+       [
+        24.78919,
+        56.76265
+       ],
+       [
+        24.78823,
+        56.7634
+       ],
+       [
+        24.78737,
+        56.76451
+       ],
+       [
+        24.78756,
+        56.76514
+       ],
+       [
+        24.78914,
+        56.76567
+       ],
+       [
+        24.79061,
+        56.76603
+       ],
+       [
+        24.79288,
+        56.76648
+       ],
+       [
+        24.79474,
+        56.76567
+       ],
+       [
+        24.79481,
+        56.76418
+       ],
+       [
+        24.79375,
+        56.76333
+       ]
+      ],
+      "color": "#FFFFFF"
+     }
+    ],
+    "sites": [
+     {
+      "at": [
+       24.7926,
+       56.7634
+      ],
+      "color": "#FFFFFF"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       24.7926,
+       56.76971
+      ],
+      "text": "05:12: ONE HOUR IN",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       24.7926,
+       56.76565
+      ],
+      "text": "OBJECT IN THE BOG",
+      "color": "#FFFFFF",
+      "t": 1.0
+     },
+     {
+      "at": [
+       24.7926,
+       56.75709
+      ],
+      "text": "NO DETONATION",
+      "color": "#FFD23F",
+      "t": 2.2
+     }
+    ],
+    "view": {
+     "center": [
+      24.7926,
+      56.7634
+     ],
+     "widthKm": 7.0
+    },
+    "camera": [
+     {
+      "t": 0.0,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 7.0
+     },
+     {
+      "t": 4.2,
+      "center": [
+       24.7926,
+       56.7634
+      ],
+      "widthKm": 4.5
+     }
+    ],
+    "title": null,
+    "lines": null,
+    "tracks": null,
+    "big": null,
+    "bigColor": null,
+    "footer": null,
+    "clock": "05:12",
+    "clockLabel": "LATVIA TIME (SIM)",
+    "clockRate": 0
+   }
   },
   {
    "id": "c4-attempt",
@@ -9757,7 +10967,60 @@
      "t1": 1.5,
      "width": 3
     }
-   ]
+   ],
+   "short": {
+    "legend": [],
+    "cities": [
+     {
+      "at": [
+       24.7926,
+       56.7634
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 12,
+      "label": "ATTACK ATTEMPTED?",
+      "t": 3.19
+     },
+     {
+      "at": [
+       24.105,
+       56.946
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "RIGA"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       25.6,
+       56.1448
+      ],
+      "text": "NOBODY CAN SAY YET",
+      "color": "#FFD23F",
+      "t": 5.0
+     },
+     {
+      "at": [
+       21.55,
+       54.95
+      ],
+      "text": "RUSSIA",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       25.9,
+       57.1
+      ],
+      "text": "LATVIA",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c4-questions",

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a",
+    "variant": "image",
+    "concept": "launch",
+    "palette": "daylight",
+    "line1": "10 KILOTONS",
+    "line2": "IN MUD",
+    "tag": "STILL AN ATTACK?",
+    "align": "right",
+    "image_prompt": "Bright midday photo of a green eight-wheeled Russian road-mobile Iskander missile launcher truck on a gravel road at the edge of a pine forest, one long white-and-grey ballistic missile raised on the launcher and just igniting, a huge bright orange and white rocket flame and billowing white smoke lighting the trees and the truck, clear blue summer sky. The truck and missile fill the left 60 percent of the frame; the right 40 percent is open bright sky and pale smoke. No people, no faces, no text.",
+    "image": "thumbs/039-a.jpg"
+  },
+  {
+    "id": "b",
+    "variant": "image",
+    "concept": "control-room",
+    "palette": "radar-green",
+    "line1": "THE TRACK",
+    "line2": "JUST STOPS",
+    "tag": "",
+    "align": "left",
+    "image_prompt": "Photoreal very brightly lit air defence command room: a gigantic wall radar screen filling the right 65 percent of the frame, glowing extremely bright pale green and cyan like a light box, showing only range circles and a grid, one huge thick bright orange curved track ending in a very large glowing orange blip, no land, no coastlines, no map, no writing or numbers. In the lower right, one operator seen from behind with a headset against the screen. The screen floods the whole room, walls, ceiling and consoles with strong bright light, high-key exposure. The left 35 percent is a plain bright mint-teal wall. No dark areas, no black, no faces.",
+    "image": "thumbs/039-b.jpg"
+  },
+  {
+    "id": "c",
+    "variant": "map",
+    "concept": "map",
+    "palette": "map",
+    "line1": "4 KM",
+    "line2": "SHORT",
+    "tag": "",
+    "align": "right",
+    "region": {
+      "theme": "bright",
+      "t": 30,
+      "view": {
+        "center": [
+          24.6,
+          55.9
+        ],
+        "widthKm": 620
+      },
+      "highlight": [
+        {
+          "iso": "428",
+          "color": "#6EA8FF",
+          "fill": "rgba(110,168,255,0.30)"
+        },
+        {
+          "iso": "643",
+          "color": "#FFB020",
+          "fill": "rgba(255,176,32,0.35)"
+        }
+      ],
+      "lines": [
+        {
+          "from": [
+            21.81,
+            54.63
+          ],
+          "to": [
+            24.7926,
+            56.7634
+          ],
+          "color": "#E01E1E",
+          "t0": 0,
+          "t1": 1,
+          "width": 14
+        }
+      ],
+      "cities": [
+        {
+          "at": [
+            24.7926,
+            56.7634
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 30
+        }
+      ]
+    }
+  }
+]
