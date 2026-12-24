@@ -1,0 +1,268 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "skyline-strike",
+  "palette": "fire-night",
+  "line1": "32 KM",
+  "line2": "OF BURNS",
+  "tag": "THE HAGUE TOO",
+  "align": "left",
+  "image": "thumbs/042-a.jpg",
+  "image_prompt": "Photoreal pre-dawn view of a huge flat North Sea container port with gantry cranes, stacked containers and cargo ships; a colossal white-orange nuclear fireball rising inside the port fills the right half of the frame; the left 45 percent is open deep blue sky. No mountains, no writing."
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "daylight-flash",
+  "palette": "dawn-gold",
+  "line1": "THEY PLANNED",
+  "line2": "FOR SIX",
+  "tag": "",
+  "align": "right",
+  "image": "thumbs/042-b.jpg",
+  "image_prompt": "Photoreal golden early morning view down a straight road through flat Dutch farmland: a huge white-orange nuclear mushroom cloud on the horizon in the left half of the frame, the right 45 percent open sky. No mountains, no people, no writing."
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "WHO IS",
+  "line2": "DOWNWIND?",
+  "tag": "1954 PATTERN",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     5.6,
+     53.25
+    ],
+    "widthKm": 760
+   },
+   "zones": [
+    {
+     "points": [
+      [
+       3.766,
+       51.766
+      ],
+      [
+       3.751,
+       51.911
+      ],
+      [
+       3.949,
+       52.156
+      ],
+      [
+       4.353,
+       52.484
+      ],
+      [
+       4.941,
+       52.871
+      ],
+      [
+       5.679,
+       53.289
+      ],
+      [
+       6.521,
+       53.706
+      ],
+      [
+       7.412,
+       54.092
+      ],
+      [
+       8.288,
+       54.422
+      ],
+      [
+       9.086,
+       54.673
+      ],
+      [
+       9.743,
+       54.832
+      ],
+      [
+       10.208,
+       54.888
+      ],
+      [
+       10.447,
+       54.842
+      ],
+      [
+       10.44,
+       54.698
+      ],
+      [
+       10.192,
+       54.465
+      ],
+      [
+       9.724,
+       54.157
+      ],
+      [
+       9.076,
+       53.795
+      ],
+      [
+       8.296,
+       53.399
+      ],
+      [
+       7.443,
+       52.994
+      ],
+      [
+       6.574,
+       52.608
+      ],
+      [
+       5.747,
+       52.266
+      ],
+      [
+       5.014,
+       51.994
+      ],
+      [
+       4.417,
+       51.811
+      ],
+      [
+       3.993,
+       51.732
+      ]
+     ],
+     "color": "#F2B01E",
+     "solid": true,
+     "fillOpacity": 0.5,
+     "strokeWidth": 5
+    },
+    {
+     "points": [
+      [
+       4.1,
+       51.94
+      ],
+      [
+       4.085,
+       52.016
+      ],
+      [
+       4.174,
+       52.139
+      ],
+      [
+       4.362,
+       52.302
+      ],
+      [
+       4.638,
+       52.493
+      ],
+      [
+       4.984,
+       52.698
+      ],
+      [
+       5.378,
+       52.903
+      ],
+      [
+       5.794,
+       53.093
+      ],
+      [
+       6.202,
+       53.256
+      ],
+      [
+       6.573,
+       53.381
+      ],
+      [
+       6.882,
+       53.459
+      ],
+      [
+       7.104,
+       53.486
+      ],
+      [
+       7.225,
+       53.461
+      ],
+      [
+       7.235,
+       53.385
+      ],
+      [
+       7.135,
+       53.263
+      ],
+      [
+       6.932,
+       53.105
+      ],
+      [
+       6.643,
+       52.92
+      ],
+      [
+       6.287,
+       52.719
+      ],
+      [
+       5.89,
+       52.517
+      ],
+      [
+       5.479,
+       52.327
+      ],
+      [
+       5.083,
+       52.162
+      ],
+      [
+       4.726,
+       52.033
+      ],
+      [
+       4.431,
+       51.949
+      ],
+      [
+       4.218,
+       51.917
+      ]
+     ],
+     "color": "#FF7A1A",
+     "solid": true,
+     "fillOpacity": 0.75,
+     "strokeWidth": 4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.1,
+      51.94
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 26
+    }
+   ]
+  }
+ }
+]

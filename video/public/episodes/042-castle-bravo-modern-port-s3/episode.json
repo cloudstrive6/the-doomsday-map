@@ -1,0 +1,996 @@
+{
+ "subtitles": [
+  {
+   "start": 0.302,
+   "end": 2.081,
+   "text": "Now lay the outer footprint of"
+  },
+  {
+   "start": 2.081,
+   "end": 4.733,
+   "text": "1954 over this map,"
+  },
+  {
+   "start": 4.733,
+   "end": 5.871,
+   "text": "pointing northeast."
+  },
+  {
+   "start": 6.348,
+   "end": 6.861,
+   "text": "It is about"
+  },
+  {
+   "start": 6.861,
+   "end": 8.621,
+   "text": "530 km"
+  },
+  {
+   "start": 8.621,
+   "end": 9.901,
+   "text": "long and up to"
+  },
+  {
+   "start": 9.901,
+   "end": 11.191,
+   "text": "100 wide."
+  },
+  {
+   "start": 11.641,
+   "end": 14.363,
+   "text": "This is a simplified Pacific outline,"
+  },
+  {
+   "start": 14.363,
+   "end": 15.571,
+   "text": "not a forecast."
+  },
+  {
+   "start": 16.964,
+   "end": 17.761,
+   "text": "The shape would reach"
+  },
+  {
+   "start": 17.761,
+   "end": 18.908,
+   "text": "over The Hague,"
+  },
+  {
+   "start": 18.908,
+   "end": 20.511,
+   "text": "Amsterdam and Groningen,"
+  },
+  {
+   "start": 20.724,
+   "end": 22.14,
+   "text": "into northern Germany,"
+  },
+  {
+   "start": 22.14,
+   "end": 23.971,
+   "text": "and on toward the Danish border."
+  },
+  {
+   "start": 24.796,
+   "end": 26.171,
+   "text": "In 1954,"
+  },
+  {
+   "start": 26.784,
+   "end": 28.899,
+   "text": "anyone inside the real one"
+  },
+  {
+   "start": 28.899,
+   "end": 29.781,
+   "text": "would have had to leave,"
+  },
+  {
+   "start": 29.781,
+   "end": 31.511,
+   "text": "or take protection,"
+  },
+  {
+   "start": 31.769,
+   "end": 34.651,
+   "text": "to avoid death or radiation injury."
+  }
+ ],
+ "slug": "042-castle-bravo-modern-port-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 35.001,
+ "shots": [
+  {
+   "id": "c6-lay",
+   "type": "region",
+   "start": 0.0,
+   "end": 6.198,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     5.3,
+     52.1
+    ],
+    "widthKm": 640
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      5.3,
+      52.1
+     ],
+     "widthKm": 640
+    },
+    {
+     "t": 6.2,
+     "center": [
+      6.9,
+      52.9
+     ],
+     "widthKm": 1050
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "528",
+     "color": "#3DD6C6",
+     "fill": "rgba(61,214,198,0.12)"
+    },
+    {
+     "iso": "276",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.04)"
+    }
+   ],
+   "caption": "SIMPLIFIED OUTLINE, 1954 PACIFIC, NOT A FORECAST",
+   "zones": [
+    {
+     "points": [
+      [
+       3.766,
+       51.766
+      ],
+      [
+       3.751,
+       51.911
+      ],
+      [
+       3.949,
+       52.156
+      ],
+      [
+       4.353,
+       52.484
+      ],
+      [
+       4.941,
+       52.871
+      ],
+      [
+       5.679,
+       53.289
+      ],
+      [
+       6.521,
+       53.706
+      ],
+      [
+       7.412,
+       54.092
+      ],
+      [
+       8.288,
+       54.422
+      ],
+      [
+       9.086,
+       54.673
+      ],
+      [
+       9.743,
+       54.832
+      ],
+      [
+       10.208,
+       54.888
+      ],
+      [
+       10.447,
+       54.842
+      ],
+      [
+       10.44,
+       54.698
+      ],
+      [
+       10.192,
+       54.465
+      ],
+      [
+       9.724,
+       54.157
+      ],
+      [
+       9.076,
+       53.795
+      ],
+      [
+       8.296,
+       53.399
+      ],
+      [
+       7.443,
+       52.994
+      ],
+      [
+       6.574,
+       52.608
+      ],
+      [
+       5.747,
+       52.266
+      ],
+      [
+       5.014,
+       51.994
+      ],
+      [
+       4.417,
+       51.811
+      ],
+      [
+       3.993,
+       51.732
+      ]
+     ],
+     "color": "#F2B01E",
+     "solid": true,
+     "fillOpacity": 0.2,
+     "strokeWidth": 2.4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.1,
+      51.94
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "GROUND ZERO"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      6.4,
+      54.1
+     ],
+     "text": "THE 1954 OUTER FOOTPRINT",
+     "color": "#F2B01E",
+     "t": 0.87
+    },
+    {
+     "at": [
+      8.6,
+      52.6
+     ],
+     "text": "POINTING NORTHEAST",
+     "color": "#FFFFFF",
+     "t": 4.58
+    }
+   ]
+  },
+  {
+   "id": "c6-size",
+   "type": "region",
+   "start": 6.198,
+   "end": 16.336,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     6.9,
+     52.9
+    ],
+    "widthKm": 1050
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      6.9,
+      52.9
+     ],
+     "widthKm": 1050
+    },
+    {
+     "t": 10.14,
+     "center": [
+      7.1,
+      53.0
+     ],
+     "widthKm": 990
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "528",
+     "color": "#3DD6C6",
+     "fill": "rgba(61,214,198,0.12)"
+    },
+    {
+     "iso": "276",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.04)"
+    }
+   ],
+   "caption": "SIMPLIFIED OUTLINE, 1954 PACIFIC, NOT A FORECAST",
+   "source": "Glasstone and Dolan, ch. 9",
+   "zones": [
+    {
+     "points": [
+      [
+       3.766,
+       51.766
+      ],
+      [
+       3.751,
+       51.911
+      ],
+      [
+       3.949,
+       52.156
+      ],
+      [
+       4.353,
+       52.484
+      ],
+      [
+       4.941,
+       52.871
+      ],
+      [
+       5.679,
+       53.289
+      ],
+      [
+       6.521,
+       53.706
+      ],
+      [
+       7.412,
+       54.092
+      ],
+      [
+       8.288,
+       54.422
+      ],
+      [
+       9.086,
+       54.673
+      ],
+      [
+       9.743,
+       54.832
+      ],
+      [
+       10.208,
+       54.888
+      ],
+      [
+       10.447,
+       54.842
+      ],
+      [
+       10.44,
+       54.698
+      ],
+      [
+       10.192,
+       54.465
+      ],
+      [
+       9.724,
+       54.157
+      ],
+      [
+       9.076,
+       53.795
+      ],
+      [
+       8.296,
+       53.399
+      ],
+      [
+       7.443,
+       52.994
+      ],
+      [
+       6.574,
+       52.608
+      ],
+      [
+       5.747,
+       52.266
+      ],
+      [
+       5.014,
+       51.994
+      ],
+      [
+       4.417,
+       51.811
+      ],
+      [
+       3.993,
+       51.732
+      ]
+     ],
+     "color": "#F2B01E",
+     "solid": true,
+     "fillOpacity": 0.2,
+     "strokeWidth": 2.4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.1,
+      51.94
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "ROTTERDAM"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      4.1,
+      51.94
+     ],
+     "to": [
+      10.42,
+      54.83
+     ],
+     "color": "#FFFFFF",
+     "dashed": true,
+     "t0": 0.1,
+     "t1": 2.0,
+     "width": 3
+    },
+    {
+     "from": [
+      6.529,
+      53.709
+     ],
+     "to": [
+      7.403,
+      52.976
+     ],
+     "color": "#FFD23F",
+     "dashed": false,
+     "t0": 3.21,
+     "t1": 4.01,
+     "width": 5
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      6.15,
+      52.9
+     ],
+     "text": "ABOUT 530 KM LONG",
+     "color": "#FFFFFF",
+     "t": 0.31
+    },
+    {
+     "at": [
+      6.529,
+      53.709
+     ],
+     "text": "UP TO ABOUT 100 KM WIDE",
+     "color": "#FFD23F",
+     "t": 3.21
+    },
+    {
+     "at": [
+      9.0,
+      52.9
+     ],
+     "text": "NOT A FORECAST",
+     "color": "#FFFFFF",
+     "t": 7.81
+    },
+    {
+     "at": [
+      5.6,
+      54.3
+     ],
+     "text": "1954 FALLOUT OUTLINE",
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c6-reach",
+   "type": "region",
+   "start": 16.336,
+   "end": 24.646,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     5.3,
+     52.0
+    ],
+    "widthKm": 640
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      5.3,
+      52.0
+     ],
+     "widthKm": 640
+    },
+    {
+     "t": 2.42,
+     "center": [
+      5.8,
+      52.3
+     ],
+     "widthKm": 750
+    },
+    {
+     "t": 4.24,
+     "center": [
+      6.8,
+      52.9
+     ],
+     "widthKm": 1000
+    },
+    {
+     "t": 8.31,
+     "center": [
+      7.0,
+      53.0
+     ],
+     "widthKm": 1050
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "528",
+     "color": "#3DD6C6",
+     "fill": "rgba(61,214,198,0.12)"
+    },
+    {
+     "iso": "276",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.04)"
+    }
+   ],
+   "caption": "SIMPLIFIED OUTLINE, 1954 PACIFIC, NOT A FORECAST",
+   "zones": [
+    {
+     "points": [
+      [
+       3.766,
+       51.766
+      ],
+      [
+       3.751,
+       51.911
+      ],
+      [
+       3.949,
+       52.156
+      ],
+      [
+       4.353,
+       52.484
+      ],
+      [
+       4.941,
+       52.871
+      ],
+      [
+       5.679,
+       53.289
+      ],
+      [
+       6.521,
+       53.706
+      ],
+      [
+       7.412,
+       54.092
+      ],
+      [
+       8.288,
+       54.422
+      ],
+      [
+       9.086,
+       54.673
+      ],
+      [
+       9.743,
+       54.832
+      ],
+      [
+       10.208,
+       54.888
+      ],
+      [
+       10.447,
+       54.842
+      ],
+      [
+       10.44,
+       54.698
+      ],
+      [
+       10.192,
+       54.465
+      ],
+      [
+       9.724,
+       54.157
+      ],
+      [
+       9.076,
+       53.795
+      ],
+      [
+       8.296,
+       53.399
+      ],
+      [
+       7.443,
+       52.994
+      ],
+      [
+       6.574,
+       52.608
+      ],
+      [
+       5.747,
+       52.266
+      ],
+      [
+       5.014,
+       51.994
+      ],
+      [
+       4.417,
+       51.811
+      ],
+      [
+       3.993,
+       51.732
+      ]
+     ],
+     "color": "#F2B01E",
+     "solid": true,
+     "fillOpacity": 0.2,
+     "strokeWidth": 2.4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.1,
+      51.94
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      4.301,
+      52.076
+     ],
+     "kind": "dot",
+     "color": "#3DD6C6",
+     "size": 8,
+     "label": "THE HAGUE",
+     "t": 1.24
+    },
+    {
+     "at": [
+      4.904,
+      52.368
+     ],
+     "kind": "dot",
+     "color": "#3DD6C6",
+     "size": 8,
+     "label": "AMSTERDAM",
+     "t": 2.42
+    },
+    {
+     "at": [
+      6.567,
+      53.219
+     ],
+     "kind": "dot",
+     "color": "#3DD6C6",
+     "size": 8,
+     "label": "GRONINGEN",
+     "t": 3.17
+    },
+    {
+     "at": [
+      9.43,
+      54.79
+     ],
+     "kind": "dot",
+     "color": "#FFFFFF",
+     "size": 8,
+     "label": "DANISH BORDER",
+     "t": 6.25
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      3.19657,
+      51.94
+     ],
+     "text": "ROTTERDAM",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      12.0,
+      51.7
+     ],
+     "text": "NORTHERN GERMANY",
+     "color": "#FFFFFF",
+     "t": 4.45
+    },
+    {
+     "at": [
+      5.0,
+      54.2
+     ],
+     "text": "1954 FALLOUT OUTLINE",
+     "color": "#F2B01E"
+    }
+   ]
+  },
+  {
+   "id": "c6-inside",
+   "type": "region",
+   "start": 24.646,
+   "end": 35.001,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     6.7,
+     52.9
+    ],
+    "widthKm": 960
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      6.7,
+      52.9
+     ],
+     "widthKm": 960
+    },
+    {
+     "t": 5.25,
+     "center": [
+      5.8,
+      52.5
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 10.49,
+     "center": [
+      5.6,
+      52.4
+     ],
+     "widthKm": 640
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "528",
+     "color": "#3DD6C6",
+     "fill": "rgba(61,214,198,0.12)"
+    },
+    {
+     "iso": "276",
+     "color": "#FFFFFF",
+     "fill": "rgba(255,255,255,0.04)"
+    }
+   ],
+   "caption": "SIMPLIFIED OUTLINE, 1954 PACIFIC, NOT A FORECAST",
+   "source": "Glasstone and Dolan, ch. 9",
+   "zones": [
+    {
+     "points": [
+      [
+       3.766,
+       51.766
+      ],
+      [
+       3.751,
+       51.911
+      ],
+      [
+       3.949,
+       52.156
+      ],
+      [
+       4.353,
+       52.484
+      ],
+      [
+       4.941,
+       52.871
+      ],
+      [
+       5.679,
+       53.289
+      ],
+      [
+       6.521,
+       53.706
+      ],
+      [
+       7.412,
+       54.092
+      ],
+      [
+       8.288,
+       54.422
+      ],
+      [
+       9.086,
+       54.673
+      ],
+      [
+       9.743,
+       54.832
+      ],
+      [
+       10.208,
+       54.888
+      ],
+      [
+       10.447,
+       54.842
+      ],
+      [
+       10.44,
+       54.698
+      ],
+      [
+       10.192,
+       54.465
+      ],
+      [
+       9.724,
+       54.157
+      ],
+      [
+       9.076,
+       53.795
+      ],
+      [
+       8.296,
+       53.399
+      ],
+      [
+       7.443,
+       52.994
+      ],
+      [
+       6.574,
+       52.608
+      ],
+      [
+       5.747,
+       52.266
+      ],
+      [
+       5.014,
+       51.994
+      ],
+      [
+       4.417,
+       51.811
+      ],
+      [
+       3.993,
+       51.732
+      ]
+     ],
+     "color": "#F2B01E",
+     "solid": true,
+     "fillOpacity": 0.2,
+     "strokeWidth": 2.4
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      4.1,
+      51.94
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "ROTTERDAM"
+    },
+    {
+     "at": [
+      4.904,
+      52.368
+     ],
+     "kind": "dot",
+     "color": "#3DD6C6",
+     "size": 8,
+     "label": "AMSTERDAM"
+    },
+    {
+     "at": [
+      6.567,
+      53.219
+     ],
+     "kind": "dot",
+     "color": "#3DD6C6",
+     "size": 8,
+     "label": "GRONINGEN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      3.0,
+      53.35
+     ],
+     "text": "IN 1954: LEAVE OR PROTECT",
+     "color": "#FFD23F",
+     "t": 4.06
+    },
+    {
+     "at": [
+      3.0,
+      52.95
+     ],
+     "text": "TO AVOID DEATH OR INJURY",
+     "color": "#FFFFFF",
+     "t": 7.15
+    },
+    {
+     "at": [
+      5.0,
+      53.6
+     ],
+     "text": "1954 FALLOUT OUTLINE",
+     "color": "#F2B01E"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "ROTTERDAM NUKE",
+  "WHO IS DOWNWIND?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

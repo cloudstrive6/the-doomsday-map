@@ -1,0 +1,569 @@
+{
+ "subtitles": [
+  {
+   "start": 0.018,
+   "end": 1.573,
+   "text": "The centre of Rotterdam,"
+  },
+  {
+   "start": 1.573,
+   "end": 3.83,
+   "text": "about 26 km away,"
+  },
+  {
+   "start": 3.83,
+   "end": 5.521,
+   "text": "is also outside the zone"
+  },
+  {
+   "start": 5.521,
+   "end": 7.44,
+   "text": "where most homes collapse."
+  },
+  {
+   "start": 7.44,
+   "end": 8.501,
+   "text": "It is not outside"
+  },
+  {
+   "start": 8.501,
+   "end": 9.931,
+   "text": "what comes next."
+  },
+  {
+   "start": 10.533,
+   "end": 11.461,
+   "text": "The third ring is"
+  },
+  {
+   "start": 11.461,
+   "end": 13.111,
+   "text": "about 32 km."
+  },
+  {
+   "start": 13.583,
+   "end": 14.696,
+   "text": "Out to here,"
+  },
+  {
+   "start": 14.696,
+   "end": 15.921,
+   "text": "skin in direct sight of the"
+  },
+  {
+   "start": 15.921,
+   "end": 18.491,
+   "text": "flash can suffer third degree burns."
+  },
+  {
+   "start": 19.284,
+   "end": 21.551,
+   "text": "It is the least certain ring,"
+  },
+  {
+   "start": 21.969,
+   "end": 23.371,
+   "text": "because haze,"
+  },
+  {
+   "start": 23.535,
+   "end": 25.441,
+   "text": "cloud and walls can"
+  },
+  {
+   "start": 25.441,
+   "end": 26.651,
+   "text": "block the light."
+  },
+  {
+   "start": 27.316,
+   "end": 30.841,
+   "text": "Inside it are Schiedam, Delft,"
+  },
+  {
+   "start": 30.841,
+   "end": 32.161,
+   "text": "the centre of Rotterdam"
+  },
+  {
+   "start": 32.161,
+   "end": 33.522,
+   "text": "and The Hague,"
+  },
+  {
+   "start": 33.522,
+   "end": 36.071,
+   "text": "about 21 km up the coast."
+  },
+  {
+   "start": 36.595,
+   "end": 38.071,
+   "text": "A person indoors,"
+  },
+  {
+   "start": 38.546,
+   "end": 39.931,
+   "text": "away from the window,"
+  },
+  {
+   "start": 40.254,
+   "end": 42.131,
+   "text": "is in a very different position"
+  },
+  {
+   "start": 42.404,
+   "end": 43.991,
+   "text": "from a person on the street."
+  }
+ ],
+ "slug": "042-castle-bravo-modern-port-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 44.341,
+ "shots": [
+  {
+   "id": "c5-centre",
+   "type": "city",
+   "start": 0.0,
+   "end": 10.232,
+   "tag": "SIMULATION",
+   "city": "rotterdam",
+   "gz": [
+    4.1,
+    51.94
+   ],
+   "view": {
+    "center": [
+     4.27486,
+     51.94
+    ],
+    "widthKm": 41.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      4.27486,
+      51.94
+     ],
+     "widthKm": 41.6
+    },
+    {
+     "t": 4.0,
+     "center": [
+      4.28943,
+      51.94
+     ],
+     "widthKm": 57.6
+    },
+    {
+     "t": 10.23,
+     "center": [
+      4.28943,
+      51.94
+     ],
+     "widthKm": 48.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 13,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    }
+   ],
+   "clock": "06:45",
+   "clockLabel": "ROTTERDAM (SIM)",
+   "clockRate": 0,
+   "source": "Scenario engine estimate",
+   "sites": [
+    {
+     "at": [
+      4.479,
+      51.922
+     ],
+     "color": "#3DD6C6"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      4.479,
+      51.94002
+     ],
+     "text": "ROTTERDAM CENTRE",
+     "color": "#3DD6C6",
+     "t": 0.2
+    },
+    {
+     "at": [
+      4.479,
+      51.91119
+     ],
+     "text": "ABOUT 26 KM",
+     "color": "#FFFFFF",
+     "t": 1.69
+    },
+    {
+     "at": [
+      4.479,
+      51.88416
+     ],
+     "text": "NOT OUTSIDE WHAT COMES NEXT",
+     "color": "#FFD23F",
+     "t": 7.33
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "THE HAGUE",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 10.232,
+   "end": 27.184,
+   "tag": "SIMULATION",
+   "city": "rotterdam",
+   "gz": [
+    4.1,
+    51.94
+   ],
+   "view": {
+    "center": [
+     4.15829,
+     51.94
+    ],
+    "widthKm": 70.4
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      4.15829,
+      51.94
+     ],
+     "widthKm": 70.4
+    },
+    {
+     "t": 16.95,
+     "center": [
+      4.15829,
+      51.94
+     ],
+     "widthKm": 73.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 3.6,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -2.0,
+     "angle": 300
+    },
+    {
+     "km": 13,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    },
+    {
+     "km": 32,
+     "label": "BURNS",
+     "color": "#FF7A1A",
+     "t": 0.4,
+     "angle": 10
+    }
+   ],
+   "clock": "06:45",
+   "clockLabel": "ROTTERDAM (SIM)",
+   "clockRate": 0,
+   "source": "Scenario engine estimate",
+   "labels": [
+    {
+     "at": [
+      3.92514,
+      52.08414
+     ],
+     "text": "THIRD DEGREE BURNS",
+     "color": "#FF7A1A",
+     "t": 0.14
+    },
+    {
+     "at": [
+      3.92514,
+      52.02108
+     ],
+     "text": "TO SKIN IN SIGHT OF IT",
+     "color": "#FFFFFF",
+     "t": 4.82
+    },
+    {
+     "at": [
+      3.92514,
+      51.87694
+     ],
+     "text": "THE LEAST CERTAIN RING",
+     "color": "#FFD23F",
+     "t": 9.04
+    },
+    {
+     "at": [
+      3.92514,
+      51.81387
+     ],
+     "text": "HAZE, CLOUD, WALLS BLOCK",
+     "color": "#8FA0B5",
+     "t": 11.8
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "HOOK OF HOLLAND",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "ZIERIKZEE",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "OUDDORP",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "WATERINGEN",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c5-inside",
+   "type": "city",
+   "start": 27.184,
+   "end": 36.445,
+   "tag": "SIMULATION",
+   "city": "rotterdam",
+   "gz": [
+    4.1,
+    51.94
+   ],
+   "view": {
+    "center": [
+     4.304,
+     51.91297
+    ],
+    "widthKm": 67.2
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      4.304,
+      51.91297
+     ],
+     "widthKm": 67.2
+    },
+    {
+     "t": 9.26,
+     "center": [
+      4.304,
+      51.91297
+     ],
+     "widthKm": 65.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 32,
+     "label": "BURNS",
+     "color": "#FF7A1A",
+     "t": -2.0,
+     "angle": 80
+    }
+   ],
+   "clock": "06:45",
+   "clockLabel": "ROTTERDAM (SIM)",
+   "clockRate": 0,
+   "source": "Scenario engine estimate",
+   "sites": [
+    {
+     "at": [
+      4.398,
+      51.92
+     ],
+     "color": "#3DD6C6",
+     "t": 1.29
+    },
+    {
+     "at": [
+      4.357,
+      52.012
+     ],
+     "color": "#3DD6C6",
+     "t": 2.58
+    },
+    {
+     "at": [
+      4.479,
+      51.922
+     ],
+     "color": "#3DD6C6",
+     "t": 3.61
+    },
+    {
+     "at": [
+      4.301,
+      52.076
+     ],
+     "color": "#3DD6C6",
+     "t": 5.37
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      4.205,
+      51.882
+     ],
+     "text": "SCHIEDAM",
+     "color": "#3DD6C6",
+     "t": 1.29
+    },
+    {
+     "at": [
+      4.357,
+      52.012
+     ],
+     "text": "DELFT",
+     "color": "#3DD6C6",
+     "t": 2.58
+    },
+    {
+     "at": [
+      4.73,
+      51.875
+     ],
+     "text": "ROTTERDAM CENTRE",
+     "color": "#3DD6C6",
+     "t": 3.61
+    },
+    {
+     "at": [
+      4.301,
+      52.076
+     ],
+     "text": "THE HAGUE",
+     "color": "#3DD6C6",
+     "t": 5.37
+    },
+    {
+     "at": [
+      4.03792,
+      52.076
+     ],
+     "text": "ABOUT 21 KM",
+     "color": "#FFFFFF",
+     "t": 6.41
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "OUDDORP",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c5-indoors",
+   "type": "city",
+   "start": 36.445,
+   "end": 44.341,
+   "tag": "SIMULATION",
+   "city": "rotterdam",
+   "gz": [
+    4.1,
+    51.94
+   ],
+   "view": {
+    "center": [
+     4.479,
+     51.922
+    ],
+    "widthKm": 9.6
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      4.479,
+      51.922
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 8.08,
+     "center": [
+      4.479,
+      51.922
+     ],
+     "widthKm": 5.6
+    }
+   ],
+   "rings": [],
+   "clock": "06:45",
+   "clockLabel": "ROTTERDAM (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      4.479,
+      51.93281
+     ],
+     "text": "INDOORS, AWAY FROM THE WINDOW",
+     "color": "#3DD6C6",
+     "t": 0.2
+    },
+    {
+     "at": [
+      4.479,
+      51.91119
+     ],
+     "text": "OR ON THE STREET",
+     "color": "#FF7A1A",
+     "t": 5.71
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "15 MEGATON NUKE",
+  "IS THE CENTRE SAFE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

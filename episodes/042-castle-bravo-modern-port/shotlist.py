@@ -878,6 +878,64 @@ for sh in shots:
     for n in mute_names(sh):
         sh.setdefault("labels", []).append(L([0.0, 0.0], n.upper()))
 
+# ------------------------------------------------------------------ Shorts-only overrides (the long video ignores "short")
+def shot(sid):
+    return next(s for s in shots if s["id"] == sid)
+
+
+def relabel(sh, move=None, drop=(), extra=()):
+    """the shot's labels for the vertical cut: move {text: [lon, lat]}, drop by text, add extra"""
+    move = move or {}
+    out = [dict(l, at=move.get(l["text"], l["at"])) for l in sh.get("labels", []) if l["text"] not in drop]
+    return out + list(extra)
+
+
+def still_cam(sh, center, w0, w1):
+    return {"view": {"center": center, "widthKm": w0},
+            "camera": [{"t": 0.0, "center": center, "widthKm": w0},
+                       {"t": round(sh["end"] - sh["start"], 2), "center": center, "widthKm": w1}]}
+
+
+# s2 opens here: the dropped chapter card stretches this shot by 3 s, so Bikini must be there and framed from frame 0
+sh = shot("c1-pacific")
+sh["short"] = {
+    "markers": [mk(BIK, "BIKINI ATOLL", -2, TEAL, "target", 14), mk([175, 2], "1 MARCH 1954, 06:45", 4.0, YELLOW, "dot", 0)],
+    "camera": [{"t": 0.0, "lat": 10, "lon": 167, "scale": 760},
+               {"t": round(sh["end"] - sh["start"] + 3.0, 2), "lat": 11, "lon": 166, "scale": 940}]}
+
+# s2: the vertical globe turns the US mainland out of frame, so its marker would pin to the edge over open ocean
+sh = shot("c1-largest")
+sh["short"] = {"markers": [m for m in sh["markers"] if m.get("label") != "UNITED STATES"]}
+
+# s1
+sh = shot("c5-centre")
+sh["short"] = {"labels": relabel(sh, {"ROTTERDAM CENTRE": off(CENTRE, 0, 2.0), "ABOUT 26 KM": off(CENTRE, 0, -1.2),
+                                      "NOT OUTSIDE WHAT COMES NEXT": off(CENTRE, 0, -4.2)})}
+
+sh = shot("c5-burns")   # tighter than the long video: the city data ends inside a wider vertical frame
+sh["short"] = dict(still_cam(sh, off(GZ, 4, 0), 88, 92),
+                   rings=[dict(r, angle=10) if r["label"] == "BURNS" else r for r in sh["rings"]],
+                   labels=relabel(sh, {"HAZE, CLOUD, WALLS BLOCK": off(GZ, -12, -14), "THIRD DEGREE BURNS": off(GZ, -12, 16),
+                                       "TO SKIN IN SIGHT OF IT": off(GZ, -12, 9), "THE LEAST CERTAIN RING": off(GZ, -12, -7)}))
+
+sh = shot("c5-inside")   # framed further south so the two southern dots sit above the subtitle area, names below them
+sh["short"] = dict(still_cam(sh, off(GZ, 14, -3), 84, 82),
+                   labels=relabel(sh, {"SCHIEDAM": [4.205, 51.882], "ROTTERDAM CENTRE": [4.73, 51.875],
+                                      "ABOUT 21 KM": off(HAGUE, -18, 0)}),
+                   rings=[dict(r, angle=80) if r["label"] == "BURNS" else r for r in sh["rings"]])
+
+# s3: no country names (label stacking pushed them off their countries; the outlines show both) and no legend (it sits
+# under YouTube's bottom overlay in a vertical frame), so the outlines are named on the map
+COUNTRY = ("NETHERLANDS", "GERMANY")
+for sid, at54, move in (("c6-known", None, {}), ("c6-lay", None, {}), ("c6-size", [5.6, 54.3], {}),
+                        ("c6-reach", [5.0, 54.2], {"NORTHERN GERMANY": [12.0, 51.7]}),
+                        ("c6-inside", [5.0, 53.6], {"IN 1954: LEAVE OR PROTECT": [3.0, 53.35], "TO AVOID DEATH OR INJURY": [3.0, 52.95]})):
+    sh = shot(sid)
+    sh["short"] = {"labels": relabel(sh, move, drop=("NETHERLANDS", "GERMANY"),
+                                     extra=[L(at54, "1954 FALLOUT OUTLINE", None, AMBER)] if at54 else []), "legend": None}
+# s3 opens on c6-lay: the footprint is there from frame 0
+shot("c6-lay")["short"]["zones"] = [zone(OUTER, AMBER, None, 0.2)]
+
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 booms += sorted(round(s["start"] + s["burst"]["t"], 2) for s in shots if s.get("burst"))
 b0 = round(min(FL + 0.08 - 0.3, W("p01", "simulation") - 0.3), 2)
