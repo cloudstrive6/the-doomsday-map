@@ -18,8 +18,8 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 428.0 | 28 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 62% | 28 | no |
+| C5a Shorts views | 28d | 300 | 433 | 27 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 61% | 27 | no |
 
 ## Long videos
 
@@ -101,6 +101,10 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 039 | QQXz2zkbzJs | 28 | due 2027-01-24 | - | - | - | - | - | - |
 | 040 | 99ElcnLKHbA | 7 | due 2027-01-04 | - | - | - | - | - | - |
 | 040 | 99ElcnLKHbA | 28 | due 2027-01-25 | - | - | - | - | - | - |
+| 041 | S_PQETf_pVk | 7 | due 2027-01-05 | - | - | - | - | - | - |
+| 041 | S_PQETf_pVk | 28 | due 2027-01-26 | - | - | - | - | - | - |
+| 042 | JLjSAjrISic | 7 | due 2027-01-06 | - | - | - | - | - | - |
+| 042 | JLjSAjrISic | 28 | due 2027-01-27 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -197,7 +201,7 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 016 | us9V1XiOxZo | 7 | measured | 481 | 54% | 17 |
 | 016 | us9V1XiOxZo | 28 | measured | 483 | 55% | 17 |
 | 017 | -i_nMhoozwc | 7 | measured | - | - | - |
-| 017 | -i_nMhoozwc | 28 | measured | 33 | 63% | 20 |
+| 017 | -i_nMhoozwc | 28 | measured | - | - | - |
 | 017 | TxzguiJqUTE | 7 | measured | - | - | - |
 | 017 | TxzguiJqUTE | 28 | measured | - | - | - |
 | 017 | B7FkP-nIr5E | 7 | measured | 70 | 49% | 18 |
@@ -334,3 +338,15 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 040 | KPV0IlC-Aqo | 28 | due 2027-01-25 | - | - | - |
 | 040 | W1TAeVRBwvU | 7 | due 2027-01-05 | - | - | - |
 | 040 | W1TAeVRBwvU | 28 | due 2027-01-26 | - | - | - |
+| 041 | pa5K2ygutyo | 7 | due 2027-01-05 | - | - | - |
+| 041 | pa5K2ygutyo | 28 | due 2027-01-26 | - | - | - |
+| 041 | 7ti8dMJOJDo | 7 | due 2027-01-05 | - | - | - |
+| 041 | 7ti8dMJOJDo | 28 | due 2027-01-26 | - | - | - |
+| 041 | rJXBjr4K_3k | 7 | due 2027-01-06 | - | - | - |
+| 041 | rJXBjr4K_3k | 28 | due 2027-01-27 | - | - | - |
+| 042 | hQeqR6DN42o | 7 | due 2027-01-06 | - | - | - |
+| 042 | hQeqR6DN42o | 28 | due 2027-01-27 | - | - | - |
+| 042 | BlD7zWo8Yoo | 7 | due 2027-01-06 | - | - | - |
+| 042 | BlD7zWo8Yoo | 28 | due 2027-01-27 | - | - | - |
+| 042 | 7U7_8iwKOHU | 7 | due 2027-01-07 | - | - | - |
+| 042 | 7U7_8iwKOHU | 28 | due 2027-01-28 | - | - | - |
