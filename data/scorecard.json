@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-23",
-  "latest_snapshot": "2026-12-23",
-  "subscribers": 50,
+  "built": "2026-12-24",
+  "latest_snapshot": "2026-12-24",
+  "subscribers": 51,
   "subs_target": [
     50,
     "2026-12-10"
@@ -11,7 +11,7 @@
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.026,
-      "n": 25,
+      "n": 26,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 284,
-      "n": 61,
+      "median": 293.5,
+      "n": 64,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.6,
-      "n": 61,
+      "median": 60.55,
+      "n": 64,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.0448,
-      "n": 12,
+      "n": 13,
       "met": false
     },
     "C2@28d": {
@@ -81,14 +81,14 @@
       "label": "Shorts views",
       "target": 300,
       "median": 428.0,
-      "n": 26,
+      "n": 28,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
       "median": 61.575,
-      "n": 26,
+      "n": 28,
       "met": false
     }
   },
@@ -2349,8 +2349,15 @@
       "publish_at": "2026-11-26T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": 483,
+      "avp": 54.559999999999995,
+      "avd": 17,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 114
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -2380,8 +2387,15 @@
       "publish_at": "2026-11-26T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0201,
+      "impressions": 249
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -2411,8 +2425,15 @@
       "publish_at": "2026-11-26T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": 33,
+      "avp": 63.47999999999999,
+      "avd": 20,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 86
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -2442,8 +2463,15 @@
       "publish_at": "2026-11-26T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 84
     },
     {
       "episode": "017-carrier-group-nuke-at-sea",
@@ -4066,8 +4094,15 @@
       "publish_at": "2026-12-17T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": 552,
+      "avp": 52.23,
+      "avd": 23,
+      "hold": 1.09,
+      "subs": 1,
+      "ctr": 0.0213,
+      "impressions": 47
     },
     {
       "episode": "030-tokyo-north-korea-japan-ten-minutes",
@@ -4090,8 +4125,15 @@
       "publish_at": "2026-12-17T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0119,
+      "impressions": 168
     },
     {
       "episode": "032-time-to-impact-atlas-every-capital",
@@ -4114,8 +4156,15 @@
       "publish_at": "2026-12-17T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": 1005,
+      "avp": 61.99,
+      "avd": 23,
+      "hold": 1.163,
+      "subs": 2,
+      "ctr": 0.0132,
+      "impressions": 76
     },
     {
       "episode": "032-time-to-impact-atlas-every-capital",
@@ -4138,8 +4187,15 @@
       "publish_at": "2026-12-17T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-24",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-24",
+      "status": "measured",
+      "views": 498,
+      "avp": 46.73,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 56
     },
     {
       "episode": "032-time-to-impact-atlas-every-capital",

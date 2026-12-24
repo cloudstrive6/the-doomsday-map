@@ -1,25 +1,25 @@
-# Scorecard (2026-12-23, latest snapshot 2026-12-23)
+# Scorecard (2026-12-24, latest snapshot 2026-12-24)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 50 (target 50 by 2026-12-10)
+Subscribers: 51 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.6% | 25 | no |
+| C1 Long CTR | 7d | 5.0% | 2.6% | 26 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 284 | 61 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 61 | no |
-| C1 Long CTR | 28d | 5.0% | 4.5% | 12 | no |
+| C5a Shorts views | 7d | 300 | 293.5 | 64 | no |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 64 | no |
+| C1 Long CTR | 28d | 5.0% | 4.5% | 13 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 34% | 2 | no |
 | C4 Long views | 28d | 150 | 73.0 | 2 | no |
-| C5a Shorts views | 28d | 300 | 428.0 | 26 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 62% | 26 | no |
+| C5a Shorts views | 28d | 300 | 428.0 | 28 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 62% | 28 | no |
 
 ## Long videos
 
@@ -56,7 +56,7 @@ Subscribers: 50 (target 50 by 2026-12-10)
 | 016 | JtzdHxpsX6M | 7 | measured | - | 5.1% | 334 | - | - | - |
 | 016 | JtzdHxpsX6M | 28 | measured | - | 4.5% | 396 | - | - | - |
 | 017 | 93qjGcMzvsw | 7 | measured | - | 0.5% | 182 | - | - | - |
-| 017 | 93qjGcMzvsw | 28 | due 2026-12-24 | - | - | - | - | - | - |
+| 017 | 93qjGcMzvsw | 28 | measured | - | 2.0% | 249 | - | - | - |
 | 018 | ADelaz-Rb-A | 7 | measured | - | 2.6% | 886 | - | - | - |
 | 018 | ADelaz-Rb-A | 28 | due 2026-12-25 | - | - | - | - | - | - |
 | 019 | uwIjDv0KoOo | 7 | measured | - | 1.8% | 271 | - | - | - |
@@ -83,7 +83,7 @@ Subscribers: 50 (target 50 by 2026-12-10)
 | 029 | oJ1YJQAh3aI | 28 | due 2027-01-12 | - | - | - | - | - | - |
 | 030 | KxRpk_fCedc | 7 | measured | - | 2.7% | 335 | - | - | - |
 | 030 | KxRpk_fCedc | 28 | due 2027-01-13 | - | - | - | - | - | - |
-| 032 | kr0iHa_CFvw | 7 | due 2026-12-24 | - | - | - | - | - | - |
+| 032 | kr0iHa_CFvw | 7 | measured | - | 1.2% | 168 | - | - | - |
 | 032 | kr0iHa_CFvw | 28 | due 2027-01-14 | - | - | - | - | - | - |
 | 033 | cf6I2xcxkLE | 7 | due 2026-12-25 | - | - | - | - | - | - |
 | 033 | cf6I2xcxkLE | 28 | due 2027-01-15 | - | - | - | - | - | - |
@@ -195,11 +195,11 @@ Subscribers: 50 (target 50 by 2026-12-10)
 | 016 | uwrXqsBlPVI | 7 | measured | - | - | - |
 | 016 | uwrXqsBlPVI | 28 | measured | - | - | - |
 | 016 | us9V1XiOxZo | 7 | measured | 481 | 54% | 17 |
-| 016 | us9V1XiOxZo | 28 | due 2026-12-24 | - | - | - |
+| 016 | us9V1XiOxZo | 28 | measured | 483 | 55% | 17 |
 | 017 | -i_nMhoozwc | 7 | measured | - | - | - |
-| 017 | -i_nMhoozwc | 28 | due 2026-12-24 | - | - | - |
+| 017 | -i_nMhoozwc | 28 | measured | 33 | 63% | 20 |
 | 017 | TxzguiJqUTE | 7 | measured | - | - | - |
-| 017 | TxzguiJqUTE | 28 | due 2026-12-24 | - | - | - |
+| 017 | TxzguiJqUTE | 28 | measured | - | - | - |
 | 017 | B7FkP-nIr5E | 7 | measured | 70 | 49% | 18 |
 | 017 | B7FkP-nIr5E | 28 | due 2026-12-25 | - | - | - |
 | 018 | M2x0eufdl34 | 7 | measured | 229 | 60% | 34 |
@@ -278,11 +278,11 @@ Subscribers: 50 (target 50 by 2026-12-10)
 | 030 | E5ycFF98qTM | 28 | due 2027-01-13 | - | - | - |
 | 030 | C6APKjPVkyk | 7 | measured | - | - | - |
 | 030 | C6APKjPVkyk | 28 | due 2027-01-13 | - | - | - |
-| 030 | pzxX9qx3Q-0 | 7 | due 2026-12-24 | - | - | - |
+| 030 | pzxX9qx3Q-0 | 7 | measured | 552 | 52% | 23 |
 | 030 | pzxX9qx3Q-0 | 28 | due 2027-01-14 | - | - | - |
-| 032 | 9QseS06r8DQ | 7 | due 2026-12-24 | - | - | - |
+| 032 | 9QseS06r8DQ | 7 | measured | 1,005 | 62% | 23 |
 | 032 | 9QseS06r8DQ | 28 | due 2027-01-14 | - | - | - |
-| 032 | Rk96MkVOwu4 | 7 | due 2026-12-24 | - | - | - |
+| 032 | Rk96MkVOwu4 | 7 | measured | 498 | 47% | 21 |
 | 032 | Rk96MkVOwu4 | 28 | due 2027-01-14 | - | - | - |
 | 032 | 6ioSnYdM4v4 | 7 | due 2026-12-25 | - | - | - |
 | 032 | 6ioSnYdM4v4 | 28 | due 2027-01-15 | - | - | - |
