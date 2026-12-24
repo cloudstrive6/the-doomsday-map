@@ -39,7 +39,22 @@
       "stage": "packaged",
       "note": "all gates passed",
       "at": "2026-12-24T06:21:01+00:00"
+    },
+    {
+      "stage": "rendered",
+      "note": "https://github.com/cloudstrive6/the-doomsday-map/actions/runs/51514011460",
+      "at": "2026-12-24T06:46:19+00:00"
+    },
+    {
+      "stage": "qc_passed",
+      "note": "",
+      "at": "2026-12-24T06:47:23+00:00"
+    },
+    {
+      "stage": "uploaded",
+      "note": "https://youtu.be/S_PQETf_pVk at 2026-12-29T00:00:00Z",
+      "at": "2026-12-24T06:48:34+00:00"
     }
   ],
-  "stage": "packaged"
+  "stage": "uploaded"
 }

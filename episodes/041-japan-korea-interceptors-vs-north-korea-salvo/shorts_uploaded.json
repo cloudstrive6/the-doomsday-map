@@ -1,0 +1,42 @@
+[
+  {
+    "id": "s1",
+    "youtube_id": "pa5K2ygutyo",
+    "url": "https://youtube.com/shorts/pa5K2ygutyo",
+    "publish_at": "2026-12-29T14:00:00Z",
+    "title": "Seoul Holds, Busan Runs Short: Nuke Salvo Scenario #shorts",
+    "warnings": [
+      "captions: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"The video identified by the <code>videoId</code> parameter could not be found.\". Details: \"[{'message': 'The video identified by the <code>videoId</code> parameter could not be found.', 'domain': 'youtube.caption', 'reason': 'videoNotFound', 'location': 'body.snippet.videoId', 'locationType': 'other'}]\">"
+    ],
+    "loudness": {
+      "I": -13.9,
+      "TP": -4.5
+    }
+  },
+  {
+    "id": "s2",
+    "youtube_id": "7ti8dMJOJDo",
+    "url": "https://youtube.com/shorts/7ti8dMJOJDo",
+    "publish_at": "2026-12-29T19:00:00Z",
+    "title": "North Korea Salvo Scenario: 48 Missiles, Seoul to Busan #shorts",
+    "warnings": [
+      "captions: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"The video identified by the <code>videoId</code> parameter could not be found.\". Details: \"[{'message': 'The video identified by the <code>videoId</code> parameter could not be found.', 'domain': 'youtube.caption', 'reason': 'videoNotFound', 'location': 'body.snippet.videoId', 'locationType': 'other'}]\">"
+    ],
+    "loudness": {
+      "I": -14.0,
+      "TP": -4.9
+    }
+  },
+  {
+    "id": "s3",
+    "youtube_id": "rJXBjr4K_3k",
+    "url": "https://youtube.com/shorts/rJXBjr4K_3k",
+    "publish_at": "2026-12-30T00:00:00Z",
+    "title": "North Korea Nuke Salvo: Could All 68 Missiles Be Stopped? #shorts",
+    "warnings": [],
+    "loudness": {
+      "I": -13.9,
+      "TP": -5.1
+    }
+  }
+]
