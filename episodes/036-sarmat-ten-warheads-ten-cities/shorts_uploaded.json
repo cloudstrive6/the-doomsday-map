@@ -37,6 +37,20 @@
     "loudness": {
       "I": -13.9,
       "TP": -3.9
+    },
+    "social": {
+      "facebook_error": "Meta API 400: b'{\"error\":{\"message\":\"There was a problem uploading your video file. Please try again with another file.\",\"type\":\"OAuthException\",\"code\":6000,\"error_subcode\":1363130,\"is_transient\":false,\"error_user_title\":\"Video Upload Is Missing\",\"error_user_msg\":\"The video was not uploaded.\",\"fbtra",
+      "facebook_tries": 1,
+      "instagram": {
+        "id": "18150804229582543",
+        "url": "https://www.instagram.com/reel/DhV6FGTBDN_/"
+      },
+      "facebook_story": {
+        "id": "1199860649647081"
+      },
+      "instagram_story": {
+        "id": "18098440112701674"
+      }
     }
   },
   {
