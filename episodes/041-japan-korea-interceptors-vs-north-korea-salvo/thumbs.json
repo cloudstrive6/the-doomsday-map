@@ -1,0 +1,145 @@
+[
+ {
+  "id": "a",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "112 INBOUND",
+  "line2": "2 THROUGH",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     126.6,
+     36.6
+    ],
+    "widthKm": 1750
+   },
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#FFB020",
+     "fill": "rgba(255,176,32,0.45)"
+    },
+    {
+     "iso": "410",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.45)"
+    },
+    {
+     "iso": "392",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.45)"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      125.8,
+      38.55
+     ],
+     "to": [
+      126.99,
+      37.53
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 9
+    },
+    {
+     "from": [
+      125.8,
+      38.55
+     ],
+     "to": [
+      127.03,
+      36.96
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 9
+    },
+    {
+     "from": [
+      127.4,
+      38.75
+     ],
+     "to": [
+      129.115,
+      35.1
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 12
+    },
+    {
+     "from": [
+      127.6,
+      39.9
+     ],
+     "to": [
+      129.715,
+      33.16
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 9
+    },
+    {
+     "from": [
+      127.6,
+      39.9
+     ],
+     "to": [
+      132.236,
+      34.146
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 9
+    }
+   ],
+   "burst": {
+    "at": [
+     129.115,
+     35.1
+    ],
+    "t": 28.4,
+    "km": 80,
+    "fade": 30
+   }
+  }
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "control-room",
+  "palette": "radar-green",
+  "line1": "REAL OR",
+  "line2": "A DECOY?",
+  "image": "thumbs/041-b.jpg",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Photoreal air-defence command room lit brightly by one huge glowing radar wall screen filling the right 60 percent of the frame, many bright track symbols converging on it, no land or coastline on the screen, consoles below, the whole room lit by the screen. The left 40 percent is a plain dim green wall. No people, no writing."
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "launch",
+  "palette": "dusk-fire",
+  "line1": "68 FIRED",
+  "line2": "THEN 44",
+  "tag": "",
+  "align": "left",
+  "image": "thumbs/041-c.jpg",
+  "image_prompt": "Photoreal salvo of many missiles lifting off together from a snowy field at dusk, blazing orange-yellow exhaust plumes and lit smoke filling the right half of the frame, deep blue twilight sky, clear sky on the left. No people, no writing, no markings."
+ }
+]

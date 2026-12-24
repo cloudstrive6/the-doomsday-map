@@ -557,7 +557,7 @@ a, b = b, S("p34")
 R("c4-humph", a, b, [(a, [126.6, 37.7], 520), (a + 5.0, [126.6, 37.5], 430), (b, [126.7, 37.4], 390)], highlight=HN, legend=BLEG, **CK("02:43"),
   cities=[mk(HUMPH, "HUMPHREYS AND OSAN", None, BLUE, "target", 12)],
   labels=[L([128.1, 38.1], "20 MISSILES", W("p33", "twenty"), AMBER), L([128.2, 37.4], "40 INTERCEPTORS", W("p33", "forty"), BLUE),
-          L([125.6, 36.75], "1 CONVENTIONAL HITS", W("p33", "gets") - 0.3, ORANGE), L([128.1, 36.6], "HUMPHREYS: 24 LEFT", W("p33", "twenty-four"), YELLOW)],
+          L([125.6, 36.75], "1 CONVENTIONAL HIT", W("p33", "gets") - 0.3, ORANGE), L([128.1, 36.6], "HUMPHREYS: 24 LEFT", W("p33", "twenty-four"), YELLOW)],
   ships=battle(L_HW, HUMPH, 20, 20, a + 0.2, W("p33", "go"), 370, leak=13))
 a, b = b, S("p35")
 R("c4-busan", a, b, [(a, [128.6, 36.6], 700), (a + 4.5, [128.8, 35.9], 480), (b, [128.9, 35.7], 400)], highlight=HN, legend=BLEG, **CK("02:45"),
@@ -804,6 +804,28 @@ add(id="end", type="endslate", start=round(S("p65"), 3), end=END, tag="", title=
 
 # ------------------------------------------------------------------ output
 shots.sort(key=lambda s: s["start"])
+# ------------------------------------------------------------------ Shorts-only overrides (the long video ignores "short")
+# s3: the dark isotype, number and stamp cards become maps in the Short (near-empty vertical frames).
+next(s for s in shots if s["id"] == "c4-leak")["short"] = {
+    "type": "region", "view": {"center": [127.6, 36.6], "widthKm": 760}, "zoomTo": {"center": [127.5, 36.7], "widthKm": 660},
+    "highlight": HN,
+    "cities": [mk(SEOUL, "SEOUL", color=BLUE), mk(HUMPH, "1 CONVENTIONAL HIT", color=ORANGE, kind="target", size=12),
+               mk(GZ, "BUSAN", color=BLUE)],
+    "labels": [L([127.6, 35.9], "WAVE ONE: 1 LEAK IN 68", color=YELLOW)]}
+def vmap(sid, labels):
+    """a moving Korea map carrying a card's number as labels"""
+    next(s for s in shots if s["id"] == sid)["short"] = {
+        "type": "region", "view": {"center": [127.6, 37.0], "widthKm": 860}, "zoomTo": {"center": [127.4, 37.4], "widthKm": 660},
+        "highlight": HN, "countryLabels": [cl(NK, "NORTH KOREA", AMBER)],
+        "cities": [mk(SEOUL, "SEOUL", color=BLUE), mk(GZ, "BUSAN", color=BLUE)], "labels": labels}
+
+
+vmap("c4-even", [L([127.6, 38.1], "STOP ALL 68: ABOUT 50%", color=YELLOW), L([127.6, 37.0], "ONE STUDY'S ARITHMETIC", 1.6, WHITE)])
+vmap("c4-generous", [L([127.6, 38.1], "9 IN 10 PER SHOT", color=WHITE), L([127.6, 37.0], "GENEROUS, AND AN ASSUMPTION", 1.2, YELLOW)])
+# s1 opens on c4-seoul2: the missiles are already in flight at frame 0 (s2 opens on an almost identical Seoul map)
+seoul2 = next(s for s in shots if s["id"] == "c4-seoul2")
+seoul2["short"] = {"ships": [dict(x, t=-2.5, t0=-2.5) if x["color"] == AMBER else x for x in seoul2["ships"]]}
+
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 b0 = round(min(FL - 0.3, W("p01", "simulation") - 0.3), 2)
 episode = {"slug": EP.name, "fps": 60, "width": 1920, "height": 1080, "durationSeconds": END,
