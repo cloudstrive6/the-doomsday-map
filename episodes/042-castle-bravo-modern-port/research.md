@@ -65,17 +65,105 @@ Useful geography for the director (our calculation, straight line from the weste
 | B9 | 14 May 1940: German bombers destroy Rotterdam's city centre; about 800 to 900 killed (higher official list of 1,150 covers more than that day), some 80,000 homeless. Use only if tasteful; say "hundreds" | Rotterdam. Make It Happen (link in A21); Wikipedia, German bombing of Rotterdam (https://en.wikipedia.org/wiki/German_bombing_of_Rotterdam) |
 | B10 | 5 February 2026: New START expires, leaving no treaty cap on US and Russian strategic warheads for the first time since 1972. Probably not needed in this episode | FAS, 2026-02-05 (https://fas.org/publication/the-expiration-of-new-start/); Arms Control Today, 2026-03 (https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty) |
 
-## C. Simulation assumptions
+## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-12-24 by the scenario designer, after the showrunner decisions in brief.md. Everything in this section is a choice made for the simulation, not a fact. It has not happened. Engine numbers come from `scenario.computed.json` (studio/scenario.py); distances are our straight-line calculation from the simulated ground zero to approximate town coordinates.
 
-Suggestions only (not facts, not decisions):
-- SUGGESTION: one 15,000 kt surface burst at the port (Maasvlakte or Europoort), no attacker named, no date. Keep the ground zero clearly distinct from the 2026-12-06 pipeline fire site and story (framing check).
-- SUGGESTION: wind direction matters a lot. A wind from due west (blowing toward 090 to 100) takes the 1954 shape over Rotterdam city, the river area, Nijmegen and on into the Ruhr. A wind from the southwest, the most common (A28), takes it toward 045 to 055, over The Hague and Amsterdam and on toward Groningen and north Germany. Pick one, call it "a chosen wind", and say it once.
-- SUGGESTION: overlay the 1954 footprint as two shapes with different labels: the outer contaminated area (A9) and the inner 96 hour deadly-dose belt (A10). Label it "1954 pattern, Pacific, not a forecast". At 530 km it reaches far into Germany; do not put casualty figures on it.
-- SUGGESTION: the engine gives no plume. Do not let any shot animate a computed spread; reveal the fixed historical shape.
-- SUGGESTION: day after built from A29, A30, A32 (shelter), A20 to A24 (what stops). Any claim about how long the port stays shut is a simulation assumption with no published source.
-- SUGGESTION: a 15 megaton weapon is not in today's arsenals (D). Say "the yield of the 1954 test", never "a modern warhead".
+### C1. Premise and choices
+
+| Choice | What we assume | Why (rows) |
+|---|---|---|
+| Event | One nuclear explosion of 15 megatons, the yield of the 1954 test | A1, A4 |
+| Burst | On the surface, as Bravo was. This is what produces heavy local fallout | A8; engine `ground` |
+| Ground zero | The port of Rotterdam, western port, Europoort area (51.940 N, 4.100 E, location simulated). Not the site of any pipeline or real incident | A20, A21; brief |
+| Attacker, delivery | None named, none shown. No launch, trajectory or flight time exists. In scenario.json the launch point equals the target and `weapon_class` "bomber" is a placeholder so detonation is minute zero; never show it or call it a bomber | brief; D |
+| Date and time | No calendar date on screen. Minute zero is 06:45 local, the same local hour as Bravo (say "a quarter to seven in the morning" as part of the simulation). The engine clock (2027-10-05 04:45 UTC) only sets the sun: dawn twilight, dark enough for the flash | A1 |
+| Wind | A chosen wind from the southwest, held steady, carrying the 1954 shape towards about 050 degrees. Say it once. Southwest is the most common wind in the Netherlands; on the day it could be anything | A28, A11 |
+| Why no war story | The episode is about what that yield does, not about who would use it. A 15 megaton weapon is not in today's arsenals: say "the yield of the 1954 test", never "a modern warhead" | D |
+
+No escalation chain is modelled. There is one strike and no reply.
+
+### C2. Hero strike: engine numbers (15,000 kt, surface burst)
+
+| Effect | Engine radius | How to say it |
+|---|---|---|
+| Fireball | 3.6 km (about 7 km across) | "about seven kilometres across" |
+| Moderate blast, 5 psi (most homes collapse) | 13.4 km (area 561 sq km, including water) | "about thirteen kilometres" |
+| Third-degree burns to exposed skin | 32.4 km | "about thirty-two kilometres", for people in direct sight of the flash |
+| Light blast, 1 psi (windows break, glass injuries) | 36.2 km | "about thirty-six kilometres" |
+| Fallout | "heavy local fallout", no dimensions | See C4 |
+
+Engine limits at this yield, for the writer and director:
+- The models are calibrated at 15 kt and scaled up a thousandfold. Treat every radius as approximate; round it and say "about".
+- Do not quote or draw the 20 psi ring: the engine gives 2.7 km, smaller than its own fireball (3.6 km), which is meaningless. Draw fireball, 5 psi, burns, 1 psi.
+- The burn radius uses one scaling law with no reduction for a surface burst, haze, cloud or buildings in the way. It is the least certain ring. Burns and 1 psi are close together (32 and 36 km); this is correct engine output, not an error.
+- No crater, ground shock, electromagnetic pulse, flooding or radiation dose is computed. Claim none of them for Rotterdam. Bravo's crater (A8) was in a coral reef and does not transfer.
+
+### C3. Named places against the rings (from 51.940 N, 4.100 E)
+
+Use these distances, not the ones at the end of section A (those were measured from the western Maasvlakte).
+
+| Place | Distance | Bearing | Fireball 3.6 | 5 psi 13.4 | Burns 32.4 | 1 psi 36.2 |
+|---|---|---|---|---|---|---|
+| Hoek van Holland | about 5 km | 029 | outside (just) | inside | inside | inside |
+| Brielle | 6 km | 134 | no | inside | inside | inside |
+| Maassluis | 10.5 km | 100 | no | inside | inside | inside |
+| Rozenburg | 11 km | 111 | no | inside | inside | inside |
+| Hellevoetsluis | 12 km | 169 | no | inside (near the edge) | inside | inside |
+| Vlaardingen | 17 km | 101 | no | outside | inside | inside |
+| Spijkenisse | 19 km | 124 | no | outside | inside | inside |
+| Delft | 19 km | 065 | no | outside | inside | inside |
+| Schiedam | 21 km | 097 | no | outside | inside | inside |
+| The Hague | 21 km | 043 | no | outside | inside | inside |
+| Rotterdam city centre | 26 km | 094 | no | outside | inside | inside |
+| Zoetermeer | 30 km | 064 | no | outside | inside (near the edge) | inside |
+| Leiden | 36.5 km | 048 | no | outside | outside | at the edge (do not call it either way) |
+| Gouda, Dordrecht | 43 km | 079, 109 | no | outside | outside | outside |
+| Schiphol airport | 61 km | 048 | no | outside | outside | outside |
+| Utrecht | 72 km | 076 | no | outside | outside | outside |
+| Amsterdam | 72 km | 048 | no | outside | outside | outside |
+| Antwerp | 83 km | 165 | no | outside | outside | outside |
+
+Safe lines: "The centre of Rotterdam, twenty-six kilometres away, is outside the zone where most homes collapse, and inside the zone of broken windows and burns." "The Hague is about twenty-one kilometres away." Do not say the whole port or the whole city is destroyed: the port is over 40 km long (A21) and its eastern end lies well outside 5 psi.
+
+### C4. The 1954 footprint overlay (no computed plume)
+
+The engine computes no plume and none may be computed, animated as a spreading cloud or invented. The only footprint is the fixed, published 1954 size, laid over the modern map towards 050 degrees. Label it "1954 pattern, Pacific, not a forecast". Always say which of the two shapes is meant.
+
+| Shape | Published size | Label | Where the axis runs over this map |
+|---|---|---|---|
+| Outer contaminated area (A9) | about 530 km downwind, up to about 100 km wide, about 30 km upwind. Evacuation or protective measures needed to avoid death or injury | "Contaminated area, 1954" | Over The Hague (21 km), Amsterdam (72), Groningen (219), Emden (263), then across north Germany to about the Danish border (the 530 km point is near 54.8 N, 10.4 E) |
+| Inner deadly-dose belt (A10, SINGLE-SOURCE) | about 270 km long, up to about 55 km wide. Seriously life-threatening for people outside and unsheltered for 96 hours | "96 hour dose, unsheltered, 1954" | The Hague, Leiden, Schiphol, Amsterdam, past Groningen's distance, ending near Emden |
+
+- The writer may say the axis passes over The Hague, Amsterdam and Groningen. Say "the 1954 shape would reach", never "fallout would reach".
+- Rotterdam centre is about 18 km to one side of the axis and close to the upwind end, where the real contour is narrow: make no claim that it is in or out. Bremen (about 97 km off the axis) and Hamburg (about 101 km) are outside both shapes: do not say the shape covers them. Utrecht, about 32 km off the axis, is near the edge: no claim.
+- Where a shape ends or narrows, the data give only length and greatest width. The outlines below are simplified, smooth drawings of those two numbers, not the Glasstone contour and not dose lines. Label them "simplified outline". Coordinates are [lon, lat] for `zones`.
+
+Outer: `[[3.766,51.766],[3.751,51.911],[3.949,52.156],[4.353,52.484],[4.941,52.871],[5.679,53.289],[6.521,53.706],[7.412,54.092],[8.288,54.422],[9.086,54.673],[9.743,54.832],[10.208,54.888],[10.447,54.842],[10.44,54.698],[10.192,54.465],[9.724,54.157],[9.076,53.795],[8.296,53.399],[7.443,52.994],[6.574,52.608],[5.747,52.266],[5.014,51.994],[4.417,51.811],[3.993,51.732]]`
+
+Inner: `[[4.1,51.94],[4.085,52.016],[4.174,52.139],[4.362,52.302],[4.638,52.493],[4.984,52.698],[5.378,52.903],[5.794,53.093],[6.202,53.256],[6.573,53.381],[6.882,53.459],[7.104,53.486],[7.225,53.461],[7.235,53.385],[7.135,53.263],[6.932,53.105],[6.643,52.92],[6.287,52.719],[5.89,52.517],[5.479,52.327],[5.083,52.162],[4.726,52.033],[4.431,51.949],[4.218,51.917]]`
+
+### C5. The day after (where the episode ends)
+
+| Topic | What the simulation shows | Basis | Limit |
+|---|---|---|---|
+| Fallout direction | Southwest wind, the 1954 shape to the northeast. On Rongelap, about 180 km out, fallout began 4 to 6 hours after the blast: a 1954 observation, not an arrival time for any Dutch or German town | C1, A13 | No arrival times for places on this map |
+| Decay | Dose rates fall fast: about a tenth after seven hours, a hundredth after two days, a thousandth after two weeks, compared with the rate at one hour. "Roughly", a rule of thumb. It does not mean safe | A29 | No dose or "safe to return" date for any place |
+| What people are told | Get inside, stay inside, stay tuned: brick or concrete, basement or the middle of a large building, at least 24 hours and until told. In the Netherlands: close windows and doors, switch off ventilation, follow NL-Alert and regional radio, take iodine only if told; sheltering may last up to 72 hours | A30, A32 | Dutch advice was written for reactor accidents, say so. We do not claim NL-Alert or radio would still work near ground zero |
+| Why shelter matters | The inner belt's danger is stated for people outside and unsheltered for 96 hours | A10, A11 | No claim about how many would shelter or survive |
+| Evacuation echo | In 1954 people on Rongelap were moved about two days after the blast | A15, B3 | An echo only; no evacuation timetable for this scenario |
+| What stops | We assume the port stops handling ships. What it normally does: Europe's largest seaport, 428.4 million tonnes and 14.2 million containers (TEU) in 2025; about 95 to 100 million tonnes of crude oil a year, about half refined in the port, the rest to Vlissingen, Antwerp and Germany, including by pipeline to refineries near Cologne and in the Ruhr | A20, A23, A24 | The stoppage is an assumption. No published source says how long, or what shortages follow. Do not say Germany "runs out" |
+
+Close on the simulation's aftermath: the shelter instruction, the port not moving, the chosen wind and the fixed 1954 outline. No history chapter after it.
+
+### C6. The script must not claim
+
+- Any death toll, injury count, number of homes destroyed or population inside a ring or outline.
+- That this has happened, will happen or is likely; any date; any attacker, motive, war or delivery method.
+- That fallout "would go" to a named place: it is the 1954 pattern, over different ground, in different weather (A11).
+- Everyone inside an outline dies; land uninhabitable for a stated time; a plume, arrival time or dose for a Dutch or German town.
+- Flooding, dike or storm barrier failure, electromagnetic pulse effects, a crater, power or hospital collapse: not modelled and not sourced.
+- The 2026-12-06 pipeline fire, in words or pictures (A27, brief).
 
 ## D. Figures the script must NOT use
 

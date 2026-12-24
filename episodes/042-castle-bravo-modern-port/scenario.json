@@ -1,0 +1,18 @@
+{
+  "slug": "042-castle-bravo-modern-port",
+  "title": "Castle Bravo's 15 megatons over the port of Rotterdam, a simulation",
+  "t0_utc": "2027-10-05T04:45:00Z",
+  "strikes": [
+    {"id": "bravo-rotterdam", "launch_name": "No launch point modelled (location simulated)", "launch_lat": 51.940, "launch_lon": 4.100,
+     "target_name": "Port of Rotterdam, Europoort area", "target_lat": 51.940, "target_lon": 4.100,
+     "weapon": "Unnamed weapon at the 1954 Castle Bravo yield", "weapon_class": "bomber",
+     "yield_kt": 15000, "burst": "ground", "warheads": 1, "launch_offset_min": 0,
+     "notes": "Yield 15 Mt (research A1), surface burst like Bravo (A8). Launch point is deliberately the target so that no attacker, direction or flight path is implied; weapon_class 'bomber' is only an engine placeholder giving zero flight time, so detonation is minute zero. Never show a launch, trajectory, flight time or bearing. No attacker named. 04:45 UTC is 06:45 local, echoing Bravo's local hour (A1)."}
+  ],
+  "sources": [
+    {"claim": "Castle Bravo yield about 15 megatons, fired 06:45 local", "url": "https://en.wikipedia.org/wiki/Castle_Bravo", "publisher": "Wikipedia"},
+    {"claim": "Surface burst and 1954 fallout footprint", "url": "https://atomicarchive.com/resources/documents/effects/glasstone-dolan/chapter9.html", "publisher": "Glasstone and Dolan, chapter 9"},
+    {"claim": "Southwest is the most common wind in the Netherlands", "url": "https://www.knmi.nl/over-het-knmi/nieuws/neerslag-de-bilt-windrichting-precipitation-netherlands-wind-direction", "publisher": "KNMI", "date": "2025-02-12"},
+    {"claim": "Blast scaling", "url": "https://nuclearsecrecy.com/nukemap/", "publisher": "NUKEMAP, Alex Wellerstein"}
+  ]
+}

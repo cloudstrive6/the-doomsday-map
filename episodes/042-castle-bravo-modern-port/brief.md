@@ -12,3 +12,10 @@ Written 2026-12-24 by the showrunner.
 - **Constraints:** no named living individuals (name no crew member or islander as a victim); no gore; no death toll for the simulated strike; no real date; the lithium explanation at a general published level only, nothing about weapon design.
 - **Length of history:** real data and history before the trigger under about 160 s where possible, trigger by 3:30 (the simulation flash opens the episode as the payoff).
 - **Next episode for the end slate:** Hiroshima's bomb on a modern city, the 15 kiloton bomb of 1945 and then the same yield on today's Hiroshima (idea 10; no date or schedule promise).
+
+## Showrunner decisions after research (2026-12-24, these override the text above)
+
+- Rotterdam stays. Ground zero is "the port of Rotterdam", in the western port (Europoort area), not presented as the site of any pipeline. Never mention or show the 2026-12-06 pipeline fire, name no attacker.
+- Wind: southwest, the most common in the Netherlands (research A28), so the 1954 shape points towards about 050 degrees: The Hague, Amsterdam, Groningen, north Germany. Say it once as a chosen wind.
+- The hook question's answer: "planned on about six, got about fifteen" (A2, A3; never "expected less than half" or "nobody imagined"). The answer: for decades the answer was lithium-7; in twenty twenty-four two Los Alamos scientists said that is wrong, and the real reason may never be fully understood (A5 to A7).
+- Always say which footprint: outer contaminated area (A9) or inner 96-hour deadly-dose belt (A10), both "1954, Pacific, not a forecast".
