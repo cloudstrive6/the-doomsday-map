@@ -1,0 +1,37 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "daylight-flash",
+  "palette": "daylight",
+  "line1": "4.5 KM",
+  "line2": "OF GLASS",
+  "tag": "NO WARNING",
+  "align": "right",
+  "image": "thumbs/043-a.jpg",
+  "image_prompt": "Seen from inside an empty room through a breaking window: modern Hiroshima in morning daylight (rivers, bridges, mid-rise blocks, mountains), a white-gold fireball high in a deep blue sky in the left half, not touching the ground; glass cracking and flying; no people, no mushroom cloud; upper right open sky for text."
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "map",
+  "palette": "map",
+  "line1": "15 KILOTONS",
+  "line2": "NEW CITY",
+  "tag": "",
+  "align": "right",
+  "image": "thumbs/043-b.jpg"
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "scale",
+  "palette": "fire-night",
+  "line1": "NOT 20X",
+  "line2": "AS FAR",
+  "tag": "",
+  "align": "left",
+  "image": "thumbs/043-c.jpg",
+  "image_prompt": "Two glowing blast domes over one city skyline against deep blue, radii in the ratio 1.67 to 4.53 km (15 kt and 300 kt, most homes collapse); upper left open sky."
+ }
+]
