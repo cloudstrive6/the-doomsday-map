@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-24",
-  "latest_snapshot": "2026-12-24",
+  "built": "2026-12-25",
+  "latest_snapshot": "2026-12-25",
   "subscribers": 51,
   "subs_target": [
     50,
@@ -11,7 +11,7 @@
       "label": "Long CTR",
       "target": 0.05,
       "median": 0.026,
-      "n": 26,
+      "n": 27,
       "met": false
     },
     "C2@7d": {
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 293.5,
-      "n": 64,
+      "median": 298,
+      "n": 67,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.55,
-      "n": 64,
+      "median": 60.6,
+      "n": 67,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0448,
-      "n": 13,
+      "median": 0.0434,
+      "n": 14,
       "met": false
     },
     "C2@28d": {
@@ -66,29 +66,29 @@
     "C3@28d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 34.309999999999995,
-      "n": 2,
+      "median": 36,
+      "n": 3,
       "met": false
     },
     "C4@28d": {
       "label": "Long views",
       "target": 150,
-      "median": 73.0,
-      "n": 2,
+      "median": 68,
+      "n": 3,
       "met": false
     },
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 433,
-      "n": 27,
+      "median": 423,
+      "n": 29,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.75000000000001,
-      "n": 27,
+      "median": 59.760000000000005,
+      "n": 29,
       "met": false
     }
   },
@@ -2501,8 +2501,15 @@
       "publish_at": "2026-11-27T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 70,
+      "avp": 59.27,
+      "avd": 22,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 71
     },
     {
       "episode": "018-kaliningrad-suwalki-gap",
@@ -2532,8 +2539,15 @@
       "publish_at": "2026-11-27T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 68,
+      "avp": 36,
+      "avd": 242,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0267,
+      "impressions": 973
     },
     {
       "episode": "018-kaliningrad-suwalki-gap",
@@ -2563,8 +2577,15 @@
       "publish_at": "2026-11-27T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 230,
+      "avp": 59.760000000000005,
+      "avd": 34,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0308,
+      "impressions": 65
     },
     {
       "episode": "018-kaliningrad-suwalki-gap",
@@ -2594,8 +2615,15 @@
       "publish_at": "2026-11-27T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 31
     },
     {
       "episode": "018-kaliningrad-suwalki-gap",
@@ -4218,8 +4246,15 @@
       "publish_at": "2026-12-18T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 279,
+      "avp": 40.94,
+      "avd": 22,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0161,
+      "impressions": 62
     },
     {
       "episode": "032-time-to-impact-atlas-every-capital",
@@ -4242,8 +4277,15 @@
       "publish_at": "2026-12-18T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0191,
+      "impressions": 157
     },
     {
       "episode": "033-missile-defence-iskander-oreshnik-hypersonic",
@@ -4266,8 +4308,15 @@
       "publish_at": "2026-12-18T14:00:00Z",
       "horizon": 7,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 391,
+      "avp": 65.98,
+      "avd": 25,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 17
     },
     {
       "episode": "033-missile-defence-iskander-oreshnik-hypersonic",
@@ -4290,8 +4339,15 @@
       "publish_at": "2026-12-18T19:00:00Z",
       "horizon": 7,
       "due": "2026-12-25",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-25",
+      "status": "measured",
+      "views": 961,
+      "avp": 61.63000000000001,
+      "avd": 20,
+      "hold": 1.174,
+      "subs": 0,
+      "ctr": 0.0135,
+      "impressions": 74
     },
     {
       "episode": "033-missile-defence-iskander-oreshnik-hypersonic",
