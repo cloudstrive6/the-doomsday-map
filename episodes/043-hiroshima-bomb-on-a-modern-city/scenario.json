@@ -1,0 +1,23 @@
+{
+  "slug": "043-hiroshima-bomb-on-a-modern-city",
+  "title": "The Hiroshima bomb on today's Hiroshima, a simulation",
+  "t0_utc": "2027-10-12T23:15:00Z",
+  "strikes": [
+    {"id": "hero-15kt", "launch_name": "No launch point modelled (location simulated)", "launch_lat": 34.3946, "launch_lon": 132.4548,
+     "target_name": "Central Hiroshima, over the 1945 hypocentre", "target_lat": 34.3946, "target_lon": 132.4548,
+     "weapon": "Unnamed weapon at the 1945 Hiroshima yield", "weapon_class": "bomber",
+     "yield_kt": 15, "burst": "air", "warheads": 1, "launch_offset_min": 0,
+     "notes": "The one simulated strike. Yield about 15 kt (research A1); ground zero is the Shima Hospital point (A2). Launch point equals the target so no attacker, direction or flight path exists; weapon_class 'bomber' is an engine placeholder giving zero flight time, so detonation is minute zero. Never draw, name or state a launch, trajectory, flight time, bearing or delivery method. 23:15 UTC is 08:15 in Japan."},
+    {"id": "scale-300kt", "launch_name": "No launch point modelled (location simulated)", "launch_lat": 34.3946, "launch_lon": 132.4548,
+     "target_name": "Same ground zero, size comparison only", "target_lat": 34.3946, "target_lon": 132.4548,
+     "weapon": "Size comparison: 300 kt, not a second bomb", "weapon_class": "bomber",
+     "yield_kt": 300, "burst": "air", "warheads": 1, "launch_offset_min": 0,
+     "notes": "NOT a strike and NOT part of the story: rings drawn once on the same map to compare sizes. 300 kt is a published estimate for some land-based missile warheads in service (001 research A5; research C4). No flash, no second detonation, no weapon or country named on screen. Ignore 'totals' in the computed file."}
+  ],
+  "sources": [
+    {"claim": "Hiroshima yield about 15 kt, air burst about 600 m, 8:15 a.m.", "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm", "publisher": "US Department of Energy, OSTI"},
+    {"claim": "W87 yield about 300 kt, on Minuteman III", "url": "https://en.wikipedia.org/wiki/W87", "publisher": "Wikipedia"},
+    {"claim": "W87 yield", "url": "https://nuclearweaponarchive.org/Usa/Weapons/W87.html", "publisher": "Nuclear Weapon Archive"},
+    {"claim": "Blast scaling", "url": "https://nuclearsecrecy.com/nukemap/", "publisher": "NUKEMAP, Alex Wellerstein"}
+  ]
+}

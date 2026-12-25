@@ -67,18 +67,108 @@ Short names used below:
 | B7 | 2017-08-29: a North Korean missile fired shortly before 6 a.m. flies over Hokkaido; J-Alert sirens and phone messages wake northern Japan. The missile falls in the Pacific about 1,180 km east of Cape Erimo | nippon.com (opened, link as A24); Japan Times, 2017-08-29 (listing): https://www.japantimes.co.jp/news/2017/08/29/national/north-korea-fires-missile-japan-reportedly-breaks-falls-pacific/ |
 | B8 | 2018-01-13 and 01-16: false missile alerts. Hawaii's took 38 minutes to retract; three days later Japan's public broadcaster sent one by mistake and corrected it within minutes (it was not a J-Alert) | CSIS Missile Threat (opened): https://missilethreat.csis.org/false-inbound-missile-alerts-hawaii-japan/; NPR (listing): https://www.npr.org/sections/thetwo-way/2018/01/16/578283950/japan-also-sends-out-then-retracts-a-false-missile-warning |
 
-## C. Simulation assumptions (SIMULATION tag)
+## C. Simulation assumptions (SIMULATION tag, stated as assumptions in the script)
 
-To be written by the scenario designer.
+Decided 2026-12-25 by the scenario designer. Everything here is a choice made for the simulation, not a fact. It has not happened. Engine numbers come from `scenario.computed.json` (studio/scenario.py). Place distances are our straight-line calculation from the simulated ground zero to OpenStreetMap coordinates.
 
-**Suggestions only (not decisions):**
-- One weapon, one air burst, no attacker, no flight route drawn. Yield 15 kt as the brief and thumbnail say; note on screen or in narration "about fifteen", since DS02 and the City Report use 16 kt. Burst over the Shima Hospital point, 34.3946 N, 132.4548 E. Clock time 8:15, no date.
-- The engine at 15 kt air burst is calibrated to NUKEMAP's Hiroshima values (studio/scenario.py): fireball about 0.18 km, 20 psi about 0.34 km, 5 psi about 1.67 km, third-degree burns about 1.9 km, 1 psi about 4.5 km. Run the engine and use its output; do not quote these from here. The City Report's distances (A29) come from a different method and differ (for example glass to about 7 km). Do not mix the two in one graphic.
-- Places to test against the computed rings, using A2, A20 and A22: City Hospital (about 500 m), Shareo, the Rest House and Bank of Japan buildings (still standing today as A-bombed structures), Red Cross Hospital (about 1.6 km), University Hospital (about 2.8 km).
-- Casualties: the only citable figure is A28, and it must be attributed to the city's 2007 study, with its assumption (most people already inside sturdy buildings) and its yield (16 kt). Its population data are about twenty years old. The script may also give no number at all.
-- Warning: show two cases, no warning and a few minutes of J-Alert, but claim no percentage of lives saved (the sources give none). Use the City Report's wording: shelter would greatly reduce first-minute harm, not remove it.
-- Firestorm: "cannot be ruled out" (A29). Do not draw a certain firestorm or give it a size.
-- Day after: stay inside for the first hour at least and follow instructions (City Report: residual radiation falls sharply in the first hour near ground zero); hospitals near the centre inside the damage rings (only as the engine shows); help comes from outside the city; no outage or casualty figures of our own.
+### C1. Premise and choices
+
+| Choice | What we assume | Why (rows) |
+|---|---|---|
+| Event | One weapon of about 15 kilotons, the size of the 1945 bomb, over today's city. No second strike, no war story, no reply | A1; brief |
+| Burst | Air burst, about 600 m up, as in 1945. The engine takes no height: its "air" case is calibrated to the Hiroshima values | A1; engine `air` |
+| Ground zero | 34.3946 N, 132.4548 E, the Shima Hospital point, about 150 m from the A-bomb Dome (location simulated) | A2 |
+| Attacker, delivery | None named or shown. No launch, route, flight time or direction exists. In scenario.json the launch point equals the target and `weapon_class` "bomber" is a placeholder so detonation is minute zero: never show it or say "bomber" | brief; A31 |
+| Time | 8:15 in the morning, clear daylight, a working day, no calendar date and no season. The engine date (2027-10-12 23:15 UTC) only sets the sun | A1; brief |
+| Wind | A chosen light wind carrying smoke and dust to the northwest, the direction the black rain took in 1945. It is our choice, not a forecast; say it once | C5 |
+| Why no escalation chain | The episode asks what the same weapon does to the rebuilt city, not who would use it or why. There is no sourced path to tell, and naming one would collide with live news | A30, A31; brief |
+
+### C2. Hero strike: engine numbers (15 kt, air burst)
+
+| Effect | Engine radius | How to say it | Note for the director |
+|---|---|---|---|
+| Fireball | 0.18 km | "a ball of fire about three hundred and sixty metres across" | It hangs about 600 m up and does not touch the ground; label it as a size |
+| Moderate blast, 5 psi (most homes collapse) | 1.67 km (area 8.8 sq km) | "about one point seven kilometres" | The engine's wording is about residential buildings in general. Do not say today's concrete towers fall |
+| Third-degree burns to exposed skin | 1.91 km | "about two kilometres", for people in direct sight of the flash | People indoors or in shadow are shielded |
+| Light blast, 1 psi (windows break, glass injuries) | 4.52 km | "about four and a half kilometres" | |
+| Fallout | "little local fallout", no dimensions | See C5 | No plume |
+
+- Do not draw or quote the 20 psi ring (engine 0.34 km). The engine's general label for it, "reinforced concrete destroyed", contradicts the 1945 record of concrete buildings still standing inside that distance (A10).
+- Prompt radiation is not computed. Say it only as the City Report does (A29): people outdoors near ground zero would take it before they could react.
+- Firestorm: "cannot be ruled out" (A29). No ring, no size, no certain firestorm.
+
+### C3. Named places against the rings
+
+| Place | Distance | 5 psi 1.67 | Burns 1.91 | 1 psi 4.52 |
+|---|---|---|---|---|
+| A-bomb Dome, Rest House (A10) | about 150 to 170 m | inside | inside | inside |
+| Kamiyacho Shareo underground street (A22), entrance | about 170 m | inside | inside (underground is shielded from heat) | inside |
+| Former Bank of Japan branch (A11) | about 390 m | inside | inside | inside |
+| Hiroshima City Hospital (A20) | about 600 m | inside | inside | inside |
+| Hiroshima Castle | about 950 m | inside | inside | inside |
+| City Hall | about 1.0 km | inside | inside | inside |
+| Red Cross and Atomic-bomb Survivors Hospital | about 1.5 km | inside, near the edge | inside | inside |
+| Yokogawa station | about 1.75 km | at the edge, no claim | inside | inside |
+| Hiroshima Station | about 1.9 km | outside | at the edge, no claim | inside |
+| Nishi-Hiroshima station | about 2.5 km | outside | outside | inside |
+| Hiroshima University Hospital | about 2.8 km | outside | outside | inside |
+| Prefectural Hospital | about 3.3 km | outside | outside | inside |
+| Port of Hiroshima (Ujina) | about 4.6 km | outside | outside | at the edge, no claim |
+| Kaita | about 7 km | outside | outside | outside |
+| Hatsukaichi, Miyajima shrine, Kure, airport | 12 to 43 km | outside | outside | outside |
+
+City map data: `video/public/city/hiroshima.json` already exists (60 km wide, building detail 12 km) and covers every ring, including the comparison. Its stored `gz` is about 150 m from our ground zero: centre the rings on the scenario target (132.4548, 34.3946), not on the file's `gz`.
+
+### C4. Comparison yield: yes, once, as a size comparison only
+
+The viewer's next question is "but are today's bombs not bigger". One short beat (about 20 to 30 s) after the 15 kt walk-through and before the day after, rings only, answers it. Entry `scale-300kt` in the computed file. It is not a second strike: no flash, no boom, no casualties, no places beyond one or two, and the episode returns to 15 kt for the ending. Ignore `totals` (it adds the two entries).
+
+| Effect | 15 kt | 300 kt |
+|---|---|---|
+| Fireball radius | 0.18 km | 0.60 km |
+| 5 psi | 1.67 km | 4.53 km (area 64.6 sq km) |
+| Third-degree burns | 1.91 km | 6.52 km |
+| 1 psi | 4.52 km | 12.27 km |
+
+- Safe line: "At three hundred kilotons, twenty times the yield, the ring where most homes collapse reaches about as far as the fifteen-kiloton bomb breaks windows." Distances grow much more slowly than yield.
+- Source for "300 kilotons is carried today": published estimate for the W87 missile warhead (001 research A5): https://en.wikipedia.org/wiki/W87 and https://nuclearweaponarchive.org/Usa/Weapons/W87.html (both opened 2026-12-25). Yields are officially classified. Say "a size carried by some missile warheads today, by published estimates". Do not name the warhead or its country on screen or in narration: in this episode that would read as naming an attacker.
+- Label on screen: "SIZE COMPARISON, 300 kt". Never "a modern bomb on Hiroshima".
+
+### C5. The day after (where the episode ends)
+
+| Topic | What the simulation shows | Basis | Limit |
+|---|---|---|---|
+| Fallout and wind | An air burst leaves little local fallout, unlike a ground burst. Smoke, dust and ash drift northwest on the chosen wind. The City Report warns that people fleeing could breathe radioactive dust or meet black rain | A15, A29; City Report summary; C1 | No plume, contour, dose, arrival time or distance. Whether it rains is unknown. An arrow labelled "chosen wind" is the most that may be drawn |
+| 1945 echo (REAL HISTORY) | In 1945 black rain fell to the northwest; the area the government first recognised was about 19 by 11 km, and courts later ruled that people outside it had been exposed too (Hiroshima High Court, 2021-07) | Japan Times, 2020-08-12: https://www.japantimes.co.jp/news/2020/08/12/national/crime-legal/japan-fights-hiroshima-black-rain-ruling/ ; nippon.com: https://www.nippon.com/en/japan-topics/c08202/ (both seen in search results only, listing: soften to "about") | A 1945 record. Do not draw it as today's footprint. Keep it to one sentence |
+| First hour | Stay inside, in the middle of a sturdy building or underground; near ground zero residual radiation falls sharply in the first hour; the City Report judged rescuers could not go within 500 m for at least an hour | A26, A29, A15 | No "safe to leave" time |
+| Streets | Glass, debris, burning cars, stopped lifts, fires | A29; City Report summary | No counts, no size of fire |
+| Hospitals | City Hospital (about 600 m) and the Red Cross Hospital (about 1.5 km) are inside the 5 psi ring; University and Prefectural Hospitals stand outside it, inside the broken-glass ring. A survey found only a few hundred severe burn beds in all of Japan | C3, A20, A21 | We assume damage inside the rings. Do not say a named hospital is destroyed or working |
+| Help | Has to come from outside the damaged area. The City Report concluded response would be beyond what the authorities could do | A29; City Report summary | No timetable, no numbers of teams |
+| What stops | We assume power, water, phones and trains fail in the damaged centre. Show how long they took to return in 1945, clearly tagged as 1945: power to most surviving areas next day, trains 08-08, a short streetcar section 08-09, main water pump 08-10, telephones 08-15 | A14 | Never present 1945 times as a forecast. No outage area or duration for today. No electromagnetic pulse blackout: not computed (the City Report mentions disruption to electronics; attribute if used) |
+
+Last beat: the simulation's morning after, the rings on the map, the wind arrow, people told to stay inside, help coming from outside, and the study's conclusion attributed to the city (A29: the only protection is prevention). Present it as the city's conclusion of 2007, not as the channel's campaign. No history chapter after it.
+
+### C6. Putting three kinds of number side by side
+
+The episode has a 1945 record, a 2007 city study and our engine. They answer different questions and use different methods: never put two of them in one graphic, one table or one sentence as if they were comparable.
+
+| Source | Tag | Use it for | Do not |
+|---|---|---|---|
+| 1945 record (A1 to A14, B) | REAL DATA or REAL HISTORY | What happened: buildings, fires, hospitals, services | Compare the 13 sq km burned (A5) with the engine's 8.8 sq km blast ring: one is observed fire damage, the other a modelled pressure |
+| City Report 2007, 16 kt (A28, A29) | REAL DATA card headed "City of Hiroshima study, 2007, 16 kilotons" (it is a published study of a model, so say "estimated") | The one casualty estimate, if used; its distances for glass (7 km), wooden houses (2 km), burns (2.2 km); the shelter advice | Draw its distances as rings on our map, or merge them with ours. Say "a different method" if both appear in the episode |
+| Our engine, 15 kt (C2) | SIMULATION | Every ring on the map and every distance spoken about the simulated strike | Attach the study's deaths to our rings |
+
+- Casualties: the default is no number. If the script uses one, it is A28 only, in one sentence with "a study by the city of Hiroshima in 2007 estimated", the 16 kt yield, and the assumption that most people were already inside sturdy buildings. Not on the thumbnail or in a title.
+- "Would a modern city fare better?" Honest answer: partly in the structures (concrete and steel collapse less than 1945 wooden houses, shelter helps against the first effects), not in the reach of the rings (same yield, same modelled distances), and with new hazards (glass, contents, cars) and more people by day (A9, A17, A18, A29).
+- Warning: two cases, none and a few minutes of J-Alert, as a hypothetical ("if there were a warning"), without saying a missile was fired. Show what a person could do (A25, A26). No minutes promised, no percentage saved.
+
+### C7. The script must not claim
+
+- Any death or injury figure of our own, any number of buildings lost, or any population inside a ring.
+- That this has happened, will happen or is likely; any date; any attacker, motive, war or delivery method.
+- That shelters, concrete or basements make anyone safe, or that today's towers would all stand or all fall.
+- A certain firestorm, a crater, an electromagnetic pulse blackout, a fallout plume, a dose, or that the city would be uninhabitable.
+- That 300 kt is what would be used, or that the comparison is a second attack.
 
 ## D. Figures the script must NOT use
 

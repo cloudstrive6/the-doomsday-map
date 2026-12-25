@@ -1,0 +1,105 @@
+{
+ "slug": "043-hiroshima-bomb-on-a-modern-city",
+ "title": "The Hiroshima bomb on today's Hiroshima, a simulation",
+ "t0_utc": "2027-10-12T23:15:00+00:00",
+ "sun": {
+  "lat": -8.75,
+  "lon": -172.36
+ },
+ "totals": {
+  "strikes": 2,
+  "warheads": 2,
+  "yield_mt": 0.32,
+  "first_impact_min": 0.0,
+  "last_impact_min": 0.0
+ },
+ "strikes": [
+  {
+   "id": "hero-15kt",
+   "launch_name": "No launch point modelled (location simulated)",
+   "launch_lat": 34.3946,
+   "launch_lon": 132.4548,
+   "target_name": "Central Hiroshima, over the 1945 hypocentre",
+   "target_lat": 34.3946,
+   "target_lon": 132.4548,
+   "weapon": "Unnamed weapon at the 1945 Hiroshima yield",
+   "weapon_class": "bomber",
+   "yield_kt": 15,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "The one simulated strike. Yield about 15 kt (research A1); ground zero is the Shima Hospital point (A2). Launch point equals the target so no attacker, direction or flight path exists; weapon_class 'bomber' is an engine placeholder giving zero flight time, so detonation is minute zero. Never draw, name or state a launch, trajectory, flight time, bearing or delivery method. 23:15 UTC is 08:15 in Japan.",
+   "distance_km": 0.0,
+   "bearing_deg": 0.0,
+   "flight_min": 0.0,
+   "launch_min": 0,
+   "impact_min": 0.0,
+   "effects": {
+    "yield_kt": 15,
+    "burst": "air",
+    "fireball_km": 0.18,
+    "psi20_km": 0.34,
+    "psi5_km": 1.67,
+    "psi1_km": 4.52,
+    "thermal3_km": 1.91,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 8.8
+  },
+  {
+   "id": "scale-300kt",
+   "launch_name": "No launch point modelled (location simulated)",
+   "launch_lat": 34.3946,
+   "launch_lon": 132.4548,
+   "target_name": "Same ground zero, size comparison only",
+   "target_lat": 34.3946,
+   "target_lon": 132.4548,
+   "weapon": "Size comparison: 300 kt, not a second bomb",
+   "weapon_class": "bomber",
+   "yield_kt": 300,
+   "burst": "air",
+   "warheads": 1,
+   "launch_offset_min": 0,
+   "notes": "NOT a strike and NOT part of the story: rings drawn once on the same map to compare sizes. 300 kt is a published estimate for some land-based missile warheads in service (001 research A5; research C4). No flash, no second detonation, no weapon or country named on screen. Ignore 'totals' in the computed file.",
+   "distance_km": 0.0,
+   "bearing_deg": 0.0,
+   "flight_min": 0.0,
+   "launch_min": 0,
+   "impact_min": 0.0,
+   "effects": {
+    "yield_kt": 300,
+    "burst": "air",
+    "fireball_km": 0.597,
+    "psi20_km": 0.923,
+    "psi5_km": 4.533,
+    "psi1_km": 12.269,
+    "thermal3_km": 6.523,
+    "fallout": "little local fallout"
+   },
+   "area_psi5_km2": 64.6
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Hiroshima yield about 15 kt, air burst about 600 m, 8:15 a.m.",
+   "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm",
+   "publisher": "US Department of Energy, OSTI"
+  },
+  {
+   "claim": "W87 yield about 300 kt, on Minuteman III",
+   "url": "https://en.wikipedia.org/wiki/W87",
+   "publisher": "Wikipedia"
+  },
+  {
+   "claim": "W87 yield",
+   "url": "https://nuclearweaponarchive.org/Usa/Weapons/W87.html",
+   "publisher": "Nuclear Weapon Archive"
+  },
+  {
+   "claim": "Blast scaling",
+   "url": "https://nuclearsecrecy.com/nukemap/",
+   "publisher": "NUKEMAP, Alex Wellerstein"
+  }
+ ],
+ "model": "Glasstone and Dolan scaling calibrated to NUKEMAP Hiroshima figures; flight times fitted to published ranges; all values are estimates for a labelled simulation."
+}
