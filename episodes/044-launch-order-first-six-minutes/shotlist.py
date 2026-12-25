@@ -450,8 +450,8 @@ R("c3-silo", a, b, [(a, [-108, 47.2], 1900), (W("p19", "shortest"), [-105.5, 45.
 a, b = b, W("p20", "it")
 R("c3-target", a, b, [([127.5, 39.5], 1500), (GZ, 420)], highlight=[HNK, HCN, HSK],
   cities=[mk(GZ, "SANGNAM-NI", W("p20", "sangnam-ni"), RED, "target", 9)],
-  labels=[L(off(GZ, 0, 70), "MISSILE OPERATING BASE", W("p20", "missile"), WHITE), L(off(GZ, 0, -80), "MOUNTAIN VALLEY", W("p20", "mountain"), WHITE),
-          L(off(GZ, -90, 78), "CHINA", None, AMBER)])
+  labels=[L(off(GZ, 0, -25), "MISSILE OPERATING BASE", W("p20", "missile"), WHITE), L(off(GZ, 0, -80), "MOUNTAIN VALLEY", W("p20", "mountain"), WHITE),
+          L(off(GZ, -100, 125), "CHINA", None, AMBER)])
 a, b = b, S("p21")
 R("c3-distances", a, b, [(a, [127.9, 39.5], 1000), (W("p20", "pyongyang"), [127.6, 39.3], 900), (b, [127.6, 39.0], 1050)], highlight=[HNK, HSK],
   cities=[mk(GZ, "SANGNAM-NI", None, RED, "target", 9), mk(PYONGYANG, "PYONGYANG", W("p20", "pyongyang") - 1.4, VIOLET), mk(SEOUL, "SEOUL", W("p20", "seoul") - 1.4, WHITE)],
@@ -632,7 +632,7 @@ a, b = b, S("p40")
 C("c5-villages", a, b, [(a, GZ, 12.0), (W("p39", "villages"), GZ, 6.0), (b, off(GZ, 0.2, 0.2), 4.0)], **TP(a), rings=[P5(a - 3)],
   sites=[{"at": SANGNAMRI, "color": WHITE, "t": W("p39", "one") - 0.4}],
   labels=[L(off(GZ, -0.9, -0.55), "NOT EMPTY GROUND", a + 0.3, YELLOW), L(SANGNAMRI, "SANGNAM-RI VILLAGE, ~1 KM", W("p39", "one") - 0.4, WHITE),
-          L(off(GZ, 0.4, -0.4), "THE AIM POINT", W("p39", "aim") - 0.6, RED)])
+          L(GZ, "THE AIM POINT", W("p39", "aim") - 0.6, RED)])
 a, b = b, S("p41")
 C("c5-burns", a, b, [(a, GZ, 16.0), (W("p40", "six"), GZ, 26.0), (W("p40", "terrain"), GZ, 24.0), (b, off(GZ, 1.0, 0), 28.0)], **TP(a),
   rings=[FB(a - 3), P5(a - 3), TH(W("p40", "six") - 0.4)], source="Scenario engine estimate",

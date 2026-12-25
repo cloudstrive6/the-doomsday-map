@@ -9,3 +9,8 @@ Silo field dots, launch control centres and the airborne post are invented posit
 All 16 findings of visual_review.md addressed. Now 107 shots, 660.6 s; `validate.txt` ok, 0 `pace:` and 0 `retention:` lines.
 - Engine: new optional city-shot field `roadTone` (video/src/scene.ts, components/CityMap.tsx), default 1 so other episodes are unchanged; lifts the sparse Sangnam-ni map (2.2) and quiets the Washington streets (0.55).
 - Montana views show the blue US fill and the state outline (`montana.json`, from us-atlas); several repeats became stamps, a timeline, radar cards or globe views.
+
+## Showrunner (2026-12-25): stopped at shotlisted
+- Fact screener: 3 rounds, PASS. Visual screener: 3 of 3 rounds used, round 3 FAIL on one item only (c3-target "CHINA" label drawn over North Korea).
+- After round 3 the showrunner moved that label (shotlist.py, off(GZ, -100, 125)), rebuilt (validate ok, 107 shots, 660.6 s) and rendered three stills that show it on the China side. The visual screener has NOT verified this fix.
+- Not marked visual_approved. Next run: screen that shot, then packaging (step 6). Narration needs re-generating first (narrate, align).
