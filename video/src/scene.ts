@@ -79,6 +79,7 @@ export interface CityShot extends ShotBase {
   labels?: { at: LonLat; text: string; color?: string; t?: number; until?: number }[];
   sites?: { at: LonLat; color?: string; t?: number }[];   // solid dots on named places
   outlines?: { points: LonLat[]; color?: string }[];      // a traced shape, e.g. a reservoir
+  roadTone?: number;          // street map strength, default 1: above 1 lifts a sparse rural map, below 1 quiets a dense city under captions
   legend?: { text: string; color?: string }[];
 }
 

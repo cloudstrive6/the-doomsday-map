@@ -1,0 +1,11 @@
+# Episode 044 decisions
+
+## Director (2026-12-25)
+Shot list: 101 shots, 660.6 s (above the 55 to 70 guide, in line with recent episodes, to meet the pace rule). `pace:` lines left: 0; no `retention:` lines.
+Clocks: wall clocks in the cold open flashback, then T+ since the order (order T+00:00 = 04:55 Washington, silo T+05:00, burst T+31:18 = 19:26 North Korea).
+Silo field dots, launch control centres and the airborne post are invented positions, labelled on screen or in the footer as simulated or invented.
+
+## Director fixes after visual review round 1 (2026-12-25)
+All 16 findings of visual_review.md addressed. Now 107 shots, 660.6 s; `validate.txt` ok, 0 `pace:` and 0 `retention:` lines.
+- Engine: new optional city-shot field `roadTone` (video/src/scene.ts, components/CityMap.tsx), default 1 so other episodes are unchanged; lifts the sparse Sangnam-ni map (2.2) and quiets the Washington streets (0.55).
+- Montana views show the blue US fill and the state outline (`montana.json`, from us-atlas); several repeats became stamps, a timeline, radar cards or globe views.

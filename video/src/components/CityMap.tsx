@@ -28,11 +28,11 @@ const SUPER = 2; // offscreen resolution multiplier
 const multi = (lines: LonLat[][]) => ({type: 'MultiLineString', coordinates: lines} as const);
 const polys = (rings: LonLat[][]) => ({type: 'MultiPolygon', coordinates: rings.map((r) => [r])} as const);
 
-function paintBase(data: CityData, baseView: RegionView, W: number, H: number, key: string): HTMLCanvasElement {
-  return getBase('city|' + key, () => paintCity(data, baseView, W, H));
+function paintBase(data: CityData, baseView: RegionView, W: number, H: number, key: string, tone = 1): HTMLCanvasElement {
+  return getBase('city|' + key, () => paintCity(data, baseView, W, H, tone));
 }
 
-function paintCity(data: CityData, baseView: RegionView, W: number, H: number): HTMLCanvasElement {
+function paintCity(data: CityData, baseView: RegionView, W: number, H: number, tone = 1): HTMLCanvasElement {
   const bw = W * SUPER, bh = H * SUPER;
   const canvas = document.createElement('canvas');
   canvas.width = bw; canvas.height = bh;
@@ -56,21 +56,21 @@ function paintCity(data: CityData, baseView: RegionView, W: number, H: number): 
       ctx.closePath();
     }
   };
-  ctx.fillStyle = '#0D1117'; ctx.fillRect(0, 0, bw, bh);
+  ctx.fillStyle = tone > 1 ? '#141B24' : '#0D1117'; ctx.fillRect(0, 0, bw, bh);
   flat(data.parks); ctx.fillStyle = '#10171A'; ctx.fill('nonzero');
-  flat(data.water); ctx.fillStyle = '#0B1726'; ctx.fill('nonzero');
-  ctx.beginPath(); path(multi(data.waterway) as any); ctx.strokeStyle = '#0F2238'; ctx.lineWidth = Math.max(1, pxPerKm * 0.03); ctx.stroke();
+  flat(data.water); ctx.fillStyle = tone > 1 ? '#173354' : '#0B1726'; ctx.fill('nonzero');
+  ctx.beginPath(); path(multi(data.waterway) as any); ctx.strokeStyle = tone > 1 ? '#2F6190' : '#0F2238'; ctx.lineWidth = tone > 1 ? Math.min(20, Math.max(4, pxPerKm * 0.03)) : Math.max(1, pxPerKm * 0.03); ctx.stroke();
   if (detail && data.buildings.length) {
-    ctx.fillStyle = 'rgba(190,205,215,0.22)';
+    ctx.fillStyle = `rgba(190,205,215,${Math.min(1, 0.22 * tone)})`;
     for (let i = 0; i < data.buildings.length; i += 1500) {  // batches keep each path small
       flat(data.buildings.slice(i, i + 1500)); ctx.fill('nonzero');
     }
   }
   const road = (lines: LonLat[][], color: string, lw: number, dash?: number[]) => {
     if (!lines.length) return;
-    ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.setLineDash(dash ?? []);
+    ctx.strokeStyle = color; ctx.globalAlpha = Math.min(1, tone); ctx.lineWidth = tone > 1 ? Math.max(4, lw * tone) : lw * Math.sqrt(tone); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.setLineDash(dash ?? []);
     for (let i = 0; i < lines.length; i += 2000) { ctx.beginPath(); path(multi(lines.slice(i, i + 2000)) as any); ctx.stroke(); }
-    ctx.setLineDash([]);
+    ctx.setLineDash([]); ctx.globalAlpha = 1;
   };
   if (detail) road(data.roads.minor, 'rgba(160,180,190,0.28)', Math.max(0.6, pxPerKm * 0.012));
   road(data.roads.secondary, 'rgba(170,190,200,0.32)', Math.max(0.9, pxPerKm * 0.02));
@@ -114,7 +114,7 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
     ctx.fillStyle = '#0D1117';
     ctx.fillRect(0, 0, W, H);
     if (!data) return;
-    const base = paintBase(data, baseView, W, H, baseKey);
+    const base = paintBase(data, baseView, W, H, baseKey, shot.roadTone);
     const pb = makeProjection(baseView, W * SUPER, H * SUPER);
     const q = pb(view.center) as [number, number];
     const k = baseView.widthKm / (SUPER * view.widthKm);
