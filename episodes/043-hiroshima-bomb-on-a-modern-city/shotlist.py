@@ -646,6 +646,54 @@ C("c6-prevent", a, b, [(off(GZ, 0, 0), 6.0), (GZ, 21.0)], **CK("T+27:00:00", 60)
 add(id="end", type="endslate", start=S("p50"), end=END, tag="",
     title="THE LAUNCH ORDER", line="A president orders a nuclear launch. Can anyone say no?")
 
+# ------------------------------------------------------------------ vertical Shorts: per-shot overrides
+# ("short" keys are read by studio/shorts.py only; the long video ignores them. Times are shot-local seconds.)
+def short(sid, **kw):
+    next(x for x in shots if x["id"] == sid).setdefault("short", {}).update(kw)
+
+
+def shot(sid):
+    return next(x for x in shots if x["id"] == sid)
+
+
+def vcity(sid, cam, labels, **kw):
+    """a card replaced by a city view in 9:16, so the map stays on screen"""
+    x = shot(sid)
+    d = round(x["end"] - x["start"], 2)
+    short(sid, type="city", city="hiroshima", gz=GZ, view={"center": GZ, "widthKm": cam[0]},
+          camera=[{"t": 0, "center": GZ, "widthKm": cam[0]}, {"t": d, "center": GZ, "widthKm": cam[1]}],
+          sites=[dot(GZ, None, RED)], labels=labels + [L([0.0, 0.0], MUTE)], **{"rings": [], **kw})
+
+
+# s1
+short("c5-larger", labels=[dict(l, text="ARE BOMBS BIGGER NOW?") if l["text"] == "ARE TODAY'S NOT LARGER?" else l
+                           for l in shot("c5-larger")["labels"]])
+vcity("c5-size", [5.0, 7.0], [L(off(GZ, -0.9, 0.9), "NOT A SECOND BOMB", None, VIOLET),
+                              L(off(GZ, -0.9, -0.9), "300 KT: SIZE ONLY", 0.6, WHITE)],
+      rings=[ring("p5", -3)])
+short("c5-bars", type="number", value="4.5 KM", label="300 kt: homes collapse. 15 kt: windows break", color=YELLOW,
+      sub=None, source="Scenario engine estimate")
+short("c5-stands", rings=[dict(r, angle=180) for r in shot("c5-stands")["rings"]])
+
+# s2
+short("c4-count", sites=[dot(GZ, None, RED), dot(SHAREO, None, TEAL)], source="Japan civil protection list",
+      labels=[L(off(GZ, -1.2, 0.9), "WHERE ARE THE SHELTERS?", None, WHITE), L(GZ, "HIROSHIMA \u00b7 SIM TARGET", None, RED),
+              L(SHAREO, "SHAREO UNDERGROUND MALL", None, TEAL), L([0.0, 0.0], MUTE)])
+short("c4-few", source="Japan civil protection list", label="Temporary shelters, by our count")
+for sid in ("c4-manual", "c4-room"):
+    short(sid, source="Civil protection manual; OpenStreetMap")
+short("c4-dozens", source="Japan civil protection list")
+vcity("c4-bunkers", [3.4, 5.0], [L(off(GZ, -0.6, 0.6), "NOT NUCLEAR BUNKERS", None, AMBER),
+                                 L(off(GZ, -0.6, -0.6), "BRIEF BLAST COVER ONLY", 0.5, WHITE)],
+      source="Japan Cabinet Secretariat")
+
+# s3
+short("c6-line", labels=[L(GZ, "HIROSHIMA \u00b7 SIM TARGET", None, RED)]
+      + [l for l in shot("c6-line")["labels"]])
+short("c6-500", label="No rescuers this close for 1 hour+", sub="Estimate for a 16 kiloton burst",
+      source="City of Hiroshima study, 2007")
+short("c6-burnbeds", label="Severe burn ICU beds in Japan")
+
 # ------------------------------------------------------------------ audio, banner, episode
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 b0 = round(min(FL + 0.08 - 0.3, W("p01", "simulation") - 0.3), 2)

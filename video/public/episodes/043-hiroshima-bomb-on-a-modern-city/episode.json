@@ -5472,7 +5472,60 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "sites": [
+     {
+      "at": [
+       132.4548,
+       34.3946
+      ],
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       132.45511,
+       34.39609
+      ],
+      "color": "#3DD6C6"
+     }
+    ],
+    "source": "Japan civil protection list",
+    "labels": [
+     {
+      "at": [
+       132.44174,
+       34.40271
+      ],
+      "text": "WHERE ARE THE SHELTERS?",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       132.4548,
+       34.3946
+      ],
+      "text": "HIROSHIMA · SIM TARGET",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       132.45511,
+       34.39609
+      ],
+      "text": "SHAREO UNDERGROUND MALL",
+      "color": "#3DD6C6"
+     },
+     {
+      "at": [
+       0.0,
+       0.0
+      ],
+      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c4-few",
@@ -5484,7 +5537,11 @@
    "label": "Temporary shelters in Hiroshima, by our count",
    "color": "#3DD6C6",
    "sub": "Our count of the official list",
-   "source": "Japan civil protection list, Hiroshima Prefecture"
+   "source": "Japan civil protection list, Hiroshima Prefecture",
+   "short": {
+    "source": "Japan civil protection list",
+    "label": "Temporary shelters, by our count"
+   }
   },
   {
    "id": "c4-dozens",
@@ -5585,7 +5642,10 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "source": "Japan civil protection list"
+   }
   },
   {
    "id": "c4-bunkers",
@@ -5596,7 +5656,78 @@
    "text": "NOT NUCLEAR BUNKERS",
    "line": "Brief protection from a missile's blast",
    "color": "#F2B01E",
-   "source": "Japan Cabinet Secretariat"
+   "source": "Japan Cabinet Secretariat",
+   "short": {
+    "type": "city",
+    "city": "hiroshima",
+    "gz": [
+     132.4548,
+     34.3946
+    ],
+    "view": {
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 3.4
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       132.4548,
+       34.3946
+      ],
+      "widthKm": 3.4
+     },
+     {
+      "t": 6.16,
+      "center": [
+       132.4548,
+       34.3946
+      ],
+      "widthKm": 5.0
+     }
+    ],
+    "sites": [
+     {
+      "at": [
+       132.4548,
+       34.3946
+      ],
+      "color": "#FF3B3B"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       132.44827,
+       34.40001
+      ],
+      "text": "NOT NUCLEAR BUNKERS",
+      "color": "#F2B01E"
+     },
+     {
+      "at": [
+       132.44827,
+       34.38919
+      ],
+      "text": "BRIEF BLAST COVER ONLY",
+      "color": "#FFFFFF",
+      "t": 0.5
+     },
+     {
+      "at": [
+       0.0,
+       0.0
+      ],
+      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+      "color": "#FFFFFF"
+     }
+    ],
+    "rings": [],
+    "source": "Japan Cabinet Secretariat"
+   }
   },
   {
    "id": "c4-manual",
@@ -5683,7 +5814,10 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "source": "Civil protection manual; OpenStreetMap"
+   }
   },
   {
    "id": "c4-room",
@@ -5753,7 +5887,10 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "source": "Civil protection manual; OpenStreetMap"
+   }
   },
   {
    "id": "c4-judged",
@@ -7870,7 +8007,37 @@
       ]
      ]
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       132.40255,
+       34.41892
+      ],
+      "text": "ARE BOMBS BIGGER NOW?",
+      "color": "#FFD23F",
+      "t": 0.2
+     },
+     {
+      "at": [
+       132.40037,
+       34.36937
+      ],
+      "text": "SOME CARRY ~300 KT",
+      "color": "#B48CFF",
+      "t": 5.17
+     },
+     {
+      "at": [
+       0.0,
+       0.0
+      ],
+      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c5-size",
@@ -7880,7 +8047,85 @@
    "tag": "SIMULATION",
    "text": "NOT A SECOND BOMB",
    "line": "Size comparison: 300 kt, rings only",
-   "color": "#B48CFF"
+   "color": "#B48CFF",
+   "short": {
+    "type": "city",
+    "city": "hiroshima",
+    "gz": [
+     132.4548,
+     34.3946
+    ],
+    "view": {
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 5.0
+    },
+    "camera": [
+     {
+      "t": 0,
+      "center": [
+       132.4548,
+       34.3946
+      ],
+      "widthKm": 5.0
+     },
+     {
+      "t": 4.12,
+      "center": [
+       132.4548,
+       34.3946
+      ],
+      "widthKm": 7.0
+     }
+    ],
+    "sites": [
+     {
+      "at": [
+       132.4548,
+       34.3946
+      ],
+      "color": "#FF3B3B"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       132.445,
+       34.40271
+      ],
+      "text": "NOT A SECOND BOMB",
+      "color": "#B48CFF"
+     },
+     {
+      "at": [
+       132.445,
+       34.38649
+      ],
+      "text": "300 KT: SIZE ONLY",
+      "color": "#FFFFFF",
+      "t": 0.6
+     },
+     {
+      "at": [
+       0.0,
+       0.0
+      ],
+      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+      "color": "#FFFFFF"
+     }
+    ],
+    "rings": [
+     {
+      "km": 1.7,
+      "label": "HOMES COLLAPSE",
+      "color": "#FF3B3B",
+      "t": -3,
+      "angle": 62
+     }
+    ]
+   }
   },
   {
    "id": "c5-compare",
@@ -7998,7 +8243,15 @@
      "display": "4.5 KM",
      "color": "#FFD23F"
     }
-   ]
+   ],
+   "short": {
+    "type": "number",
+    "value": "4.5 KM",
+    "label": "300 kt: homes collapse. 15 kt: windows break",
+    "color": "#FFD23F",
+    "sub": null,
+    "source": "Scenario engine estimate"
+   }
   },
   {
    "id": "c5-back",
@@ -8380,7 +8633,18 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "rings": [
+     {
+      "km": 1.7,
+      "label": "HOMES COLLAPSE",
+      "color": "#FF3B3B",
+      "t": -2.0,
+      "angle": 180
+     }
+    ]
+   }
   },
   {
    "id": "c6-card",
@@ -8928,7 +9192,36 @@
      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       132.4548,
+       34.3946
+      ],
+      "text": "HIROSHIMA · SIM TARGET",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       132.44718,
+       34.3973
+      ],
+      "text": "HELP STOPS AT A LINE",
+      "color": "#F2B01E",
+      "t": 1.42
+     },
+     {
+      "at": [
+       0.0,
+       0.0
+      ],
+      "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+      "color": "#FFFFFF"
+     }
+    ]
+   }
   },
   {
    "id": "c6-500",
@@ -8940,7 +9233,12 @@
    "label": "Study: no rescuers this close for an hour or more",
    "color": "#F2B01E",
    "sub": "Estimate: City of Hiroshima study, 2007, 16 kilotons",
-   "source": "City of Hiroshima study, 2007, 16 kilotons"
+   "source": "City of Hiroshima study, 2007, 16 kilotons",
+   "short": {
+    "label": "No rescuers this close for 1 hour+",
+    "sub": "Estimate for a 16 kiloton burst",
+    "source": "City of Hiroshima study, 2007"
+   }
   },
   {
    "id": "c6-cityhosp",
@@ -9247,7 +9545,10 @@
    "label": "Severe burn ICU beds in Japan, one survey",
    "color": "#F2B01E",
    "sub": "One survey",
-   "source": "Peer-reviewed survey of burn facilities"
+   "source": "Peer-reviewed survey of burn facilities",
+   "short": {
+    "label": "Severe burn ICU beds in Japan"
+   }
   },
   {
    "id": "c6-fail",

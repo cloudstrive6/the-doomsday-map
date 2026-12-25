@@ -1,0 +1,497 @@
+{
+ "subtitles": [
+  {
+   "start": 0.017,
+   "end": 1.316,
+   "text": "Around the centre,"
+  },
+  {
+   "start": 1.566,
+   "end": 3.276,
+   "text": "help stops at a line."
+  },
+  {
+   "start": 3.517,
+   "end": 5.966,
+   "text": "The city's study judged that rescuers"
+  },
+  {
+   "start": 5.966,
+   "end": 7.126,
+   "text": "could not go within"
+  },
+  {
+   "start": 7.126,
+   "end": 8.966,
+   "text": "500 m for at least"
+  },
+  {
+   "start": 8.966,
+   "end": 9.876,
+   "text": "an hour."
+  },
+  {
+   "start": 10.515,
+   "end": 11.726,
+   "text": "The City Hospital is"
+  },
+  {
+   "start": 11.726,
+   "end": 13.276,
+   "text": "close to that line,"
+  },
+  {
+   "start": 13.485,
+   "end": 16.276,
+   "text": "inside the ring where homes collapse."
+  },
+  {
+   "start": 17.686,
+   "end": 18.846,
+   "text": "The injured need beds"
+  },
+  {
+   "start": 18.846,
+   "end": 20.516,
+   "text": "beyond the worst damage."
+  },
+  {
+   "start": 20.842,
+   "end": 22.586,
+   "text": "The University and Prefectural"
+  },
+  {
+   "start": 22.586,
+   "end": 24.711,
+   "text": "hospitals stand farther out,"
+  },
+  {
+   "start": 24.711,
+   "end": 26.236,
+   "text": "among broken windows."
+  },
+  {
+   "start": 26.592,
+   "end": 28.406,
+   "text": "One survey found only a few"
+  },
+  {
+   "start": 28.406,
+   "end": 30.926,
+   "text": "hundred intensive care beds for severe"
+  },
+  {
+   "start": 30.926,
+   "end": 32.739,
+   "text": "burns in all of Japan."
+  }
+ ],
+ "slug": "043-hiroshima-bomb-on-a-modern-city-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 32.739,
+ "shots": [
+  {
+   "id": "c6-line",
+   "type": "city",
+   "start": 0.0,
+   "end": 3.367,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 3.2
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 3.2
+    },
+    {
+     "t": 3.37,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.41
+    }
+   ],
+   "rings": [],
+   "clock": "T+01:05:00",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 0,
+   "sites": [
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "text": "HIROSHIMA · SIM TARGET",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      132.44718,
+      34.3973
+     ],
+     "text": "HELP STOPS AT A LINE",
+     "color": "#F2B01E",
+     "t": 1.42
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c6-500",
+   "type": "number",
+   "start": 3.367,
+   "end": 8.616,
+   "tag": "REAL DATA",
+   "value": "500 M",
+   "label": "No rescuers this close for 1 hour+",
+   "color": "#F2B01E",
+   "sub": "Estimate for a 16 kiloton burst",
+   "source": "City of Hiroshima study, 2007"
+  },
+  {
+   "id": "c6-cityhosp",
+   "type": "city",
+   "start": 8.616,
+   "end": 17.065,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.45589,
+     34.3955
+    ],
+    "widthKm": 2.72
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.45589,
+      34.3955
+     ],
+     "widthKm": 2.72
+    },
+    {
+     "t": 4.72,
+     "center": [
+      132.45663,
+      34.39666
+     ],
+     "widthKm": 2.35
+    },
+    {
+     "t": 8.45,
+     "center": [
+      132.45698,
+      34.3946
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    }
+   ],
+   "clock": "T+01:10:00",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 60,
+   "sites": [
+    {
+     "at": [
+      132.45881,
+      34.39756
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      132.45881,
+      34.39756
+     ],
+     "text": "CITY HOSPITAL: ~600 M",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      132.455,
+      34.39486
+     ],
+     "text": "WHERE HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 4.72
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c6-beds",
+   "type": "city",
+   "start": 17.065,
+   "end": 20.692,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 3.2
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 3.2
+    },
+    {
+     "t": 3.63,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 7.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    },
+    {
+     "km": 4.5,
+     "label": "WINDOWS BREAK",
+     "color": "#FFD23F",
+     "t": -2.0,
+     "angle": 250
+    }
+   ],
+   "clock": "T+03:00:00",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 60,
+   "labels": [
+    {
+     "at": [
+      132.42214,
+      34.40721
+     ],
+     "text": "BEDS NEEDED",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      132.42432,
+      34.38109
+     ],
+     "text": "BEYOND THE WORST DAMAGE",
+     "color": "#FFD23F",
+     "t": 1.63
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c6-far",
+   "type": "city",
+   "start": 20.692,
+   "end": 27.136,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.46569,
+     34.38559
+    ],
+    "widthKm": 8.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.46569,
+      34.38559
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 6.44,
+     "center": [
+      132.4744,
+      34.37478
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    },
+    {
+     "km": 4.5,
+     "label": "WINDOWS BREAK",
+     "color": "#FFD23F",
+     "t": -2.0,
+     "angle": 250
+    }
+   ],
+   "clock": "T+06:00:00",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 60,
+   "sites": [
+    {
+     "at": [
+      132.47912,
+      34.3798
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      132.46673,
+      34.36696
+     ],
+     "color": "#FFFFFF"
+    }
+   ],
+   "source": "OpenStreetMap; scenario engine",
+   "labels": [
+    {
+     "at": [
+      132.47912,
+      34.3798
+     ],
+     "text": "UNIVERSITY HOSPITAL",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      132.46673,
+      34.36696
+     ],
+     "text": "PREFECTURAL HOSPITAL",
+     "color": "#FFFFFF",
+     "t": 0.8
+    },
+    {
+     "at": [
+      132.43408,
+      34.36696
+     ],
+     "text": "AMONG BROKEN WINDOWS",
+     "color": "#FFD23F",
+     "t": 4.12
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c6-burnbeds",
+   "type": "number",
+   "start": 27.136,
+   "end": 32.739,
+   "tag": "REAL DATA",
+   "value": "FEW HUNDRED",
+   "label": "Severe burn ICU beds in Japan",
+   "color": "#F2B01E",
+   "sub": "One survey",
+   "source": "Peer-reviewed survey of burn facilities"
+  }
+ ],
+ "shortTitle": [
+  "HIROSHIMA NUKE",
+  "WHEN CAN HELP COME?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}

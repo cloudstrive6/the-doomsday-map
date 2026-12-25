@@ -1,0 +1,538 @@
+{
+ "subtitles": [
+  {
+   "start": 0.527,
+   "end": 1.37,
+   "text": "By our count of"
+  },
+  {
+   "start": 1.37,
+   "end": 2.72,
+   "text": "the official list,"
+  },
+  {
+   "start": 2.89,
+   "end": 3.97,
+   "text": "Hiroshima has a few"
+  },
+  {
+   "start": 3.97,
+   "end": 6.46,
+   "text": "hundred designated temporary shelters,"
+  },
+  {
+   "start": 6.79,
+   "end": 7.83,
+   "text": "and only a couple of"
+  },
+  {
+   "start": 7.83,
+   "end": 10.66,
+   "text": "dozen with usable underground floors."
+  },
+  {
+   "start": 11.333,
+   "end": 12.51,
+   "text": "They are meant for brief"
+  },
+  {
+   "start": 12.51,
+   "end": 14.76,
+   "text": "protection from a missile's blast."
+  },
+  {
+   "start": 15.04,
+   "end": 16.94,
+   "text": "They are not nuclear bunkers."
+  },
+  {
+   "start": 17.716,
+   "end": 19.325,
+   "text": "For a nuclear blast,"
+  },
+  {
+   "start": 19.325,
+   "end": 21.26,
+   "text": "Japan's manual adds:"
+  },
+  {
+   "start": 21.458,
+   "end": 23.21,
+   "text": "do not look at the flash,"
+  },
+  {
+   "start": 23.21,
+   "end": 24.68,
+   "text": "get behind cover,"
+  },
+  {
+   "start": 24.836,
+   "end": 26.6,
+   "text": "and protect your head and skin."
+  },
+  {
+   "start": 27.244,
+   "end": 28.51,
+   "text": "A person in a windowless"
+  },
+  {
+   "start": 28.51,
+   "end": 29.93,
+   "text": "room is far better placed"
+  },
+  {
+   "start": 29.93,
+   "end": 31.54,
+   "text": "than one on the pavement."
+  }
+ ],
+ "slug": "043-hiroshima-bomb-on-a-modern-city-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 31.85,
+ "shots": [
+  {
+   "id": "c4-count",
+   "type": "city",
+   "start": 0.0,
+   "end": 2.44,
+   "tag": "REAL DATA",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 4.0
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 2.44,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [],
+   "source": "Japan civil protection list",
+   "sites": [
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      132.45511,
+      34.39609
+     ],
+     "color": "#3DD6C6"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      132.44174,
+      34.40271
+     ],
+     "text": "WHERE ARE THE SHELTERS?",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "text": "HIROSHIMA · SIM TARGET",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      132.45511,
+      34.39609
+     ],
+     "text": "SHAREO UNDERGROUND MALL",
+     "color": "#3DD6C6"
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c4-few",
+   "type": "number",
+   "start": 2.44,
+   "end": 6.64,
+   "tag": "REAL DATA",
+   "value": "FEW HUNDRED",
+   "label": "Temporary shelters, by our count",
+   "color": "#3DD6C6",
+   "sub": "Our count of the official list",
+   "source": "Japan civil protection list"
+  },
+  {
+   "id": "c4-dozens",
+   "type": "city",
+   "start": 6.64,
+   "end": 11.183,
+   "tag": "REAL DATA",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 2.66
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.66
+    },
+    {
+     "t": 4.54,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 4.8
+    }
+   ],
+   "rings": [],
+   "sites": [
+    {
+     "at": [
+      132.45511,
+      34.39609
+     ],
+     "color": "#3DD6C6"
+    },
+    {
+     "at": [
+      132.47558,
+      34.39783
+     ],
+     "color": "#3DD6C6",
+     "t": 1.0
+    }
+   ],
+   "source": "Japan civil protection list",
+   "labels": [
+    {
+     "at": [
+      132.45511,
+      34.39609
+     ],
+     "text": "SHAREO",
+     "color": "#3DD6C6"
+    },
+    {
+     "at": [
+      132.47558,
+      34.39783
+     ],
+     "text": "MAIN STATION",
+     "color": "#3DD6C6",
+     "t": 1.0
+    },
+    {
+     "at": [
+      132.43303,
+      34.40181
+     ],
+     "text": "ONLY ABOUT TWO DOZEN",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      132.4352,
+      34.38649
+     ],
+     "text": "HAVE USABLE UNDERGROUND",
+     "color": "#3DD6C6",
+     "t": 2.14
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c4-bunkers",
+   "type": "city",
+   "start": 11.183,
+   "end": 17.344,
+   "tag": "REAL DATA",
+   "text": "NOT NUCLEAR BUNKERS",
+   "line": "Brief protection from a missile's blast",
+   "color": "#F2B01E",
+   "source": "Japan Cabinet Secretariat",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 2.72
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.72
+    },
+    {
+     "t": 6.16,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 4.0
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      132.44827,
+      34.40001
+     ],
+     "text": "NOT NUCLEAR BUNKERS",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      132.44827,
+      34.38919
+     ],
+     "text": "BRIEF BLAST COVER ONLY",
+     "color": "#FFFFFF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": []
+  },
+  {
+   "id": "c4-manual",
+   "type": "city",
+   "start": 17.344,
+   "end": 27.094,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 2.66
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.66
+    },
+    {
+     "t": 5.72,
+     "center": [
+      132.45698,
+      34.3946
+     ],
+     "widthKm": 2.35
+    },
+    {
+     "t": 9.75,
+     "center": [
+      132.45807,
+      34.3946
+     ],
+     "widthKm": 2.18
+    }
+   ],
+   "rings": [],
+   "clock": "08:12:30",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 1,
+   "source": "Civil protection manual; OpenStreetMap",
+   "labels": [
+    {
+     "at": [
+      132.45099,
+      34.3973
+     ],
+     "text": "DON'T LOOK AT THE FLASH",
+     "color": "#FFD23F",
+     "t": 4.02
+    },
+    {
+     "at": [
+      132.45153,
+      34.3946
+     ],
+     "text": "GET BEHIND COVER",
+     "color": "#FFFFFF",
+     "t": 5.72
+    },
+    {
+     "at": [
+      132.45208,
+      34.39226
+     ],
+     "text": "PROTECT HEAD AND SKIN",
+     "color": "#FFFFFF",
+     "t": 7.44
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c4-room",
+   "type": "city",
+   "start": 27.094,
+   "end": 31.85,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.45807,
+     34.3946
+    ],
+    "widthKm": 2.18
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      132.45807,
+      34.3946
+     ],
+     "widthKm": 2.18
+    },
+    {
+     "t": 5.02,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.62
+    }
+   ],
+   "rings": [],
+   "clock": "08:12:40",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 1,
+   "source": "Civil protection manual; OpenStreetMap",
+   "labels": [
+    {
+     "at": [
+      132.44881,
+      34.39775
+     ],
+     "text": "WINDOWLESS ROOM: BETTER",
+     "color": "#3DD6C6",
+     "t": 0.79
+    },
+    {
+     "at": [
+      132.44936,
+      34.3919
+     ],
+     "text": "THAN ON THE PAVEMENT",
+     "color": "#FFFFFF",
+     "t": 2.93
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "HIROSHIMA NUKE",
+  "WHERE DO YOU HIDE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}

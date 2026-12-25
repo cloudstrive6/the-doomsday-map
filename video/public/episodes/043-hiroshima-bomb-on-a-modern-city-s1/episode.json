@@ -1,0 +1,996 @@
+{
+ "subtitles": [
+  {
+   "start": 0.534,
+   "end": 2.567,
+   "text": "Are today's weapons not larger?"
+  },
+  {
+   "start": 3.289,
+   "end": 5.057,
+   "text": "Some missile warheads now carry"
+  },
+  {
+   "start": 5.057,
+   "end": 7.134,
+   "text": "about 300 kilotons,"
+  },
+  {
+   "start": 7.134,
+   "end": 8.487,
+   "text": "by published estimates."
+  },
+  {
+   "start": 8.722,
+   "end": 9.557,
+   "text": "This is a comparison"
+  },
+  {
+   "start": 9.557,
+   "end": 10.807,
+   "text": "of size only,"
+  },
+  {
+   "start": 10.807,
+   "end": 12.147,
+   "text": "not a second bomb."
+  },
+  {
+   "start": 12.712,
+   "end": 14.372,
+   "text": "At 20 times the yield,"
+  },
+  {
+   "start": 14.372,
+   "end": 16.347,
+   "text": "the ring where most homes collapse"
+  },
+  {
+   "start": 16.604,
+   "end": 17.957,
+   "text": "reaches about as far as the"
+  },
+  {
+   "start": 17.957,
+   "end": 20.767,
+   "text": "fifteen-kiloton bomb breaks windows."
+  },
+  {
+   "start": 21.427,
+   "end": 22.817,
+   "text": "Distance grows much more"
+  },
+  {
+   "start": 22.817,
+   "end": 24.387,
+   "text": "slowly than power."
+  },
+  {
+   "start": 24.757,
+   "end": 26.787,
+   "text": "Back to 15 kilotons."
+  },
+  {
+   "start": 27.401,
+   "end": 28.357,
+   "text": "On our map,"
+  },
+  {
+   "start": 28.357,
+   "end": 30.257,
+   "text": "the rebuilt city does not change"
+  },
+  {
+   "start": 30.257,
+   "end": 32.227,
+   "text": "the size of a single ring."
+  },
+  {
+   "start": 32.573,
+   "end": 35.159,
+   "text": "It changes what stands inside them,"
+  },
+  {
+   "start": 35.159,
+   "end": 36.337,
+   "text": "and how many people may"
+  },
+  {
+   "start": 36.337,
+   "end": 37.727,
+   "text": "be there by day."
+  }
+ ],
+ "slug": "043-hiroshima-bomb-on-a-modern-city-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 37.787,
+ "shots": [
+  {
+   "id": "c5-larger",
+   "type": "city",
+   "start": 0.0,
+   "end": 8.572,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 3.2
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 3.2
+    },
+    {
+     "t": 3.14,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 8.57,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 13.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.18,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -2.0,
+     "angle": 300
+    },
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    }
+   ],
+   "clock": "T+01:45",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      132.40255,
+      34.41892
+     ],
+     "text": "ARE BOMBS BIGGER NOW?",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      132.40037,
+      34.36937
+     ],
+     "text": "SOME CARRY ~300 KT",
+     "color": "#B48CFF",
+     "t": 5.17
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ],
+   "source": "Published estimates; yields are classified",
+   "outlines": [
+    {
+     "color": "#FFFFFF",
+     "points": [
+      [
+       132.45676,
+       34.3946
+      ],
+      [
+       132.45674,
+       34.39481
+      ],
+      [
+       132.45669,
+       34.39502
+      ],
+      [
+       132.45661,
+       34.39522
+      ],
+      [
+       132.4565,
+       34.39541
+      ],
+      [
+       132.45635,
+       34.39559
+      ],
+      [
+       132.45619,
+       34.39575
+      ],
+      [
+       132.45599,
+       34.39589
+      ],
+      [
+       132.45578,
+       34.396
+      ],
+      [
+       132.45555,
+       34.3961
+      ],
+      [
+       132.45531,
+       34.39617
+      ],
+      [
+       132.45506,
+       34.39621
+      ],
+      [
+       132.4548,
+       34.39622
+      ],
+      [
+       132.45454,
+       34.39621
+      ],
+      [
+       132.45429,
+       34.39617
+      ],
+      [
+       132.45405,
+       34.3961
+      ],
+      [
+       132.45382,
+       34.396
+      ],
+      [
+       132.45361,
+       34.39589
+      ],
+      [
+       132.45341,
+       34.39575
+      ],
+      [
+       132.45325,
+       34.39559
+      ],
+      [
+       132.4531,
+       34.39541
+      ],
+      [
+       132.45299,
+       34.39522
+      ],
+      [
+       132.45291,
+       34.39502
+      ],
+      [
+       132.45286,
+       34.39481
+      ],
+      [
+       132.45284,
+       34.3946
+      ],
+      [
+       132.45286,
+       34.39439
+      ],
+      [
+       132.45291,
+       34.39418
+      ],
+      [
+       132.45299,
+       34.39398
+      ],
+      [
+       132.4531,
+       34.39379
+      ],
+      [
+       132.45325,
+       34.39361
+      ],
+      [
+       132.45341,
+       34.39345
+      ],
+      [
+       132.45361,
+       34.39331
+      ],
+      [
+       132.45382,
+       34.3932
+      ],
+      [
+       132.45405,
+       34.3931
+      ],
+      [
+       132.45429,
+       34.39303
+      ],
+      [
+       132.45454,
+       34.39299
+      ],
+      [
+       132.4548,
+       34.39298
+      ],
+      [
+       132.45506,
+       34.39299
+      ],
+      [
+       132.45531,
+       34.39303
+      ],
+      [
+       132.45555,
+       34.3931
+      ],
+      [
+       132.45578,
+       34.3932
+      ],
+      [
+       132.45599,
+       34.39331
+      ],
+      [
+       132.45619,
+       34.39345
+      ],
+      [
+       132.45635,
+       34.39361
+      ],
+      [
+       132.4565,
+       34.39379
+      ],
+      [
+       132.45661,
+       34.39398
+      ],
+      [
+       132.45669,
+       34.39418
+      ],
+      [
+       132.45674,
+       34.39439
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-size",
+   "type": "city",
+   "start": 8.572,
+   "end": 12.696,
+   "tag": "SIMULATION",
+   "text": "NOT A SECOND BOMB",
+   "line": "Size comparison: 300 kt, rings only",
+   "color": "#B48CFF",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 4.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 4.0
+    },
+    {
+     "t": 4.12,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 5.6
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      132.4548,
+      34.3946
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      132.445,
+      34.40271
+     ],
+     "text": "NOT A SECOND BOMB",
+     "color": "#B48CFF"
+    },
+    {
+     "at": [
+      132.445,
+      34.38649
+     ],
+     "text": "300 KT: SIZE ONLY",
+     "color": "#FFFFFF",
+     "t": 0.6
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -3,
+     "angle": 62
+    }
+   ]
+  },
+  {
+   "id": "c5-compare",
+   "type": "city",
+   "start": 12.696,
+   "end": 21.277,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 11.2
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 3.76,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 19.2
+    },
+    {
+     "t": 8.58,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 18.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 4.5,
+     "label": "SAME EDGE: 15 KT WINDOWS",
+     "color": "#FFD23F",
+     "angle": 245,
+     "t": 0.5
+    },
+    {
+     "km": 4.5,
+     "label": "300 KT: HOMES COLLAPSE",
+     "color": "#B48CFF",
+     "angle": 40,
+     "t": 2.0
+    },
+    {
+     "km": 1.7,
+     "label": "15 KT: HOMES",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 118
+    }
+   ],
+   "caption": "SIZE COMPARISON, 300 kt",
+   "source": "Scenario engine estimate",
+   "labels": [
+    {
+     "at": [
+      132.38404,
+      34.42343
+     ],
+     "text": "20 TIMES THE YIELD",
+     "color": "#B48CFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c5-bars",
+   "type": "number",
+   "start": 21.277,
+   "end": 24.664,
+   "tag": "SIMULATION",
+   "title": "Rings only: 20x the yield, not 20x as far",
+   "bars": [
+    {
+     "label": "15 kt: most homes collapse",
+     "value": 1.67,
+     "display": "1.7 KM",
+     "color": "#FF3B3B"
+    },
+    {
+     "label": "300 kt: most homes collapse",
+     "value": 4.533,
+     "display": "4.5 KM",
+     "color": "#B48CFF"
+    },
+    {
+     "label": "15 kt: windows break",
+     "value": 4.52,
+     "display": "4.5 KM",
+     "color": "#FFD23F"
+    }
+   ],
+   "value": "4.5 KM",
+   "label": "300 kt: homes collapse. 15 kt: windows break",
+   "color": "#FFD23F",
+   "source": "Scenario engine estimate"
+  },
+  {
+   "id": "c5-back",
+   "type": "city",
+   "start": 24.664,
+   "end": 32.423,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.4548,
+     34.3946
+    ],
+    "widthKm": 20.8
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 7.76,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 16.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.18,
+     "label": "FIREBALL",
+     "color": "#FFFFFF",
+     "t": -2.0,
+     "angle": 300
+    },
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 62
+    },
+    {
+     "km": 1.9,
+     "label": "BURNS",
+     "color": "#FF7A1A",
+     "t": -2.0,
+     "angle": 118
+    },
+    {
+     "km": 4.5,
+     "label": "WINDOWS BREAK",
+     "color": "#FFD23F",
+     "t": -2.0,
+     "angle": 245
+    }
+   ],
+   "clock": "T+02:00",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      132.41125,
+      34.41172
+     ],
+     "text": "BACK TO 15 KILOTONS",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      132.41343,
+      34.37748
+     ],
+     "text": "EVERY RING THE SAME SIZE",
+     "color": "#FFFFFF",
+     "t": 4.76
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ],
+   "outlines": [
+    {
+     "color": "#FFFFFF",
+     "points": [
+      [
+       132.45676,
+       34.3946
+      ],
+      [
+       132.45674,
+       34.39481
+      ],
+      [
+       132.45669,
+       34.39502
+      ],
+      [
+       132.45661,
+       34.39522
+      ],
+      [
+       132.4565,
+       34.39541
+      ],
+      [
+       132.45635,
+       34.39559
+      ],
+      [
+       132.45619,
+       34.39575
+      ],
+      [
+       132.45599,
+       34.39589
+      ],
+      [
+       132.45578,
+       34.396
+      ],
+      [
+       132.45555,
+       34.3961
+      ],
+      [
+       132.45531,
+       34.39617
+      ],
+      [
+       132.45506,
+       34.39621
+      ],
+      [
+       132.4548,
+       34.39622
+      ],
+      [
+       132.45454,
+       34.39621
+      ],
+      [
+       132.45429,
+       34.39617
+      ],
+      [
+       132.45405,
+       34.3961
+      ],
+      [
+       132.45382,
+       34.396
+      ],
+      [
+       132.45361,
+       34.39589
+      ],
+      [
+       132.45341,
+       34.39575
+      ],
+      [
+       132.45325,
+       34.39559
+      ],
+      [
+       132.4531,
+       34.39541
+      ],
+      [
+       132.45299,
+       34.39522
+      ],
+      [
+       132.45291,
+       34.39502
+      ],
+      [
+       132.45286,
+       34.39481
+      ],
+      [
+       132.45284,
+       34.3946
+      ],
+      [
+       132.45286,
+       34.39439
+      ],
+      [
+       132.45291,
+       34.39418
+      ],
+      [
+       132.45299,
+       34.39398
+      ],
+      [
+       132.4531,
+       34.39379
+      ],
+      [
+       132.45325,
+       34.39361
+      ],
+      [
+       132.45341,
+       34.39345
+      ],
+      [
+       132.45361,
+       34.39331
+      ],
+      [
+       132.45382,
+       34.3932
+      ],
+      [
+       132.45405,
+       34.3931
+      ],
+      [
+       132.45429,
+       34.39303
+      ],
+      [
+       132.45454,
+       34.39299
+      ],
+      [
+       132.4548,
+       34.39298
+      ],
+      [
+       132.45506,
+       34.39299
+      ],
+      [
+       132.45531,
+       34.39303
+      ],
+      [
+       132.45555,
+       34.3931
+      ],
+      [
+       132.45578,
+       34.3932
+      ],
+      [
+       132.45599,
+       34.39331
+      ],
+      [
+       132.45619,
+       34.39345
+      ],
+      [
+       132.45635,
+       34.39361
+      ],
+      [
+       132.4565,
+       34.39379
+      ],
+      [
+       132.45661,
+       34.39398
+      ],
+      [
+       132.45669,
+       34.39418
+      ],
+      [
+       132.45674,
+       34.39439
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-stands",
+   "type": "city",
+   "start": 32.423,
+   "end": 37.787,
+   "tag": "SIMULATION",
+   "city": "hiroshima",
+   "gz": [
+    132.4548,
+    34.3946
+   ],
+   "view": {
+    "center": [
+     132.45698,
+     34.3946
+    ],
+    "widthKm": 2.72
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      132.45698,
+      34.3946
+     ],
+     "widthKm": 2.72
+    },
+    {
+     "t": 2.68,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.41
+    },
+    {
+     "t": 5.66,
+     "center": [
+      132.4548,
+      34.3946
+     ],
+     "widthKm": 2.66
+    }
+   ],
+   "rings": [
+    {
+     "km": 1.7,
+     "label": "HOMES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": -2.0,
+     "angle": 180
+    }
+   ],
+   "clock": "T+02:08",
+   "clockLabel": "HIROSHIMA (SIM)",
+   "clockRate": 1,
+   "labels": [
+    {
+     "at": [
+      132.44718,
+      34.39775
+     ],
+     "text": "WHAT STANDS INSIDE",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      132.44827,
+      34.39145
+     ],
+     "text": "MORE PEOPLE BY DAY?",
+     "color": "#FFD23F",
+     "t": 3.12
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Hiroshima Naka Ward Nishi Ward Minami Ward Higashi Ward",
+     "color": "#FFFFFF"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "15 KILOTON NUKE",
+  "VS MODERN HIROSHIMA"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}
