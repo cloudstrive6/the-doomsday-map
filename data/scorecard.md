@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 51 (target 50 by 2026-12-10)
+Subscribers: 53 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -105,6 +105,8 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 041 | S_PQETf_pVk | 28 | due 2027-01-26 | - | - | - | - | - | - |
 | 042 | JLjSAjrISic | 7 | due 2027-01-06 | - | - | - | - | - | - |
 | 042 | JLjSAjrISic | 28 | due 2027-01-27 | - | - | - | - | - | - |
+| 043 | OHxbAD7grlA | 7 | due 2027-01-07 | - | - | - | - | - | - |
+| 043 | OHxbAD7grlA | 28 | due 2027-01-28 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -292,7 +294,7 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 032 | 6ioSnYdM4v4 | 28 | due 2027-01-15 | - | - | - |
 | 033 | RzQQPS8RmeY | 7 | measured | 391 | 66% | 25 |
 | 033 | RzQQPS8RmeY | 28 | due 2027-01-15 | - | - | - |
-| 033 | uG9qFqmX1Pk | 7 | measured | 961 | 62% | 20 |
+| 033 | uG9qFqmX1Pk | 7 | measured | 963 | 62% | 20 |
 | 033 | uG9qFqmX1Pk | 28 | due 2027-01-15 | - | - | - |
 | 033 | f9avMKXD3uc | 7 | due 2026-12-26 | - | - | - |
 | 033 | f9avMKXD3uc | 28 | due 2027-01-16 | - | - | - |
@@ -350,3 +352,9 @@ Subscribers: 51 (target 50 by 2026-12-10)
 | 042 | BlD7zWo8Yoo | 28 | due 2027-01-27 | - | - | - |
 | 042 | 7U7_8iwKOHU | 7 | due 2027-01-07 | - | - | - |
 | 042 | 7U7_8iwKOHU | 28 | due 2027-01-28 | - | - | - |
+| 043 | afbOGdums9o | 7 | due 2027-01-07 | - | - | - |
+| 043 | afbOGdums9o | 28 | due 2027-01-28 | - | - | - |
+| 043 | la1Kk2xfAp0 | 7 | due 2027-01-07 | - | - | - |
+| 043 | la1Kk2xfAp0 | 28 | due 2027-01-28 | - | - | - |
+| 043 | UxGlnO57IIM | 7 | due 2027-01-08 | - | - | - |
+| 043 | UxGlnO57IIM | 28 | due 2027-01-29 | - | - | - |

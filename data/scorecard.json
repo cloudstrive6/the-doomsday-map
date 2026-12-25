@@ -1,7 +1,7 @@
 {
   "built": "2026-12-25",
   "latest_snapshot": "2026-12-25",
-  "subscribers": 51,
+  "subscribers": 53,
   "subs_target": [
     50,
     "2026-12-10"
@@ -4341,10 +4341,10 @@
       "due": "2026-12-25",
       "snapshot": "2026-12-25",
       "status": "measured",
-      "views": 961,
-      "avp": 61.63000000000001,
+      "views": 963,
+      "avp": 61.71,
       "avd": 20,
-      "hold": 1.174,
+      "hold": 1.175,
       "subs": 0,
       "ctr": 0.0135,
       "impressions": 74
@@ -5246,6 +5246,102 @@
       "publish_at": "2026-12-31T00:00:00Z",
       "horizon": 28,
       "due": "2027-01-28",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "long",
+      "id": "OHxbAD7grlA",
+      "title": "What If a Nuke Hit Hiroshima Today? 1945 vs Now",
+      "publish_at": "2026-12-31T00:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "long",
+      "id": "OHxbAD7grlA",
+      "title": "What If a Nuke Hit Hiroshima Today? 1945 vs Now",
+      "publish_at": "2026-12-31T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-28",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "afbOGdums9o",
+      "title": "Hiroshima Nuke Today: Does Concrete Change It? #shorts",
+      "publish_at": "2026-12-31T14:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "afbOGdums9o",
+      "title": "Hiroshima Nuke Today: Does Concrete Change It? #shorts",
+      "publish_at": "2026-12-31T14:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-28",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "la1Kk2xfAp0",
+      "title": "Hiroshima Nuke Simulation: Where Would You Hide? #shorts",
+      "publish_at": "2026-12-31T19:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-07",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "la1Kk2xfAp0",
+      "title": "Hiroshima Nuke Simulation: Where Would You Hide? #shorts",
+      "publish_at": "2026-12-31T19:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-28",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "UxGlnO57IIM",
+      "title": "Hiroshima Nuke Simulation: How Long Until Rescue? #shorts",
+      "publish_at": "2027-01-01T00:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-08",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "043-hiroshima-bomb-on-a-modern-city",
+      "num": 43,
+      "kind": "short",
+      "id": "UxGlnO57IIM",
+      "title": "Hiroshima Nuke Simulation: How Long Until Rescue? #shorts",
+      "publish_at": "2027-01-01T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-29",
       "snapshot": null,
       "status": "pending"
     }
