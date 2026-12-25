@@ -1,0 +1,12 @@
+# Brief 044: The launch order, the first six minutes
+
+Written 2026-12-25 by the showrunner.
+
+- **Topic:** what happens between a US president's decision to use a nuclear weapon and a silo door opening: the authority, the chain (the advisers, the football, the codes, the war room message, the launch crews), who can say no and where the law and the checks really sit. Then a simulation of one order that nobody stops. Lane: nuclear war and weapons.
+- **Angle:** real data and real history first (sole authority; the published timeline from order to launch; 1983 Petrov and one other short, well-sourced incident such as 1974 or 2018, two paragraphs at most, not six), then the clock runs on a simulated order. The question: can anyone stop it? Answered out loud later, honestly (what officers may refuse, what cannot be recalled once a missile is in flight).
+- **Simulation premise (scenario-designer refines, every choice labelled):** an undated, invented crisis in which a president orders a limited strike on a North Korean missile base with one or a very few Minuteman III from the Great Plains silo fields (real published warhead yield). The great-circle route and who else would see it (Russia, China) is a key map moment, if research supports the overflight point with two sources. No named president or other living person. No death toll. Ends on the simulated day after: what Russia and China see and may do, what cannot be recalled, the fallout from the engine, and what stops working. Do not set it on a real date. Frame as a hypothetical, never as news.
+- **Why now:** idea 11 in data/ideas.md and the next episode named on 043's end slate. Our best Short is Washington at minute 17; the clock format holds. No new experiment (growth memo 2026-12-20, D3).
+- **Hook moment:** inside 8 s, under the banner, the simulated flash on the target. Sentence one: the warhead detonating over a missile base in North Korea about half an hour after one order (use the engine's flight time), with a clock time. Question opened: who could have stopped it in the first six minutes?
+- **Thumbnail number:** the minutes from order to launch (about five, only if research supports it with two sources; otherwise six), with "no veto" or similar stake.
+- **Length of history:** real data and history before the trigger under about 160 s, trigger by 3:30.
+- **Next episode for the end slate:** nuclear winter and the famine years, what published soot and crop studies say follows one regional exchange (idea 12; no date or schedule promise).
