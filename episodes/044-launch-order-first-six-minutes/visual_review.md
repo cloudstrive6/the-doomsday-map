@@ -1,4 +1,4 @@
-FAIL
+PASS
 
 Visual screen, round 2, 2026-12-25. 215 fresh stills (frame 0, then early and late in all 107 shots). Frame names are at 60 fps. `validate.txt`: "ok", 0 `retention:` lines, 0 `pace:` lines. Shorts and thumbnails do not exist yet and were not reviewed. Two label placements remain, both one-line fixes in `shotlist.py`.
 
@@ -46,3 +46,15 @@ Checked `c3-target` (f14040, f14328) and `c5-villages` (f29130, f29460). `valida
 1. **f14040 and f14328 `c3-target`**: the "CHINA" label is not in China. In f14040 the whole plate sits inside North Korea's purple fill, below the orange border, so it reads as "North Korea is China". In f14328 the border runs through the plate. Fix (shotlist.py line 454): change `off(GZ, -90, 78)` to about `off(GZ, -100, 125)`, which should put it north of the border at the start and clamp it to the top of the frame, over the Chinese bulge, at the end (estimated, not rendered). Re-render f14040, f14180 and f14328 to confirm the plate is on the orange-filled side throughout.
 
 The stage was not advanced to `visual_approved`.
+
+## Verification of the round 3 fix, 2026-12-26: PASS
+
+Fresh stills of `c3-target` (233.752 to 239.337 s): f14026, f14058, f14112, f14190, f14286, f14358.
+
+1. **CHINA plate: fixed.** In all six frames the word reads inside the orange-bordered Chinese bulge, no longer in North Korea. f14286 and f14358 show the whole plate clear of the border. It is not clipped and does not collide with another label, the SIMULATION tag or the scale bar.
+2. **Minor, not blocking:** in f14026 to f14190 (about the first 3 s) the lower-left corner and accent bar of the plate cross the border line, so round 3's "orange side throughout" is met by the word but not by every pixel of the plate. Optional polish (shotlist.py line 454): `off(GZ, -100, 125)` to about `off(GZ, -100, 140)` (estimated, not rendered).
+3. **Minor, not blocking:** in f14358 the "MOUNTAIN VALLEY" plate lies across the east coastline, partly over the sea, well below the SANGNAM-NI dot. Optional polish (line 453): `off(GZ, 0, -80)` to about `off(GZ, -15, -50)` (estimated, not rendered).
+4. `build/validate.txt`: "ok", no `retention:` lines.
+5. End slate: last narrated word ends at 650.60 s, the video ends at 660.60 s (10.0 s); the slate starts at 644.03 s and the music runs to 660.6 s.
+
+Scope: only `c3-target`, `validate.txt` and the end timing were checked. Shorts and thumbnails do not exist yet and were not reviewed.

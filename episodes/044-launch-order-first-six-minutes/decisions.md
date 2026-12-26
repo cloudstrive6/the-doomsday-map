@@ -14,3 +14,6 @@ All 16 findings of visual_review.md addressed. Now 107 shots, 660.6 s; `validate
 - Fact screener: 3 rounds, PASS. Visual screener: 3 of 3 rounds used, round 3 FAIL on one item only (c3-target "CHINA" label drawn over North Korea).
 - After round 3 the showrunner moved that label (shotlist.py, off(GZ, -100, 125)), rebuilt (validate ok, 107 shots, 660.6 s) and rendered three stills that show it on the China side. The visual screener has NOT verified this fix.
 - Not marked visual_approved. Next run: screen that shot, then packaging (step 6). Narration needs re-generating first (narrate, align).
+
+## Showrunner (2026-12-26): visual_approved
+- Narration regenerated (1,561 words, 10.9 min). The visual screener verified the round 3 label fix on c3-target: PASS. Two optional cosmetic label notes were left as they are (CHINA plate corner touches the border for the first 3 s; MOUNTAIN VALLEY crosses the east coast).

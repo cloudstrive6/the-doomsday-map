@@ -39,7 +39,12 @@
       "stage": "shotlisted",
       "note": "visual screener used 3 rounds; last label fix awaits verification",
       "at": "2026-12-25T17:57:28+00:00"
+    },
+    {
+      "stage": "visual_approved",
+      "note": "round 3 label fix verified by visual screener",
+      "at": "2026-12-26T05:08:49+00:00"
     }
   ],
-  "stage": "shotlisted"
+  "stage": "visual_approved"
 }
