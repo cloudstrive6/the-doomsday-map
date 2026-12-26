@@ -750,6 +750,24 @@ for s in shots:
         s["clockRate"] = round((v1 - v0) / (s["end"] - s["start"]), 3)
 
 # ------------------------------------------------------------------ audio, banner, episode
+# ================================================================== vertical Shorts only (16:9 ignores `short`)
+BY_ID = {s["id"]: s for s in shots}
+for sid in ("c4-keys", "c4-refuse"):   # the radar panel runs through the clock at 9:16
+    BY_ID[sid]["short"] = {"clock": None, "clockLabel": None}
+# Lewistown sits on the launch centre square at 9:16 and MONTANA hits TWO OFFICERS
+BY_ID["c4-lcc"]["short"] = {
+    "cities": [dict(c, t=-2, color=YELLOW, label="LAUNCH CENTRE (SIM)") if c.get("label") == "LAUNCH CONTROL CENTRE (SIM)" else c
+               for c in BY_ID["c4-lcc"]["cities"] if c.get("label") != "LEWISTOWN"],
+    "labels": [l for l in BY_ID["c4-lcc"]["labels"] if l.get("text") != "MONTANA"]}
+BY_ID["c4-vote"]["short"] = {"cities": [c for c in BY_ID["c4-vote"]["cities"] if c.get("label") not in ("LEWISTOWN", "FORT BENTON")]}
+# the ring in Siberia reads as a target in Russia
+BY_ID["c4-message"]["short"] = {"markers": [m for m in BY_ID["c4-message"]["markers"] if m.get("label") != "ONE WARHEAD, ONE TARGET"]}
+# the Pyongyang plate stacks up into China; name the country on the target instead
+BY_ID["c4-arrive"]["short"] = {"markers": [dict(m, label="TARGET: NORTH KOREA") if m.get("label") == "THE VALLEY" else m
+                                          for m in BY_ID["c4-arrive"]["markers"] if m.get("label") != "PYONGYANG"]}
+# the capital dots collide with the labels at 9:16
+BY_ID["c2-petrov"]["short"] = {"cities": [c for c in BY_ID["c2-petrov"]["cities"] if c.get("label") in ("WARNING CENTRE", "MOSCOW")]}
+
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 b0 = round(min(FL + 0.05 - 0.3, W("p01", "simulation") - 0.3), 2)
 episode = {"slug": EP.name, "fps": 60, "width": 1920, "height": 1080, "durationSeconds": END,

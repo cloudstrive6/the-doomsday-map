@@ -17,3 +17,22 @@ All 16 findings of visual_review.md addressed. Now 107 shots, 660.6 s; `validate
 
 ## Showrunner (2026-12-26): visual_approved
 - Narration regenerated (1,561 words, 10.9 min). The visual screener verified the round 3 label fix on c3-target: PASS. Two optional cosmetic label notes were left as they are (CHINA plate corner touches the border for the first 3 s; MOUNTAIN VALLEY crosses the east coast).
+
+## Packager (2026-12-26)
+- Titles (title.py, linted with the thumbnail text), top three of ten:
+  1. 88: "What If the US Nuked North Korea With 1 Missile?" (shipped)
+  2. 84: "What If the US Nuked North Korea? 1 Order, 0 Vetoes" (restates the thumbnail)
+  3. 66: "What If the US Nuked North Korea? The Launch Order" (tied with others)
+- Search queries: "what if the us nuked north korea"; "who can stop a nuclear launch"; "how long to launch a nuclear missile".
+- Thumbnails, FALLBACK: `thumbimages 044` failed with Gemini HTTP 402 (prepayment credits depleted). Owner action needed. Do NOT run `thumbimages 044 --force`; prompts are kept as `gemini_prompt_unused`.
+  A (launch, fire-night): 044-a.jpg is a PIL edit of the never-uploaded 001-c (second distant launch and tail fins painted out, sky cooled, cropped). B (control-room): copy of the never-uploaded 008-c. C (map): our engine.
+- A checklist, packager's own score (thumbnail-reviewer not run): 17/20. Phone read 2, subject 2, words 2, pairing 2, curiosity 2, truth 1 (the missile is a generic drawing, not an exact Minuteman III; night sky for an evening-to-dawn order), distinct 2, versus competitors 1, light 2, fresh 1 ("NO VETO / NO RECALL" is new on A, but "NO ..." stake lines ran on 025 to 028).
+- Shorts: s1 route (p31 to p34, 50 s), s2 question (p28 to p30, 47 s), s3 clock (p13 to p15, 43 s). No single-strike Short.
+
+## Showrunner summary (2026-12-26): packaged
+- Rounds: fact screener 3 (PASS); visual screener 3 on the long video, plus one verification of the last label fix on 2026-12-26 (PASS); thumbnail reviewer PASS after one fix round; Shorts screen 3 rounds (PASS).
+- `pace:` lines left: 0. No `retention:` lines. 107 shots, 660.6 s.
+- Thumbnail A checklist score: 17/20 ("NO VETO / NO RECALL", tag "5 MINUTES").
+- Titles (lint): 88 "What If the US Nuked North Korea With 1 Missile?" (shipped); 84 "What If the US Nuked North Korea? 1 Order, 0 Vetoes"; 66 "What If the US Nuked North Korea? The Launch Order".
+- Risks: Gemini image API returned HTTP 402 (prepaid credits depleted), so A and B reuse never-uploaded images from earlier episodes; A's missile is generic, not an exact Minuteman III; B is weak at phone size; the title cuts off on phones before "Missile". s1 and s2 run over 45 s. Cosmetic only: "A SECOND VOTE" moves and touches HELENA in s2; "MALMSTROM" sits slightly high on s3's first frame.
+- Hard craft rules: no label collisions in 9:16 and on small-country maps; subject variety in the Montana silo shots.

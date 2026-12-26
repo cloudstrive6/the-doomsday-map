@@ -3812,7 +3812,32 @@
      "text": "RUSSIA",
      "color": "#F2B01E"
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       36.9,
+       55.1
+      ],
+      "kind": "target",
+      "color": "#F2B01E",
+      "size": 9,
+      "label": "WARNING CENTRE"
+     },
+     {
+      "at": [
+       37.62,
+       55.75
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 7,
+      "label": "MOSCOW",
+      "t": 0.6
+     }
+    ]
+   }
   },
   {
    "id": "c2-radar",
@@ -8572,7 +8597,352 @@
      "text": "MONTANA",
      "color": "#6EA8FF"
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -110.97,
+       47.12
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.18,
+       47.69
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.39,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.6,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.35,
+       46.77
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.56,
+       47.01
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.77,
+       47.58
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.98,
+       48.15
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.35,
+       48.39
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.94,
+       46.66
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.15,
+       47.23
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.36,
+       47.47
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.94,
+       48.61
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.53,
+       46.55
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.11,
+       47.69
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.32,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.53,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.12,
+       46.77
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.49,
+       47.01
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.7,
+       47.58
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.91,
+       48.15
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.12,
+       48.39
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.87,
+       46.66
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.08,
+       47.23
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.29,
+       47.47
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.5,
+       48.04
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.46,
+       46.55
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.67,
+       47.12
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.25,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.46,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -112.04,
+       46.59
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "HELENA"
+     },
+     {
+      "at": [
+       -110.67,
+       47.82
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "FORT BENTON"
+     },
+     {
+      "at": [
+       -109.3,
+       47.3
+      ],
+      "kind": "base",
+      "color": "#FFD23F",
+      "size": 10,
+      "label": "LAUNCH CENTRE (SIM)",
+      "t": -2
+     },
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 7,
+      "label": "MALMSTROM",
+      "t": 0.6
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -109.3,
+       48.11081
+      ],
+      "text": "UNDER THE PLAINS",
+      "color": "#FFFFFF",
+      "t": 0.2
+     },
+     {
+      "at": [
+       -109.3,
+       46.53423
+      ],
+      "text": "TWO OFFICERS",
+      "color": "#FFD23F",
+      "t": 2.71
+     },
+     {
+      "at": [
+       -109.3,
+       46.17387
+      ],
+      "text": "BOTH MUST ACT",
+      "color": "#FFFFFF",
+      "t": 6.53
+     }
+    ]
+   }
   },
   {
    "id": "c4-keys",
@@ -8597,7 +8967,11 @@
    "source": "National Park Service (Cold War design)",
    "clock": "T+02:18",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 4.12
+   "clockRate": 4.12,
+   "short": {
+    "clock": null,
+    "clockLabel": null
+   }
   },
   {
    "id": "c4-keys2",
@@ -9420,7 +9794,323 @@
      "color": "#FFD23F",
      "t": 2.96
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -110.97,
+       47.12
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.18,
+       47.69
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.39,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -111.6,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.35,
+       46.77
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.56,
+       47.01
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.77,
+       47.58
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.98,
+       48.15
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.35,
+       48.39
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.94,
+       46.66
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.15,
+       47.23
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -110.36,
+       47.47
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.94,
+       48.61
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.53,
+       46.55
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.11,
+       47.69
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.32,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.53,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.12,
+       46.77
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.49,
+       47.01
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.7,
+       47.58
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.91,
+       48.15
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -109.12,
+       48.39
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.87,
+       46.66
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.08,
+       47.23
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.29,
+       47.47
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -108.5,
+       48.04
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.46,
+       46.55
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.67,
+       47.12
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.25,
+       47.93
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -107.46,
+       48.5
+      ],
+      "kind": "base",
+      "color": "#7FA6D9",
+      "size": 6
+     },
+     {
+      "at": [
+       -112.04,
+       46.59
+      ],
+      "kind": "dot",
+      "color": "#8FA0B5",
+      "size": 5,
+      "label": "HELENA"
+     },
+     {
+      "at": [
+       -109.3,
+       47.3
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 10,
+      "label": "CENTRE 1 (SIM)"
+     },
+     {
+      "at": [
+       -108.4,
+       48.0
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 10,
+      "label": "CENTRE 2 (SIM)",
+      "t": 3.9
+     },
+     {
+      "at": [
+       -106.5,
+       46.6
+      ],
+      "kind": "sub",
+      "color": "#6EA8FF",
+      "size": 9,
+      "label": "AIRBORNE POST (SIM)",
+      "t": 6.52
+     }
+    ]
+   }
   },
   {
    "id": "c4-refuse",
@@ -9445,7 +10135,11 @@
    "source": "Bulletin Nuclear Notebook 2026; National Park Service",
    "clock": "T+03:21",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 4.12
+   "clockRate": 4.12,
+   "short": {
+    "clock": null,
+    "clockLabel": null
+   }
   },
   {
    "id": "c4-refuse2",
@@ -11081,6 +11775,52 @@
    "sun": {
     "lat": -10.45,
     "lon": 33.48
+   },
+   "short": {
+    "markers": [
+     {
+      "at": [
+       37.62,
+       55.75
+      ],
+      "kind": "target",
+      "color": "#F2B01E",
+      "size": 7,
+      "label": "NOT YOU",
+      "t": 1.75
+     },
+     {
+      "at": [
+       100,
+       45
+      ],
+      "kind": "ring",
+      "color": "#FFD23F",
+      "size": 2,
+      "label": "BELIEVED? UNKNOWN",
+      "t": 3.08
+     },
+     {
+      "at": [
+       112,
+       63
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 3,
+      "label": "RUSSIA"
+     },
+     {
+      "at": [
+       104,
+       33
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 3,
+      "label": "CHINA"
+     }
+    ]
    }
   },
   {
@@ -11201,6 +11941,52 @@
    "sun": {
     "lat": -10.45,
     "lon": 33.48
+   },
+   "short": {
+    "markers": [
+     {
+      "at": [
+       128.54,
+       40.84
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 7,
+      "label": "TARGET: NORTH KOREA",
+      "t": 0.4
+     },
+     {
+      "at": [
+       133,
+       37
+      ],
+      "kind": "ring",
+      "color": "#FFD23F",
+      "size": 2,
+      "label": "19:26 LOCAL TIME",
+      "t": 1.94
+     },
+     {
+      "at": [
+       135,
+       47.5
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 3,
+      "label": "RUSSIA"
+     },
+     {
+      "at": [
+       121.5,
+       43.5
+      ],
+      "kind": "dot",
+      "color": "#F2B01E",
+      "size": 3,
+      "label": "CHINA"
+     }
+    ]
    }
   },
   {

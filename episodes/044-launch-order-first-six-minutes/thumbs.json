@@ -1,0 +1,110 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "launch",
+  "palette": "fire-night",
+  "line1": "NO VETO",
+  "line2": "NO RECALL",
+  "tag": "5 MINUTES",
+  "align": "left",
+  "image": "thumbs/044-a.jpg",
+  "gemini_prompt_unused": "Photoreal low-angle view of exactly one three-stage US Minuteman III intercontinental ballistic missile, a slim white and dark-green cylinder with no wings and a rounded pointed nose, just leaving an underground silo on flat open Montana prairie: the heavy silo lid slid open on a small concrete pad with a chain-link fence, a huge brilliant white-orange flame and billowing sunlit smoke under the missile. The missile and flame are very large and fill the right half of the frame; the left 45 percent is clear pink and teal sunrise sky. No tower, no gantry, no people, no writing."
+ },
+ {
+  "id": "b",
+  "variant": "image",
+  "concept": "control-room",
+  "palette": "red-alert",
+  "line1": "ONE CREW",
+  "line2": "SAYS NO?",
+  "tag": "",
+  "align": "left",
+  "image": "thumbs/044-b.jpg",
+  "gemini_prompt_unused": "Photoreal close-up inside an underground missile launch control center: a gloved-free hand in an olive uniform sleeve turning one metal launch key in a steel console in the left foreground, very large; behind it, well apart, a second console with a second key and another officer's hand. Rows of big glowing amber and red indicator lamps and lit panels light the whole room brightly. The upper right 45 percent is a plain red-lit wall. No faces, no readable writing."
+ },
+ {
+  "id": "c",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "70 KM",
+  "line2": "TO CHINA",
+  "tag": "FROM GROUND ZERO",
+  "align": "right",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     129.15,
+     41.05
+    ],
+    "widthKm": 430
+   },
+   "highlight": [
+    {
+     "iso": "408",
+     "color": "#B48CFF"
+    },
+    {
+     "iso": "156",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      128.54,
+      40.84
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 26
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      128.54,
+      40.84
+     ],
+     "to": [
+      128.24315,
+      41.45261
+     ],
+     "t0": 0,
+     "t1": 1,
+     "color": "#E01E1E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      127.75,
+      41.85
+     ],
+     "text": "CHINA",
+     "color": "#F2B01E"
+    }
+   ],
+   "countryLabels": [
+    {
+     "iso": "408",
+     "text": "NORTH KOREA",
+     "color": "#1B1030",
+     "size": 60
+    }
+   ],
+   "burst": {
+    "at": [
+     128.54,
+     40.84
+    ],
+    "t": 28,
+    "km": 13,
+    "fade": 30
+   }
+  }
+ }
+]
