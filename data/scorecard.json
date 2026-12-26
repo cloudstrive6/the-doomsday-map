@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-25",
-  "latest_snapshot": "2026-12-25",
+  "built": "2026-12-26",
+  "latest_snapshot": "2026-12-26",
   "subscribers": 53,
   "subs_target": [
     50,
@@ -38,22 +38,22 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 298,
-      "n": 67,
+      "median": 293.5,
+      "n": 68,
       "met": false
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.6,
-      "n": 67,
+      "median": 60.55,
+      "n": 68,
       "met": false
     },
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0434,
-      "n": 14,
+      "median": 0.042,
+      "n": 15,
       "met": false
     },
     "C2@28d": {
@@ -80,15 +80,15 @@
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 423,
-      "n": 29,
+      "median": 368.5,
+      "n": 30,
       "met": true
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 59.760000000000005,
-      "n": 29,
+      "median": 59.64500000000001,
+      "n": 30,
       "met": false
     }
   },
@@ -2653,8 +2653,15 @@
       "publish_at": "2026-11-28T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-26",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-26",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.025,
+      "impressions": 40
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2684,8 +2691,15 @@
       "publish_at": "2026-11-28T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-26",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-26",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0145,
+      "impressions": 344
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2715,8 +2729,15 @@
       "publish_at": "2026-11-28T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-26",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-26",
+      "status": "measured",
+      "views": 140,
+      "avp": 52.410000000000004,
+      "avd": 18,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0057,
+      "impressions": 175
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -2746,8 +2767,15 @@
       "publish_at": "2026-11-28T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-26",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-26",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0,
+      "impressions": 84
     },
     {
       "episode": "019-us-china-missile-stockpile-pacific-war",
@@ -4370,8 +4398,15 @@
       "publish_at": "2026-12-19T00:00:00Z",
       "horizon": 7,
       "due": "2026-12-26",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-26",
+      "status": "measured",
+      "views": 105,
+      "avp": 49.27,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 102
     },
     {
       "episode": "033-missile-defence-iskander-oreshnik-hypersonic",
