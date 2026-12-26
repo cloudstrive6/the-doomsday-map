@@ -108,7 +108,7 @@ export interface TextShot extends ShotBase { type: 'text'; lines: string[]; size
 export interface SplitShot extends ShotBase {
   type: 'split'; left: { title: string; sub: string; color?: string; kind: 'airburst' | 'groundburst' }; right: { title: string; sub: string; color?: string; kind: 'airburst' | 'groundburst' };
 }
-export interface EndSlateShot extends ShotBase { type: 'endslate'; title: string; line?: string }
+export interface EndSlateShot extends ShotBase { type: 'endslate'; title: string; line?: string; drift?: boolean /* a soft light band crosses the background so the slate never looks frozen */ }
 
 export type Shot =
   | GlobeShot | RegionShot | CityShot | StampShot | NumberShot | ChapterShot | IsotypeShot

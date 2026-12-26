@@ -22,11 +22,11 @@
   },
   {
    "start": 7.76,
-   "end": 9.4,
+   "end": 9.42,
    "text": "A submarine takes longer,"
   },
   {
-   "start": 9.4,
+   "start": 9.42,
    "end": 11.011,
    "text": "about 15 minutes."
   },
@@ -47,7 +47,7 @@
   },
   {
    "start": 17.02,
-   "end": 19.83,
+   "end": 19.81,
    "text": "Speed leaves little room for doubt."
   },
   {
@@ -62,27 +62,27 @@
   },
   {
    "start": 24.06,
-   "end": 26.33,
+   "end": 26.31,
    "text": "reported five American missiles."
   },
   {
    "start": 26.688,
-   "end": 29.0,
+   "end": 28.84,
    "text": "The duty officer, Stanislav Petrov,"
   },
   {
-   "start": 29.0,
-   "end": 30.24,
+   "start": 28.84,
+   "end": 30.22,
    "text": "judged it false and did"
   },
   {
-   "start": 30.24,
+   "start": 30.22,
    "end": 31.12,
    "text": "not pass it up as"
   },
   {
    "start": 31.12,
-   "end": 32.11,
+   "end": 32.17,
    "text": "a real attack."
   },
   {
@@ -107,7 +107,7 @@
   },
   {
    "start": 37.653,
-   "end": 38.79,
+   "end": 38.77,
    "text": "In our scenario,"
   },
   {
@@ -125,7 +125,7 @@
  "fps": 60,
  "width": 1080,
  "height": 1920,
- "durationSeconds": 42.62,
+ "durationSeconds": 42.613,
  "shots": [
   {
    "id": "c2-five",
@@ -1135,27 +1135,27 @@
    "tag": "REAL HISTORY",
    "view": {
     "center": [
-     36.0,
+     36.6,
      55.0
     ],
-    "widthKm": 4500
+    "widthKm": 2100
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      36.0,
+      36.6,
       55.0
      ],
-     "widthKm": 4500
+     "widthKm": 2100
     },
     {
      "t": 5.53,
      "center": [
-      36.0,
-      56.0
+      36.8,
+      55.0
      ],
-     "widthKm": 3500
+     "widthKm": 1500
     }
    ],
    "highlight": [
@@ -1191,8 +1191,8 @@
    "labels": [
     {
      "at": [
-      37.0,
-      61.5
+      36.9,
+      54.42432
      ],
      "text": "DUTY OFFICER PETROV",
      "color": "#FFFFFF",
@@ -1200,8 +1200,8 @@
     },
     {
      "at": [
-      37.0,
-      50.5
+      36.9,
+      53.74865
      ],
      "text": "JUDGED IT FALSE",
      "color": "#FFD23F",
@@ -1209,8 +1209,8 @@
     },
     {
      "at": [
-      49.0,
-      55.0
+      44.0,
+      55.6
      ],
      "text": "RUSSIA",
      "color": "#F2B01E"
@@ -1219,31 +1219,92 @@
   },
   {
    "id": "c2-radar",
-   "type": "radar",
+   "type": "region",
    "start": 32.211,
    "end": 37.503,
    "tag": "REAL HISTORY",
    "title": "Soviet warning system, 1983",
    "tracks": 0,
-   "lines": [
-    {
-     "k": "Reported",
-     "v": "5 US MISSILES"
-    },
-    {
-     "k": "Cause",
-     "v": "SUNLIGHT ON HIGH CLOUDS"
-    }
-   ],
    "big": "FALSE ALARM",
    "bigColor": "#FFD23F",
-   "source": "Arms Control Today, 2019"
+   "source": "Arms Control Today, 2019",
+   "view": {
+    "center": [
+     37.0,
+     55.3
+    ],
+    "widthKm": 1700
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      37.0,
+      55.3
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 5.3,
+     "center": [
+      37.0,
+      55.3
+     ],
+     "widthKm": 1100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      36.9,
+      55.1
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 12,
+     "label": "WARNING CENTRE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      36.9,
+      57.17207
+     ],
+     "text": "REPORT: 5 US MISSILES",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      36.9,
+      53.92883
+     ],
+     "text": "SUNLIGHT ON CLOUDS",
+     "color": "#FFFFFF",
+     "t": 1.0
+    },
+    {
+     "at": [
+      36.9,
+      52.75766
+     ],
+     "text": "FALSE ALARM",
+     "color": "#FFD23F",
+     "t": 1.5
+    }
+   ]
   },
   {
    "id": "c2-crews",
    "type": "stamp",
    "start": 37.503,
-   "end": 42.62,
+   "end": 42.613,
    "tag": "SIMULATION",
    "text": "AN ORDER",
    "line": "In our scenario the crews get an order, not a warning",

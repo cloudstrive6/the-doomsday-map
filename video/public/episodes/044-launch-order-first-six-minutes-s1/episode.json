@@ -1,18 +1,18 @@
 {
  "subtitles": [
   {
-   "start": 0.002,
-   "end": 1.396,
+   "start": 0.006,
+   "end": 1.436,
    "text": "About minute 5."
   },
   {
    "start": 1.607,
-   "end": 2.886,
+   "end": 2.926,
    "text": "A silo lid slides"
   },
   {
-   "start": 2.886,
-   "end": 4.256,
+   "start": 2.926,
+   "end": 4.276,
    "text": "open in Montana,"
   },
   {
@@ -37,16 +37,16 @@
   },
   {
    "start": 11.586,
-   "end": 12.556,
+   "end": 12.576,
    "text": "bring it back."
   },
   {
    "start": 13.305,
-   "end": 14.046,
+   "end": 14.026,
    "text": "It has about"
   },
   {
-   "start": 14.046,
+   "start": 14.026,
    "end": 15.906,
    "text": "8,600 km"
   },
@@ -72,47 +72,47 @@
   },
   {
    "start": 23.037,
-   "end": 25.046,
+   "end": 24.886,
    "text": "Russia has early-warning satellites"
   },
   {
-   "start": 25.046,
-   "end": 27.076,
+   "start": 24.886,
+   "end": 27.056,
    "text": "and large radars."
   },
   {
    "start": 27.386,
-   "end": 29.526,
+   "end": 29.546,
    "text": "The Pentagon says China's satellites can"
   },
   {
-   "start": 29.526,
+   "start": 29.546,
    "end": 33.094,
    "text": "reportedly detect an incoming long-range missile"
   },
   {
    "start": 33.094,
-   "end": 35.116,
+   "end": 35.096,
    "text": "within 90 seconds of launch."
   },
   {
    "start": 35.636,
-   "end": 37.446,
+   "end": 37.466,
    "text": "Washington has hotlines to"
   },
   {
-   "start": 37.446,
-   "end": 39.296,
+   "start": 37.466,
+   "end": 39.356,
    "text": "Moscow and to Beijing."
   },
   {
    "start": 39.613,
-   "end": 41.816,
+   "end": 41.796,
    "text": "In our simulation it uses both:"
   },
   {
    "start": 42.001,
-   "end": 44.596,
+   "end": 44.636,
    "text": "one warhead, one target, not you."
   },
   {
@@ -198,7 +198,7 @@
    ],
    "clock": "T+04:59",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 30.578,
+   "clockRate": 1.053,
    "cities": [
     {
      "at": [
@@ -911,7 +911,7 @@
       -112.33187,
       48.68108
      ],
-     "t0": 4.68,
+     "t0": 4.7,
      "t1": 9.22,
      "color": "#FF3B3B",
      "width": 5
@@ -925,7 +925,7 @@
      ],
      "text": "ONE MINUTEMAN III",
      "color": "#FFFFFF",
-     "t": 4.68
+     "t": 4.7
     },
     {
      "at": [
@@ -972,9 +972,9 @@
      "color": "#6EA8FF"
     }
    ],
-   "clock": "T+09:41",
+   "clock": "T+05:09",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 1.0,
    "arcs": [
     {
      "from": [
@@ -986,7 +986,7 @@
       40.84
      ],
      "t0": -8.56,
-     "t1": 46.76,
+     "t1": 46.78,
      "color": "#FF3B3B",
      "loft": 0.1,
      "width": 3
@@ -1061,9 +1061,9 @@
      "color": "#B48CFF"
     }
    ],
-   "clock": "T+11:40",
+   "clock": "T+05:13",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 41.376,
    "arcs": [
     {
      "from": [
@@ -1075,7 +1075,7 @@
       40.84
      ],
      "t0": -12.38,
-     "t1": 42.94,
+     "t1": 42.96,
      "color": "#FF3B3B",
      "loft": 0.1,
      "width": 3
@@ -1101,7 +1101,7 @@
      "color": "#FFD23F",
      "size": 2,
      "label": "ABOUT 8,600 KM",
-     "t": 0.86
+     "t": 0.84
     },
     {
      "at": [
@@ -1111,7 +1111,6 @@
      "kind": "target",
      "color": "#FF3B3B",
      "size": 7,
-     "label": "TARGET",
      "t": 1.0
     }
    ],
@@ -1156,9 +1155,9 @@
      "color": "#F2B01E"
     }
    ],
-   "clock": "T+13:45",
+   "clock": "T+08:00",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 41.376,
    "arcs": [
     {
      "from": [
@@ -1170,7 +1169,7 @@
       40.84
      ],
      "t0": -16.41,
-     "t1": 38.91,
+     "t1": 38.93,
      "color": "#FF3B3B",
      "loft": 0.1,
      "width": 3
@@ -1253,9 +1252,9 @@
      "color": "#F2B01E"
     }
    ],
-   "clock": "T+16:42",
+   "clock": "T+11:55",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 41.376,
    "source": "Russianforces.org",
    "countryLabels": [
     {
@@ -1308,7 +1307,7 @@
      "widthKm": 6000
     },
     {
-     "t": 2.68,
+     "t": 2.66,
      "center": [
       112,
       40
@@ -1330,9 +1329,9 @@
      "color": "#F2B01E"
     }
    ],
-   "clock": "T+19:00",
+   "clock": "T+15:01",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 41.376,
    "source": "Pentagon 2025 China report, as quoted; Bulletin",
    "countryLabels": [
     {
@@ -1367,7 +1366,7 @@
      ],
      "text": "DETECT WITHIN 90 SECONDS",
      "color": "#FFD23F",
-     "t": 5.58
+     "t": 5.56
     }
    ]
   },
@@ -1385,7 +1384,7 @@
      "scale": 600
     },
     {
-     "t": 1.67,
+     "t": 1.69,
      "lat": 62,
      "lon": 10,
      "scale": 700
@@ -1411,9 +1410,9 @@
      "color": "#F2B01E"
     }
    ],
-   "clock": "T+23:21",
+   "clock": "T+20:48",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 31.034,
+   "clockRate": 41.376,
    "source": "Arms Control Association; CRS",
    "arcs": [
     {
@@ -1425,8 +1424,8 @@
       37.62,
       55.75
      ],
-     "t0": 1.37,
-     "t1": 3.17,
+     "t0": 1.39,
+     "t1": 3.19,
      "color": "#DCE3EA",
      "loft": 0.1,
      "width": 2
@@ -1440,8 +1439,8 @@
       116.4,
       39.9
      ],
-     "t0": 2.65,
-     "t1": 4.55,
+     "t0": 2.69,
+     "t1": 4.59,
      "color": "#DCE3EA",
      "loft": 0.2,
      "width": 2
@@ -1467,7 +1466,7 @@
      "color": "#F2B01E",
      "size": 7,
      "label": "MOSCOW",
-     "t": 1.67
+     "t": 1.69
     },
     {
      "at": [
@@ -1478,7 +1477,7 @@
      "color": "#F2B01E",
      "size": 7,
      "label": "BEIJING",
-     "t": 2.75
+     "t": 2.79
     },
     {
      "at": [
@@ -1489,7 +1488,7 @@
      "color": "#FFD23F",
      "size": 2,
      "label": "HOTLINES",
-     "t": 0.79
+     "t": 0.81
     }
    ],
    "sun": {
@@ -1533,9 +1532,9 @@
      "color": "#F2B01E"
     }
    ],
-   "clock": "T+26:34",
+   "clock": "T+25:05",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 30.568,
+   "clockRate": 40.747,
    "arcs": [
     {
      "from": [
@@ -1547,7 +1546,7 @@
       40.84
      ],
      "t0": -41.19,
-     "t1": 14.12,
+     "t1": 14.15,
      "color": "#FF3B3B",
      "loft": 0.1,
      "width": 3
@@ -1563,7 +1562,7 @@
      "color": "#F2B01E",
      "size": 7,
      "label": "NOT YOU",
-     "t": 1.75
+     "t": 1.59
     },
     {
      "at": [
@@ -1616,7 +1615,7 @@
      "scale": 1100
     },
     {
-     "t": 3.69,
+     "t": 3.71,
      "lat": 45,
      "lon": 132,
      "scale": 1700
@@ -1644,7 +1643,7 @@
    ],
    "clock": "T+31:00",
    "clockLabel": "SINCE THE ORDER (SIM)",
-   "clockRate": 1.423,
+   "clockRate": 1.425,
    "arcs": [
     {
      "from": [
@@ -1656,7 +1655,7 @@
       40.84
      ],
      "t0": -49.91,
-     "t1": 5.41,
+     "t1": 5.44,
      "color": "#FF3B3B",
      "loft": 0.1,
      "width": 3

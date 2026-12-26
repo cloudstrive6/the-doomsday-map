@@ -212,7 +212,7 @@ FB_KM, P5_KM, TH_KM, P1_KM = 0.75, round(FX["psi5_km"], 1), round(FX["thermal3_k
 
 
 def FB(t):
-    return ring(FB_KM, "FIREBALL", WHITE, t, 320)
+    return ring(FB_KM, "FIREBALL RADIUS", WHITE, t, 320)
 
 
 def P5(t, label="HOUSES COLLAPSE"):
@@ -234,7 +234,8 @@ DOOR = W("p31", "minute")
 BURST = W("p36", "bursts") + 0.1
 IMPACT = 1878                                  # T+31:18 = 19:26 in North Korea
 END = round(max(w["end"] for w in WORDS) + 10, 2)
-ANCH = [(ZERO, 0), (DOOR, 300), (W("p35", "about"), IMPACT - 18), (BURST, IMPACT), (S("p44"), IMPACT + 80), (END, IMPACT + 1200)]
+# the launch itself plays in real time ("minute five" to "nobody can bring it back"); only the flight is compressed
+ANCH = [(ZERO, 0), (DOOR, 300), (S("p32"), 300 + S("p32") - DOOR), (W("p35", "about"), IMPACT - 18), (BURST, IMPACT), (S("p44"), IMPACT + 80), (END, IMPACT + 1200)]
 
 
 def sim(t):
@@ -338,9 +339,12 @@ G("c1-firstuse", a, b, [(38, -100, 1100), (40, -90, 1400)], "REAL DATA", source=
   caption="The US has never promised not to use these weapons first",
   markers=[mk(DC, "WASHINGTON", None, BLUE, "target"), mk([-99, 39], "NO FIRST-USE PLEDGE", W("p09", "promised") - 0.2, YELLOW, "ring", 3)])
 a, b = b, W("p10", "in")
-DCITY("c1-limit", a, b, [(a, PENTAGON, 4.0), (W("p10", "service"), PENTAGON, 5.5), (b, off(PENTAGON, 0.6, 0.3), 3.6)], "REAL DATA", source="CRS IF10521; Kehler testimony 2017",
-  labels=[L(PENTAGON, "ONE LIMIT", W("p10", "limit"), YELLOW), L(off(PENTAGON, -0.8, 0.6), "ORDERS CAN BE QUESTIONED", W("p10", "question"), WHITE),
-          L(off(PENTAGON, -0.8, -0.6), "AN ILLEGAL ONE REFUSED", W("p10", "refuse"), WHITE)])
+R("c1-limit", a, b, [(a, [-101, 42.5], 4200), (W("p10", "refuse"), [-103, 43.5], 3000), (b, [-101, 42.5], 3300)], "REAL DATA", highlight=[HUS],
+  source="CRS IF10521; Kehler testimony 2017",
+  cities=[mk(MALMSTROM, "MALMSTROM", None, BLUE, "base", 9), mk(MINOT, "MINOT", None, BLUE, "base", 9), mk(WARREN, "F.E. WARREN", None, BLUE, "base", 9),
+          mk(OFFUTT, "STRATEGIC COMMAND", W("p10", "service") + 0.6, WHITE, "target", 8)],
+  labels=[L([-101, 40.6], "ONE LIMIT", W("p10", "limit"), YELLOW), L([-101, 39.0], "ORDERS CAN BE QUESTIONED", W("p10", "question"), WHITE),
+          L([-101, 37.4], "AN ILLEGAL ONE REFUSED", W("p10", "refuse"), WHITE)])
 a, b = b, S("p11")
 C("c1-stratcom", a, b, [(a, OFFUTT, 30.0), (a + 3.6, OFFUTT, 14.0), (b, off(OFFUTT, 0.5, 0.5), 8.0)], "REAL HISTORY", city="omaha", gz=FAR,
   source="UPI, 2017; VOA",
@@ -348,11 +352,14 @@ C("c1-stratcom", a, b, [(a, OFFUTT, 30.0), (a + 3.6, OFFUTT, 14.0), (b, off(OFFU
           L(off(OFFUTT, -2.4, -0.7), "IF ILLEGAL, I WOULD SAY SO", W("p10", "illegal"), WHITE),
           L(off(OFFUTT, 0.3, -0.8), "AND OFFER LEGAL OPTIONS", W("p10", "options") - 0.6, WHITE)])
 a, b = b, W("p11", "bills")
-add("c1-badlegal", "stamp", a, b, "REAL DATA", text="BAD BUT LEGAL?", line="A legal order cannot be refused because it is bad", color=YELLOW,
-    source="CRS IF10521; Arms Control Today")
-a, b = b, W("p11", "have")
+G("c1-badlegal", a, b, [(38, -96, 1500), (39, -88, 1900)], "REAL DATA", highlight=[HUS], source="CRS IF10521; Arms Control Today",
+  caption="A legal order cannot be refused because it is bad",
+  markers=[mk(DC, "THE ORDER", None, BLUE, "target"), mk([-108, 47], "BAD BUT LEGAL?", a + 0.9, YELLOW, "ring", 3),
+           mk(MINOT, None, a + 2.2, BLUE, "base"), mk(WARREN, None, a + 2.4, BLUE, "base"), mk(MALMSTROM, None, a + 2.6, BLUE, "base")])
+a, b = b, W("p11", "none")
 DCITY("c1-bills", a, b, [(off(CAPITOL, 0.4, 0), 4.0), (CAPITOL, 6.0)], "REAL DATA", source="Arms Control Today; CRS IF10521",
-  labels=[L(CAPITOL, "CONGRESS", None, BLUE), L(off(CAPITOL, -0.9, 0.7), "BILLS: REQUIRE CONGRESS", W("p11", "require"), WHITE)])
+  labels=[L(CAPITOL, "CONGRESS", None, BLUE), L(off(CAPITOL, -0.9, 0.7), "BILLS: REQUIRE CONGRESS", W("p11", "require"), WHITE),
+          L(off(CAPITOL, -0.9, -0.7), "INTRODUCED AGAIN AND AGAIN", W("p11", "introduced"), YELLOW)])
 a, b = b, S("p12")
 add("c1-nolaw", "number", a, b, "REAL DATA", value="0", label="of these bills has become law", color=YELLOW,
     sub="Introduced again and again", source="Arms Control Today; CRS IF10521")
@@ -363,8 +370,10 @@ R("c1-wings", a, b, [(a, [-104, 44.5], 3400), (W("p12", "spread"), [-106.5, 44.8
   cities=[mk(x, None, None, BLUE, "base", 9) for x in (WARREN, MINOT, MALMSTROM)] + [mk(WARREN, "F.E. WARREN, WYOMING", W("p12", "wyoming"), BLUE, "base", 9), mk(MINOT, "MINOT, NORTH DAKOTA", W("p12", "north"), BLUE, "base", 9),
           mk(MALMSTROM, "MALMSTROM, MONTANA", W("p12", "montana"), BLUE, "base", 9)])
 a, b = b, S("p13") - 0.9
-add("c1-howfast", "stamp", a, b, "REAL DATA", text="HOW FAST?", line="Can one of them be gone", color=YELLOW,
-    source="Bulletin Nuclear Notebook 2026")
+R("c1-howfast", a, b, [([-107.5, 46.6], 2000), (SILO, 800)], "REAL DATA", highlight=[HUS], zones=MTZ,
+  source="Bulletin Nuclear Notebook 2026",
+  cities=mt() + [mk(SILO, None, None, RED, "target", 10)],
+  labels=[L(off(SILO, 0, 85), "HOW FAST CAN ONE BE GONE?", a + 0.1, YELLOW)])
 
 # ================================================================== chapter 02: about five minutes
 a = chapter("c2-card", b, "CHAPTER 02", "About five minutes", "REAL HISTORY", 2.6)
@@ -391,11 +400,11 @@ G("c2-1983", a, b, [(62, -20, 620), (64, 15, 760)], "REAL HISTORY", source="Arms
   markers=[mk([10, 74], "SEPTEMBER 1983", a + 0.2, YELLOW, "ring", 2), mk([37.0, 55.0], "SOVIET WARNING CENTRE", W("p14", "soviet"), AMBER, "target"),
            mk([-30, 60], "5 MISSILES: REPORTED", W("p14", "five"), WHITE, "ring", 2)])
 a, b = b, W("p15", "sunlight")
-R("c2-petrov", a, b, [([36.0, 55.0], 4500), ([36.0, 56.0], 3500)], "REAL HISTORY", highlight=[HRU], source="Arms Control Today, 2019",
-  cities=[mk([36.9, 55.1], "WARNING CENTRE", None, AMBER, "target", 9), mk(MOSCOW, "MOSCOW", a + 0.6, AMBER)]
-  + [mk(at, n, None, MUTED, "dot", 6) for n, at in CAPITALS],
-  labels=[L([37.0, 61.5], "DUTY OFFICER PETROV", W("p15", "petrov") - 0.8, WHITE), L([37.0, 50.5], "JUDGED IT FALSE", W("p15", "false"), YELLOW),
-          L([49.0, 55.0], "RUSSIA", None, AMBER)])
+WC = [36.9, 55.1]   # the warning centre near Moscow
+R("c2-petrov", a, b, [([36.6, 55.0], 2100), ([36.8, 55.0], 1500)], "REAL HISTORY", highlight=[HRU], source="Arms Control Today, 2019",
+  cities=[mk(WC, "WARNING CENTRE", None, AMBER, "target", 9), mk(MOSCOW, "MOSCOW", a + 0.6, AMBER), mk([27.57, 53.9], "MINSK", None, MUTED, "dot", 6)],
+  labels=[L(off(WC, 0, -75), "DUTY OFFICER PETROV", W("p15", "petrov") - 0.8, WHITE), L(off(WC, 0, -150), "JUDGED IT FALSE", W("p15", "false"), YELLOW),
+          L([44.0, 55.6], "RUSSIA", None, AMBER)])
 a, b = b, W("p15", "in")
 add("c2-radar", "radar", a, b, "REAL HISTORY", title="Soviet warning system, 1983", tracks=0,
     lines=[{"k": "Reported", "v": "5 US MISSILES"}, {"k": "Cause", "v": "SUNLIGHT ON HIGH CLOUDS"}], big="FALSE ALARM", bigColor=YELLOW,
@@ -409,10 +418,10 @@ R("c2-1995", a, b, [(a, [18, 67], 3400), (W("p16", "rocket"), [20, 71], 2100), (
   lines=[{"from": ANDOYA, "to": [25.0, 78.0], "t0": W("p16", "rise"), "t1": W("p16", "rise") + 3.0, "color": "#DCE3EA", "width": 4, "dashed": True}],
   labels=[L([22, 68], "JANUARY 1995", a + 0.2, YELLOW), L([37, 69], "RUSSIAN RADAR", W("p16", "radar"), AMBER), L([9, 73], "SCIENCE ROCKET", W("p16", "science"), WHITE)])
 a, b = b, W("p17", "keep")
-R("c2-yeltsin", a, b, [([36.0, 56.0], 4500), ([36.0, 56.0], 3600)], "REAL HISTORY", highlight=[HRU], source="Arms Control Today, 2019; NTI",
-  cities=[mk(MOSCOW, "MOSCOW", None, AMBER, "target", 9)] + [mk(at, n, None, MUTED, "dot", 6) for n, at in CAPITALS],
-  labels=[L([37.6, 61.0], "NUCLEAR BRIEFCASE OPENED", W("p17", "activated"), YELLOW), L([37.6, 49.0], "NO LAUNCH", W("p17", "no"), WHITE),
-          L([49.0, 55.0], "RUSSIA", None, AMBER)])
+R("c2-yeltsin", a, b, [([36.8, 55.7], 2300), ([37.2, 55.7], 1600)], "REAL HISTORY", highlight=[HRU], source="Arms Control Today, 2019; NTI",
+  cities=[mk(MOSCOW, "MOSCOW", None, AMBER, "target", 9), mk([27.57, 53.9], "MINSK", None, MUTED, "dot", 6)],
+  labels=[L(off(MOSCOW, 0, 130), "NUCLEAR BRIEFCASE OPENED", W("p17", "activated"), YELLOW), L(off(MOSCOW, 0, -100), "NO LAUNCH", W("p17", "no"), WHITE),
+          L([45.0, 55.0], "RUSSIA", None, AMBER)])
 a, b = b, S("p18")
 G("c2-toward", a, b, [(62, -150, 750), (68, 165, 850)], "SIMULATION", highlight=[HUS, HRU],
   arcs=[route(a, b, t0=a + 0.4, t1=b - 0.3)],
@@ -503,10 +512,12 @@ DCITY("c4-football", a, b, [(a, WHITEHOUSE, 8.0), (W("p25", "satchel"), WHITEHOU
   labels=[L(off(WHITEHOUSE, -0.9, 0.7), "A MILITARY AIDE", W("p25", "aide"), WHITE), L(off(WHITEHOUSE, -0.9, -0.1), "THE FOOTBALL", W("p25", "football"), YELLOW),
           L(off(WHITEHOUSE, -0.9, -0.9), "COMMS AND OPTIONS", W("p25", "communications"), WHITE)],
   source="CRS IF10521; Blair testimony")
-a, b = b, S("p26")
-DCITY("c4-zero", a, b, [(a, off(WHITEHOUSE, 0.3, 0), 5.0), (ZERO - 0.2, WHITEHOUSE, 3.6), (b, off(WHITEHOUSE, -0.3, 0), 5.0)], **TP(a),
-  labels=[L(WHITEHOUSE, "THE PRESIDENT CONSULTS", a + 0.2, BLUE), L(off(WHITEHOUSE, -0.8, 0.6), "THEN DECIDES", W("p25", "decides") - 0.4, WHITE),
-          L(off(WHITEHOUSE, -0.8, -0.6), "MINUTE ZERO", ZERO - 0.4, YELLOW)])
+a, b = b, ZERO
+DCITY("c4-zero", a, b, [(a, off(WHITEHOUSE, 0.3, 0), 5.0), (b, WHITEHOUSE, 3.6)], **WALL("04:54", DCW),
+  labels=[L(WHITEHOUSE, "THE PRESIDENT CONSULTS", a + 0.2, BLUE), L(off(WHITEHOUSE, -0.8, 0.6), "THEN DECIDES", W("p25", "decides") - 0.4, WHITE)])
+a, b = b, W("p26", "he")
+G("c4-minute0", a, b, [(42, -92, 1300), (40, -84, 2100)], highlight=[HUS], **TP(a),
+  markers=[mk(DC, "MINUTE ZERO", None, RED, "target", 10)])
 a, b = b, W("p26", "there")
 DCITY("c4-biscuit", a, b, [(WHITEHOUSE, 6.0), (WHITEHOUSE, 3.6)], **TP(a), source="CRS IF10521; Arms Control Today",
   labels=[L(off(WHITEHOUSE, -0.7, 0.5), "PROVES WHO HE IS", a + 0.5, WHITE), L(off(WHITEHOUSE, -0.7, -0.5), "CARD: THE BISCUIT", W("p26", "biscuit") - 1.0, YELLOW)])
@@ -619,7 +630,7 @@ C("c5-burst", a, b, [(a, GZ, 6.0), (a + 2.2, GZ, 8.0), (b, GZ, 5.0)], flash=a + 
   source="Scenario engine estimate")
 a, b = b, W("p37", "the", 2)
 C("c5-concrete", a, b, [(a, GZ, 5.0), (W("p37", "destroy"), GZ, 3.6), (b, off(GZ, 0.2, 0), 4.6)], **TP(a), source="Scenario engine estimate",
-  rings=[ring(FB_KM, "CONCRETE DESTROYED", RED, a + 0.5, 50)],
+  rings=[ring(FB_KM, "CONCRETE RADIUS", RED, a + 0.5, 50)],
   labels=[L(off(GZ, -0.9, -0.65), "HEAVY BLAST", W("p37", "blast"), WHITE), L(off(GZ, -0.9, 0.65), "REINFORCED CONCRETE", W("p37", "reinforced"), WHITE)])
 a, b = b, S("p38")
 C("c5-fallout", a, b, [(GZ, 5.0), (off(GZ, 0.8, -0.3), 8.0)], **TP(a), rings=[FB(a - 3)], source="Scenario engine estimate",
@@ -740,7 +751,7 @@ mtk, mtl = MT([-108.6, 46.9])
 R("c6-door", a, b, [(a, SILO, 950), (W("p51", "silo"), SILO, 750), (b, off(SILO, -20, 0), 620)], **TP(a),
   cities=mt() + [mk(SILO, None, None, RED, "target", 10), mk(SILO, "ONE SILO DOOR", W("p51", "one"), RED, "dot", 4)], **mtk,
   labels=[L(off(SILO, 0, -95), "ABOUT FIVE MINUTES", W("p51", "five") - 0.3, YELLOW)] + mtl)
-add("end", "endslate", b, END, "", title="Nuclear winter", line="One regional nuclear war, then the nuclear winter and the famine years.")
+add("end", "endslate", b, END, "", drift=True, title="Nuclear winter", line="One regional nuclear war, then the nuclear winter and the famine years.")
 
 # T+ clocks are exact at both ends of every shot, so they can never step back across a cut
 for s in shots:
@@ -752,8 +763,30 @@ for s in shots:
 # ------------------------------------------------------------------ audio, banner, episode
 # ================================================================== vertical Shorts only (16:9 ignores `short`)
 BY_ID = {s["id"]: s for s in shots}
-for sid in ("c4-keys", "c4-refuse"):   # the radar panel runs through the clock at 9:16
-    BY_ID[sid]["short"] = {"clock": None, "clockLabel": None}
+def vmap(sid, cam, **kw):
+    """9:16 only: a map in place of a radar panel (the panel is laid out for 16:9). Times are shot-local."""
+    ks = [{"t": tt, "center": c, "widthKm": w} for tt, c, w in cam]
+    kw.setdefault("lines", None)   # the panel's text rows share the key with map lines
+    BY_ID[sid]["short"] = dict(type="region", view={"center": cam[0][1], "widthKm": cam[0][2]}, camera=ks, **kw)
+
+
+def local(sid, t_abs):
+    return round(max(0.0, t_abs - BY_ID[sid]["start"]), 2)
+
+
+FIVE = [LCC, LCC2, [-110.4, 47.9], [-109.9, 46.6], [-108.1, 46.5]]   # invented positions, as in c4-vote
+vmap("c4-keys", [(0, [-109.3, 47.3], 620), (3.4, [-109.3, 47.3], 430)], highlight=[HUS], zones=MTZ,
+     cities=[mk(LCC, "LAUNCH CENTRE (SIM)", None, YELLOW, "base", 14)],
+     labels=[L(off(LCC, 0, 75), "TWO OFFICERS", None, WHITE), L(off(LCC, 0, -75), "TWO KEYS, SET APART", 0.9, YELLOW)])
+vmap("c4-refuse", [(0, [-109.2, 47.2], 650), (3.8, [-109.2, 47.2], 500)], highlight=[HUS], zones=MTZ,
+     cities=[mk(x, None, round(0.15 * n, 2) or None, BLUE, "base", 13) for n, x in enumerate(FIVE)],
+     lines=[{"from": LCC2, "to": LCC, "t0": 0.8, "t1": 1.6, "color": YELLOW, "width": 6}],
+     labels=[L([-109.2, 48.55], "5 CENTRES (SIM)", None, WHITE), L([-109.2, 45.85], "2 MUST VOTE", 1.2, YELLOW)])
+vmap("c2-radar", [(0, [37.0, 55.3], 1700), (5.3, [37.0, 55.3], 1100)], highlight=[HRU],
+     cities=[mk(WC, "WARNING CENTRE", None, AMBER, "target", 12)],
+     labels=[L(off(WC, 0, 230), "REPORT: 5 US MISSILES", None, WHITE),
+             L(off(WC, 0, -130), "SUNLIGHT ON CLOUDS", local("c2-radar", W("p15", "sunlight", 1) + 1.0), WHITE),
+             L(off(WC, 0, -260), "FALSE ALARM", local("c2-radar", W("p15", "had") + 0.1), YELLOW)])
 # Lewistown sits on the launch centre square at 9:16 and MONTANA hits TWO OFFICERS
 BY_ID["c4-lcc"]["short"] = {
     "cities": [dict(c, t=-2, color=YELLOW, label="LAUNCH CENTRE (SIM)") if c.get("label") == "LAUNCH CONTROL CENTRE (SIM)" else c
@@ -766,7 +799,12 @@ BY_ID["c4-message"]["short"] = {"markers": [m for m in BY_ID["c4-message"]["mark
 BY_ID["c4-arrive"]["short"] = {"markers": [dict(m, label="TARGET: NORTH KOREA") if m.get("label") == "THE VALLEY" else m
                                           for m in BY_ID["c4-arrive"]["markers"] if m.get("label") != "PYONGYANG"]}
 # the capital dots collide with the labels at 9:16
-BY_ID["c2-petrov"]["short"] = {"cities": [c for c in BY_ID["c2-petrov"]["cities"] if c.get("label") in ("WARNING CENTRE", "MOSCOW")]}
+BY_ID["c2-petrov"]["short"] = {"cities": [c for c in BY_ID["c2-petrov"]["cities"] if c.get("label") != "MINSK"]}
+
+# these two points are off the 9:16 frame, so their plates clamp to the edge in the wrong place
+BY_ID["c4-distance"].setdefault("short", {})["markers"] = [{k: v for k, v in m.items() if k != "label"} if m.get("label") == "TARGET" else m
+                                                          for m in BY_ID["c4-distance"]["markers"]]
+BY_ID["c4-nostop"].setdefault("short", {})["markers"] = [m for m in BY_ID["c4-nostop"]["markers"] if m.get("label") != "WASHINGTON"]
 
 booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None)
 b0 = round(min(FL + 0.05 - 0.3, W("p01", "simulation") - 0.3), 2)

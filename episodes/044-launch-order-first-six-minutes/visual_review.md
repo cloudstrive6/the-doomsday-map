@@ -156,3 +156,49 @@ Verdict: **PASS** (2026-12-26). Round 2 items A to D are fixed and no blocking d
 1. s2 f01250 to f01417 (`c4-vote`): "A SECOND VOTE" hops as the camera moves: below HELENA (f01320, f01340), above "TWO KEYS ARE NOT ENOUGH" (f01360 to f01400), below "AIRBORNE POST (SIM)" (f01405), then beside HELENA (f01411 to f01417). Every position is readable, inside the frame and covers no text. Possible polish: a `short` override that drops this label, since the next radar card shows the same words large (not tested).
 2. s2 f01411 to f01417: the "HELENA" and "A SECOND VOTE" plates touch edge to edge, and the dashed link runs behind the second. Both read in full.
 3. s3 f00000 (`c2-five`): "MALMSTROM" still sits above its base square, as noted in round 2.
+
+## Post-hold round 1, 2026-12-26: FAIL
+
+Two misplaced labels in the Shorts. All five findings from `review_final.md` are fixed and the 16:9 video passes. Evidence: fresh stills from the staged `episode.json` files (long video and s1 to s3). No full render exists. `validate.txt` reads `ok`, with 0 `retention:` and 0 `pace:` lines.
+
+### The five final-review findings
+
+1. **P0 clock: fixed.** 393.3 s T+04:59, 396 s T+05:02 ("SILO LID OPENS"), 398 s T+05:04, 401 s T+05:07, 405 s T+05:11 ("NOBODY CAN CALL IT BACK"). The flight then speeds up: 409.5 s T+07:31, 444 s T+31:00, 456.2 s T+31:18 (burst). "MINUTE ZERO" shows T+00:02 at 321 s. It never steps back through 640 s (T+48:17), and it agrees with "minute five", "minute thirty-one" and 19:26 local. s1 runs T+04:59, 05:01, 05:03, 05:07 over the lid and climb.
+2. **Source plate over subtitle: fixed.** s1 f01800 to f01980 and s2 f01530 to f01620 show a clear gap under the two-line subtitle.
+3. **s2 empty radar: fixed.** `c4-keys` and `c4-refuse` are Montana maps in 9:16. The single-square view at f00570 to f00660 is sparse but labelled (not blocking).
+4. **Floating labels: fixed enough.** 160 to 162 s: "DUTY OFFICER PETROV" sits below the Moscow warning centre. 187 s: "NO LAUNCH" sits under Moscow.
+5. **Fireball wording: fixed.** 457.5 s "FIREBALL RADIUS · 0.75 KM"; 462 s adds "FIREBALL ~1.5 KM ACROSS".
+
+### Holds from qc.json
+
+- 113.0 s: the "0" card now runs 115.3 to 117.4 s. 647.7 and 652.5 s: the end slate has a moving light band, layout unchanged.
+- Approximate freeze check on stills every 0.5 s (108.9 to 116.9 s and 644.1 to 660.6 s): longest still stretch about 2 s. QC on the render is the real measure.
+
+### Blocking (Shorts only)
+
+A. **s1 about f00850 to f01000 (14 to 16.5 s, `c4-distance`): "TARGET" is pinned to the left edge with no target in frame.** The plate sits over the Arctic Ocean (f00858, f00900) and slides as the globe turns. The red dot only enters around f00960 to f01020. A phone viewer reads the Arctic as the target.
+
+B. **s2 about f02800 to the last frame (f02838, `c4-nostop`): "WASHINGTON" is pinned to the right edge over the Midwest.** Washington is outside the 9:16 frame and there is no dot. This is on the last frames of the Short, under the end pill.
+
+**Exact fix** (`shotlist.py`, vertical block, before `booms = ...`):
+
+```python
+# 9:16: these two points are off frame, so their plates clamp to the edge in the wrong place
+BY_ID["c4-distance"]["short"] = {"markers": [{k: v for k, v in m.items() if k != "label"} if m.get("label") == "TARGET" else m
+                                             for m in BY_ID["c4-distance"]["markers"]]}
+BY_ID["c4-nostop"]["short"] = {"markers": [m for m in BY_ID["c4-nostop"]["markers"] if m.get("label") != "WASHINGTON"]}
+```
+
+The same edits on scratch copies of the staged s1 and s2 render clean at f00858, f01020 and f02838. After editing, run `shotlist` and re-render those three frames. The 16:9 video does not change.
+
+## Post-hold round 2, 2026-12-26: PASS
+
+Both Shorts labels from post-hold round 1 are fixed and no blocking defect was found. Fresh vertical stills of the named frames from the staged s1, s2 and s3 `episode.json` files (same build time as `shotlist.py`), plus a once-a-second contact-sheet pass over all three Shorts. `validate.txt`: "ok". No full render exists. The 16:9 video was not re-screened (the round 1 fix is short-only).
+
+- A (s1 `c4-distance`, "TARGET" over the Arctic): **fixed.** f00840, f00858, f00900, f00960, f01020: no TARGET plate; SILO and "ABOUT 8,600 KM" read inside the frame.
+- B (s2 `c4-nostop`, "WASHINGTON" over the Midwest): **fixed.** f02520, f02700, f02838, f02842, f02843 (last): only the SILO label, beside its square.
+- Sanity pass: title bands, corner tags and clocks present; no newly clipped or overlapping label seen.
+
+### Cosmetic, not blocking
+
+- s3 f02557 (the last frame) shows only the title and the end pill: no stamp and no SIMULATION tag. It is one frame (16.7 ms); f02554 to f02556 are normal. The composition is 2558 frames (`ceil(42.62 * 60)`) and the last shot's sequence ends at frame 2557 (`round` of start and length, in `video/src/Episode.tsx`). Viewers will not see it as a blank tail, and the frame carries no map or claim, so it does not break the labelling rule. s1 and s2 last frames are fully covered. Optional: in `shorts.json` set s3 `end` to 172.993 (calculated to remove the frame, not rendered).

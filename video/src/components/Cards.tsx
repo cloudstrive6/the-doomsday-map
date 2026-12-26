@@ -76,7 +76,7 @@ export const Chrome: React.FC<{tag?: Tag; clock?: string; clockLabel?: string; c
         </div>
       ) : null}
       {source ? (
-        <div style={{position: 'absolute', left: 40 * s, bottom: vertical ? 500 : (caption ? 130 : 28), maxWidth: W * 0.62, fontFamily: MONO, fontSize: 24, letterSpacing: 0.5, color: C.text, background: 'rgba(8,10,14,0.82)', padding: '4px 12px'}}>{source}</div>
+        <div style={{position: 'absolute', left: 40 * s, bottom: vertical ? 456 : (caption ? 130 : 28), maxWidth: W * 0.62, fontFamily: MONO, fontSize: 24, letterSpacing: 0.5, color: C.text, background: 'rgba(8,10,14,0.82)', padding: '4px 12px'}}>{source}</div>
       ) : null}
     </AbsoluteFill>
   );
@@ -377,8 +377,11 @@ export const Split: React.FC<{shot: SplitShot; t: number}> = ({shot, t}) => {
 
 export const EndSlate: React.FC<{shot: EndSlateShot; t: number}> = ({shot, t}) => {
   const {width: W, height: H} = useVideoConfig();
+  // optional: a wide soft band of light crosses the background every 7 s; the layout does not move
+  const band = shot.drift ? ((t / 7) % 1) * 1.8 - 0.4 : 0;
   return (
     <Ground>
+      {shot.drift ? <div style={{position: 'absolute', top: 0, bottom: 0, left: (band - 0.3) * W, width: W * 0.6, background: 'linear-gradient(90deg, transparent, rgba(110,168,255,0.13), transparent)'}} /> : null}
       <div style={{position: 'absolute', left: 90, top: H * 0.16, width: W * 0.36}}>
         <div style={{fontFamily: MONO, fontSize: 18, letterSpacing: 5, color: C.red, opacity: pop(t)}}>THE DOOMSDAY MAP</div>
         <div style={{fontFamily: COND, fontWeight: 800, fontSize: 92, color: C.text, lineHeight: 1, marginTop: 20, textTransform: 'uppercase', opacity: pop(t, 0.2)}}>{shot.title}</div>

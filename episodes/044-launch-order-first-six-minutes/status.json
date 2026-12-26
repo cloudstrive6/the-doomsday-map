@@ -59,7 +59,17 @@
       "stage": "shotlisted",
       "note": "held back 1 of 2: the director fixes every finding in review_final.md and qc.json, then the visual screener re-checks https://github.com/cloudstrive6/the-doomsday-map/actions/runs/51900233486",
       "at": "2026-12-26T05:59:08+00:00"
+    },
+    {
+      "stage": "visual_approved",
+      "note": "post-hold round 2 PASS; review_final findings 1-5 verified",
+      "at": "2026-12-26T17:31:40+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "re-packaged after hold 1: review_final findings fixed",
+      "at": "2026-12-26T17:31:53+00:00"
     }
   ],
-  "stage": "shotlisted"
+  "stage": "packaged"
 }

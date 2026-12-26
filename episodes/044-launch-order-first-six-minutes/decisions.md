@@ -36,3 +36,17 @@ All 16 findings of visual_review.md addressed. Now 107 shots, 660.6 s; `validate
 - Titles (lint): 88 "What If the US Nuked North Korea With 1 Missile?" (shipped); 84 "What If the US Nuked North Korea? 1 Order, 0 Vetoes"; 66 "What If the US Nuked North Korea? The Launch Order".
 - Risks: Gemini image API returned HTTP 402 (prepaid credits depleted), so A and B reuse never-uploaded images from earlier episodes; A's missile is generic, not an exact Minuteman III; B is weak at phone size; the title cuts off on phones before "Missile". s1 and s2 run over 45 s. Cosmetic only: "A SECOND VOTE" moves and touches HELENA in s2; "MALMSTROM" sits slightly high on s3's first frame.
 - Hard craft rules: no label collisions in 9:16 and on small-country maps; subject variety in the Montana silo shots.
+
+## Director (2026-12-26): final gate hold 1 fixes
+- P0 clock: anchor added at S("p32"), so the launch runs in real time (T+05:01 lid, T+05:07 climb, T+05:11 "nobody can bring it back"). Clock now first appears at T+00:00 on "minute zero" (new globe shot c4-minute0).
+- Shorts: 9:16 source plate lowered (Cards.tsx, vertical only); c4-keys, c4-refuse and c2-radar are maps in the vertical cut.
+- Labels: Petrov and "NO LAUNCH" sit on Moscow; rings say "radius".
+- Holds and variety: "0" card about 2 s; end slate has a soft moving light band (new optional `drift`, layout unchanged); c1-badlegal, c1-limit and c1-howfast are maps.
+- 108 shots, 660.6 s; validate ok, 0 pace and 0 retention lines. No full render yet.
+
+## Showrunner (2026-12-26): re-packaged after hold 1 of 2
+- Final gate held the render (P0: order clock ran fast at the silo launch). All 5 findings of review_final.md were fixed, plus the holds over 4 s listed in qc.json. Engine: vertical source plate moved lower (Cards.tsx); optional end slate `drift` band (scene.ts, Cards.tsx).
+- Visual screener after the hold: round 1 FAIL (two Shorts labels pinned to the frame edge), round 2 PASS. s3 end trimmed by one frame (173.0 to 172.993) to drop a blank last frame; validate ok, not re-rendered as a still.
+- `pace:` lines left: 0. No `retention:` lines. 108 shots, 660.6 s. Shorts: s1 57.2 s, s2 47.4 s, s3 42.6 s.
+- Metadata and thumbnails unchanged: thumbnail A checklist 17/20; title lint scores 88, 84, 66 (listed above). Gemini image credits are still the owner's to top up.
+- Risks: a second hold drops the episode. The hold fixes were checked on stills only, not a full render. Hard craft rules: no misplaced labels in 9:16, subject variety in the silo shots.
