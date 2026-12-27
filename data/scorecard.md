@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 56 (target 50 by 2026-12-10)
+Subscribers: 57 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -107,6 +107,8 @@ Subscribers: 56 (target 50 by 2026-12-10)
 | 042 | JLjSAjrISic | 28 | due 2027-01-27 | - | - | - | - | - | - |
 | 043 | OHxbAD7grlA | 7 | due 2027-01-07 | - | - | - | - | - | - |
 | 043 | OHxbAD7grlA | 28 | due 2027-01-28 | - | - | - | - | - | - |
+| 045 | yh_dsyja_qc | 7 | due 2027-01-08 | - | - | - | - | - | - |
+| 045 | yh_dsyja_qc | 28 | due 2027-01-29 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -358,3 +360,9 @@ Subscribers: 56 (target 50 by 2026-12-10)
 | 043 | la1Kk2xfAp0 | 28 | due 2027-01-28 | - | - | - |
 | 043 | UxGlnO57IIM | 7 | due 2027-01-08 | - | - | - |
 | 043 | UxGlnO57IIM | 28 | due 2027-01-29 | - | - | - |
+| 045 | o92VR4ByOgY | 7 | due 2027-01-08 | - | - | - |
+| 045 | o92VR4ByOgY | 28 | due 2027-01-29 | - | - | - |
+| 045 | uP-glLqEDxI | 7 | due 2027-01-08 | - | - | - |
+| 045 | uP-glLqEDxI | 28 | due 2027-01-29 | - | - | - |
+| 045 | omvXMuUdA9Y | 7 | due 2027-01-09 | - | - | - |
+| 045 | omvXMuUdA9Y | 28 | due 2027-01-30 | - | - | - |
