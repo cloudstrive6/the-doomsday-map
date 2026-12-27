@@ -153,6 +153,8 @@ export const CityMap: React.FC<{shot: CityShot; t: number}> = ({shot, t}) => {
           if (k <= 0) return null;
           const c = circle.center(shot.gz).radius((r.km * k) / EARTH_KM / D2R)();
           const col = r.color ?? [C.white, C.red, C.orange, C.amber, C.teal][i % 5];
+          // d3's geo path drops circles only a few hundred metres across (the fireball): draw those as plain circles
+          if (r.km < 0.5 && gzPx) return <circle key={i} cx={gzPx[0]} cy={gzPx[1]} r={r.km * k * pxPerKm} fill={col + '12'} stroke={col} strokeWidth={2} />;
           return <path key={i} d={svgPath(c) ?? ''} fill={col + '12'} stroke={col} strokeWidth={2} />;
         })}
         {gzPx && sinceFlash >= 0 && sinceFlash < 1.8 ? (() => {
