@@ -191,6 +191,17 @@ def puff(c, length=420, width=190, n=40):
     return out
 
 
+def still_smoke(places):
+    """smoke already standing over each city (vertical overrides: times there are shot-local, none means from frame 0)"""
+    return dict(zones=[{"points": puff(c), "color": SMOKE, "fillOpacity": 0.5, "solid": True} for c, _ in places],
+                cities=[mk(c, n, None, ORANGE, "dot", 8) for c, n in places])
+
+
+def keys(*k):
+    """vertical override camera: (shot-local t, center, widthKm)"""
+    return {"view": {"center": k[0][1], "widthKm": k[0][2]}, "camera": [{"t": t, "center": c, "widthKm": w} for t, c, w in k]}
+
+
 def ring(km, label, color, t, angle):
     return {"km": km, "label": label, "color": color, "t": t, "angle": angle}
 
@@ -341,15 +352,21 @@ G("c2-ocean", a, b, [(35, -35, 800), (42, -50, 1000)], "REAL HISTORY", source="S
   arcs=[arc([-45, 62], ALBANY, a + 0.2, a + 2.2, SMOKE, 0.08), arc([-45, 62], PARIS, a + 0.5, a + 2.5, SMOKE, 0.08)],
   markers=[mk(ALBANY, "ALBANY", a + 1.2, WHITE), mk(PARIS, "EUROPE", W("p13", "ocean"), WHITE)], caption="A small change overhead can reach tables an ocean away")
 a, b = b, W("p14", "warned")
-add("c2-1983", "stamp", a, b, "REAL HISTORY", text="1983", line="Carl Sagan and four fellow scientists", color=YELLOW, source="Smithsonian; HISTORY")
+add("c2-1983", "stamp", a, b, "REAL HISTORY", text="1983", line="Carl Sagan and four fellow scientists", color=YELLOW, source="Smithsonian; HISTORY",
+    short=dict(type="region", **keys((0, [1.5, 50.2], 1500), (3.85, [1.5, 50.2], 1900)), **still_smoke(((LONDON, "LONDON"), (PARIS, "PARIS"))),
+               caption="1983: the warning about smoke from burning cities"))
 a, b = b, W("p14", "other")
 R("c2-burning", a, b, [([10.0, 45.0], 5000), ([10.0, 46.0], 4200)], "REAL HISTORY", source="Turco et al., Science, 1983",
   zones=[{"points": puff(c), "color": SMOKE, "fillOpacity": 0.5, "solid": True, "t": W("p14", "smoke") - 1.0 + 0.45 * i} for i, c in enumerate((LONDON, PARIS, BERLIN, ROME, WARSAW))],
   cities=[mk(c, n, None, ORANGE, "dot", 8) for c, n in ((LONDON, "LONDON"), (PARIS, "PARIS"), (BERLIN, "BERLIN"), (ROME, "ROME"), (WARSAW, "WARSAW"))],
-  caption="The 1983 warning: could smoke from burning cities bring a nuclear winter?")
+  caption="The 1983 warning: could smoke from burning cities bring a nuclear winter?",
+  short=dict(**keys((0, [9.0, 47.5], 3000), (4.55, [10.0, 47.0], 2500)), **still_smoke(((LONDON, "LONDON"), (PARIS, "PARIS"), (BERLIN, "BERLIN"), (ROME, "ROME")))))
 a, b = b, S("p15")
 G("c2-dispute", a, b, [(40, -60, 620), (30, 40, 700)], "REAL HISTORY", source="Smithsonian; HISTORY", caption="Disputed then, and still argued for a war like this",
-  markers=[mk(DC, "WASHINGTON", W("p14", "disputed"), WHITE), mk(GZ, "LAHORE", W("p14", "reaches"), RED, "target", 8)])
+  markers=[mk(DC, "WASHINGTON", W("p14", "disputed"), WHITE), mk(GZ, "LAHORE", W("p14", "reaches"), RED, "target", 8)],
+  short=dict(camera=[{"t": 0, "lat": 30, "lon": 52, "scale": 800}, {"t": 6.42, "lat": 26, "lon": 75, "scale": 1150}], highlight=[HIN, HPK],
+             markers=[mk([69.3, 29.5], "PAKISTAN", None, TEAL), mk([79.0, 22.5], "INDIA", None, AMBER)],
+             caption="Disputed then, and now argued for India and Pakistan"))
 a, b = b, W("p15", "sagan")
 R("c2-kuwait", a, b, [([47.0, 29.0], 2400), (KUWAIT, 800)], "REAL HISTORY", highlight=[hi(KW, GREY)], source="Wikipedia; OSTI",
   cities=[mk(KUWAIT, "KUWAIT, 1991", None, ORANGE, "target", 9)] + [mk(off(KUWAIT, dx, dy), None, W("p15", "more") + 0.1 * i, ORANGE, "dot", 5) for i, (dx, dy) in enumerate(((-30, 15), (20, -20), (-10, -40), (35, 25), (0, 45), (-45, -15)))],
@@ -699,7 +716,9 @@ a, b = b, S("p48")
 R("c6-dark", a, b, [([20, 20], 17000), ([30, 25], 14500)], source=XIA,
   lines=[line(p, q, -2, -1, "#4A5563", 2, True) for p, q in ROUTES], caption="The trade routes go dark")
 a, b = b, W("p48", "nature")
-add("c6-year2", "stamp", a, b, "SIMULATION", text="YEAR TWO", line="The end of the second year", color=YELLOW, source=XIA)
+add("c6-year2", "stamp", a, b, "SIMULATION", text="YEAR TWO", line="The end of the second year", color=YELLOW, source=XIA,
+    short=dict(type="region", **keys((0, [-93.6, 41.5], 3200), (1.49, [-93.6, 42.0], 2700)), highlight=[hi(US, BLUE)],
+               cities=[mk(IOWA, "IOWA", None, WHITE, "target", 10)], caption="By the end of year 2, in the model"))
 a, b = b, W("p48", "that")
 add("c6-926", "number", a, b, "SIMULATION", value="~926 M", countTo=926, prefix="~", suffix=" M", label="people without food, end of year 2",
     sub="Nature Food, 16 million tonne case", color=ORANGE, source=XIA)
@@ -718,10 +737,12 @@ add("c6-46", "number", a, b, "SIMULATION", value="-46%", label="US food calories
     source="Xia et al., Nature Food 2022 (the study estimates)")
 a, b = b, S("p50")
 add("c6-half", "bars", a, b, "SIMULATION", title="US calories per person, year 2", sub="It depends on the animal feed", source="Xia et al., Nature Food 2022 (the study estimates)",
-    bars=[{"label": "Animals fed as before", "value": 54, "display": "46% FEWER", "color": LOSS}, {"label": "Half the feed to people", "value": 100, "display": "ABOUT LEVEL", "color": BLUE}])
+    bars=[{"label": "Animals fed as before", "value": 54, "display": "46% FEWER", "color": LOSS}, {"label": "Half the feed to people", "value": 100, "display": "ABOUT LEVEL", "color": BLUE}],
+    short=dict(type="number", value="ABOUT LEVEL", label="Half the feed to people. Fed as before: 46% fewer", sub=None, color=BLUE))
 a, b = b, W("p50", "a")
 R("c6-choose", a, b, [([-93.6, 42], 1500), ([-93.6, 42], 2200)], highlight=[hi(US, BLUE)], legend=[{"text": "UNITED STATES", "color": BLUE}], source=XIA,
-  cities=[mk(IOWA, "IOWA", None, WHITE, "target", 10), mk(CHICAGO, "CHICAGO", W("p50", "depends"), MUTED)], caption="For Iowa, it depends on what people choose")
+  cities=[mk(IOWA, "IOWA", None, WHITE, "target", 10), mk(CHICAGO, "CHICAGO", W("p50", "depends"), MUTED)], caption="For Iowa, it depends on what people choose",
+  short=dict(cities=[mk(IOWA, "IOWA", None, WHITE, "target", 10)]))
 a, b = b, S("p51")
 R("c6-britain", a, b, [(a, [0, 52], 3600), (W("p50", "britain"), [-2.5, 53.8], 2100), (b, [-2.5, 53.8], 1850)], highlight=[hi(GB, LOSS)], legend=USL, source="Xia et al. 2022 (the study estimates)",
   cities=[mk(LONDON, "LONDON", a + 0.3, WHITE), mk(MANCHESTER, "MANCHESTER", W("p50", "britain"), WHITE), mk(EDINBURGH, "EDINBURGH", W("p50", "twelve"), WHITE)],
