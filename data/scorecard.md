@@ -1,8 +1,8 @@
-# Scorecard (2026-12-26, latest snapshot 2026-12-26)
+# Scorecard (2026-12-27, latest snapshot 2026-12-27)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 55 (target 50 by 2026-12-10)
+Subscribers: 56 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -14,12 +14,12 @@ Subscribers: 55 (target 50 by 2026-12-10)
 | C4 Long views | 7d | 150 | 27 | 9 | no |
 | C5a Shorts views | 7d | 300 | 293.5 | 68 | no |
 | C5b Shorts avg % viewed | 7d | 80% | 61% | 68 | no |
-| C1 Long CTR | 28d | 5.0% | 4.2% | 15 | no |
+| C1 Long CTR | 28d | 5.0% | 4.2% | 16 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 36% | 3 | no |
 | C4 Long views | 28d | 150 | 68 | 3 | no |
-| C5a Shorts views | 28d | 300 | 368.5 | 30 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 60% | 30 | no |
+| C5a Shorts views | 28d | 300 | 309 | 33 | yes |
+| C5b Shorts avg % viewed | 28d | 80% | 59% | 33 | no |
 
 ## Long videos
 
@@ -62,7 +62,7 @@ Subscribers: 55 (target 50 by 2026-12-10)
 | 019 | uwIjDv0KoOo | 7 | measured | - | 1.8% | 271 | - | - | - |
 | 019 | uwIjDv0KoOo | 28 | measured | - | 1.5% | 344 | - | - | - |
 | 020 | 5QuZrxLGi5c | 7 | measured | - | 1.1% | 985 | - | - | - |
-| 020 | 5QuZrxLGi5c | 28 | due 2026-12-27 | - | - | - | - | - | - |
+| 020 | 5QuZrxLGi5c | 28 | measured | - | 1.1% | 1,043 | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
 | 021 | ExwBlJYHn0c | 28 | due 2026-12-28 | - | - | - | - | - | - |
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
@@ -219,11 +219,11 @@ Subscribers: 55 (target 50 by 2026-12-10)
 | 019 | 7POaomaKvYM | 7 | measured | - | - | - |
 | 019 | 7POaomaKvYM | 28 | measured | - | - | - |
 | 019 | MTDeukcwKHc | 7 | measured | 106 | 46% | 15 |
-| 019 | MTDeukcwKHc | 28 | due 2026-12-27 | - | - | - |
+| 019 | MTDeukcwKHc | 28 | measured | 106 | 44% | 14 |
 | 020 | Tm89j4f6KfA | 7 | measured | 268 | 48% | 15 |
-| 020 | Tm89j4f6KfA | 28 | due 2026-12-27 | - | - | - |
+| 020 | Tm89j4f6KfA | 28 | measured | 268 | 48% | 14 |
 | 020 | N7VXzq-uIjs | 7 | measured | 58 | 52% | 18 |
-| 020 | N7VXzq-uIjs | 28 | due 2026-12-27 | - | - | - |
+| 020 | N7VXzq-uIjs | 28 | measured | 58 | 52% | 18 |
 | 020 | wC_etxHVsSY | 7 | measured | 95 | 51% | 19 |
 | 020 | wC_etxHVsSY | 28 | due 2026-12-28 | - | - | - |
 | 021 | 66LiPJTJ59g | 7 | measured | 58 | 80% | 26 |
