@@ -23,6 +23,8 @@ for l in open(sys.argv[1],encoding='utf-8'):
     if d.get('type')=='result': last=d
 if not last: sys.exit('::error::no result from Claude')
 print('turns',last.get('num_turns'),'minutes',round(last.get('duration_ms',0)/60000,1),'tokens out',(last.get('usage') or {}).get('output_tokens'),'denied',len(last.get('permission_denials') or []))
+u=last.get('usage') or {}
+print('USAGE',json.dumps({k:v for k,v in u.items() if isinstance(v,int)}),'API-price equivalent, not billed: $',round(last.get('total_cost_usd') or 0,2))
 print(tools); print((last.get('result') or '')[:1800])
 if last.get('is_error') and last.get('subtype')!='error_max_turns': sys.exit('::error::Claude stopped: '+str(last.get('result'))[:200])
 P

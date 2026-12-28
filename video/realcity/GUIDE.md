@@ -80,6 +80,7 @@ Shot fields: `id`, `a`, `b`, `w` (world), `ex` (extra worlds shown too), `say`, 
 - Nothing cartoonish in serious places: no big red button, no toy rockets, no cheering crowd at a launch.
 - The same object looks the same in every shot (a missile keeps its colours and shape).
 - The small line under a title needs `pl:1` unless plain dark sky is behind it. Look at it full size against roofs, white objects and the horizon.
+- A real attack on real people is never acted out: no attackers, no victims, no moment of violence. Show the place, quiet, or an empty chair or a candle.
 - After a direct hit the target is wrecked. If it survives in the picture, say it is a different place.
 
 Worked example: `scenes/043/scenes.js` (written by hand; blind score 3.7 of 5). Read it for technique, not for ideas to copy.
