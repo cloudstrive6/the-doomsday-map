@@ -15,22 +15,22 @@ export const cyl=(a,b,h,m,p,r,s=16)=>mesh(new T.CylinderGeometry(a,b,h,s),m,p,r)
 const poly=(g,rings,S)=>{g.beginPath();for(const r of rings){r.forEach((p,i)=>i?g.lineTo(S(p[0]),S(p[1])):g.moveTo(S(p[0]),S(p[1])));g.closePath()}g.fill('evenodd')};
 const line=(g,l,S)=>{g.beginPath();l.forEach((p,i)=>i?g.lineTo(S(p[0]),S(p[1])):g.moveTo(S(p[0]),S(p[1])));g.stroke()};
 export const PAL={now:{land:'#a9a698',green:'#6f8a5a',water:'#2b6f86',minor:'#c9c5b8',sec:'#dcd6c6',pri:'#ece4cf',mot:'#f2dfb4',rail:'#7f7a72',block:'#b6b1a2'},
-  old:{land:'#a08a68',green:'#7d7a4c',water:'#4f6a68',minor:'#bba684',sec:'#c6b28f',pri:'#cdba98',mot:'#a08a68',rail:'#7a6a52',block:'#a08a68'}};
+  old:{old:true,land:'#a08a68',green:'#7d7a4c',water:'#4f6a68',minor:'#bba684',sec:'#c6b28f',pri:'#cdba98',mot:'#a08a68',rail:'#7a6a52',block:'#a08a68'}};
 export function groundTex(D,half,px,pal,{roads=true,far=false}={}){
   const c=document.createElement('canvas');c.width=c.height=px;const g=c.getContext('2d'),k=px/(2*half),S=v=>(v+half)*k;
   g.fillStyle=pal.land;g.fillRect(0,0,px,px);
   if(!far){g.fillStyle=pal.green;for(const r of D.green)poly(g,r,S)}
   g.fillStyle=pal.water;for(const r of far?D.wwater:D.water)poly(g,r,S);
   if(roads){g.lineCap=g.lineJoin='round';const R=(L,w,col)=>{g.strokeStyle=col;g.lineWidth=Math.max(w*k,.7);for(const l of L)line(g,l,S)};
-    if(pal===PAL.now){R(D.roads.minor,6,pal.minor);R(D.roads.rail,7,pal.rail);R(D.roads.secondary,14,pal.sec);R(D.roads.primary,26,pal.pri);R(D.roads.motorway,20,pal.mot);
+    if(!pal.old){R(D.roads.minor,6,pal.minor);R(D.roads.rail,7,pal.rail);R(D.roads.secondary,14,pal.sec);R(D.roads.primary,26,pal.pri);R(D.roads.motorway,20,pal.mot);
       if(k>1){R(D.roads.primary,1,'#fff8e4')}}
     else {R(D.roads.secondary,7,pal.sec);R(D.roads.primary,11,pal.pri)}
     g.strokeStyle=pal.pri;g.lineWidth=20*k;for(const l of D.roads.bridge)line(g,l,S)}
   const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.generateMipmaps=true;return {t,c,S,k,half,px}}
 
 // ---------- terrain ----------
-export async function loadDEM(){const J=await(await fetch('data/terrain.json')).json(),W=J.nx*256,H=J.ny*256,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d',{willReadFrequently:true});
-  await Promise.all([...Array(J.nx*J.ny).keys()].map(async n=>{const i=n%J.nx,k=n/J.nx|0,b=await createImageBitmap(await(await fetch(`data/t_${i}_${k}.png`)).blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'});g.drawImage(b,i*256,k*256)}));
+export async function loadDEM(base='data/'){const J=await(await fetch(base+'terrain.json')).json(),W=J.nx*256,H=J.ny*256,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d',{willReadFrequently:true});
+  await Promise.all([...Array(J.nx*J.ny).keys()].map(async n=>{const i=n%J.nx,k=n/J.nx|0,b=await createImageBitmap(await(await fetch(`${base}t_${i}_${k}.png`)).blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'});g.drawImage(b,i*256,k*256)}));
   const a=g.getImageData(0,0,W,H).data,at=(i,k)=>{const o=(clamp(k|0,0,H-1)*W+clamp(i|0,0,W-1))*4;return a[o]*256+a[o+1]+a[o+2]/256-32768};
   return(x,z)=>{const u=(x-J.nw[0])/(J.se[0]-J.nw[0])*W-.5,v=(z-J.nw[1])/(J.se[1]-J.nw[1])*H-.5,i=Math.floor(u),k=Math.floor(v),f=u-i,e=v-k;
     const h=lerp(lerp(at(i,k),at(i+1,k),f),lerp(at(i,k+1),at(i+1,k+1),f),e);return Math.max(0,h-14)*(h<14?0:ss(14,34,h)*.6+.4)}}

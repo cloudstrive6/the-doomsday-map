@@ -1,37 +1,106 @@
 name: Real city look (private test)
-# Draws a style test on free machines. Never publishes: no keys, no upload to any channel.
+# An agent writes one episode opening as 3D scenes, a second agent reviews the pictures, free machines draw them.
+# Never publishes: the only key here is the Claude login, and only in the write job. Scene code runs only in a sealed browser page.
 on:
   push:
     branches: [claude/real-city]
     paths: [video/realcity/RUN]
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: realcity-test
   cancel-in-progress: false
+defaults:
+  run:
+    working-directory: video/realcity
 jobs:
-  prep:
+  write:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    defaults: {run: {working-directory: video/realcity}}
+    timeout-minutes: 330
+    outputs:
+      ep: ${{ steps.cfg.outputs.ep }}
+      frames: ${{ steps.pack.outputs.frames }}
+    env:
+      CHROME: /usr/bin/google-chrome
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
+      - id: cfg
+        run: |
+          set -eu
+          ep=$(sed -n 's/^ep=//p' RUN); run=$(sed -n 's/^run=//p' RUN)
+          [[ $ep =~ ^[0-9]{3}$ && $run =~ ^[0-9]+$ ]]
+          echo "ep=$ep" >> "$GITHUB_OUTPUT"; echo "run=$run" >> "$GITHUB_OUTPUT"
       - run: npm ci --no-audit --no-fund --ignore-scripts
-      - run: node fetch.mjs
+      - id: pack
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          set -eu
+          d=$(ls -d ../../episodes/${{ steps.cfg.outputs.ep }}-*)
+          gh run download ${{ steps.cfg.outputs.run }} -R "$GITHUB_REPOSITORY" -n "pkg-$(basename "$d")" -D "$RUNNER_TEMP/pkg"
+          node pack.mjs ${{ steps.cfg.outputs.ep }} "$d" "$RUNNER_TEMP/pkg/narration"
+          node -e "console.log('frames='+Math.ceil(JSON.parse(require('fs').readFileSync('pack/${{ steps.cfg.outputs.ep }}/pack.json')).end*60-.001))" >> "$GITHUB_OUTPUT"
+          node fetch.mjs fonts
+          mkdir -p scenes/${{ steps.cfg.outputs.ep }}
+          npm install -g --silent @anthropic-ai/claude-code
+      - name: Scene writer
+        env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: bash agent.sh write ${{ steps.cfg.outputs.ep }} 220
+      - name: Nothing outside the scene folder was changed
+        run: |
+          set -eu
+          test -z "$(git status --porcelain -- . ../../.github ../../pipeline ../../episodes | grep -v "scenes/${{ steps.cfg.outputs.ep }}/" || true)"
+          node tools.mjs ${{ steps.cfg.outputs.ep }} check || true
+      - name: Independent picture review
+        env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: |
+          set -eu
+          sha256sum scenes/${{ steps.cfg.outputs.ep }}/scenes.js > "$RUNNER_TEMP/before"
+          bash agent.sh review ${{ steps.cfg.outputs.ep }} 60
+          sha256sum -c "$RUNNER_TEMP/before"
+          node -e "const r=JSON.parse(require('fs').readFileSync('scenes/${{ steps.cfg.outputs.ep }}/look/review.json'));console.log('average',r.average,'must-fix',r.must_fix.length);for(const m of r.must_fix)console.log('-',m.t,m.problem)"
+          cp scenes/${{ steps.cfg.outputs.ep }}/look/review.json scenes/${{ steps.cfg.outputs.ep }}/review_1.json
+      - name: Repair round
+        env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: bash agent.sh fix ${{ steps.cfg.outputs.ep }} 140
+      - name: Final check, with one more repair if it fails
+        env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: |
+          set -u
+          e=${{ steps.cfg.outputs.ep }}
+          if ! node tools.mjs $e check | tee "$RUNNER_TEMP/c.txt"; then
+            python3 -I -c "import json;d=json.load(open('scenes/$e/look/check.json'));json.dump({'must_fix':[{'t':0,'problem':p,'fix':'make the check pass'} for p in d['problems']],'should_fix':[],'summary':'Code check failed.'},open('scenes/$e/look/review.json','w'))" || true
+            bash agent.sh fix $e 90 || exit 1
+            node tools.mjs $e check || exit 1
+          fi
+          test -z "$(git status --porcelain -- . ../../.github ../../pipeline ../../episodes | grep -v "scenes/$e/" || true)"
+      - name: No key in anything that leaves this machine
+        if: always()
+        env: {T: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: |
+          if [ -n "$T" ] && grep -rqF -- "$T" scenes pack; then rm -rf scenes pack; echo "::error::key found in output"; exit 1; fi
+          if [ -n "$T" ] && grep -rqF -- "$(printf %s "$T" | tail -c 40)" scenes pack; then rm -rf scenes pack; exit 1; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: realcity-scenes
+          retention-days: 14
+          path: |
+            video/realcity/scenes/${{ steps.cfg.outputs.ep }}
+            video/realcity/pack
       - uses: actions/upload-artifact@v4
         with: {name: realcity-data, path: video/realcity/data, retention-days: 3, if-no-files-found: error}
   draw:
-    needs: prep
+    needs: write
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
         job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-    defaults: {run: {working-directory: video/realcity}}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,16 +108,24 @@ jobs:
       - run: npm ci --no-audit --no-fund --ignore-scripts
       - uses: actions/download-artifact@v4
         with: {name: realcity-data, path: video/realcity/data}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - run: node film.mjs 2
+      - uses: actions/download-artifact@v4
+        with: {name: realcity-scenes, path: video/realcity/in}
+      - run: |
+          set -eu
+          mkdir -p scenes/${{ needs.write.outputs.ep }}
+          cp in/scenes/${{ needs.write.outputs.ep }}/scenes.js scenes/${{ needs.write.outputs.ep }}/
+          cp -r in/pack .
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: node film.mjs ${{ needs.write.outputs.ep }} 2
         env: {JOB: "${{ matrix.job }}", JOBS: "10", CHROME: /usr/bin/google-chrome}
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "realcity-parts-${{ matrix.job }}", path: video/realcity/parts, retention-days: 3}
   join:
-    needs: draw
+    needs: [write, draw]
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    defaults: {run: {working-directory: .}}
     steps:
       - uses: actions/download-artifact@v4
         with: {pattern: realcity-parts-*, path: parts, merge-multiple: true}
@@ -58,7 +135,7 @@ jobs:
           ls parts/*.mp4 | sort | sed "s/.*/file '&'/" > list.txt
           ffmpeg -v error -f concat -safe 0 -i list.txt -c copy -movflags +faststart film.mp4
           n=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 film.mp4 | tr -d ',')
-          echo "frames $n"
-          test "$n" = "5385"
+          echo "frames $n of ${{ needs.write.outputs.frames }}"
+          test "$n" = "${{ needs.write.outputs.frames }}"
       - uses: actions/upload-artifact@v4
         with: {name: realcity-film, path: film.mp4, retention-days: 7}

@@ -1,0 +1,17 @@
+// node pack.mjs <ep number> <episode folder> <narration folder> [end seconds]
+// Collects the approved facts of one episode's opening: spoken words, tags, clocks, sources, strike sizes and the only numbers allowed on screen.
+import fs from 'fs';import path from 'path';
+const[ep,dir,nar,endArg]=process.argv.slice(2),J=f=>JSON.parse(fs.readFileSync(f,'utf8'));
+const e=J(path.join(dir,'episode.json')),sc=J(path.join(dir,'scenario.computed.json')),words=J(path.join(nar,'words.json')),timing=J(path.join(nar,'timing.json'));
+const want=+(endArg||90),cuts=e.shots.map(s=>s.end).filter(x=>x<=want+2.6),end=cuts.reduce((a,b)=>Math.abs(b-want)<Math.abs(a-want)?b:a);
+const shots=e.shots.filter(s=>s.start<end-.01).map(s=>({id:s.id,start:s.start,end:Math.min(s.end,end),tag:s.tag,clock:s.clock||'',clockLabel:s.clockLabel||'',clockRate:s.clockRate??0,source:s.source||'',shown:[s.kicker,s.title,s.value,s.label,s.sub,s.caption,...['labels','cities','markers','rings','bars'].flatMap(k=>(s[k]||[]).flatMap(l=>[l.text,l.label,l.display]))].filter(x=>x&&/[A-Za-z0-9]/.test(x)&&/^[\x20-\x7e\u00b7~]+$/.test(x)&&x.length<70)}));
+const lines=timing.units.filter(u=>u.start<end-.05).map(u=>({id:u.id,section:u.section,start:u.start,end:u.end,text:u.text,words:words.filter(w=>w.unit===u.id).map(w=>[w.word,+w.start.toFixed(2)])}));
+const strikes=sc.strikes.map(s=>({id:s.id,launch:s.launch_name,launch_lonlat:[s.launch_lon,s.launch_lat],target:s.target_name,lonlat:[s.target_lon,s.target_lat],yield_kt:s.yield_kt,burst:s.burst,flight_min:s.flight_min,effects:Object.fromEntries(Object.entries(s.effects).filter(([k])=>/^(fireball|psi5|psi1|thermal3)_km$/.test(k)))}));
+const digits=new Set;const add=t=>(String(t).match(/\d[\d,.]*/g)||[]).forEach(n=>digits.add(n.replace(/[,.]$/,'').replace(/,/g,'')));shots.forEach(s=>{s.shown.forEach(add);add(s.clock)});
+const S={zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6};
+for(const l of lines){let tot=0,cur=0,on=false,last=0;const put=()=>{if(on)digits.add(String(tot+cur));tot=cur=0;on=false;last=0};
+  for(const w of(l.text.toLowerCase().match(/[a-z]+|[.,;:?]/g)||[])){if(w in S){const n=S[w];if(!on)cur=n;else if(last>=20&&last<100&&n<10||last===100)cur+=n;else if(last===1000)cur=n;else if(cur>=13&&cur<=20&&n>=10&&!tot)cur=cur*100+n;else{put();cur=n}on=true;last=n}
+    else if(w==='hundred'&&on){cur=(cur||1)*100;last=100}else if(w==='thousand'&&on){tot+=(cur||1)*1000;cur=0;last=1000}else if(w==='and'&&on&&last>=100);else put()}put()}
+strikes.forEach(s=>{digits.add(String(s.yield_kt));digits.add(String(s.yield_kt*1000));Object.values(s.effects).forEach(v=>{digits.add(String(v));digits.add(v.toFixed(1));digits.add(String(Math.round(v*1000)));digits.add(String(Math.round(v*2000)))})});
+const out=`pack/${ep}`;fs.mkdirSync(out,{recursive:true});fs.writeFileSync(`${out}/pack.json`,JSON.stringify({ep,title:J(path.join(dir,'metadata.json')).title,end,banner:e.banner||null,flashes:(e.sfxPlan||[]).filter(f=>f.src=='boom.mp3'&&f.t<end).map(f=>f.t),impacts:(e.sfxPlan||[]).filter(f=>f.src!='boom.mp3'&&f.t<end).map(f=>f.t),numbers:[...digits],shots,lines,strikes},null,1));
+console.log(`pack ${ep}: ${end} s, ${shots.length} cues, ${lines.length} lines, ${strikes.length} strikes, numbers ${[...digits].join(' ')}`);
