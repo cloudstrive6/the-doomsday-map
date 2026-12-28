@@ -1,4 +1,4 @@
-FAIL
+PASS
 
 Visual screen round 1, episode 046. Frames are in build/stills/ (name = fNNNNN at 60 fps; shot id and time given). 123 stills, one near the end of every non-chapter shot plus the cold open. build/validate.txt reads "ok" (no retention: or pace: lines). No thumbnails or Shorts exist yet, so none were judged.
 
@@ -48,3 +48,19 @@ Visual screen round 1, episode 046. Frames are in build/stills/ (name = fNNNNN a
 ## Passed checks
 
 Flash on the real silo is inside 8 s. Corner tags are present and match their shots. No label is printed over the tag or clock. No static disclaimer card. The attributed study is named on the death-toll card. The end slate keeps the half-empty layout.
+
+---
+
+PASS
+
+Visual screen round 2 of 3, 2026-12-28. This supersedes the round 1 FAIL above; the first line was changed to match. 139 fresh stills (near the end of every non-chapter shot, the cold open, early frames of the fixed shots), then 5 extra frames at 13.6, 14.8, 15.8, 16.6 and 616.83 s. build/validate.txt reads "ok" (0 retention: lines, 0 pace: lines). No thumbnails or Shorts exist yet, so none were reviewed. No full render or audio was checked.
+
+All 12 round 1 items are fixed: city labels now sit on visible markers (1), timeline text no longer overprints (2), Moscow target marker gone and "AFTER THE LAST WARHEAD" (3), banner 5.2 to 8.7 s over the flash (4), the near-empty frames now carry rings, towns or neighbouring targets (5), fallout arrows present and complete by f37010 (6), rewind clock (7), one "WINDOWS BREAK" (8), one "PEOPLE IN THE FIELD" label (9), death-toll qualifier in the large line (10), silo label off the arrow (11), China labelled in its own colour (12). No new blocking defect found: no clipped or overlapping labels, nothing over the corner tag or clock.
+
+Non-blocking polish
+
+1. c6-arrow f37595 and c6-direction f37751: "THE SILO" now sits on the border line, about 80 px below its marker, and reads a little detached. Move it up to about 20 km south of the marker.
+2. c2-timeline f12295: the resting cursor crosses the "15 MIN" axis tick, and the axis text is very small on a phone.
+3. c1-treaty f07771: "NEW START" uses a reticle-style marker on the US east coast; a plain label would avoid reading as a target.
+4. open-doors f00816 (13.6 s) and c4-silos f19585: the map is bare for the first second or so before the base markers arrive.
+5. open-flash: the banner fades at 8.7 s while "it has not happened" runs to about 9.5 s (the 3.5 s limit does not allow both words; "simulation" is covered).
