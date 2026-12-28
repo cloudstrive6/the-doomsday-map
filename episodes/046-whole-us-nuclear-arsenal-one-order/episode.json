@@ -1,0 +1,12167 @@
+{
+ "slug": "046-whole-us-nuclear-arsenal-one-order",
+ "fps": 60,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 694.66,
+ "narration": "episodes/046-whole-us-nuclear-arsenal-one-order/narration.wav",
+ "banner": {
+  "start": 5.2,
+  "end": 8.7,
+  "line": "BUILT FROM PUBLISHED MODELS"
+ },
+ "musicPlan": [
+  {
+   "src": "bed_tense.mp3",
+   "from": 0,
+   "to": 33.759,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -15
+  },
+  {
+   "src": "bed.mp3",
+   "from": 31.759,
+   "to": 221.503,
+   "loop": [
+    2,
+    174
+   ],
+   "gain_db": -17
+  },
+  {
+   "src": "bed_tense.mp3",
+   "from": 219.503,
+   "to": 694.66,
+   "loop": [
+    3,
+    92
+   ],
+   "gain_db": -15
+  }
+ ],
+ "sfxPlan": [
+  {
+   "src": "impact.mp3",
+   "t": 32.21,
+   "gain_db": -10
+  },
+  {
+   "src": "impact.mp3",
+   "t": 136.7,
+   "gain_db": -10
+  },
+  {
+   "src": "impact.mp3",
+   "t": 219.95,
+   "gain_db": -10
+  },
+  {
+   "src": "impact.mp3",
+   "t": 322.76,
+   "gain_db": -10
+  },
+  {
+   "src": "impact.mp3",
+   "t": 478.59,
+   "gain_db": -10
+  },
+  {
+   "src": "impact.mp3",
+   "t": 556.43,
+   "gain_db": -10
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 129.52,
+   "gain_db": -14
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 642.11,
+   "gain_db": -14
+  },
+  {
+   "src": "whoosh.mp3",
+   "t": 673.07,
+   "gain_db": -14
+  },
+  {
+   "src": "radar.mp3",
+   "t": 231.687,
+   "gain_db": -14
+  },
+  {
+   "src": "boom.mp3",
+   "t": 5.25,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 359.13,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 368.01,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 372.39,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 414.85,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 431.51,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 437.55,
+   "gain_db": -5
+  },
+  {
+   "src": "boom.mp3",
+   "t": 483.97,
+   "gain_db": -5
+  }
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated.",
+ "shots": [
+  {
+   "id": "open-approach",
+   "type": "globe",
+   "start": 0.0,
+   "end": 5.2,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 58,
+     "lon": 40,
+     "scale": 900
+    },
+    {
+     "t": 5.2,
+     "lat": 54,
+     "lon": 55,
+     "scale": 1700
+    }
+   ],
+   "clock": "T+33:55",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      59.55149,
+      50.9728
+     ],
+     "t0": -24.0,
+     "t1": 5.15,
+     "color": "#FF3B3B",
+     "loft": 0.12,
+     "width": 4
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "SILO NEAR YASNY"
+    },
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7,
+     "label": "MOSCOW",
+     "t": 1.4
+    },
+    {
+     "at": [
+      68,
+      47
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7,
+     "label": "KAZAKHSTAN",
+     "t": 2.6
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "open-flash",
+   "type": "city",
+   "start": 5.2,
+   "end": 9.644,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 14.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 2.1,
+     "center": [
+      59.69415,
+      50.99082
+     ],
+     "widthKm": 56.0
+    },
+    {
+     "t": 4.44,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 62.0
+    }
+   ],
+   "clock": "T+34:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.95298
+     ],
+     "text": "REAL SILO NEAR YASNY",
+     "color": "#FFFFFF",
+     "t": 0.8
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "TOWN OF YASNY",
+     "color": "#F2B01E",
+     "t": 2.11
+    },
+    {
+     "at": [
+      59.45876,
+      51.00433
+     ],
+     "text": "HYPOTHETICAL STRIKE",
+     "color": "#FFD23F",
+     "t": 3.23
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.25,
+     "angle": 310
+    },
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 1.3,
+     "angle": 55
+    },
+    {
+     "km": 6.5,
+     "label": "3RD-DEGREE BURNS",
+     "color": "#FF7A1A",
+     "t": 3.77,
+     "angle": 130
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "flashT": 0.05
+  },
+  {
+   "id": "open-earlier",
+   "type": "globe",
+   "start": 9.644,
+   "end": 13.55,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 48,
+     "lon": -100,
+     "scale": 800
+    },
+    {
+     "t": 3.91,
+     "lat": 44,
+     "lon": -92,
+     "scale": 1250
+    }
+   ],
+   "clock": "T+00:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -77.03,
+      38.895
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "AN ORDER",
+     "t": 2.1
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 6,
+     "t": 2.1
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 6,
+     "t": 2.3
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 6,
+     "t": 2.5
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 6,
+     "t": 2.7
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "open-doors",
+   "type": "region",
+   "start": 13.55,
+   "end": 18.01,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -106.0,
+     44.8
+    ],
+    "widthKm": 2500
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2500
+    },
+    {
+     "t": 4.46,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2200
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -111.19,
+      55.60811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 3.0,
+     "t1": 5.5
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -101.36,
+      56.52811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 3.4,
+     "t1": 5.9
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      -104.87,
+      49.23811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 3.8,
+     "t1": 6.3
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+05:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "SILO DOORS OPEN",
+     "t": 2.76
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "NORTH DAKOTA",
+     "t": 1.72
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "WYOMING",
+     "t": 0.81
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "km": 120,
+     "color": "#6EA8FF",
+     "t": 3.0
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "km": 120,
+     "color": "#6EA8FF",
+     "t": 3.2
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "km": 120,
+     "color": "#6EA8FF",
+     "t": 3.4
+    }
+   ]
+  },
+  {
+   "id": "open-subs",
+   "type": "globe",
+   "start": 18.01,
+   "end": 20.409,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 50,
+     "lon": -40,
+     "scale": 700
+    },
+    {
+     "t": 2.4,
+     "lat": 58,
+     "lon": -5,
+     "scale": 950
+    }
+   ],
+   "clock": "T+15:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": 0.54,
+     "t1": 4.04,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "SUBMARINES FIRE"
+    },
+    {
+     "at": [
+      -40,
+      45
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 2,
+     "label": "THE OCEAN",
+     "t": 0.96
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "open-order-of-arrival",
+   "type": "globe",
+   "start": 20.409,
+   "end": 24.749,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 62,
+     "lon": 0,
+     "scale": 750
+    },
+    {
+     "t": 4.34,
+     "lat": 65,
+     "lon": 20,
+     "scale": 950
+    }
+   ],
+   "clock": "T+15:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 60,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": -1.0,
+     "t1": 3.4,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": -6.0,
+     "t1": 8.34,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "t": 3.04,
+     "radius": 16
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "t": 3.5,
+     "radius": 16
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 8,
+     "label": "SUBMARINE WARHEADS",
+     "t": 0.38
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "ring",
+     "color": "#6EA8FF",
+     "size": 4,
+     "label": "SILO MISSILES, IN FLIGHT",
+     "t": 1.26
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "THEY LAND FIRST",
+     "t": 2.52
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "open-nextday",
+   "type": "globe",
+   "start": 24.749,
+   "end": 27.99,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 62,
+     "lon": -100,
+     "scale": 700
+    },
+    {
+     "t": 3.24,
+     "lat": 74,
+     "lon": -60,
+     "scale": 850
+    }
+   ],
+   "clock": "T+20:30:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 0,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -20,
+      79
+     ],
+     "t0": 0.0,
+     "t1": 3.0,
+     "color": "#A9C8FF",
+     "loft": 0.04,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "BOMBERS"
+    },
+    {
+     "at": [
+      -60,
+      77
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 3,
+     "label": "NOT UNTIL THE NEXT DAY",
+     "t": 1.88
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "open-left",
+   "type": "region",
+   "start": 27.99,
+   "end": 32.059,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     62.0,
+     62.0
+    ],
+    "widthKm": 7200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      62.0,
+      62.0
+     ],
+     "widthKm": 7200
+    },
+    {
+     "t": 4.07,
+     "center": [
+      68.0,
+      60.0
+     ],
+     "widthKm": 5600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 0.25
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 0.5
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 7,
+     "t": 0.75
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      60,
+      66
+     ],
+     "text": "AFTER THE LAST WARHEAD",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      75,
+      58
+     ],
+     "text": "WHAT IS LEFT TO FIRE BACK?",
+     "color": "#FFD23F",
+     "t": 2.05
+    }
+   ]
+  },
+  {
+   "id": "c1-card",
+   "type": "chapter",
+   "start": 32.059,
+   "end": 35.059,
+   "tag": "REAL DATA",
+   "kicker": "CHAPTER 01",
+   "title": "What can actually leave"
+  },
+  {
+   "id": "c1-target",
+   "type": "region",
+   "start": 35.059,
+   "end": 41.563,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     60.0,
+     52.0
+    ],
+    "widthKm": 3000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.0,
+      52.0
+     ],
+     "widthKm": 3000
+    },
+    {
+     "t": 3.25,
+     "center": [
+      59.5,
+      50.5
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 6.5,
+     "center": [
+      59.5,
+      50.8
+     ],
+     "widthKm": 1300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "source": "russianforces.org; OpenStreetMap",
+   "cities": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "THE SILO",
+     "t": 4.31
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 5,
+     "label": "NEAR YASNY"
+    },
+    {
+     "at": [
+      55.1,
+      51.77
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7,
+     "label": "ORENBURG",
+     "t": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      55.0,
+      52.8
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E",
+     "t": 0.43
+    },
+    {
+     "at": [
+      62.5,
+      48.3
+     ],
+     "text": "KAZAKHSTAN",
+     "color": "#FFFFFF",
+     "t": 2.37
+    }
+   ]
+  },
+  {
+   "id": "c1-steppe",
+   "type": "city",
+   "start": 41.563,
+   "end": 44.391,
+   "tag": "REAL DATA",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.70842,
+     50.99082
+    ],
+    "widthKm": 66.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 66.0
+    },
+    {
+     "t": 2.83,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 50.0
+    }
+   ],
+   "roadTone": 4.5,
+   "source": "russianforces.org, 2025-11-28; OpenStreetMap",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.96199
+     ],
+     "text": "LAUNCH SILO, OPEN STEPPE",
+     "color": "#FFFFFF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      59.55149,
+      50.99262
+     ],
+     "text": "LINKED TO TEST LAUNCHES",
+     "color": "#FFD23F",
+     "t": 0.45
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "TOWN OF YASNY",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "rings": [
+    {
+     "km": 10,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 0.3,
+     "angle": 300
+    }
+   ]
+  },
+  {
+   "id": "c1-unknown",
+   "type": "city",
+   "start": 44.391,
+   "end": 50.442,
+   "tag": "REAL DATA",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 26.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 26.0
+    },
+    {
+     "t": 6.05,
+     "center": [
+      59.59429,
+      50.9728
+     ],
+     "widthKm": 38.0
+    }
+   ],
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.96469
+     ],
+     "text": "A REAL SILO",
+     "color": "#FFFFFF",
+     "t": 0.76
+    },
+    {
+     "at": [
+      59.55149,
+      50.98271
+     ],
+     "text": "MISSILE TODAY? NOT KNOWN",
+     "color": "#FFD23F",
+     "t": 3.88
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "rings": [
+    {
+     "km": 2,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 5,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 2.3,
+     "angle": 60
+    },
+    {
+     "km": 10,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 5.08,
+     "angle": 120
+    }
+   ],
+   "roadTone": 3.0
+  },
+  {
+   "id": "c1-choice",
+   "type": "city",
+   "start": 50.442,
+   "end": 55.576,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.70842,
+     50.99082
+    ],
+    "widthKm": 62.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 62.0
+    },
+    {
+     "t": 5.13,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 48.0
+    }
+   ],
+   "source": "Map: OpenStreetMap contributors",
+   "roadTone": 4.5,
+   "sites": [
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.94127
+     ],
+     "text": "THE OPENING FLASH",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      59.55149,
+      51.01334
+     ],
+     "text": "OUR CHOICE OF TARGET",
+     "color": "#FFFFFF",
+     "t": 2.47
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "YASNY",
+     "color": "#F2B01E",
+     "t": 0.3
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.4,
+     "angle": 310
+    },
+    {
+     "km": 10,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 2.47,
+     "angle": 300
+    }
+   ]
+  },
+  {
+   "id": "c1-open",
+   "type": "region",
+   "start": 55.576,
+   "end": 59.289,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -121.0,
+     37.0
+    ],
+    "widthKm": 3200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -121.0,
+      37.0
+     ],
+     "widthKm": 3200
+    },
+    {
+     "t": 3.71,
+     "center": [
+      -121.0,
+      35.0
+     ],
+     "widthKm": 2000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Stars and Stripes; The Defense Post, 2026-12-23",
+   "ships": [
+    {
+     "path": [
+      [
+       -124.5,
+       33.5
+      ],
+      [
+       -122.0,
+       32.6
+      ]
+     ],
+     "t0": -55.58,
+     "t1": -49.58,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "label": "SUBMARINE",
+     "size": 14
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -118.5,
+      37.5
+     ],
+     "text": "CALIFORNIA",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -126.0,
+      36.5
+     ],
+     "text": "TESTED IN THE OPEN",
+     "color": "#FFD23F",
+     "t": 1.93
+    }
+   ]
+  },
+  {
+   "id": "c1-test",
+   "type": "region",
+   "start": 59.289,
+   "end": 64.11,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -121.0,
+     33.0
+    ],
+    "widthKm": 2600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -121.0,
+      33.0
+     ],
+     "widthKm": 2600
+    },
+    {
+     "t": 4.82,
+     "center": [
+      -121.5,
+      33.0
+     ],
+     "widthKm": 1900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Stars and Stripes; The Defense Post, 2026-12-23",
+   "ships": [
+    {
+     "path": [
+      [
+       -122.6,
+       32.9
+      ],
+      [
+       -122.0,
+       32.6
+      ]
+     ],
+     "t0": -59.29,
+     "t1": -54.29,
+     "kind": "us",
+     "color": "#6EA8FF",
+     "label": "SUBMARINE",
+     "size": 14
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -121.5,
+      36.0
+     ],
+     "text": "DECEMBER 2026",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -119.0,
+      30.8
+     ],
+     "text": "US NAVY STATEMENT",
+     "color": "#FFFFFF",
+     "t": 2.62
+    }
+   ]
+  },
+  {
+   "id": "c1-trident",
+   "type": "region",
+   "start": 64.11,
+   "end": 67.802,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -122.0,
+     33.0
+    ],
+    "widthKm": 1500
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -122.0,
+      33.0
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 3.69,
+     "center": [
+      -122.0,
+      33.0
+     ],
+     "widthKm": 1050
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Stars and Stripes; The Defense Post, 2026-12-23",
+   "cities": [
+    {
+     "at": [
+      -122.0,
+      32.6
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "UNARMED TRIDENT II",
+     "t": 0.2
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -122.0,
+      32.6
+     ],
+     "km": 110,
+     "color": "#6EA8FF",
+     "t": 1.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -120.0,
+      30.8
+     ],
+     "text": "OFF CALIFORNIA",
+     "color": "#FFFFFF",
+     "t": 1.9
+    }
+   ]
+  },
+  {
+   "id": "c1-201",
+   "type": "number",
+   "start": 67.802,
+   "end": 71.602,
+   "tag": "REAL DATA",
+   "value": "201",
+   "countTo": 201,
+   "label": "successful Trident II test flights",
+   "color": "#6EA8FF",
+   "sub": "Since 1989",
+   "source": "Stars and Stripes; The Defense Post, 2026-12-23"
+  },
+  {
+   "id": "c1-routine",
+   "type": "globe",
+   "start": 71.602,
+   "end": 78.912,
+   "tag": "REAL DATA",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 34,
+     "lon": -128,
+     "scale": 900
+    },
+    {
+     "t": 7.31,
+     "lat": 30,
+     "lon": -118,
+     "scale": 1200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Stars and Stripes, 2026-12-23",
+   "markers": [
+    {
+     "at": [
+      -122.0,
+      32.6
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 4,
+     "label": "ROUTINE CHECKS",
+     "t": 2.85
+    },
+    {
+     "at": [
+      -112,
+      26
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "NOT A CRISIS RESPONSE",
+     "t": 4.48
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": -153
+   }
+  },
+  {
+   "id": "c1-holds",
+   "type": "region",
+   "start": 78.912,
+   "end": 83.703,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -98.0,
+     40.0
+    ],
+    "widthKm": 6600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -98.0,
+      40.0
+     ],
+     "widthKm": 6600
+    },
+    {
+     "t": 4.79,
+     "center": [
+      -98.0,
+      40.0
+     ],
+     "widthKm": 5600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.3
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.6
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.9
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 1.2
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 1.5
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 1.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98,
+      44.0
+     ],
+     "text": "US MILITARY STOCKPILE",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -98,
+      36.0
+     ],
+     "text": "ABOUT 3,700 WARHEADS",
+     "color": "#FFD23F",
+     "t": 1.96
+    }
+   ]
+  },
+  {
+   "id": "c1-deployed",
+   "type": "region",
+   "start": 83.703,
+   "end": 89.592,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -101.0,
+     42.0
+    ],
+    "widthKm": 3600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101.0,
+      42.0
+     ],
+     "widthKm": 3600
+    },
+    {
+     "t": 5.89,
+     "center": [
+      -103.0,
+      44.0
+     ],
+     "widthKm": 2900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MALMSTROM"
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "F.E. WARREN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.3,
+      44.3
+     ],
+     "text": "SOUTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -114.6,
+      44.2
+     ],
+     "text": "IDAHO",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100,
+      45.0
+     ],
+     "text": "INDEPENDENT ESTIMATE",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -100,
+      38.5
+     ],
+     "text": "ABOUT 1,770 DEPLOYED",
+     "color": "#FFD23F",
+     "t": 2.31
+    }
+   ]
+  },
+  {
+   "id": "c1-bars",
+   "type": "bars",
+   "start": 89.592,
+   "end": 93.008,
+   "tag": "REAL DATA",
+   "title": "US stockpile",
+   "sub": "About, early 2026",
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "bars": [
+    {
+     "label": "Deployed",
+     "value": 1770,
+     "display": "ABOUT 1,770",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "In storage",
+     "value": 1930,
+     "display": "THE REST",
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c1-silos",
+   "type": "region",
+   "start": 93.008,
+   "end": 103.563,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -106.0,
+     44.6
+    ],
+    "widthKm": 4200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.0,
+      44.6
+     ],
+     "widthKm": 4200
+    },
+    {
+     "t": 5.28,
+     "center": [
+      -106.0,
+      44.6
+     ],
+     "widthKm": 3000
+    },
+    {
+     "t": 10.56,
+     "center": [
+      -105.5,
+      44.6
+     ],
+     "widthKm": 2700
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -111.19,
+      55.60811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.84,
+     "t1": 9.34
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -101.36,
+      56.52811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.24,
+     "t1": 9.74
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      -104.87,
+      49.23811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.64,
+     "t1": 10.14
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; CRS RL33640",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MALMSTROM",
+     "t": 2.48
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 4.36
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "F.E. WARREN",
+     "t": 4.68
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -107.5,
+      43.3
+     ],
+     "text": "WYOMING",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100.3,
+      46.7
+     ],
+     "text": "NORTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      49.7
+     ],
+     "text": "DEPLOYED IS NOT READY",
+     "color": "#FFFFFF",
+     "t": 1.8
+    },
+    {
+     "at": [
+      -106,
+      44.5
+     ],
+     "text": "400 MINUTEMAN III",
+     "color": "#FFD23F",
+     "t": 5.24
+    },
+    {
+     "at": [
+      -109,
+      40.4
+     ],
+     "text": "ONE WARHEAD EACH",
+     "color": "#FFFFFF",
+     "t": 8.05
+    }
+   ]
+  },
+  {
+   "id": "c1-subs",
+   "type": "region",
+   "start": 103.563,
+   "end": 109.961,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -101.0,
+     41.0
+    ],
+    "widthKm": 5800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5800
+    },
+    {
+     "t": 6.4,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; DoD Nuclear Matters Handbook",
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "BANGOR: 8 BOATS",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "KINGS BAY: 6 BOATS",
+     "t": 0.75
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -101,
+      44.0
+     ],
+     "text": "SUBMARINES: LARGEST SHARE",
+     "color": "#FFD23F",
+     "t": 1.33
+    },
+    {
+     "at": [
+      -101,
+      35.0
+     ],
+     "text": "SOME ARE ALWAYS IN PORT",
+     "color": "#FFFFFF",
+     "t": 3.25
+    }
+   ]
+  },
+  {
+   "id": "c1-bombers",
+   "type": "region",
+   "start": 109.961,
+   "end": 114.402,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -97.0,
+     40.5
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 4.44,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; CRS RL33640",
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "WHITEMAN",
+     "t": 1.03
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "BARKSDALE",
+     "t": 1.75
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.4,
+      38.5
+     ],
+     "text": "KANSAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.3,
+      31.5
+     ],
+     "text": "TEXAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      36.0
+     ],
+     "text": "WEAPONS IN STORAGE",
+     "color": "#FFD23F",
+     "t": 0.59
+    },
+    {
+     "at": [
+      -106,
+      34.2
+     ],
+     "text": "NOT ON THE AIRCRAFT",
+     "color": "#FFFFFF",
+     "t": 2.9
+    }
+   ]
+  },
+  {
+   "id": "c1-estimate",
+   "type": "number",
+   "start": 114.402,
+   "end": 119.402,
+   "tag": "REAL DATA",
+   "value": "600 to 850",
+   "label": "warheads could leave in the first minutes",
+   "color": "#FFD23F",
+   "sub": "Our estimate, not an official figure",
+   "source": "Our calculation from Bulletin Nuclear Notebook 2026"
+  },
+  {
+   "id": "c1-estimate-map",
+   "type": "region",
+   "start": 119.402,
+   "end": 122.321,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -100.0,
+     45.0
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      45.0
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 2.92,
+     "center": [
+      -106.0,
+      46.0
+     ],
+     "widthKm": 3400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Our calculation from Bulletin Nuclear Notebook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "MALMSTROM"
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "F.E. WARREN"
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "BANGOR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100,
+      40.5
+     ],
+     "text": "OUR ESTIMATE",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c1-treaty",
+   "type": "globe",
+   "start": 122.321,
+   "end": 129.923,
+   "tag": "REAL DATA",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 70,
+     "lon": -40,
+     "scale": 520
+    },
+    {
+     "t": 7.6,
+     "lat": 74,
+     "lon": -10,
+     "scale": 640
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Arms Control Association; CRS IF12672",
+   "markers": [
+    {
+     "at": [
+      -100,
+      50
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 3,
+     "label": "NO TREATY LIMIT",
+     "t": 0.35
+    },
+    {
+     "at": [
+      -77.03,
+      38.895
+     ],
+     "kind": "target",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "NEW START",
+     "t": 2.69
+    },
+    {
+     "at": [
+      0,
+      80
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 4,
+     "label": "LAST LIMIT: EXPIRED",
+     "t": 3.83
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": -65
+   }
+  },
+  {
+   "id": "c1-expired",
+   "type": "stamp",
+   "start": 129.923,
+   "end": 133.735,
+   "tag": "REAL DATA",
+   "text": "5 FEBRUARY 2026",
+   "line": "New START expired",
+   "color": "#FFD23F",
+   "source": "Arms Control Association; CRS IF12672"
+  },
+  {
+   "id": "c1-howfast",
+   "type": "region",
+   "start": 133.735,
+   "end": 136.547,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -99.0,
+     40.0
+    ],
+    "widthKm": 5800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -99.0,
+      40.0
+     ],
+     "widthKm": 5800
+    },
+    {
+     "t": 2.81,
+     "center": [
+      -100.0,
+      41.0
+     ],
+     "widthKm": 5000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "A SILO BASE"
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -107,
+      44.0
+     ],
+     "text": "HOW FAST COULD IT MOVE?",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c2-card",
+   "type": "chapter",
+   "start": 136.547,
+   "end": 139.547,
+   "tag": "REAL HISTORY",
+   "kicker": "CHAPTER 02",
+   "title": "Minutes, and hours"
+  },
+  {
+   "id": "c2-1960",
+   "type": "globe",
+   "start": 139.547,
+   "end": 142.056,
+   "tag": "REAL HISTORY",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": -30,
+     "scale": 560
+    },
+    {
+     "t": 2.51,
+     "lat": 62,
+     "lon": 20,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "156",
+     "color": "#C9A0FF"
+    }
+   ],
+   "source": "National Security Archive, 2004",
+   "markers": [
+    {
+     "at": [
+      -77.03,
+      38.895
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "1960: THE PLAN",
+     "t": 0.16
+    },
+    {
+     "at": [
+      60,
+      58
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 3,
+     "label": "EVERYTHING AT ONCE"
+    },
+    {
+     "at": [
+      103,
+      35
+     ],
+     "kind": "ring",
+     "color": "#C9A0FF",
+     "size": 2,
+     "label": "CHINA",
+     "t": 0.4
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": -55
+   }
+  },
+  {
+   "id": "c2-3200",
+   "type": "number",
+   "start": 142.056,
+   "end": 146.97,
+   "tag": "REAL HISTORY",
+   "value": "3,200",
+   "countTo": 3200,
+   "label": "weapons against about a thousand targets",
+   "color": "#FFD23F",
+   "sub": "SIOP-62, a full first strike, never carried out",
+   "source": "National Security Archive; Wikipedia, SIOP"
+  },
+  {
+   "id": "c2-thousand",
+   "type": "region",
+   "start": 146.97,
+   "end": 149.04,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     70.0,
+     55.0
+    ],
+    "widthKm": 8500
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      55.0
+     ],
+     "widthKm": 8500
+    },
+    {
+     "t": 2.07,
+     "center": [
+      80.0,
+      52.0
+     ],
+     "widthKm": 7000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "156",
+     "color": "#C9A0FF"
+    }
+   ],
+   "source": "National Security Archive",
+   "labels": [
+    {
+     "at": [
+      80,
+      62.0
+     ],
+     "text": "ABOUT A THOUSAND TARGETS",
+     "color": "#FFD23F",
+     "t": 0.1
+    },
+    {
+     "at": [
+      103,
+      36.0
+     ],
+     "text": "CHINA",
+     "color": "#C9A0FF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c2-peak",
+   "type": "bars",
+   "start": 149.04,
+   "end": 154.695,
+   "tag": "REAL HISTORY",
+   "title": "US stockpile",
+   "sub": "Peak against today",
+   "source": "FAS; Bulletin",
+   "bars": [
+    {
+     "label": "1967 peak",
+     "value": 31255,
+     "display": "ABOUT 31,000",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "Today",
+     "value": 3700,
+     "display": "ABOUT 3,700",
+     "color": "#A9C8FF"
+    }
+   ]
+  },
+  {
+   "id": "c2-smaller",
+   "type": "region",
+   "start": 154.695,
+   "end": 158.4,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -99.0,
+     41.0
+    ],
+    "widthKm": 5400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -99.0,
+      41.0
+     ],
+     "widthKm": 5400
+    },
+    {
+     "t": 3.71,
+     "center": [
+      -99.0,
+      41.0
+     ],
+     "widthKm": 4600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.2
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.4
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.6
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "t": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -99,
+      37.0
+     ],
+     "text": "A FAR SMALLER FORCE",
+     "color": "#FFD23F",
+     "t": 1.75
+    }
+   ]
+  },
+  {
+   "id": "c2-1991",
+   "type": "region",
+   "start": 158.4,
+   "end": 165.71,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -98.0,
+     41.0
+    ],
+    "widthKm": 5000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -98.0,
+      41.0
+     ],
+     "widthKm": 5000
+    },
+    {
+     "t": 4.69,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4500
+    },
+    {
+     "t": 7.31,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Air & Space Forces; Arms Control Association",
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 3.31
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "WHITEMAN"
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "BARKSDALE",
+     "t": 4.39
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.4,
+      38.5
+     ],
+     "text": "KANSAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.3,
+      31.5
+     ],
+     "text": "TEXAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -109.6,
+      45.8
+     ],
+     "text": "MONTANA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      36.0
+     ],
+     "text": "SEPTEMBER 1991",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -106,
+      34.0
+     ],
+     "text": "BOMBERS OFF ALERT",
+     "color": "#FFFFFF",
+     "t": 5.05
+    }
+   ]
+  },
+  {
+   "id": "c2-1962",
+   "type": "globe",
+   "start": 165.71,
+   "end": 172.441,
+   "tag": "REAL HISTORY",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": -95,
+     "scale": 620
+    },
+    {
+     "t": 6.73,
+     "lat": 68,
+     "lon": -60,
+     "scale": 760
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "National Security Archive",
+   "markers": [
+    {
+     "at": [
+      -100,
+      55
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 3,
+     "label": "1962: CUBAN CRISIS",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -93,
+      40
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "BOMBERS FLEW LOADED",
+     "t": 4.38
+    },
+    {
+     "at": [
+      -60,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 3,
+     "label": "AROUND THE CLOCK",
+     "t": 5.2
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": -120
+   }
+  },
+  {
+   "id": "c2-last",
+   "type": "region",
+   "start": 172.441,
+   "end": 182.688,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -98.0,
+     40.0
+    ],
+    "widthKm": 6000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -98.0,
+      40.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 4.39,
+     "center": [
+      -98.0,
+      41.0
+     ],
+     "widthKm": 5000
+    },
+    {
+     "t": 10.25,
+     "center": [
+      -99.0,
+      41.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Air & Space Forces",
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -109.6,
+      45.8
+     ],
+     "text": "MONTANA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100.3,
+      46.7
+     ],
+     "text": "NORTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -98,
+      37.0
+     ],
+     "text": "STILL OFF ALERT TODAY",
+     "color": "#FFFFFF",
+     "t": 0.93
+    },
+    {
+     "at": [
+      -101,
+      45.0
+     ],
+     "text": "IN OUR SCENARIO",
+     "color": "#FFD23F",
+     "t": 6.17
+    },
+    {
+     "at": [
+      -101,
+      42.5
+     ],
+     "text": "AIRCRAFT ARE LAST",
+     "color": "#FFFFFF",
+     "t": 7.65
+    }
+   ]
+  },
+  {
+   "id": "c2-rocket",
+   "type": "region",
+   "start": 182.688,
+   "end": 190.655,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     20.0,
+     68.0
+    ],
+    "widthKm": 3600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      20.0,
+      68.0
+     ],
+     "widthKm": 3600
+    },
+    {
+     "t": 4.58,
+     "center": [
+      20.0,
+      71.0
+     ],
+     "widthKm": 2200
+    },
+    {
+     "t": 7.97,
+     "center": [
+      28.0,
+      70.0
+     ],
+     "widthKm": 3000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#C8D2DC"
+    }
+   ],
+   "source": "Bulletin, 2026-04; Atomic Heritage Foundation",
+   "cities": [
+    {
+     "at": [
+      16.0,
+      69.3
+     ],
+     "kind": "base",
+     "color": "#FFFFFF",
+     "size": 9,
+     "label": "ANDOYA, NORWAY",
+     "t": 4.18
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      16.0,
+      69.3
+     ],
+     "to": [
+      25.0,
+      77.5
+     ],
+     "color": "#FFFFFF",
+     "width": 4,
+     "dashed": true,
+     "t0": 5.64,
+     "t1": 8.64
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      22,
+      67.6
+     ],
+     "text": "JANUARY 1995",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      38,
+      68
+     ],
+     "text": "RUSSIAN RADAR",
+     "color": "#F2B01E",
+     "t": 3.56
+    },
+    {
+     "at": [
+      8,
+      73
+     ],
+     "text": "SCIENCE ROCKET",
+     "color": "#FFFFFF",
+     "t": 5.12
+    },
+    {
+     "at": [
+      30,
+      74
+     ],
+     "text": "POSSIBLE MISSILE?",
+     "color": "#FFD23F",
+     "t": 6.44
+    }
+   ]
+  },
+  {
+   "id": "c2-yeltsin",
+   "type": "region",
+   "start": 190.655,
+   "end": 200.48,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     36.0,
+     56.0
+    ],
+    "widthKm": 2600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      36.0,
+      56.0
+     ],
+     "widthKm": 2600
+    },
+    {
+     "t": 3.96,
+     "center": [
+      37.6,
+      56.0
+     ],
+     "widthKm": 1700
+    },
+    {
+     "t": 9.82,
+     "center": [
+      40.0,
+      57.0
+     ],
+     "widthKm": 2200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Bulletin, 2026-04",
+   "cities": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 9,
+     "label": "MOSCOW"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.62,
+      57.46171
+     ],
+     "text": "BRIEFCASE OPENED",
+     "color": "#FFD23F",
+     "t": 1.19
+    },
+    {
+     "at": [
+      37.62,
+      54.48874
+     ],
+     "text": "NO LAUNCH",
+     "color": "#FFFFFF",
+     "t": 4.13
+    },
+    {
+     "at": [
+      48.0,
+      55.0
+     ],
+     "text": "A REAL SALVO: HARDER",
+     "color": "#FFFFFF",
+     "t": 5.97
+    }
+   ]
+  },
+  {
+   "id": "c2-timeline",
+   "type": "timeline",
+   "start": 200.48,
+   "end": 205.323,
+   "tag": "REAL HISTORY",
+   "title": "How fast",
+   "sub": "Minutes after an order",
+   "total": 30,
+   "unit": "MIN",
+   "cursorTo": 15,
+   "segments": [
+    {
+     "from": 0,
+     "to": 3,
+     "label": "Silos: minutes",
+     "color": "#6EA8FF"
+    },
+    {
+     "from": 3,
+     "to": 15,
+     "label": "Submarines: about 15",
+     "color": "#A9C8FF"
+    }
+   ],
+   "source": "CRS IF10521; DoD Nuclear Matters Handbook"
+  },
+  {
+   "id": "c2-fifteen",
+   "type": "region",
+   "start": 205.323,
+   "end": 207.789,
+   "tag": "REAL HISTORY",
+   "view": {
+    "center": [
+     -101.0,
+     42.0
+    ],
+    "widthKm": 7000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101.0,
+      42.0
+     ],
+     "widthKm": 7000
+    },
+    {
+     "t": 2.47,
+     "center": [
+      -101.0,
+      42.0
+     ],
+     "widthKm": 5600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "CRS IF10521; DoD Nuclear Matters Handbook",
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "BANGOR"
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "KINGS BAY"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -101,
+      45.0
+     ],
+     "text": "SUBMARINES: ABOUT 15 MIN",
+     "color": "#A9C8FF",
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c2-flight",
+   "type": "globe",
+   "start": 207.789,
+   "end": 216.603,
+   "tag": "REAL HISTORY",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 62,
+     "lon": -110,
+     "scale": 620
+    },
+    {
+     "t": 8.81,
+     "lat": 80,
+     "lon": -40,
+     "scale": 720
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "DoD Nuclear Matters Handbook; CRS IF10521",
+   "arcs": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": 0.2,
+     "t1": 10.81,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "ABOUT HALF AN HOUR",
+     "t": 2.52
+    },
+    {
+     "at": [
+      -20,
+      82
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 3,
+     "label": "NO CALLING IT BACK",
+     "t": 5.12
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#A9C8FF",
+     "size": 7,
+     "label": "A BOMBER CAN",
+     "t": 6.82
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": -135
+   }
+  },
+  {
+   "id": "c2-suppose",
+   "type": "region",
+   "start": 216.603,
+   "end": 219.803,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -100.0,
+     40.0
+    ],
+    "widthKm": 5800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      40.0
+     ],
+     "widthKm": 5800
+    },
+    {
+     "t": 3.2,
+     "center": [
+      -100.0,
+      40.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -103,
+      41.0
+     ],
+     "text": "ONE ORDER SENDS ALL OF IT",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c3-card",
+   "type": "chapter",
+   "start": 219.803,
+   "end": 222.803,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 03",
+   "title": "The order"
+  },
+  {
+   "id": "c3-president",
+   "type": "city",
+   "start": 222.803,
+   "end": 226.9,
+   "tag": "SIMULATION",
+   "city": "washington",
+   "gz": [
+    0.0,
+    0.0
+   ],
+   "view": {
+    "center": [
+     -77.03,
+     38.895
+    ],
+    "widthKm": 12.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.03,
+      38.895
+     ],
+     "widthKm": 12.0
+    },
+    {
+     "t": 4.1,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 6.0
+    }
+   ],
+   "roadTone": 0.55,
+   "source": "Map: OpenStreetMap contributors",
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "text": "A PRESIDENT: ONE ORDER",
+     "color": "#6EA8FF",
+     "t": 0.1
+    },
+    {
+     "at": [
+      -77.0365,
+      38.88689
+     ],
+     "text": "NO DATE, NO CAUSE",
+     "color": "#FFD23F",
+     "t": 2.17
+    }
+   ],
+   "rings": []
+  },
+  {
+   "id": "c3-sole",
+   "type": "city",
+   "start": 226.9,
+   "end": 231.687,
+   "tag": "REAL DATA",
+   "city": "washington",
+   "gz": [
+    0.0,
+    0.0
+   ],
+   "view": {
+    "center": [
+     -77.046,
+     38.886
+    ],
+    "widthKm": 9.5
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.046,
+      38.886
+     ],
+     "widthKm": 9.5
+    },
+    {
+     "t": 4.79,
+     "center": [
+      -77.043,
+      38.887
+     ],
+     "widthKm": 11.0
+    }
+   ],
+   "roadTone": 0.55,
+   "source": "CRS IF10521; Arms Control Today",
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#6EA8FF"
+    },
+    {
+     "at": [
+      -77.056,
+      38.871
+     ],
+     "color": "#6EA8FF"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "text": "ONLY THE PRESIDENT",
+     "color": "#FFD23F",
+     "t": 1.41
+    },
+    {
+     "at": [
+      -77.056,
+      38.871
+     ],
+     "text": "THE PENTAGON",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -77.03,
+      38.87518
+     ],
+     "text": "CAN ORDER NUCLEAR USE",
+     "color": "#FFFFFF",
+     "t": 2.63
+    }
+   ],
+   "rings": []
+  },
+  {
+   "id": "c3-options",
+   "type": "radar",
+   "start": 231.687,
+   "end": 237.093,
+   "tag": "REAL DATA",
+   "title": "Real war plans",
+   "tracks": 0,
+   "lines": [
+    {
+     "k": "Real plans",
+     "v": "SETS OF OPTIONS"
+    },
+    {
+     "k": "Our scenario",
+     "v": "ONE ORDER, EVERYTHING"
+    }
+   ],
+   "big": "A DEVICE",
+   "bigColor": "#FFD23F",
+   "source": "Bulletin Nuclear Notebook 2026; Wikipedia, SIOP"
+  },
+  {
+   "id": "c3-means",
+   "type": "region",
+   "start": 237.093,
+   "end": 241.534,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -99.0,
+     41.0
+    ],
+    "widthKm": 5800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -99.0,
+      41.0
+     ],
+     "widthKm": 5800
+    },
+    {
+     "t": 4.44,
+     "center": [
+      -100.0,
+      41.0
+     ],
+     "widthKm": 5000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "t": 0.25
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "t": 0.5
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "t": 0.75
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "t": 1.0
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "t": 1.25
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -101,
+      46.5
+     ],
+     "text": "EVERYTHING THAT CAN LEAVE",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      -101,
+      36.0
+     ],
+     "text": "NOT EVERY WARHEAD",
+     "color": "#FFFFFF",
+     "t": 1.78
+    }
+   ]
+  },
+  {
+   "id": "c3-officers",
+   "type": "region",
+   "start": 241.534,
+   "end": 247.127,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -106.3,
+     47.6
+    ],
+    "widthKm": 1800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.3,
+      47.6
+     ],
+     "widthKm": 1800
+    },
+    {
+     "t": 5.59,
+     "center": [
+      -106.0,
+      48.0
+     ],
+     "widthKm": 1500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MALMSTROM"
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 0.82
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -109.6,
+      45.8
+     ],
+     "text": "MONTANA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100.3,
+      46.7
+     ],
+     "text": "NORTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106.0,
+      45.7
+     ],
+     "text": "THE CREWS CARRY IT OUT",
+     "color": "#FFD23F",
+     "t": 1.26
+    },
+    {
+     "at": [
+      -104.0,
+      49.8
+     ],
+     "text": "INSIDE THE ROOM: NOT SHOWN",
+     "color": "#FFFFFF",
+     "t": 3.26
+    }
+   ]
+  },
+  {
+   "id": "c3-960",
+   "type": "number",
+   "start": 247.127,
+   "end": 250.025,
+   "tag": "SIMULATION",
+   "value": "960",
+   "countTo": 960,
+   "label": "warheads, one order",
+   "color": "#6EA8FF",
+   "sub": "Our scenario, not a real war plan"
+  },
+  {
+   "id": "c3-silos",
+   "type": "region",
+   "start": 250.025,
+   "end": 252.97,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -106.0,
+     44.8
+    ],
+    "widthKm": 2700
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2700
+    },
+    {
+     "t": 2.94,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2300
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -111.19,
+      55.60811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 0.3,
+     "t1": 2.8
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -101.36,
+      56.52811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 0.7,
+     "t1": 3.2
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      -104.87,
+      49.23811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 1.1,
+     "t1": 3.6
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "km": 150,
+     "color": "#6EA8FF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "km": 150,
+     "color": "#6EA8FF",
+     "t": 0.5
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "km": 150,
+     "color": "#6EA8FF",
+     "t": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.3,
+      46.7
+     ],
+     "text": "NORTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -114.6,
+      44.2
+     ],
+     "text": "IDAHO",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      44.0
+     ],
+     "text": "400 ON SILO MISSILES",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c3-subsleg",
+   "type": "globe",
+   "start": 252.97,
+   "end": 258.79,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": -40,
+     "scale": 560
+    },
+    {
+     "t": 5.82,
+     "lat": 48,
+     "lon": -10,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 11,
+     "label": "360 ON SUBMARINES",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -30,
+      58
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 2,
+     "label": "ABOUT 4 BOATS",
+     "t": 3.58
+    },
+    {
+     "at": [
+      -45,
+      42
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "ON HARD ALERT",
+     "t": 3.62
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c3-bombers",
+   "type": "region",
+   "start": 258.79,
+   "end": 262.022,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -97.0,
+     40.5
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 3.23,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "BARKSDALE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.4,
+      38.5
+     ],
+     "text": "KANSAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.3,
+      31.5
+     ],
+     "text": "TEXAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -104,
+      38.0
+     ],
+     "text": "200 LATER, ON BOMBERS",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c3-legs",
+   "type": "bars",
+   "start": 262.022,
+   "end": 268.0,
+   "tag": "SIMULATION",
+   "title": "960 warheads",
+   "sub": "Three legs, our scenario",
+   "bars": [
+    {
+     "label": "Silo missiles",
+     "value": 400,
+     "display": "400",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "Submarine missiles",
+     "value": 360,
+     "display": "360",
+     "color": "#A9C8FF"
+    },
+    {
+     "label": "Bombers, later",
+     "value": 200,
+     "display": "200",
+     "color": "#8FA0B5"
+    }
+   ],
+   "source": "Missiles alone: 760, inside our 600 to 850 estimate"
+  },
+  {
+   "id": "c3-stay",
+   "type": "region",
+   "start": 268.0,
+   "end": 277.336,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -97.0,
+     42.0
+    ],
+    "widthKm": 6000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      42.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 3.41,
+     "center": [
+      -30.0,
+      52.0
+     ],
+     "widthKm": 9500
+    },
+    {
+     "t": 6.41,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 6200
+    },
+    {
+     "t": 9.34,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "IN PORT: NEVER FIRES",
+     "t": 7.15
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "BOATS IN PORT",
+     "t": 6.61
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -97,
+      40.0
+     ],
+     "text": "STORED WARHEADS STAY",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      10.0,
+      50.0
+     ],
+     "text": "BOMBS IN EUROPE STAY",
+     "color": "#FFD23F",
+     "t": 4.03,
+     "until": 5.33
+    }
+   ]
+  },
+  {
+   "id": "c3-aim",
+   "type": "region",
+   "start": 277.336,
+   "end": 286.368,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     65.0,
+     60.0
+    ],
+    "widthKm": 8200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      65.0,
+      60.0
+     ],
+     "widthKm": 8200
+    },
+    {
+     "t": 3.42,
+     "center": [
+      55.0,
+      57.0
+     ],
+     "widthKm": 5600
+    },
+    {
+     "t": 9.03,
+     "center": [
+      62.0,
+      61.0
+     ],
+     "widthKm": 7600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 3.42
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 3.62
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 3.82
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "label": "MISSILE FIELDS",
+     "t": 3.71
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 4.52
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 4.72
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "MOBILE MISSILE BASES",
+     "t": 5.19
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 5.39
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 5.59
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 5.79
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 7,
+     "label": "SUBMARINE HARBOURS",
+     "t": 6.71
+    },
+    {
+     "at": [
+      158.4,
+      52.93
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 7,
+     "t": 7.01
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "BOMBER BASES",
+     "t": 7.61
+    },
+    {
+     "at": [
+      128.44,
+      51.17
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "t": 7.31
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      90.0,
+      63.0
+     ],
+     "text": "RUSSIAN MILITARY SITES",
+     "color": "#F2B01E",
+     "t": 1.29
+    }
+   ]
+  },
+  {
+   "id": "c3-first",
+   "type": "region",
+   "start": 286.368,
+   "end": 293.339,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     62.0,
+     55.0
+    ],
+    "widthKm": 6000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      62.0,
+      55.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 3.48,
+     "center": [
+      63.0,
+      55.0
+     ],
+     "widthKm": 6400
+    },
+    {
+     "t": 6.97,
+     "center": [
+      62.0,
+      54.0
+     ],
+     "widthKm": 6000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "KOZELSK FIELD"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "TATISHCHEVO FIELD"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "YASNY FIELD",
+     "t": 0.6
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "UZHUR FIELD",
+     "t": 1.54
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      55,
+      60.0
+     ],
+     "text": "SILO FIELDS FIRST",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      55,
+      47.5
+     ],
+     "text": "THEY DO NOT MOVE",
+     "color": "#FFFFFF",
+     "t": 3.48
+    },
+    {
+     "at": [
+      60,
+      45.0
+     ],
+     "text": "THEIR MISSILES LEAVE FAST",
+     "color": "#FFFFFF",
+     "t": 5.54
+    }
+   ]
+  },
+  {
+   "id": "c3-exposed",
+   "type": "region",
+   "start": 293.339,
+   "end": 300.392,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     42.0,
+     61.0
+    ],
+    "widthKm": 5400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      42.0,
+      61.0
+     ],
+     "widthKm": 5400
+    },
+    {
+     "t": 7.05,
+     "center": [
+      42.0,
+      61.0
+     ],
+     "widthKm": 5000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "HARBOUR: GADZHIYEVO"
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "AIRFIELD: ENGELS",
+     "t": 0.55
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "km": 160,
+     "color": "#A9C8FF",
+     "t": 2.81
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "km": 160,
+     "color": "#FFD23F",
+     "t": 3.97
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      52,
+      68.0
+     ],
+     "text": "BOATS IN PORT: EXPOSED",
+     "color": "#FFFFFF",
+     "t": 3.41
+    },
+    {
+     "at": [
+      52,
+      56.5
+     ],
+     "text": "AIRCRAFT ON GROUND: EXPOSED",
+     "color": "#FFFFFF",
+     "t": 4.81
+    }
+   ]
+  },
+  {
+   "id": "c3-moscow",
+   "type": "region",
+   "start": 300.392,
+   "end": 309.766,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     40.0,
+     56.0
+    ],
+    "widthKm": 2400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      40.0,
+      56.0
+     ],
+     "widthKm": 2400
+    },
+    {
+     "t": 2.98,
+     "center": [
+      46.0,
+      55.0
+     ],
+     "widthKm": 3200
+    },
+    {
+     "t": 9.37,
+     "center": [
+      50.0,
+      56.0
+     ],
+     "widthKm": 4600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 9,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 3.58
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 3.78
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "t": 5.1
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 7,
+     "t": 6.0
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 8.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.62,
+      53.9482
+     ],
+     "text": "NOT AN AIM POINT",
+     "color": "#FFD23F",
+     "t": 1.06
+    },
+    {
+     "at": [
+      55,
+      62.0
+     ],
+     "text": "MARKERS PLACED ROUGHLY",
+     "color": "#FFFFFF",
+     "t": 7.46
+    }
+   ]
+  },
+  {
+   "id": "c3-choice",
+   "type": "region",
+   "start": 309.766,
+   "end": 316.617,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     62.0,
+     58.0
+    ],
+    "widthKm": 6400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      62.0,
+      58.0
+     ],
+     "widthKm": 6400
+    },
+    {
+     "t": 6.85,
+     "center": [
+      60.0,
+      57.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "label": "KOZELSK"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "label": "TATISHCHEVO"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO"
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "NOVOSIBIRSK"
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      70,
+      66.0
+     ],
+     "text": "WARHEADS PER SITE: OUR CHOICE",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      75,
+      50.0
+     ],
+     "text": "NOT A REAL WAR PLAN",
+     "color": "#FFFFFF",
+     "t": 4.82
+    }
+   ]
+  },
+  {
+   "id": "c3-threelegs",
+   "type": "globe",
+   "start": 316.617,
+   "end": 322.611,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 70,
+     "lon": -40,
+     "scale": 520
+    },
+    {
+     "t": 5.99,
+     "lat": 74,
+     "lon": -30,
+     "scale": 640
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": 0.85,
+     "t1": 10.99,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": 1.83,
+     "t1": 7.99,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -20,
+      80
+     ],
+     "t0": 2.39,
+     "t1": 14.99,
+     "color": "#8FA0B5",
+     "loft": 0.03,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "WHICH GETS THERE FIRST?",
+     "t": 3.86
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-card",
+   "type": "chapter",
+   "start": 322.611,
+   "end": 325.611,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 04",
+   "title": "Minute by minute"
+  },
+  {
+   "id": "c4-silos",
+   "type": "region",
+   "start": 325.611,
+   "end": 331.71,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -106.0,
+     44.8
+    ],
+    "widthKm": 2700
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2700
+    },
+    {
+     "t": 6.1,
+     "center": [
+      -106.0,
+      44.8
+     ],
+     "widthKm": 2300
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -111.19,
+      55.60811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 2.02,
+     "t1": 4.52
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -101.36,
+      56.52811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 2.42,
+     "t1": 4.92
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      -104.87,
+      49.23811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 2.82,
+     "t1": 5.32
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+05:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "cities": [
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "WYOMING",
+     "t": 3.4
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "MONTANA",
+     "t": 4.02
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "NORTH DAKOTA",
+     "t": 4.72
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "km": 140,
+     "color": "#6EA8FF",
+     "t": 2.02
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "km": 140,
+     "color": "#6EA8FF",
+     "t": 2.66
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "km": 140,
+     "color": "#6EA8FF",
+     "t": 4.72
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100.3,
+      44.3
+     ],
+     "text": "SOUTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -114.6,
+      44.2
+     ],
+     "text": "IDAHO",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      43.5
+     ],
+     "text": "SILOS OPEN",
+     "color": "#FFD23F",
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "c4-north",
+   "type": "globe",
+   "start": 331.71,
+   "end": 340.767,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 58,
+     "lon": -105,
+     "scale": 640
+    },
+    {
+     "t": 9.06,
+     "lat": 78,
+     "lon": -90,
+     "scale": 700
+    }
+   ],
+   "clock": "T+05:30",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 12,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      59.63,
+      51.11
+     ],
+     "t0": 0.0,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      35.78,
+      54.03
+     ],
+     "t0": 0.3,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      89.83,
+      55.32
+     ],
+     "t0": 0.6,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      45.6,
+      51.67
+     ],
+     "t0": 0.9,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": 1.2,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      104.3,
+      52.3
+     ],
+     "t0": 1.5,
+     "t1": 16.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -104,
+      62
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "400 MISSILES",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -100,
+      76
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 2,
+     "label": "OVER THE TOP OF THE WORLD",
+     "t": 2.82
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "ONE WARHEAD EACH",
+     "t": 5.06
+    },
+    {
+     "at": [
+      -100,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 2,
+     "label": "NO RECALL",
+     "t": 7.52
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-subs",
+   "type": "globe",
+   "start": 340.767,
+   "end": 351.431,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 62,
+     "lon": -20,
+     "scale": 620
+    },
+    {
+     "t": 6.72,
+     "lat": 62,
+     "lon": -150,
+     "scale": 560
+    },
+    {
+     "t": 10.66,
+     "lat": 66,
+     "lon": 120,
+     "scale": 560
+    }
+   ],
+   "clock": "T+15:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": 3.12,
+     "t1": 12.12,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      45.6,
+      51.67
+     ],
+     "t0": 3.42,
+     "t1": 14.12,
+     "color": "#A9C8FF",
+     "loft": 0.12,
+     "width": 3
+    },
+    {
+     "from": [
+      175.0,
+      45.0
+     ],
+     "to": [
+      158.4,
+      52.93
+     ],
+     "t0": 6.32,
+     "t1": 13.72,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "NORWEGIAN SEA",
+     "t": 5.22
+    },
+    {
+     "at": [
+      175.0,
+      45.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "NORTH PACIFIC",
+     "t": 6.72
+    },
+    {
+     "at": [
+      160,
+      38
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "PATROL AREAS INVENTED",
+     "t": 9.1
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-shorter",
+   "type": "region",
+   "start": 351.431,
+   "end": 354.36,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     18.0,
+     70.0
+    ],
+    "widthKm": 3000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      18.0,
+      70.0
+     ],
+     "widthKm": 3000
+    },
+    {
+     "t": 2.93,
+     "center": [
+      20.0,
+      70.0
+     ],
+     "widthKm": 2500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+16:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "lines": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "color": "#A9C8FF",
+     "width": 4,
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 3.0
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "PATROL AREA (SIM)"
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "FAR SHORTER TRIP",
+     "t": 0.74
+    }
+   ]
+  },
+  {
+   "id": "c4-22",
+   "type": "globe",
+   "start": 354.36,
+   "end": 359.027,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 72,
+     "lon": -10,
+     "scale": 700
+    },
+    {
+     "t": 4.67,
+     "lat": 72,
+     "lon": 25,
+     "scale": 1100
+    }
+   ],
+   "clock": "T+21:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 3,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": -6.0,
+     "t1": 4.0,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.42,
+      69.07
+     ],
+     "t0": -5.6,
+     "t1": 4.2,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "ABOUT MINUTE 22",
+     "t": 0.4
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "FIRST WARHEADS",
+     "t": 2.23
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-kola",
+   "type": "region",
+   "start": 359.027,
+   "end": 366.617,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     33.4,
+     69.2
+    ],
+    "widthKm": 700
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.4,
+      69.2
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 3.42,
+     "center": [
+      33.4,
+      69.2
+     ],
+     "widthKm": 480
+    },
+    {
+     "t": 7.59,
+     "center": [
+      33.4,
+      69.0
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+22:30",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     33.31,
+     69.25
+    ],
+    "t": 0.1,
+    "km": 12,
+    "fade": 6
+   },
+   "cities": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "GADZHIYEVO",
+     "t": 3.42
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "SEVEROMORSK",
+     "t": 4.5
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "km": 25,
+     "color": "#FF3B3B",
+     "t": 4.5,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      33.4,
+      69.75
+     ],
+     "text": "AIR BURSTS",
+     "color": "#FFD23F",
+     "t": 0.74
+    },
+    {
+     "at": [
+      33.4,
+      68.45
+     ],
+     "text": "ARCTIC COAST",
+     "color": "#FFFFFF",
+     "t": 5.96
+    }
+   ]
+  },
+  {
+   "id": "c4-vil",
+   "type": "region",
+   "start": 366.617,
+   "end": 371.872,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     158.4,
+     53.5
+    ],
+    "widthKm": 1800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      158.4,
+      53.5
+     ],
+     "widthKm": 1800
+    },
+    {
+     "t": 5.25,
+     "center": [
+      158.4,
+      53.2
+     ],
+     "widthKm": 900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+22:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     158.4,
+     52.93
+    ],
+    "t": 1.39,
+    "km": 14,
+    "fade": 5
+   },
+   "cities": [
+    {
+     "at": [
+      158.4,
+      52.93
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "VILYUCHINSK",
+     "t": 1.39
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      158.4,
+      54.4
+     ],
+     "text": "PACIFIC COAST",
+     "color": "#FFFFFF",
+     "t": 2.91
+    },
+    {
+     "at": [
+      158.4,
+      52.1
+     ],
+     "text": "SUBMARINE BASE",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "c4-plesetsk",
+   "type": "region",
+   "start": 371.872,
+   "end": 375.113,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     39.0,
+     63.0
+    ],
+    "widthKm": 4400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      39.0,
+      63.0
+     ],
+     "widthKm": 4400
+    },
+    {
+     "t": 3.24,
+     "center": [
+      39.0,
+      63.0
+     ],
+     "widthKm": 3400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+24:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     40.57,
+     62.93
+    ],
+    "t": 0.52,
+    "km": 55,
+    "fade": 4
+   },
+   "cities": [
+    {
+     "at": [
+      40.57,
+      62.93
+     ],
+     "kind": "target",
+     "color": "#FF7A1A",
+     "size": 9,
+     "label": "PLESETSK",
+     "t": 0.52
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "sub",
+     "color": "#8FA0B5",
+     "size": 8,
+     "label": "HARBOUR, HIT"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7,
+     "label": "TEYKOVO BASE"
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#8FA0B5",
+     "size": 6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      40.57,
+      61.30838
+     ],
+     "text": "NORTHERN MISSILE BASE",
+     "color": "#FFFFFF",
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "id": "c4-fields",
+   "type": "globe",
+   "start": 375.113,
+   "end": 380.178,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": 40,
+     "scale": 1100
+    },
+    {
+     "t": 5.06,
+     "lat": 54,
+     "lon": 42,
+     "scale": 1500
+    }
+   ],
+   "clock": "T+25:20",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 5,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "t": 1.32,
+     "radius": 18
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "t": 2.28,
+     "radius": 18
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KOZELSK",
+     "t": 1.32
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "TATISHCHEVO",
+     "t": 2.28
+    },
+    {
+     "at": [
+      44,
+      62
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "GROUND BURSTS",
+     "t": 3.82
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-bases",
+   "type": "globe",
+   "start": 380.178,
+   "end": 385.721,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 55,
+     "lon": 55,
+     "scale": 800
+    },
+    {
+     "t": 3.17,
+     "lat": 58,
+     "lon": 110,
+     "scale": 750
+    },
+    {
+     "t": 5.54,
+     "lat": 56,
+     "lon": 118,
+     "scale": 850
+    }
+   ],
+   "clock": "T+27:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 12,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "t": 1.41,
+     "radius": 18
+    },
+    {
+     "at": [
+      128.44,
+      51.17
+     ],
+     "t": 4.11,
+     "radius": 18
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "ENGELS BOMBER BASE",
+     "t": 1.41
+    },
+    {
+     "at": [
+      128.44,
+      51.17
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "UKRAINKA BOMBER BASE",
+     "t": 4.11
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-crossing",
+   "type": "globe",
+   "start": 385.721,
+   "end": 395.88,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 72,
+     "lon": -110,
+     "scale": 620
+    },
+    {
+     "t": 10.16,
+     "lat": 84,
+     "lon": -40,
+     "scale": 700
+    }
+   ],
+   "clock": "T+28:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 8,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      59.63,
+      51.11
+     ],
+     "t0": -8.0,
+     "t1": 16.16,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      35.78,
+      54.03
+     ],
+     "t0": -8.0,
+     "t1": 16.16,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      89.83,
+      55.32
+     ],
+     "t0": -8.0,
+     "t1": 16.16,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      45.6,
+      51.67
+     ],
+     "t0": -8.0,
+     "t1": 17.16,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": -8.0,
+     "t1": 15.16,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -105,
+      68
+     ],
+     "kind": "ring",
+     "color": "#6EA8FF",
+     "size": 2,
+     "label": "SILO MISSILES STILL FLYING",
+     "t": 0.6
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#FFFFFF",
+     "size": 7,
+     "label": "LAUNCHED 10 MIN EARLIER",
+     "t": 4.8
+    },
+    {
+     "at": [
+      -60,
+      85
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "CROSSING THE ARCTIC",
+     "t": 8.01
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-mobile",
+   "type": "globe",
+   "start": 395.88,
+   "end": 405.97,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 75,
+     "lon": 30,
+     "scale": 600
+    },
+    {
+     "t": 3.35,
+     "lat": 62,
+     "lon": 60,
+     "scale": 800
+    },
+    {
+     "t": 10.09,
+     "lat": 60,
+     "lon": 80,
+     "scale": 900
+    }
+   ],
+   "clock": "T+29:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": -9.0,
+     "t1": 3.54,
+     "color": "#6EA8FF",
+     "loft": 0.14,
+     "width": 3
+    },
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      47.9,
+      56.63
+     ],
+     "t0": -9.0,
+     "t1": 3.64,
+     "color": "#6EA8FF",
+     "loft": 0.14,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      82.9,
+      55.0
+     ],
+     "t0": -9.0,
+     "t1": 7.57,
+     "color": "#6EA8FF",
+     "loft": 0.14,
+     "width": 3
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      104.3,
+      52.3
+     ],
+     "t0": -9.0,
+     "t1": 8.59,
+     "color": "#6EA8FF",
+     "loft": 0.14,
+     "width": 3
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "t": 3.64,
+     "radius": 16
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "t": 4.04,
+     "radius": 16
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "t": 4.27,
+     "radius": 16
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "t": 4.71,
+     "radius": 16
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "t": 6.01,
+     "radius": 16
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "t": 8.59,
+     "radius": 16
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO",
+     "t": 7.57
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "IRKUTSK",
+     "t": 8.59
+    },
+    {
+     "at": [
+      70,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "MOBILE MISSILE BASES",
+     "t": 4.71
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-fieldsagain",
+   "type": "globe",
+   "start": 405.97,
+   "end": 412.788,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 58,
+     "lon": 70,
+     "scale": 900
+    },
+    {
+     "t": 6.82,
+     "lat": 55,
+     "lon": 55,
+     "scale": 1100
+    }
+   ],
+   "clock": "T+31:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "t": 3.34,
+     "radius": 20
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "t": 4.39,
+     "radius": 20
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "t": 5.54,
+     "radius": 20
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "UZHUR",
+     "t": 3.34
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "TATISHCHEVO",
+     "t": 4.39
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KOZELSK",
+     "t": 5.54
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-ground",
+   "type": "region",
+   "start": 412.788,
+   "end": 420.337,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     45.6,
+     52.5
+    ],
+    "widthKm": 4000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 4000
+    },
+    {
+     "t": 7.55,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 3100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+31:40",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     45.6,
+     51.67
+    ],
+    "t": 2.06,
+    "km": 60,
+    "fade": 5
+   },
+   "cities": [
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "TATISHCHEVO FIELD"
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KOZELSK FIELD"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO BASE"
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "YOSHKAR-OLA BASE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      45.6,
+      53.20153
+     ],
+     "text": "FOR HARDENED SILOS",
+     "color": "#FFFFFF",
+     "t": 3.48
+    },
+    {
+     "at": [
+      45.6,
+      48.9673
+     ],
+     "text": "HEAVY FALLOUT",
+     "color": "#FFD23F",
+     "t": 5.7
+    }
+   ]
+  },
+  {
+   "id": "c4-longest",
+   "type": "globe",
+   "start": 420.337,
+   "end": 427.11,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 65,
+     "lon": -95,
+     "scale": 620
+    },
+    {
+     "t": 6.77,
+     "lat": 68,
+     "lon": -80,
+     "scale": 660
+    }
+   ],
+   "clock": "T+33:36",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 2,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      59.55149,
+      50.9728
+     ],
+     "t0": 0.2,
+     "t1": 11.19,
+     "color": "#FF3B3B",
+     "loft": 0.16,
+     "width": 4
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "WYOMING FIELD",
+     "t": 4.83
+    },
+    {
+     "at": [
+      -100,
+      72
+     ],
+     "kind": "ring",
+     "color": "#FFFFFF",
+     "size": 2,
+     "label": "THE LONGEST ROUTE",
+     "t": 0.3
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-longest-east",
+   "type": "globe",
+   "start": 427.11,
+   "end": 431.426,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 80,
+     "lon": 0,
+     "scale": 660
+    },
+    {
+     "t": 4.32,
+     "lat": 62,
+     "lon": 50,
+     "scale": 800
+    }
+   ],
+   "clock": "T+33:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 2,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      59.55149,
+      50.9728
+     ],
+     "t0": -6.57,
+     "t1": 4.42,
+     "color": "#FF3B3B",
+     "loft": 0.16,
+     "width": 4
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "FIELD NEAR YASNY",
+     "t": 2.5
+    },
+    {
+     "at": [
+      30,
+      84
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "ABOUT 9,700 KM",
+     "t": 0.1
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-flash",
+   "type": "city",
+   "start": 431.426,
+   "end": 438.93,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 22.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 22.0
+    },
+    {
+     "t": 2.0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 30.0
+    },
+    {
+     "t": 7.5,
+     "center": [
+      59.63709,
+      50.9728
+     ],
+     "widthKm": 38.0
+    }
+   ],
+   "clock": "T+34:06",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.91875
+     ],
+     "text": "THE FLASH FROM THE OPENING",
+     "color": "#FFD23F",
+     "t": 0.5
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.3,
+     "angle": 310
+    },
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 1.0,
+     "angle": 55
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "flashT": 0.08
+  },
+  {
+   "id": "c4-uzhur",
+   "type": "region",
+   "start": 438.93,
+   "end": 440.873,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     92.0,
+     55.0
+    ],
+    "widthKm": 4400
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      92.0,
+      55.0
+     ],
+     "widthKm": 4400
+    },
+    {
+     "t": 1.94,
+     "center": [
+      92.0,
+      55.0
+     ],
+     "widthKm": 3400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+34:30",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     89.83,
+     55.32
+    ],
+    "t": -1.38,
+    "km": 60,
+    "fade": 6
+   },
+   "cities": [
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "UZHUR FIELD"
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "NOVOSIBIRSK BASE"
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "IRKUTSK BASE"
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      89.83,
+      58.29297
+     ],
+     "text": "LAST SUBMARINE WARHEADS",
+     "color": "#A9C8FF"
+    },
+    {
+     "at": [
+      89.83,
+      51.53622
+     ],
+     "text": "DEEP IN SIBERIA",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c4-wait",
+   "type": "region",
+   "start": 440.873,
+   "end": 447.59,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -97.0,
+     40.5
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 6.72,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "clock": "T+35:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 2,
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "BARKSDALE"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.4,
+      38.5
+     ],
+     "text": "KANSAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -109.6,
+      45.8
+     ],
+     "text": "MONTANA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -98,
+      46.0
+     ],
+     "text": "BOMBERS HAVE NOT LEFT",
+     "color": "#FFFFFF",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -98,
+      40.0
+     ],
+     "text": "LOADING: HOURS OR DAYS",
+     "color": "#FFD23F",
+     "t": 2.13
+    },
+    {
+     "at": [
+      -98,
+      37.0
+     ],
+     "text": "OUR CHOICE: 12 HOURS",
+     "color": "#FFFFFF",
+     "t": 5.36
+    }
+   ]
+  },
+  {
+   "id": "c4-takeoff",
+   "type": "globe",
+   "start": 447.59,
+   "end": 456.017,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 52,
+     "lon": -95,
+     "scale": 700
+    },
+    {
+     "t": 8.43,
+     "lat": 70,
+     "lon": -60,
+     "scale": 800
+    }
+   ],
+   "clock": "T+12:05:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 600,
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -30,
+      79
+     ],
+     "t0": 0.24,
+     "t1": 16.43,
+     "color": "#A9C8FF",
+     "loft": 0.03,
+     "width": 4
+    },
+    {
+     "from": [
+      -93.66,
+      32.5
+     ],
+     "to": [
+      -10,
+      74
+     ],
+     "t0": 0.54,
+     "t1": 16.43,
+     "color": "#A9C8FF",
+     "loft": 0.03,
+     "width": 4
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "NORTH DAKOTA",
+     "t": 2.96
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8,
+     "label": "LOUISIANA",
+     "t": 3.68
+    },
+    {
+     "at": [
+      -50,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "HOURS TOWARD RUSSIA",
+     "t": 5.8
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-recall",
+   "type": "region",
+   "start": 456.017,
+   "end": 462.809,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -20.0,
+     76.0
+    ],
+    "widthKm": 6000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -20.0,
+      76.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 2.29,
+     "center": [
+      5.0,
+      72.0
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 6.79,
+     "center": [
+      -5.0,
+      74.0
+     ],
+     "widthKm": 5400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+16:00:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 900,
+   "lines": [
+    {
+     "from": [
+      -70.0,
+      66.0
+     ],
+     "to": [
+      -10.0,
+      79.0
+     ],
+     "color": "#A9C8FF",
+     "width": 4,
+     "dashed": true,
+     "t0": 0.0,
+     "t1": 2.5
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -10.0,
+      79.0
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "RELEASE OUTSIDE RUSSIA",
+     "t": 0.49
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -30.0,
+      70.0
+     ],
+     "text": "CRUISE MISSILES",
+     "color": "#FFFFFF",
+     "t": 1.09
+    },
+    {
+     "at": [
+      60.0,
+      72.0
+     ],
+     "text": "RUSSIAN AIRSPACE",
+     "color": "#F2B01E",
+     "t": 2.63
+    },
+    {
+     "at": [
+      -20.0,
+      73.0
+     ],
+     "text": "CAN STILL BE CALLED BACK",
+     "color": "#FFFFFF",
+     "t": 4.55
+    }
+   ]
+  },
+  {
+   "id": "c4-nobody",
+   "type": "region",
+   "start": 462.809,
+   "end": 465.295,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -5.0,
+     75.0
+    ],
+    "widthKm": 4800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -5.0,
+      75.0
+     ],
+     "widthKm": 4800
+    },
+    {
+     "t": 2.49,
+     "center": [
+      25.0,
+      70.0
+     ],
+     "widthKm": 4000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+19:00:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 900,
+   "lines": [
+    {
+     "from": [
+      -10.0,
+      79.0
+     ],
+     "to": [
+      35.0,
+      69.0
+     ],
+     "color": "#A9C8FF",
+     "width": 4,
+     "dashed": true,
+     "t0": 0.0,
+     "t1": 2.99
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      5.0,
+      76.0
+     ],
+     "text": "NOBODY CALLS THEM BACK",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c4-nextday",
+   "type": "globe",
+   "start": 465.295,
+   "end": 471.91,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 66,
+     "lon": 50,
+     "scale": 800
+    },
+    {
+     "t": 6.62,
+     "lat": 60,
+     "lon": 70,
+     "scale": 900
+    }
+   ],
+   "clock": "T+20:40:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 900,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0,
+      80
+     ],
+     "to": [
+      40.55,
+      56.85
+     ],
+     "t0": -0.2,
+     "t1": 2.12,
+     "color": "#A9C8FF",
+     "loft": 0.03,
+     "width": 3
+    },
+    {
+     "from": [
+      60,
+      82
+     ],
+     "to": [
+      82.9,
+      55.0
+     ],
+     "t0": -0.2,
+     "t1": 3.07,
+     "color": "#A9C8FF",
+     "loft": 0.03,
+     "width": 3
+    },
+    {
+     "from": [
+      20,
+      80
+     ],
+     "to": [
+      59.63,
+      51.11
+     ],
+     "t0": 0.4,
+     "t1": 4.75,
+     "color": "#A9C8FF",
+     "loft": 0.03,
+     "width": 3
+    }
+   ],
+   "flashes": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "t": 2.12,
+     "radius": 18
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "t": 3.07,
+     "radius": 18
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "t": 4.75,
+     "radius": 18
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      80,
+      70
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "THE NEXT DAY",
+     "t": 0.4
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO",
+     "t": 2.12
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "NOVOSIBIRSK BASE",
+     "t": 3.07
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YASNY FIELD",
+     "t": 4.75
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-return",
+   "type": "city",
+   "start": 471.91,
+   "end": 478.436,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.70842,
+     50.99082
+    ],
+    "widthKm": 62.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 62.0
+    },
+    {
+     "t": 6.53,
+     "center": [
+      59.70842,
+      50.99082
+     ],
+     "widthKm": 46.0
+    }
+   ],
+   "source": "Map: OpenStreetMap contributors",
+   "roadTone": 4.5,
+   "sites": [
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "clock": "T+34:00",
+   "clockLabel": "REWIND: THE FIRST FLASH (SIM)",
+   "clockRate": 0,
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.93226
+     ],
+     "text": "BACK TO THE FIRST FLASH",
+     "color": "#FFFFFF",
+     "t": 0.08
+    },
+    {
+     "at": [
+      59.55149,
+      51.01785
+     ],
+     "text": "WHAT DOES ONE DO?",
+     "color": "#FFD23F",
+     "t": 3.67
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "TOWN OF YASNY",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.94,
+     "angle": 310
+    },
+    {
+     "km": 10,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 0.3,
+     "angle": 300
+    }
+   ]
+  },
+  {
+   "id": "c5-card",
+   "type": "chapter",
+   "start": 478.436,
+   "end": 481.436,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 05",
+   "title": "One warhead, ring by ring"
+  },
+  {
+   "id": "c5-warhead",
+   "type": "city",
+   "start": 481.436,
+   "end": 483.89,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.63709,
+     50.98181
+    ],
+    "widthKm": 60.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.63709,
+      50.98181
+     ],
+     "widthKm": 60.0
+    },
+    {
+     "t": 2.45,
+     "center": [
+      59.62282,
+      50.98181
+     ],
+     "widthKm": 40.0
+    }
+   ],
+   "clock": "T+34:00",
+   "clockLabel": "REWIND: THE FIRST FLASH (SIM)",
+   "clockRate": 0,
+   "source": "Map: OpenStreetMap contributors",
+   "roadTone": 4.5,
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.94127
+     ],
+     "text": "ONE 300 KT WARHEAD",
+     "color": "#FFD23F"
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "TOWN OF YASNY",
+     "color": "#F2B01E",
+     "t": 0.2
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "rings": [
+    {
+     "km": 1,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 0.0,
+     "angle": 110
+    },
+    {
+     "km": 2,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 0.3,
+     "angle": 300
+    },
+    {
+     "km": 10,
+     "label": "FROM THE SILO",
+     "color": "#8FA0B5",
+     "t": 1.2,
+     "angle": 240
+    }
+   ]
+  },
+  {
+   "id": "c5-burst",
+   "type": "city",
+   "start": 483.89,
+   "end": 491.014,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 6.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.5,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 6.6
+    },
+    {
+     "t": 7.12,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 8.5
+    }
+   ],
+   "clock": "T+34:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.95929
+     ],
+     "text": "GROUND BURST",
+     "color": "#FFD23F",
+     "t": 0.9
+    },
+    {
+     "at": [
+      59.55149,
+      50.98631
+     ],
+     "text": "ABOUT 1.5 KM ACROSS",
+     "color": "#FFFFFF",
+     "t": 5.14
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.4,
+     "angle": 310
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "flashT": 0.08
+  },
+  {
+   "id": "c5-dug",
+   "type": "city",
+   "start": 491.014,
+   "end": 495.416,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 5.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 4.4,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 3.4
+    }
+   ],
+   "clock": "T+34:12",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.96875
+     ],
+     "text": "THE TARGET IS UNDERGROUND",
+     "color": "#FFD23F",
+     "t": 2.7
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.0,
+     "angle": 310
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-20psi",
+   "type": "city",
+   "start": 495.416,
+   "end": 505.31,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 3.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 3.6
+    },
+    {
+     "t": 9.89,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 4.6
+    }
+   ],
+   "clock": "T+34:16",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.9683
+     ],
+     "text": "REINFORCED CONCRETE",
+     "color": "#FFFFFF",
+     "t": 4.09
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.74,
+     "label": "CONCRETE DESTROYED",
+     "color": "#FF3B3B",
+     "t": 1.15,
+     "angle": 55
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-hard",
+   "type": "city",
+   "start": 505.31,
+   "end": 510.408,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 5.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 5.0
+    },
+    {
+     "t": 5.1,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 3.6
+    }
+   ],
+   "clock": "T+34:25",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "sites": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.9683
+     ],
+     "text": "A SILO IS FAR TOUGHER",
+     "color": "#FFD23F",
+     "t": 0.3
+    },
+    {
+     "at": [
+      59.55149,
+      50.97821
+     ],
+     "text": "SURVIVES? RINGS CANNOT SAY",
+     "color": "#FFFFFF",
+     "t": 1.7
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.74,
+     "label": "CONCRETE DESTROYED",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 55
+    }
+   ],
+   "roadTone": 3.0
+  },
+  {
+   "id": "c5-5psi",
+   "type": "city",
+   "start": 510.408,
+   "end": 519.122,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 6.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 6.0
+    },
+    {
+     "t": 2.99,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 15.0
+    },
+    {
+     "t": 8.71,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 17.0
+    }
+   ],
+   "clock": "T+34:35",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.93766
+     ],
+     "text": "ABOUT 41 SQUARE KM",
+     "color": "#FFD23F",
+     "t": 6.62
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.74,
+     "label": "CONCRETE DESTROYED",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 310
+    },
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 0.82,
+     "angle": 55
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-one",
+   "type": "number",
+   "start": 519.122,
+   "end": 523.217,
+   "tag": "SIMULATION",
+   "value": "1 of 960",
+   "label": "warheads in this simulation",
+   "color": "#FFD23F",
+   "sub": "Each circle is one warhead"
+  },
+  {
+   "id": "c5-burns",
+   "type": "city",
+   "start": 523.217,
+   "end": 529.709,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 17.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 17.0
+    },
+    {
+     "t": 6.49,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 27.0
+    }
+   ],
+   "clock": "T+34:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.92956
+     ],
+     "text": "SOMEONE IN THE OPEN",
+     "color": "#FFFFFF",
+     "t": 2.64
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 55
+    },
+    {
+     "km": 6.5,
+     "label": "3RD-DEGREE BURNS",
+     "color": "#FF7A1A",
+     "t": 0.73,
+     "angle": 130
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-windows",
+   "type": "city",
+   "start": 529.709,
+   "end": 533.169,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 28.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 28.0
+    },
+    {
+     "t": 3.46,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 38.0
+    }
+   ],
+   "clock": "T+34:58",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 55
+    },
+    {
+     "km": 6.5,
+     "label": "3RD-DEGREE BURNS",
+     "color": "#FF7A1A",
+     "t": 0.0,
+     "angle": 130
+    },
+    {
+     "km": 9.8,
+     "label": "WINDOWS BREAK",
+     "color": "#FFD23F",
+     "t": 1.06,
+     "angle": 240
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-town",
+   "type": "city",
+   "start": 533.169,
+   "end": 539.674,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.63709,
+     50.9728
+    ],
+    "widthKm": 40.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.63709,
+      50.9728
+     ],
+     "widthKm": 40.0
+    },
+    {
+     "t": 1.58,
+     "center": [
+      59.72268,
+      50.9728
+     ],
+     "widthKm": 62.0
+    },
+    {
+     "t": 6.5,
+     "center": [
+      59.72268,
+      50.9728
+     ],
+     "widthKm": 56.0
+    }
+   ],
+   "clock": "T+35:05",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "sites": [
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "color": "#F2B01E",
+     "t": 0.42
+    },
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "text": "YASNY: ABOUT 24 KM",
+     "color": "#F2B01E",
+     "t": 0.42
+    },
+    {
+     "at": [
+      59.55149,
+      50.86469
+     ],
+     "text": "TOWN OUTSIDE THE RINGS",
+     "color": "#FFFFFF",
+     "t": 4.0
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 55
+    },
+    {
+     "km": 6.5,
+     "label": "3RD-DEGREE BURNS",
+     "color": "#FF7A1A",
+     "t": 0.0,
+     "angle": 130
+    },
+    {
+     "km": 9.8,
+     "label": "WINDOWS BREAK",
+     "color": "#FFD23F",
+     "t": 0.0,
+     "angle": 240
+    }
+   ],
+   "roadTone": 3.0
+  },
+  {
+   "id": "c5-people",
+   "type": "city",
+   "start": 539.674,
+   "end": 543.289,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 24.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 24.0
+    },
+    {
+     "t": 3.62,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 14.0
+    }
+   ],
+   "clock": "T+35:12",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.99082
+     ],
+     "text": "PEOPLE IN THE FIELD",
+     "color": "#FFD23F",
+     "t": 2.16
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.0,
+     "angle": 310
+    },
+    {
+     "km": 3.6,
+     "label": "HOUSES COLLAPSE",
+     "color": "#FF3B3B",
+     "t": 0.0,
+     "angle": 55
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-soil",
+   "type": "city",
+   "start": 543.289,
+   "end": 549.88,
+   "tag": "SIMULATION",
+   "city": "yasny-silo",
+   "gz": [
+    59.55149,
+    50.9728
+   ],
+   "view": {
+    "center": [
+     59.55149,
+     50.9728
+    ],
+    "widthKm": 9.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 9.0
+    },
+    {
+     "t": 1.62,
+     "center": [
+      59.55149,
+      50.9728
+     ],
+     "widthKm": 14.0
+    },
+    {
+     "t": 6.59,
+     "center": [
+      59.59429,
+      50.9728
+     ],
+     "widthKm": 20.0
+    }
+   ],
+   "clock": "T+35:20",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "source": "Map: OpenStreetMap contributors",
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.95929
+     ],
+     "text": "SOIL PULLED INTO THE CLOUD",
+     "color": "#FFFFFF",
+     "t": 1.16
+    },
+    {
+     "at": [
+      59.60855,
+      50.99082
+     ],
+     "text": "HEAVY LOCAL FALLOUT",
+     "color": "#FFD23F",
+     "t": 4.58
+    },
+    {
+     "at": [
+      0.0,
+      0.0
+     ],
+     "text": "Полевой Камсак Голубой Факел Домбаровка Комарово Новосельский Üşqatty Komarovsky",
+     "color": "#FFFFFF"
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.75,
+     "label": "FIREBALL RADIUS",
+     "color": "#FFFFFF",
+     "t": 0.0,
+     "angle": 310
+    }
+   ],
+   "roadTone": 3.0,
+   "sites": [
+    {
+     "at": [
+      59.06402,
+      51.1492
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10548,
+      51.05625
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.10454,
+      51.25309
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.26073,
+      50.79233
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      59.78689,
+      50.89927
+     ],
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      60.13671,
+      51.16732
+     ],
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c5-split",
+   "type": "split",
+   "start": 549.88,
+   "end": 553.496,
+   "tag": "SIMULATION",
+   "left": {
+    "title": "Air burst",
+    "sub": "Very little local fallout",
+    "color": "#6EA8FF",
+    "kind": "airburst"
+   },
+   "right": {
+    "title": "Ground burst",
+    "sub": "Heavy local fallout",
+    "color": "#FF7A1A",
+    "kind": "groundburst"
+   }
+  },
+  {
+   "id": "c5-wind",
+   "type": "region",
+   "start": 553.496,
+   "end": 556.284,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     58.6,
+     51.0
+    ],
+    "widthKm": 1000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      58.6,
+      51.0
+     ],
+     "widthKm": 1000
+    },
+    {
+     "t": 2.79,
+     "center": [
+      58.8,
+      51.0
+     ],
+     "widthKm": 800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "THE SILO"
+    },
+    {
+     "at": [
+      55.1,
+      51.77
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7,
+     "label": "ORENBURG"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.16199
+     ],
+     "text": "IT DEPENDS ON THE WIND",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      58.5,
+      52.3
+     ],
+     "text": "RUSSIA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      61.5,
+      49.3
+     ],
+     "text": "KAZAKHSTAN",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "c6-card",
+   "type": "chapter",
+   "start": 556.284,
+   "end": 559.284,
+   "tag": "SIMULATION",
+   "kicker": "CHAPTER 06",
+   "title": "The day after"
+  },
+  {
+   "id": "c6-begins",
+   "type": "region",
+   "start": 559.284,
+   "end": 563.639,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     70.0,
+     62.0
+    ],
+    "widthKm": 8500
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      62.0
+     ],
+     "widthKm": 8500
+    },
+    {
+     "t": 4.36,
+     "center": [
+      62.0,
+      58.0
+     ],
+     "widthKm": 6200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.15
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.3
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.45
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.6
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.75
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 0.9
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.05
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.2
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.35
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.5
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.65
+    },
+    {
+     "at": [
+      158.4,
+      52.93
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.8
+    },
+    {
+     "at": [
+      40.57,
+      62.93
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 1.95
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 2.1
+    },
+    {
+     "at": [
+      128.44,
+      51.17
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "t": 2.25
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      80,
+      68.0
+     ],
+     "text": "WHAT WAS HIT",
+     "color": "#FFD23F",
+     "t": 2.43
+    }
+   ]
+  },
+  {
+   "id": "c6-marked",
+   "type": "region",
+   "start": 563.639,
+   "end": 572.48,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     58.0,
+     57.0
+    ],
+    "widthKm": 5600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      58.0,
+      57.0
+     ],
+     "widthKm": 5600
+    },
+    {
+     "t": 3.17,
+     "center": [
+      65.0,
+      62.0
+     ],
+     "widthKm": 8200
+    },
+    {
+     "t": 8.84,
+     "center": [
+      68.0,
+      61.0
+     ],
+     "widthKm": 7400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 7,
+     "label": "MISSILE FIELDS",
+     "t": 0.2
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 1.17
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 1.17
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 1.17
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 1.17
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "t": 1.17
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "MOBILE BASES",
+     "t": 1.17
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 7,
+     "label": "HARBOURS",
+     "t": 3.17
+    },
+    {
+     "at": [
+      158.4,
+      52.93
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 7,
+     "t": 3.17
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "label": "AIRFIELDS",
+     "t": 3.83
+    },
+    {
+     "at": [
+      128.44,
+      51.17
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 7,
+     "t": 3.83
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      95,
+      52.0
+     ],
+     "text": "HIT IS NOT DESTROYED",
+     "color": "#FFD23F",
+     "t": 6.08
+    }
+   ]
+  },
+  {
+   "id": "c6-empty",
+   "type": "region",
+   "start": 572.48,
+   "end": 576.962,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     45.6,
+     52.5
+    ],
+    "widthKm": 4000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 4000
+    },
+    {
+     "t": 4.48,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 3100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9,
+     "label": "TATISHCHEVO FIELD"
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KOZELSK FIELD"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "YASNY FIELD"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "km": 150,
+     "color": "#FFFFFF",
+     "t": 2.33
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      45.6,
+      48.9673
+     ],
+     "text": "MAY BE EMPTY HOLES",
+     "color": "#FFD23F",
+     "t": 2.33
+    }
+   ]
+  },
+  {
+   "id": "c6-doctrine",
+   "type": "region",
+   "start": 576.962,
+   "end": 587.472,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     62.0,
+     56.0
+    ],
+    "widthKm": 6600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      62.0,
+      56.0
+     ],
+     "widthKm": 6600
+    },
+    {
+     "t": 6.05,
+     "center": [
+      62.0,
+      55.0
+     ],
+     "widthKm": 6200
+    },
+    {
+     "t": 10.51,
+     "center": [
+      62.0,
+      55.0
+     ],
+     "widthKm": 5900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Bulletin, Russian nuclear weapons 2026; CRS IF12672",
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KOZELSK"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "TATISHCHEVO"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "YASNY FIELD"
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      55,
+      61.0
+     ],
+     "text": "LAUNCH ON WARNING ALLOWED",
+     "color": "#F2B01E",
+     "t": 0.75
+    },
+    {
+     "at": [
+      55,
+      57.5
+     ],
+     "text": "IF MISSILES ARE DETECTED",
+     "color": "#FFFFFF",
+     "t": 3.61
+    },
+    {
+     "at": [
+      55,
+      49.0
+     ],
+     "text": "SILOS CAN LAUNCH IN MINUTES",
+     "color": "#FFD23F",
+     "t": 8.27
+    }
+   ]
+  },
+  {
+   "id": "c6-wheels",
+   "type": "region",
+   "start": 587.472,
+   "end": 597.201,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     70.0,
+     57.0
+    ],
+    "widthKm": 6800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      57.0
+     ],
+     "widthKm": 6800
+    },
+    {
+     "t": 6.6,
+     "center": [
+      65.0,
+      57.0
+     ],
+     "widthKm": 5000
+    },
+    {
+     "t": 9.73,
+     "center": [
+      68.0,
+      57.0
+     ],
+     "widthKm": 5800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "russianforces.org, 2026-01 (one estimate)",
+   "cities": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO"
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "YOSHKAR-OLA"
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "NOVOSIBIRSK"
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      40.55,
+      56.85
+     ],
+     "to": [
+      37.15,
+      58.85
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.6,
+     "t1": 8.6
+    },
+    {
+     "from": [
+      47.9,
+      56.63
+     ],
+     "to": [
+      53.0,
+      58.230000000000004
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.8,
+     "t1": 8.8
+    },
+    {
+     "from": [
+      82.9,
+      55.0
+     ],
+     "to": [
+      77.80000000000001,
+      57.2
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.0,
+     "t1": 9.0
+    },
+    {
+     "from": [
+      104.3,
+      52.3
+     ],
+     "to": [
+      109.39999999999999,
+      54.099999999999994
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.2,
+     "t1": 9.2
+    },
+    {
+     "from": [
+      83.8,
+      53.35
+     ],
+     "to": [
+      79.55,
+      51.35
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.4,
+     "t1": 9.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      60,
+      66.0
+     ],
+     "text": "BASES MAY BE EMPTY",
+     "color": "#FFD23F",
+     "t": 0.96
+    },
+    {
+     "at": [
+      75,
+      64.0
+     ],
+     "text": "MOST LAUNCHERS HAVE WHEELS",
+     "color": "#FFFFFF",
+     "t": 5.28
+    },
+    {
+     "at": [
+      85,
+      49.0
+     ],
+     "text": "ROUTES ARE ILLUSTRATIVE",
+     "color": "#8FA0B5",
+     "t": 7.84
+    }
+   ]
+  },
+  {
+   "id": "c6-sea",
+   "type": "globe",
+   "start": 597.201,
+   "end": 601.865,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 74,
+     "lon": 20,
+     "scale": 750
+    },
+    {
+     "t": 2.75,
+     "lat": 72,
+     "lon": 90,
+     "scale": 650
+    },
+    {
+     "t": 4.66,
+     "lat": 68,
+     "lon": 130,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Bulletin, Russian nuclear weapons 2026; russianforces.org",
+   "markers": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "HARBOUR HIT",
+     "t": 0.3
+    },
+    {
+     "at": [
+      10,
+      75
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "SUBMARINES ALREADY AT SEA",
+     "t": 1.43
+    },
+    {
+     "at": [
+      163,
+      49
+     ],
+     "kind": "sub",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "NOT REACHED",
+     "t": 3.25
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c6-back",
+   "type": "region",
+   "start": 601.865,
+   "end": 613.537,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     70.0,
+     63.0
+    ],
+    "widthKm": 7600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      63.0
+     ],
+     "widthKm": 7600
+    },
+    {
+     "t": 5.63,
+     "center": [
+      60.0,
+      60.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 11.67,
+     "center": [
+      66.0,
+      60.0
+     ],
+     "widthKm": 7000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      75,
+      62.0
+     ],
+     "text": "RUSSIA CAN STILL FIRE BACK",
+     "color": "#F2B01E",
+     "t": 3.47
+    },
+    {
+     "at": [
+      75,
+      55.0
+     ],
+     "text": "HOW MUCH? NOT KNOWN",
+     "color": "#FFFFFF",
+     "t": 5.63
+    },
+    {
+     "at": [
+      75,
+      49.5
+     ],
+     "text": "RESPONSE NOT SIMULATED",
+     "color": "#FFD23F",
+     "t": 9.9
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KOZELSK"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TATISHCHEVO"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    }
+   ]
+  },
+  {
+   "id": "c6-fallout",
+   "type": "region",
+   "start": 613.537,
+   "end": 616.846,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     63.0,
+     55.0
+    ],
+    "widthKm": 7600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      63.0,
+      55.0
+     ],
+     "widthKm": 7600
+    },
+    {
+     "t": 3.31,
+     "center": [
+      64.0,
+      55.0
+     ],
+     "widthKm": 6400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      36.85058,
+      54.03
+     ],
+     "to": [
+      45.26228,
+      54.03
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 1.37,
+     "t1": 2.57
+    },
+    {
+     "from": [
+      42.96818,
+      54.84081
+     ],
+     "to": [
+      45.26228,
+      54.03
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.47,
+     "t1": 2.77
+    },
+    {
+     "from": [
+      42.96818,
+      53.21919
+     ],
+     "to": [
+      45.26228,
+      54.03
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.47,
+     "t1": 2.77
+    },
+    {
+     "from": [
+      46.61391,
+      51.67
+     ],
+     "to": [
+      54.58036,
+      51.67
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 1.52,
+     "t1": 2.72
+    },
+    {
+     "from": [
+      52.40769,
+      52.48081
+     ],
+     "to": [
+      54.58036,
+      51.67
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.62,
+     "t1": 2.92
+    },
+    {
+     "from": [
+      52.40769,
+      50.85919
+     ],
+     "to": [
+      54.58036,
+      51.67
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.62,
+     "t1": 2.92
+    },
+    {
+     "from": [
+      60.63158,
+      51.11
+     ],
+     "to": [
+      68.50112,
+      51.11
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 1.67,
+     "t1": 2.87
+    },
+    {
+     "from": [
+      66.35488,
+      51.92081
+     ],
+     "to": [
+      68.50112,
+      51.11
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.77,
+     "t1": 3.07
+    },
+    {
+     "from": [
+      66.35488,
+      50.29919
+     ],
+     "to": [
+      68.50112,
+      51.11
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.77,
+     "t1": 3.07
+    },
+    {
+     "from": [
+      90.93514,
+      55.32
+     ],
+     "to": [
+      99.61841,
+      55.32
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 1.82,
+     "t1": 3.02
+    },
+    {
+     "from": [
+      97.25024,
+      56.13081
+     ],
+     "to": [
+      99.61841,
+      55.32
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.92,
+     "t1": 3.22
+    },
+    {
+     "from": [
+      97.25024,
+      54.50919
+     ],
+     "to": [
+      99.61841,
+      55.32
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.92,
+     "t1": 3.22
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.2
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.4
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "t": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      62,
+      63.0
+     ],
+     "text": "FALLOUT SPREADS",
+     "color": "#FFD23F",
+     "t": 1.37
+    },
+    {
+     "at": [
+      62,
+      47.0
+     ],
+     "text": "DIRECTION ONLY",
+     "color": "#FFFFFF",
+     "t": 1.97
+    }
+   ]
+  },
+  {
+   "id": "c6-arrow",
+   "type": "region",
+   "start": 616.846,
+   "end": 626.983,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     60.0,
+     51.0
+    ],
+    "widthKm": 520
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.0,
+      51.0
+     ],
+     "widthKm": 520
+    },
+    {
+     "t": 2.7,
+     "center": [
+      60.3,
+      51.0
+     ],
+     "widthKm": 340
+    },
+    {
+     "t": 5.74,
+     "center": [
+      60.4,
+      51.0
+     ],
+     "widthKm": 300
+    },
+    {
+     "t": 10.14,
+     "center": [
+      60.9,
+      51.0
+     ],
+     "widthKm": 480
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "source": "Wind chosen for the simulation: from the west",
+   "cities": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 6,
+     "label": "YASNY",
+     "t": 5.74
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      59.63709,
+      50.9728
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 2.7,
+     "t1": 4.7
+    },
+    {
+     "from": [
+      60.7213,
+      51.0719
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 4.6,
+     "t1": 4.9
+    },
+    {
+     "from": [
+      60.7213,
+      50.8737
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false,
+     "t0": 4.6,
+     "t1": 4.9
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.43736,
+      50.72055
+     ],
+     "text": "THE SILO",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      59.97947,
+      51.37821
+     ],
+     "text": "WIND FROM THE WEST (SIM)",
+     "color": "#FFFFFF",
+     "t": 1.18
+    },
+    {
+     "at": [
+      60.40745,
+      50.65748
+     ],
+     "text": "ARROW POINTS EAST",
+     "color": "#FFD23F",
+     "t": 4.5
+    },
+    {
+     "at": [
+      61.8,
+      50.4
+     ],
+     "text": "KAZAKHSTAN",
+     "color": "#FFFFFF",
+     "t": 8.68
+    }
+   ]
+  },
+  {
+   "id": "c6-direction",
+   "type": "region",
+   "start": 626.983,
+   "end": 629.593,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     60.6,
+     51.0
+    ],
+    "widthKm": 480
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.6,
+      51.0
+     ],
+     "widthKm": 480
+    },
+    {
+     "t": 2.61,
+     "center": [
+      60.1,
+      51.0
+     ],
+     "widthKm": 360
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      59.55149,
+      50.9728
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9
+    },
+    {
+     "at": [
+      59.873,
+      51.037
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 6,
+     "label": "YASNY"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      59.63709,
+      50.9728
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false
+    },
+    {
+     "from": [
+      60.7213,
+      51.0719
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false
+    },
+    {
+     "from": [
+      60.7213,
+      50.8737
+     ],
+     "to": [
+      60.97808,
+      50.9728
+     ],
+     "color": "#FFD23F",
+     "width": 6,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      59.55149,
+      50.72055
+     ],
+     "text": "THE SILO",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      60.40745,
+      50.61244
+     ],
+     "text": "DIRECTION ONLY",
+     "color": "#FFD23F",
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c6-cities",
+   "type": "region",
+   "start": 629.593,
+   "end": 639.088,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     46.0,
+     60.0
+    ],
+    "widthKm": 7500
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      46.0,
+      60.0
+     ],
+     "widthKm": 7500
+    },
+    {
+     "t": 5.69,
+     "center": [
+      44.0,
+      61.0
+     ],
+     "widthKm": 7600
+    },
+    {
+     "t": 7.5,
+     "center": [
+      56.0,
+      61.0
+     ],
+     "widthKm": 7600
+    },
+    {
+     "t": 9.5,
+     "center": [
+      58.0,
+      61.0
+     ],
+     "widthKm": 7600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "base",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "BASE BESIDE ENGELS",
+     "t": 4.74
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "BASE BESIDE SEVEROMORSK",
+     "t": 5.69
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 9,
+     "label": "BASE NEAR NOVOSIBIRSK",
+     "t": 7.5
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      50,
+      66.0
+     ],
+     "text": "AIM POINTS NEAR TOWNS",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c6-civil",
+   "type": "region",
+   "start": 639.088,
+   "end": 642.514,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     55.0,
+     58.0
+    ],
+    "widthKm": 4200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      55.0,
+      58.0
+     ],
+     "widthKm": 4200
+    },
+    {
+     "t": 3.43,
+     "center": [
+      55.0,
+      57.0
+     ],
+     "widthKm": 3400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 8,
+     "label": "ENGELS BASE"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 8,
+     "label": "TEYKOVO BASE"
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 8,
+     "label": "YOSHKAR-OLA BASE"
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 8
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      55,
+      61.0
+     ],
+     "text": "MILITARY TARGETS",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      55,
+      52.0
+     ],
+     "text": "DOES NOT MEAN NO CIVILIANS",
+     "color": "#FFD23F",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c6-notoll",
+   "type": "stamp",
+   "start": 642.514,
+   "end": 644.049,
+   "tag": "SIMULATION",
+   "text": "NO DEATH TOLL",
+   "line": "We give none for this simulation",
+   "color": "#FFFFFF"
+  },
+  {
+   "id": "c6-nrdc",
+   "type": "region",
+   "start": 644.049,
+   "end": 653.901,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     60.0,
+     60.0
+    ],
+    "widthKm": 7800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      60.0,
+      60.0
+     ],
+     "widthKm": 7800
+    },
+    {
+     "t": 5.39,
+     "center": [
+      55.0,
+      57.0
+     ],
+     "widthKm": 5600
+    },
+    {
+     "t": 9.85,
+     "center": [
+      50.0,
+      56.0
+     ],
+     "widthKm": 4600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "NRDC, The U.S. Nuclear War Plan, 2001",
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      46.21,
+      51.48
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      60,
+      64.0
+     ],
+     "text": "A 2001 NRDC STUDY",
+     "color": "#FFD23F",
+     "t": 0.56
+    },
+    {
+     "at": [
+      60,
+      58.0
+     ],
+     "text": "LARGER, DIFFERENT ATTACK",
+     "color": "#FFFFFF",
+     "t": 6.04
+    },
+    {
+     "at": [
+      60,
+      50.0
+     ],
+     "text": "ON RUSSIAN NUCLEAR FORCES",
+     "color": "#FFFFFF",
+     "t": 7.92
+    }
+   ]
+  },
+  {
+   "id": "c6-estimate",
+   "type": "number",
+   "start": 653.901,
+   "end": 658.29,
+   "tag": "REAL DATA",
+   "value": "8 to 12 million",
+   "label": "civilians killed in a larger, different attack",
+   "color": "#FFFFFF",
+   "sub": "NRDC 2001 estimate, not a toll for this simulation",
+   "source": "NRDC, 2001"
+  },
+  {
+   "id": "c6-america",
+   "type": "region",
+   "start": 658.29,
+   "end": 664.321,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -100.0,
+     41.0
+    ],
+    "widthKm": 6000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      41.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 3.66,
+     "center": [
+      -101.0,
+      40.0
+     ],
+     "widthKm": 5000
+    },
+    {
+     "t": 6.03,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "SOME HAVE NOT FIRED",
+     "t": 3.66
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "t": 3.66
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100,
+      45.0
+     ],
+     "text": "BACK IN AMERICA",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -100,
+      36.0
+     ],
+     "text": "WARHEADS STILL IN STORAGE",
+     "color": "#FFD23F",
+     "t": 2.1
+    }
+   ]
+  },
+  {
+   "id": "c6-leaders",
+   "type": "globe",
+   "start": 664.321,
+   "end": 673.47,
+   "tag": "REAL HISTORY",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 76,
+     "lon": 55,
+     "scale": 520
+    },
+    {
+     "t": 9.15,
+     "lat": 76,
+     "lon": 35,
+     "scale": 560
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "156",
+     "color": "#C9A0FF"
+    }
+   ],
+   "source": "PBS NewsHour; Korea Times, 2026-11",
+   "markers": [
+    {
+     "at": [
+      114.06,
+      22.54
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "SHENZHEN, NOVEMBER 2026",
+     "t": 1.53
+    },
+    {
+     "at": [
+      98,
+      37
+     ],
+     "kind": "target",
+     "color": "#C9A0FF",
+     "size": 7,
+     "label": "CHINA",
+     "t": 4.77
+    },
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "kind": "target",
+     "color": "#F2B01E",
+     "size": 7,
+     "label": "RUSSIA",
+     "t": 5.63
+    },
+    {
+     "at": [
+      -77.03,
+      38.895
+     ],
+     "kind": "target",
+     "color": "#6EA8FF",
+     "size": 7,
+     "label": "UNITED STATES",
+     "t": 3.93
+    }
+   ],
+   "sun": {
+    "lat": 15,
+    "lon": 30
+   }
+  },
+  {
+   "id": "c6-never",
+   "type": "stamp",
+   "start": 673.47,
+   "end": 678.368,
+   "tag": "REAL HISTORY",
+   "text": "NEVER FOUGHT",
+   "line": "A nuclear war cannot be won and must never be fought",
+   "color": "#FFD23F",
+   "source": "PBS NewsHour; Korea Times, 2026-11"
+  },
+  {
+   "id": "end",
+   "type": "endslate",
+   "start": 678.368,
+   "end": 694.66,
+   "tag": "",
+   "drift": true,
+   "title": "Where the fallout goes",
+   "line": "One ground burst in eastern Ukraine, and where the wind could carry its fallout."
+  }
+ ]
+}
