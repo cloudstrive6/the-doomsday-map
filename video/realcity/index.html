@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf8"><link rel="icon" href="data:,"><link rel="stylesheet" href="data/fonts.css">
+<style>*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#0b0e12;font-family:"Barlow Condensed";position:relative}
+canvas{position:absolute;inset:0}#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 52%,rgba(0,0,0,0) 58%,rgba(6,10,14,.42) 100%),linear-gradient(180deg,rgba(8,12,16,.34) 0,rgba(8,12,16,0) 26%)}
+#white{position:absolute;inset:0;background:#fffaf0;opacity:0}
+.lab{position:absolute;transform:translate(-50%,-100%);font-weight:700;letter-spacing:.5px;line-height:1;white-space:nowrap;background:rgba(9,13,17,.82);padding:10px 20px 12px;border-left:6px solid;text-align:left}
+.lab small{display:block;font-family:Barlow;font-weight:600;font-size:max(30px,.42em);line-height:1.25;color:#eef1f3;letter-spacing:0;margin-top:2px}
+.lab.big{background:none;border:0;font-weight:800;padding:0;text-shadow:0 3px 18px rgba(0,0,0,.75),0 1px 3px rgba(0,0,0,.8);text-align:center}.lab.big.nop{}
+#svg{position:absolute;inset:0}
+#tag{position:absolute;left:52px;top:44px;font:600 28px "IBM Plex Mono";color:var(--c);background:rgba(9,13,17,.82);border:2px solid var(--c);padding:7px 16px;letter-spacing:1px}
+#clock{position:absolute;right:52px;top:40px;text-align:right;font-family:"IBM Plex Mono";background:rgba(9,13,17,.7);padding:8px 16px 10px}#cl{font-size:21px;color:#dfe5e8;font-weight:500}#ck{font-size:50px;font-weight:600;line-height:1}
+#src{position:absolute;left:52px;bottom:40px;font:500 23px "IBM Plex Mono";color:#f1ede2;background:rgba(9,13,17,.72);padding:6px 14px}
+#banner{position:absolute;left:50%;top:40px;transform:translateX(-50%);background:#0b0e12;border:4px solid #ff3b3b;color:#fff;font-weight:800;font-size:58px;padding:8px 34px 12px;opacity:0;white-space:nowrap}
+.lab.pl{background:rgba(9,13,17,.8)!important;padding:8px 22px 12px!important}</style>
+<div id="vig"></div><svg id="svg" width="1920" height="1080"></svg><div id="labs"></div><div id="tag"></div><div id="clock"><div id="cl"></div><div id="ck"></div></div><div id="src"></div><div id="white"></div><div id="banner">SIMULATION · NOT REAL EVENTS</div>
+<script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module" src="main.js"></script>
