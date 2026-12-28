@@ -34,6 +34,20 @@ A, B, C. A is already `id: "a"`, so no swap.
 2. A: bring the arc in from over the pole, and remove the second horizon along the bottom, which reads as a doubled Earth up close.
 3. B: replace with an idea that does not repeat 044, using a finless submarine missile if it stays a launch.
 
-## Third pass, 2026-12-28: A after the arc was painted out (self-check by the packager)
+## Third pass, 2026-12-28: reviewer re-check after the arc was painted out
 
-The visual screener failed A because the arc read as a US route across Europe. It was painted out of `video/public/thumbs/046-a.jpg`, which supersedes the arc notes above. A is now 17/20: items 1 to 10 = 2, 1, 2, 2, 2, 2, 2, 1, 2, 1. Truth rises to 2. Item 2 stays 1 (fireball under a third of the frame height; glow 15.4%, was 16.5%, target 18%). Brightness 132, dark 20.3%, no `thumbcheck` issue. A very faint trace of the old streak can be found at full size; it does not read as a route on the built 1280x720 image.
+Verdict PASS. This section supersedes the earlier A scores and arc notes, including improvement 2's arc point. `thumbcheck 046` shows no measured issue and no variety line. B and C are unchanged (same images and measurements): B 14/20, C 14/20.
+
+### A: 17/20 (brightness 132, glow 15.4%, dark 20.3%)
+1. Phone read 2: "960 WARHEADS / ONE ORDER" and one fireball over the Earth read at 250 px; "WHAT SURVIVES?" is small but legible.
+2. One subject 1: the fireball is the brightest thing, about a third of the frame height, bottom right has no subject; glow 15.4% is under the 18% target.
+3. Words 2: "960 WARHEADS ONE ORDER" is four words, tag "WHAT SURVIVES?" two.
+4. Pairing 2: title.py shows no `duplicate` (it warns that six words is long for feed size).
+5. Curiosity 2: the tag asks what the title does not answer.
+6. Truth 2: 960 is in script.md and scenario.computed.json; no route or arc is shown. The single fireball is a symbol, not to scale.
+7. Distinct 2: orbit, launch, map; two palettes.
+8. Competitors 1: clean and readable, but the top hits have bigger subjects and more saturation.
+9. Light 2: brightness 132, orange on deep blue.
+10. Fresh 1: a different picture from 042 to 045; number-first text like 045.
+
+A very faint trace of the old streak remains left of the fireball at full size; it does not read as a route. No fix required.

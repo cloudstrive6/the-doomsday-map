@@ -1,4 +1,4 @@
-FAIL
+PASS
 
 Visual screen round 1, episode 046. Frames are in build/stills/ (name = fNNNNN at 60 fps; shot id and time given). 123 stills, one near the end of every non-chapter shot plus the cold open. build/validate.txt reads "ok" (no retention: or pace: lines). No thumbnails or Shorts exist yet, so none were judged.
 
@@ -89,3 +89,30 @@ This sets the first line of the file. The long-video round 2 PASS above still st
 ### Passed
 
 s3 opens on named silo fields and its title band names Russia, so "The silo fields" is understandable with the band. s1 and s2 title bands are otherwise clear to a stranger. Corner tags and clock are present and unobstructed. All three thumbnails read at phone size with four words or fewer in the headline. B and C have no number in the headline (not auto-uploaded, not blocking). B's and C's claims are kept by the video.
+
+---
+
+## Shorts and thumbnail A re-check, 2026-12-28: FAIL
+
+One blocking item is left. 57 fresh 9:16 stills (start, middle and end of every shot in all three Shorts, plus 8 frames over the first 3.5 s of s3) and build/thumb_a.png. The staged Shorts match the current episode.json. Audio and a full render were not checked.
+
+Long video: the round 2 PASS stands. episode.json with the `short` keys removed is identical to the one at a103048 (visual approved), 122 shots.
+
+Fixed: s2 label width (1), s1 title "7 MINUTES TO RUSSIA" (2), c6-doctrine plate clear of "YASNY FIELD" (4), Malmstrom/Minot markers (5), thumbnail A arc (6; only a very faint smudge left of the fireball under boosted contrast, not visible as a route), s1 opens with both patrol markers (7), s2 opens with the stockpile number and base squares (8), s3 ends on "Russia's ability to fire back" (9).
+
+### Blocking
+
+1. s3, c6-empty, 0 to about 2.5 s (round item 3, not fully fixed): "YASNY FIELD" is in the wrong place on the opening frames. At 0 to 0.5 s (f00000, f00030) the plate floats up and left of its marker, next to the two orange dots, so it reads as naming them. At about 1 to 2.5 s (f00060 to f00150) it is printed over the Yasny marker. At about 3 s it jumps below. Cause: the plate at [59.6, 48.5] collides with the Tatishchevo plate and gets re-stacked as the camera moves. Fix: in shotlist.py change `split_label("c6-empty", DOM, [59.6, 48.5])` to `split_label("c6-empty", DOM, [59.6, 53.8])`, which puts the name above its own marker. Tested on a temporary copy of the staged s3: at 0, 1, 2, 3.5 and 4.4 s the plate sits just above the Yasny marker, with no overlap and no jump.
+
+### Non-blocking
+
+1. s2, c1-estimate, first frame (35.54 s): only the title and REAL DATA tag on a dark field before "600 to 850" fades in.
+2. s2, first frames of c1-silos and c1-subs: bare US outline for a moment before the base markers arrive.
+
+---
+
+## s3 c6-empty label check, 2026-12-28: PASS
+
+9:16 stills of s3 at 0, 0.5, 1, 1.5, 2, 2.5 and 3 s (f00000 to f00180) and long-video stills at 572.5, 573.5, 574.5, 575.5 and 576.9 s (f34350 to f34614).
+
+The one blocking item from the re-check above is fixed. In s3, "YASNY FIELD" sits just above its own marker in all seven frames: the dot stays visible (the plate covers only the top of the outer ring), it does not overlap another label, and it does not jump. In the long-video frames it sits beside its own marker, clear and unobstructed. No blocking items remain. The two non-blocking notes above still stand.

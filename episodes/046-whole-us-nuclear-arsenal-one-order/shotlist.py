@@ -829,7 +829,7 @@ BY["c4-subs"]["short"] = {"markers": [{k: v for k, v in m.items() if k != "t"} f
                           "arcs": [dict(x, t0=0.0, t1=4.0 + 0.5 * i) for i, x in enumerate(BY["c4-subs"]["arcs"])]}
 # s3: names under their own markers, and the launch line clear of Yasny
 split_label("c6-empty", TAT, [45.6, 49.5])
-split_label("c6-empty", DOM, [59.6, 48.5])
+split_label("c6-empty", DOM, [59.6, 53.8])
 BY["c6-empty"]["short"]["labels"] = [dict(x, at=[45.6, 46.0]) if x["text"] == "MAY BE EMPTY HOLES" else x for x in BY["c6-empty"]["short"]["labels"]]
 BY["c6-doctrine"]["short"] = {"labels": [dict(x, at=[55.0, 45.0]) if x["text"] == "SILOS CAN LAUNCH IN MINUTES" else x for x in BY["c6-doctrine"]["labels"]]}
 

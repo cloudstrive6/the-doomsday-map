@@ -54,7 +54,12 @@
       "stage": "visual_approved",
       "note": "visual screen round 2 PASS",
       "at": "2026-12-28T05:57:25+00:00"
+    },
+    {
+      "stage": "packaged",
+      "note": "all gates passed",
+      "at": "2026-12-28T06:14:26+00:00"
     }
   ],
-  "stage": "visual_approved"
+  "stage": "packaged"
 }
