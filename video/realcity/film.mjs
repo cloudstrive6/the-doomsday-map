@@ -9,4 +9,4 @@ const J=+(process.env.JOB??0),N=+(process.env.JOBS??1),load=Array(N).fill(0),min
 fs.mkdirSync('parts',{recursive:true});const total=mine.length,t0=Date.now();let done=0;
 const run=j=>new Promise(r=>{const p=spawn('node',['film.mjs',ep,'1','part',String(j.a),String(j.b),j.w]);let o='';p.stdout.on('data',d=>o+=d);p.stderr.on('data',d=>o+=d);const to=setTimeout(()=>p.kill(),1500000);p.on('close',c=>{clearTimeout(to);r(c===0&&/DONE/.test(o)?0:o.slice(-500)||'no output')})});
 await Promise.all([...Array(+w||2)].map(async()=>{let j;while(j=mine.shift()){const e=await run(j);if(e){if(++j.k<2){mine.push(j);console.log('retry',j.id,j.a,e)}else console.log('FAILED',j.id,j.a,e)}else{done++;console.log(`${done}/${total} ${j.id} ${j.a}-${j.b} ${((Date.now()-t0)/60000).toFixed(1)} min`)}}}));
-console.log('ALL',done===total?'OK':'WITH FAILURES',((Date.now()-t0)/60000).toFixed(1)+' min');if(done!==total)process.exit(1);
+console.log('ALL',done===total?'OK':'WITH FAILURES',((Date.now()-t0)/60000).toFixed(1)+' min');process.exit(done===total?0:1);

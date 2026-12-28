@@ -98,7 +98,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: 4 # the account has 20 slots shared with every channel's posting jobs
       matrix:
         job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
@@ -117,6 +117,7 @@ jobs:
           cp -r in/pack .
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: node film.mjs ${{ needs.write.outputs.ep }} 2
+        timeout-minutes: 45
         env: {JOB: "${{ matrix.job }}", JOBS: "10", CHROME: /usr/bin/google-chrome}
       - uses: actions/upload-artifact@v4
         if: always()
