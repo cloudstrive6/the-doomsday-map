@@ -1,0 +1,771 @@
+"""Director pass for episode 047: one 800 kt air burst over central Moscow, street by street.
+Cold open: the flash on the Kremlin under the banner, then the run-up. Then the A-135 shield (real data), the history of
+close calls, the trigger, the minutes, the rings and the day after. It ends on the simulation, not on history.
+
+Colours: places white, Russia and its interceptors amber, the US blue, metro cyan, ring roads pale grey, red only for
+the strike and the collapse ring. Ring roads and metro lines are OpenStreetMap geometry (geo.json). No position of any
+water or power site is drawn (none is sourced). The plume shape is illustrative only.
+
+Run from the studio root:  python -m studio shotlist 047
+"""
+import json
+import math
+from pathlib import Path
+
+EP = Path(__file__).parent
+timing = json.load(open(EP / "narration" / "timing.json", encoding="utf-8"))
+sc = json.load(open(EP / "scenario.computed.json", encoding="utf-8"))
+WORDS = json.load(open(EP / "narration" / "words.json", encoding="utf-8"))
+GEO = json.load(open(EP / "geo.json", encoding="utf-8"))
+U = {u["id"]: u for u in timing["units"]}
+RED, AMBER, ORANGE, WHITE, YELLOW, BLUE, MUTED, TEAL, CYAN, ROAD = (
+    "#FF3B3B", "#F2B01E", "#FF7A1A", "#FFFFFF", "#FFD23F", "#6EA8FF", "#AAB6C4", "#3DD6C6", "#4FC3F7", "#D7DEE8")
+SUN = sc["sun"]
+ST = sc["strikes"][0]
+FX = ST["effects"]
+
+
+def S(pid):
+    return U[pid]["start"]
+
+
+def W(pid, word, nth=1):
+    word = word.strip(".,;:?!\"'").lower()
+    hits = [w for w in WORDS if w["unit"] == pid and w["word"].strip(".,;:?!\"'").lower() == word]
+    if len(hits) >= nth:
+        return round(hits[nth - 1]["start"] - 0.15, 3)
+    raise SystemExit(f"W: no word {word!r} #{nth} in {pid}")
+
+
+def off(c, dx, dy):
+    """c moved dx km east, dy km north"""
+    return [round(c[0] + dx / (111.32 * math.cos(math.radians(c[1]))), 5), round(c[1] + dy / 111.0, 5)]
+
+
+# ------------------------------------------------------------------ places [lon, lat]
+GZ = [ST["target_lon"], ST["target_lat"]]                      # the Kremlin
+SUB = [ST["launch_lon"], ST["launch_lat"]]
+RADAR = [37.770, 56.173]                                        # Don-2N (research A9)
+SITES = [("SOFRINO", [37.79, 56.18]), ("KOROLEV", [37.89, 55.88]), ("LYTKARINO", [37.77, 55.58]),
+         ("VNUKOVO", [37.39, 55.63]), ("SKHODNYA", [37.31, 55.90])]        # research A8
+AIRPORTS = [("SHEREMETYEVO", [37.415, 55.973]), ("VNUKOVO AIRPORT", [37.261, 55.596]),
+            ("DOMODEDOVO", [37.906, 55.409]), ("ZHUKOVSKY", [38.150, 55.553])]
+WHITEHOUSE = [37.5732, 55.7550]
+NDMC = [37.5865, 55.7260]
+KOMSOMOL = [37.6550, 55.7757]
+SKLIF = [37.6355, 55.7735]
+BOTKIN = [37.5555, 55.7815]
+ANDOYA = [16.13, 69.3]
+MOSCOW = [37.62, 55.75]
+RUSSIA, USA, NORWAY = "643", "840", "578"
+HL_RU = {"iso": RUSSIA, "color": AMBER, "fill": "rgba(242,176,30,0.08)"}
+HL_US = {"iso": USA, "color": BLUE, "fill": "rgba(110,168,255,0.10)"}
+
+
+def band(pts, color):
+    """a traced line: a polygon that goes out and back along the same points (stroke only, no area)"""
+    p = [list(q) for q in pts]
+    return {"points": p + p[::-1][1:-1], "color": color}
+
+
+def roads(*names, color=ROAD):
+    return [band(c, color) for n in names for c in GEO["rings"][n]]
+
+
+def metro(color=CYAN, only=None, skip=()):
+    return [band(c, color) for m in GEO["metro"] if (only is None or m["ref"] in only) and m["ref"] not in skip for c in m["lines"]]
+
+
+ALLROADS = ("garden", "third", "mkad")
+
+
+def halo(at, km=1.3, color=AMBER):
+    """a small disc round a site so it reads at phone size (a marker, not a footprint)"""
+    return {"color": color, "points": [off(at, km * math.cos(i * math.pi / 12), km * math.sin(i * math.pi / 12)) for i in range(24)]}
+
+
+def HALOS():
+    return [halo(p) for _, p in SITES]
+shots = []
+
+
+def add(**k):
+    shots.append(k)
+
+
+def L(at, text, t=None, color=WHITE, until=None):
+    d = {"at": at, "text": text, "color": color}
+    if t is not None:
+        d["t"] = t
+    if until is not None:
+        d["until"] = until
+    return d
+
+
+def dot(at, t=None, color=WHITE):
+    d = {"at": at, "color": color}
+    if t is not None:
+        d["t"] = t
+    return d
+
+
+def mk(at, label=None, t=None, color=WHITE, kind="dot", size=8):
+    d = {"at": at, "kind": kind, "color": color, "size": size}
+    if label:
+        d["label"] = label
+    if t is not None:
+        d["t"] = t
+    return d
+
+
+def localise(kw, a, b):
+    """timed items are written in absolute seconds; shots want shot-local seconds"""
+    out = {}
+    for key, items in kw.items():
+        if key in ("labels", "cities", "sites", "markers", "flashes"):
+            res = []
+            for it in items:
+                it = dict(it)
+                if "t" in it:
+                    if it["t"] > b - 1.3:
+                        print(f"LATE {key} {it.get('text') or it.get('label')} {it['t']:.1f} in {a:.1f}-{b:.1f}")
+                        it["t"] = b - 1.5
+                    it["t"] = round(max(0.0, it["t"] - a), 2)
+                    if it["t"] <= 0.02:
+                        del it["t"]
+                if "until" in it:
+                    it["until"] = round(it["until"] - a, 2)
+                res.append(it)
+            out[key] = res
+        elif key == "arcs":
+            out[key] = [dict(it, t0=round(it["t0"] - a, 2), t1=round(it["t1"] - a, 2)) for it in items]
+        else:
+            out[key] = items
+    return out
+
+
+def keys_for(a, b, cam):
+    """cam: [(center, widthKm)] spread evenly, or [(abs time, center, widthKm)]"""
+    if len(cam[0]) == 3:
+        return [{"t": round(max(0, t - a), 2), "center": c, "widthKm": w} for t, c, w in cam]
+    n = len(cam) - 1
+    return [{"t": round((b - a) * i / n, 2), "center": c, "widthKm": w} for i, (c, w) in enumerate(cam)]
+
+
+def R(sid, a, b, cam, tag="SIMULATION", **kw):
+    ks = keys_for(a, b, cam)
+    add(id=sid, type="region", start=round(a, 3), end=round(b, 3), tag=tag,
+        view={"center": ks[0]["center"], "widthKm": ks[0]["widthKm"]}, camera=ks, **localise(kw, a, b))
+
+
+OSM = "Map: OpenStreetMap contributors"
+
+
+def C(sid, a, b, cam, tag="SIMULATION", rings=(), flash=None, city="moscow", **kw):
+    ks = keys_for(a, b, cam)
+    rs = [dict(r, t=round(max(-30.0, r["t"] - a), 2)) for r in rings]
+    add(id=sid, type="city", start=round(a, 3), end=round(b, 3), tag=tag, city=city, gz=GZ,
+        view={"center": ks[0]["center"], "widthKm": ks[0]["widthKm"]}, camera=ks, rings=rs, **localise(kw, a, b))
+    if flash is not None:
+        shots[-1]["flashT"] = round(flash - a, 2) if flash >= 0 else flash
+
+
+def split_at(t, new_id):
+    """cut the last shot in two at absolute time t: same items, camera re-based, so the cut lands on a new framing"""
+    old = shots.pop()
+    a, b, d = old["start"], old["end"], round(t - old["start"], 3)
+    first, second = dict(old, end=round(t, 3)), dict(old, id=new_id, start=round(t, 3))
+    for key in ("labels", "sites", "rings"):
+        if key not in old:
+            continue
+        first[key] = [i for i in old[key] if i.get("t", 0) < d]
+        res = []
+        for i in old[key]:
+            i = dict(i)
+            if "t" in i:
+                i["t"] = round(i["t"] - d, 2)
+                if i["t"] <= 0 and key != "rings":
+                    del i["t"]
+            res.append(i)
+        second[key] = res
+    ks = old["camera"]
+    before = [k for k in ks if k["t"] < d - 0.3]
+    after = [dict(k, t=round(k["t"] - d, 2)) for k in ks if k["t"] > d + 0.3]
+    here = min(ks, key=lambda k: abs(k["t"] - d))
+    first["camera"] = before + [dict(here, t=d)]
+    w = here["widthKm"]
+    second["camera"] = [{"t": 0, "center": here["center"], "widthKm": round(w * 0.72, 1)}] + (
+        after or [{"t": round(b - t, 2), "center": here["center"], "widthKm": round(w * 1.05, 1)}])
+    second["view"] = {"center": here["center"], "widthKm": second["camera"][0]["widthKm"]}
+    if "flashT" in second:
+        second["flashT"] = -30
+    shots.extend([first, second])
+
+
+def WIDE(*a, **kw):
+    """the 130 km street map: interceptor sites, radar, airports"""
+    C(*a, city="moscow-wide", **kw)
+
+
+def G(sid, a, b, keys, tag="SIMULATION", **kw):
+    """keys: [(abs t, lat, lon, scale)]"""
+    add(id=sid, type="globe", start=round(a, 3), end=round(b, 3), tag=tag, sun=SUN,
+        camera=[{"t": round(t - a, 2), "lat": la, "lon": lo, "scale": s} for t, la, lo, s in keys], **localise(kw, a, b))
+
+
+def CARD(sid, kind, a, b, tag, **kw):
+    add(id=sid, type=kind, start=round(a, 3), end=round(b, 3), tag=tag, **kw)
+
+
+def chapter(sid, a, kicker, title, tag, d=2.9):
+    CARD(sid, "chapter", a, a + d, tag, kicker=kicker, title=title)
+    return round(a + d, 3)
+
+
+def CK(clock, label="MOSCOW · SIMULATED", rate=1):
+    return {"clock": clock, "clockLabel": label, "clockRate": rate}
+
+
+RING = {"fb": (0.88, "FIREBALL", WHITE, 300), "p20": (1.3, "CONCRETE WRECKED", ORANGE, 62),
+        "p5": (6.3, "BUILDINGS FALL", RED, 50), "th": (9.8, "SEVERE BURNS", YELLOW, 255), "p1": (17, "GLASS BREAKS", TEAL, 112)}
+
+
+def ring(key, t, angle=None, label=None):
+    km, lab, col, ang = RING[key]
+    return {"km": km, "label": label or lab, "color": col, "t": t, "angle": ang if angle is None else angle}
+
+
+def site_dots(a=None, step=0.0, names=True, color=AMBER):
+    sites = [dot(p, None if a is None else a + i * step, color) for i, (_, p) in enumerate(SITES)]
+    labs = [L(p, n, None if a is None else a + i * step, color) for i, (n, p) in enumerate(SITES)] if names else []
+    return sites, labs
+
+
+A135_LEGEND = [{"text": "A-135 interceptor site", "color": AMBER}, {"text": "Don-2N radar", "color": WHITE}]
+FAS = "Bulletin of the Atomic Scientists; Podvig 2017"
+MAPSRC = "Site positions approximate; map: OpenStreetMap"
+END = round(max(w["end"] for w in WORDS) + 10, 2)
+WC = [37.6, 55.885]                       # centre of the wide view that holds all five sites
+
+# ================================================================== cold open: payoff first
+FL = round(W("p01", "flash") - 0.05, 3)
+C("o-lead", 0.0, FL, [(off(GZ, -0.5, 0.3), 24.0), (GZ, 9.0)], clock="09:01", clockLabel="MOSCOW · SIMULATED", clockRate=1,
+  outlines=roads("garden", "third"), sites=[dot(GZ, 0.9, RED)],
+  labels=[L(off(GZ, -2.8, 1.8), "MOSCOW, 9:01 A.M.", None, WHITE), L(off(GZ, 0.4, -0.6), "THE KREMLIN", 0.9, WHITE),
+          L(off(GZ, -0.6, -2.6), "GARDEN RING", 2.3, ROAD)])
+b = S("p02")
+C("o-flash", FL, b, [(FL, GZ, 9.0), (FL + 1.5, GZ, 14.0), (FL + 3.6, GZ, 30.0), (b, off(GZ, 0, 0), 50.0)], flash=FL + 0.07, **CK("T+00:00"),
+  rings=[ring("fb", FL + 0.25), ring("p5", FL + 1.4), ring("p1", FL + 3.0)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, -12, -7), "IT HAS NOT HAPPENED", W("p01", "not") - 0.3, WHITE)])
+a, b = b, W("p02", "fires")
+G("o-earlier", a, b, [(a, 30, 55, 620), (b, 22, 62, 820)], clock="T-16:00", clockLabel="BEFORE THE FLASH", clockRate=1,
+  highlight=[HL_RU], markers=[mk(MOSCOW, "MOSCOW", a + 0.2, WHITE, "target"), mk(SUB, "LAUNCH POINT (ARBITRARY)", W("p02", "submarine"), RED, "sub")])
+a, b = b, W("p02", "nobody") - 0.1
+G("o-fires", a, b, [(a, 22, 62, 820), (b, 32, 56, 640)], clock="T-16:00", clockLabel="BEFORE THE FLASH", clockRate=1,
+  highlight=[HL_RU], markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk(SUB, "ONE MISSILE", None, RED, "sub")],
+  arcs=[{"from": SUB, "to": GZ, "t0": a + 0.1, "t1": a + 16.0, "color": RED, "loft": 0.18}], caption="One missile, one warhead")
+a, b = b, S("p03")
+G("o-nobody", a, b, [(a, 40, 46, 900), (b, 44, 44, 1150)], clock="T-15:53", clockLabel="BEFORE THE FLASH", clockRate=1,
+  highlight=[HL_RU], markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk(SUB, "NOBODY IS NAMED", a + 0.2, MUTED, "sub"),
+                              mk([52.0, 33.0], "NO WAR DECLARED", W("p02", "war"), WHITE)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 2.9, "t1": a + 13.0, "color": RED, "loft": 0.18}])
+a, b = b, W("p03", "how") - 0.1
+sd, _ = site_dots(a=W("p03", "ring"), step=0.45, names=False)
+WIDE("o-ring", a, b, [(a, WC, 120.0), (b, WC, 150.0)], **CK("T-15:40"), outlines=roads("mkad") + HALOS(), sites=sd + [dot(GZ, None, WHITE)],
+     labels=[L(off(GZ, 0, -2), "MOSCOW", None, WHITE), L([37.89, 55.88], "A RING OF INTERCEPTORS", W("p03", "guards"), AMBER),
+             L(off(GZ, -27, -19), "ONE GETS THROUGH", W("p03", "one"), RED)])
+a, b = b, S("p04")
+G("o-how", a, b, [(a, 50, 40, 1500), (W("p03", "street"), 54, 38, 2600), (b, 55, 37.6, 3800)], clock="T-15:34", clockLabel="BEFORE THE FLASH", clockRate=1,
+  highlight=[HL_RU], markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([33.5, 57.0], "HOW FAR?", a + 0.2, YELLOW),
+                              mk([41.0, 53.5], "STREET BY STREET", W("p03", "street"), WHITE), mk([33.0, 53.0], "WHAT IS LEFT?", W("p03", "left") - 0.3, WHITE)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 9.0, "t1": b + 1.0, "color": RED, "loft": 0.18}])
+a, b = b, W("p04", "metro") - 0.2
+C("o-pavement", a, b, [(off(GZ, -0.4, 0.2), 3.6), (off(GZ, 0.5, 0.4), 2.4)], **CK("T-15:28"), outlines=roads("garden"),
+  labels=[L(off(GZ, -0.55, 0.35), "AN ORDINARY MORNING", W("p04", "ordinary"), WHITE), L(GZ, "KREMLIN", None, WHITE)])
+a, b = b, W("p04", "the", 4) - 0.1
+C("o-metro", a, b, [(off(GZ, 0, 0), 9.0), (off(GZ, 0.4, 0.2), 14.0)], **CK("T-15:25"), outlines=metro(),
+  source="Metro lines: OpenStreetMap", labels=[L(off(GZ, -2.5, 1.5), "THE METRO IS CROWDED", W("p04", "crowded") - 0.3, CYAN),
+                                               L(off(GZ, 1.5, -1.8), "OFFICES FILLING", W("p04", "filling") - 0.4, WHITE)])
+a, b = b, S("p05") - 0.0
+G("o-climb", a, b, [(a, 35, 55, 700), (b, 44, 46, 950)], clock="T-15:20", clockLabel="BEFORE THE FLASH", clockRate=1, highlight=[HL_RU],
+  caption="The warhead is still climbing", markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([64.0, 22.0], "TOWARD SPACE", W("p04", "space") - 0.4, WHITE)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 1.0, "t1": a + 15.0, "color": RED, "loft": 0.18}])
+
+# ================================================================== chapter 01: the shield
+a = chapter("c1-card", S("p05"), "CHAPTER 01", "The shield over Moscow", "REAL DATA", 2.7)
+b = W("p05", "it")
+WIDE("c1-ne", a, b, [(GZ, 60.0), (off(RADAR, -5, -14), 58.0)], "REAL DATA", source=MAPSRC,
+     sites=[dot(RADAR, W("p05", "sofrino"), WHITE)], outlines=roads("mkad"),
+     labels=[L(GZ, "MOSCOW", None, WHITE), L(RADAR, "NEAR SOFRINO", W("p05", "sofrino"), WHITE),
+             L(off(GZ, 0, 24), "ABOUT 48 KM NORTH-EAST", W("p05", "stands") + 0.6, YELLOW)])
+a, b = b, S("p06")
+WIDE("c1-radar", a, b, [(a, off(RADAR, -5, -10), 52.0), (W("p05", "every"), off(RADAR, -1, -5), 30.0), (b, off(RADAR, -1, -5), 38.0)], "REAL DATA",
+     outlines=[halo(RADAR, 1.0, WHITE)] + roads("mkad"),
+     source="Podvig 2017; Wikipedia; OpenStreetMap", sites=[dot(RADAR, None, WHITE)],
+     labels=[L(off(RADAR, -0.5, 1.3), "A RADAR PYRAMID", W("p05", "radar"), WHITE), L(off(RADAR, -8, -3), "FACES EVERY WAY", W("p05", "faces"), WHITE),
+             L(off(RADAR, 0.5, -7), "WATCHING FOR WARHEADS", W("p05", "warheads") - 0.6, AMBER)])
+a, b = b, W("p06", "it")
+WIDE("c1-watch", a, b, [(off(RADAR, -6, -14), 45.0), (off(GZ, 2, 8), 75.0)], "SIMULATION", sites=[dot(RADAR, None, WHITE), dot(GZ, W("p06", "flash"), RED)],
+     outlines=roads("mkad"), labels=[L(RADAR, "DON-2N RADAR", None, WHITE), L(GZ, "KREMLIN: THE FLASH", W("p06", "flash"), RED)])
+a, b = b, S("p07")
+sd, sl = site_dots(a=a + 0.4, step=0.25, names=False)
+WIDE("c1-onecity", a, b, [(off(GZ, 0, 6), 100.0), (WC, 135.0)], "REAL DATA", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd + [dot(RADAR, None, WHITE)],
+     labels=[L(GZ, "BUILT TO PROTECT ONE CITY", W("p06", "protect"), WHITE)], legend=A135_LEGEND)
+# s1 hook: five sites light up in a ring
+a, b = b, W("p07", "so") - 0.1
+sd, sl = site_dots(a=a, step=0.3)
+WIDE("s1-hook", a, b, [(a, off(WC, 0, 1), 165.0), (b, off(GZ, 0, 10), 148.0)], "REAL DATA", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=sl + [L(off(GZ, 0, 0), "NUCLEAR-ARMED SHIELD", W("p07", "armed"), AMBER)])
+S1A = a
+a, b = b, S("p08")
+sd, sl = site_dots()
+WIDE("s1-loop", a, b, [(WC, 150.0), (off(GZ, 0, 3), 72.0)], "REAL DATA", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(off(GZ, -3, 3), "HOW MANY MISSILES?", a + 0.3, YELLOW)])
+a, b = b, W("p08", "it") - 0.1
+sd, _ = site_dots()
+WIDE("c1-a135", a, b, [(WC, 135.0), (off(GZ, 0, 10), 100.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd + [dot(RADAR, None, WHITE)],
+     labels=[L(off(GZ, 0, 0), "A-135: MOSCOW'S SHIELD", W("p08", "a-135"), AMBER)], legend=A135_LEGEND)
+a, b = b, W("p08", "at") - 0.1
+CARD("c1-68", "number", a, b, "REAL DATA", value="68", countTo=68, label="nuclear interceptors", sub="at five sites around Moscow", color=AMBER, source=FAS)
+a, b = b, W("p08", "and") - 0.1
+sd, _ = site_dots(a=a + 0.1, step=0.25, names=False)
+WIDE("c1-five", a, b, [(WC, 120.0), (WC, 145.0)], "REAL DATA", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(off(GZ, 0, 0), "AT FIVE SITES", a + 0.2, AMBER)])
+a, b = b, W("p08", "using") - 0.1
+sd, sl = site_dots()
+WIDE("c1-10kt", a, b, [(off(GZ, -10, 0), 70.0), (off(GZ, -16, 3), 55.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(SITES[3][1], "VNUKOVO SITE", None, AMBER), L(SITES[4][1], "SKHODNYA SITE", None, AMBER),
+             L(off(GZ, -12, 0), "EACH: ABOUT 10 KILOTONS", W("p08", "ten") - 0.3, YELLOW)])
+a, b = b, S("p09")
+sd, sl = site_dots(names=False)
+WIDE("c1-near", a, b, [(off(GZ, 0, 3), 85.0), (off(GZ, 3, 4), 110.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(off(GZ, 0, 0), "NUCLEAR BLASTS NEAR MOSCOW", W("p08", "explosions"), ORANGE)])
+a, b = b, W("p09", "but") - 0.1
+sd, sl = site_dots()
+WIDE("s1-rehook", a, b, [(WC, 150.0), (WC, 112.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=sl + [L(off(GZ, -30, -10), "NOT FOR A LARGE ATTACK", W("p09", "never"), YELLOW),
+                  L(off(GZ, -25, -21), "TODAY: NOT PUBLIC", W("p09", "today") - 0.3, MUTED)])
+a, b = b, W("p09", "about")
+WIDE("c1-estimate", a, b, [(off(GZ, 5, 5), 110.0), (off(GZ, 0, 3), 75.0)], "REAL DATA", source="Podvig 2017 (Soviet estimate)",
+     outlines=roads("mkad") + HALOS(), sites=sd, labels=[L(off(GZ, 0, 0), "AN OLD SOVIET ESTIMATE", W("p09", "soviet") - 0.4, WHITE),
+                                               L(off(GZ, -10, -10), "EVEN FULLY LOADED", W("p09", "fully") - 0.3, AMBER)])
+a, b = b, S("p10")
+CARD("c1-1to2", "number", a, b, "REAL DATA", value="1 OR 2", label="intercontinental missiles", sub="about, by one old Soviet estimate",
+     color=AMBER, source="Podvig 2017")
+a, b = b, W("p10", "we") - 0.1
+sd, sl = site_dots(names=False)
+WIDE("c1-new", a, b, [(a, off(GZ, 15, 8), 75.0), (W("p10", "entry"), off(GZ, 5, 4), 100.0), (b, WC, 130.0)], "REAL DATA",
+     source="Bulletin 2026; Podvig 2017", outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(off(GZ, 0, 6), "A NEWER SYSTEM: PLANNED", W("p10", "planned") - 0.3, WHITE),
+             L(off(GZ, 0, -8), "IN SERVICE? NOT CONFIRMED", W("p10", "not"), MUTED)])
+a, b = b, S("p11")
+WIDE("c1-choice", a, b, [(a, WC, 130.0), (W("p10", "story"), off(GZ, 0, 3), 90.0), (b, off(GZ, 0, 1), 55.0)], "SIMULATION",
+     outlines=roads("mkad") + HALOS(), sites=sd + [dot(GZ, W("p10", "one", 1), RED)],
+     labels=[L(off(GZ, 0, 9), "WE DO NOT CLAIM AN OUTCOME", a + 0.3, WHITE), L(off(GZ, 0, -5), "OUR CHOICE: ONE ARRIVES", W("p10", "story"), RED)])
+a, b = b, S("p12")
+G("c1-ask", a, b, [(a, 52, 40, 900), (b, 50, 70, 700)], "REAL DATA", highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([66.0, 62.0], "EVER HIT A WARHEAD?", W("p11", "hit"), YELLOW),
+           mk([55.0, 44.0], "HOW CLOSE HAS IT COME?", W("p11", "close"), WHITE)])
+
+# ================================================================== chapter 02: history
+a = chapter("c2-card", S("p12"), "CHAPTER 02", "How close, how fast", "REAL HISTORY", 2.9)
+b = W("p12", "moscow's")
+R("c2-1961", a, b, [([62.0, 52.0], 5200), ([68.0, 49.0], 2600)], "REAL HISTORY", highlight=[HL_RU], source="Wikipedia; Podvig 2017",
+  cities=[mk(MOSCOW, "MOSCOW", None, WHITE)],
+  labels=[L([58.0, 56.0], "4 MARCH 1961", a + 0.2, YELLOW), L([66.0, 51.0], "A SOVIET TEST RANGE", W("p12", "test"), WHITE),
+          L([66.0, 47.0], "AN INTERCEPTOR HITS A WARHEAD", W("p12", "struck"), AMBER)])
+a, b = b, S("p13")
+sd, sl = site_dots(names=False)
+WIDE("c2-grew", a, b, [(off(GZ, 0, 2), 70.0), (WC, 130.0)], "REAL HISTORY", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(off(GZ, 0, -5), "THE SHIELD GREW FROM THIS", a + 0.3, AMBER), L(off(GZ, 0, 12), "OUR WARHEAD MUST PASS IT", W("p12", "our") - 0.3, RED)])
+a, b = b, W("p13", "the")
+G("c2-1972", a, b, [(a, 55, 20, 560), (W("p13", "treaty"), 62, -25, 520), (b, 62, -55, 560)], "REAL HISTORY", highlight=[HL_RU, HL_US],
+  source="Arms Control Association; UCS",
+  markers=[mk(MOSCOW, "MOSCOW 1972", a + 0.3, WHITE, "target"), mk([-97.0, 45.0], "TWO DEFENCE SITES EACH", W("p13", "two"), BLUE),
+           mk([60.0, 62.0], "LATER CUT TO ONE", W("p13", "later"), YELLOW)])
+a, b = b, S("p14")
+sd, sl = site_dots(names=False)
+WIDE("c2-kept", a, b, [(off(GZ, 0, 4), 110.0), (off(GZ, 0, 2), 65.0)], "REAL HISTORY", source="Arms Control Association; UCS",
+     outlines=roads("mkad") + HALOS(), sites=sd, labels=[L(off(GZ, 0, 0), "THE ONE THEY KEPT: MOSCOW", a + 0.2, AMBER)])
+a, b = b, W("p14", "the") - 0.1
+G("c2-1983", a, b, [(a, 50, -60, 600), (W("p14", "reported"), 62, -20, 560), (b, 62, 20, 700)], "REAL HISTORY", highlight=[HL_RU, HL_US],
+  source="Arms Control Association", markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([-97.0, 42.0], "SEPTEMBER 1983", a + 0.2, YELLOW),
+                                              mk([-70.0, 55.0], "A SALVO REPORTED", W("p14", "reported"), AMBER)])
+a, b = b, W("p14", "a", 4) - 0.1
+R("c2-petrov", a, b, [([37.6, 55.8], 2400), ([37.6, 55.8], 900)], "REAL HISTORY", highlight=[HL_RU], source="Arms Control Association; Wikipedia",
+  cities=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([30.31, 59.94], "ST PETERSBURG", a + 1.0, MUTED), mk([27.56, 53.9], "MINSK", a + 1.6, MUTED),
+          mk([44.0, 56.33], "NIZHNY NOVGOROD", a + 2.2, MUTED)],
+  labels=[L([37.6, 58.0], "OFFICER ON DUTY: PETROV", W("p14", "stanislav"), WHITE), L([37.6, 53.8], "HE CALLED IT FALSE", W("p14", "false"), TEAL),
+          L([37.6, 52.3], "NO MISSILES CAME", W("p14", "missiles", 2) - 0.2, WHITE)])
+a, b = b, S("p15")
+C("c2-minutes", a, b, [(off(GZ, 0, 0), 22.0), (GZ, 9.0)], "REAL HISTORY", source=OSM, outlines=roads(*ALLROADS),
+  labels=[L(GZ, "A REAL TRACK: MINUTES TO JUDGE", a + 0.4, YELLOW)])
+a, b = b, W("p15", "the", 1) - 0.1
+R("c2-1995", a, b, [(a, [20.0, 68.0], 1800), (W("p15", "norway"), [21.0, 68.0], 2600), (b, [28.0, 63.0], 3600)], "REAL HISTORY",
+  highlight=[{"iso": NORWAY, "color": TEAL}, HL_RU], source="Arms Control Association; Wikipedia",
+  cities=[mk(ANDOYA, "ANDOYA, NORWAY", W("p15", "norway"), TEAL, "base", 7), mk(MOSCOW, "MOSCOW", W("p15", "russian"), WHITE)],
+  labels=[L([20.0, 71.5], "JANUARY 1995", a + 0.2, YELLOW), L([24.0, 65.5], "A SCIENCE ROCKET", W("p15", "science"), WHITE),
+          L([36.0, 62.0], "IT LOOKED LIKE A MISSILE", W("p15", "possible"), AMBER)])
+a, b = b, W("p15", "our") - 0.1
+C("c2-briefcase", a, b, [(off(GZ, 0, 0), 12.0), (GZ, 5.0)], "REAL HISTORY", source=OSM, outlines=roads("garden", "third"),
+  labels=[L(off(GZ, 0, 0.5), "NUCLEAR BRIEFCASE ACTIVATED", W("p15", "briefcase") - 0.3, AMBER),
+          L(off(GZ, 0, -0.9), "NO LAUNCH FOLLOWED", W("p15", "no"), TEAL)])
+a, b = b, S("p16")
+G("c2-nodoubt", a, b, [(a, 40, 52, 650), (b, 52, 42, 1200)], "SIMULATION", highlight=[HL_RU],
+  markers=[mk(MOSCOW, "THE KREMLIN", None, WHITE, "target"), mk([58.0, 44.0], "THIS ONE IS REAL", W("p15", "object"), RED)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 4.0, "t1": b + 1.0, "color": RED, "loft": 0.18}], caption="In our scenario there is no doubt")
+a, b = b, W("p16", "so")
+G("c2-fast", a, b, [(a, 30, 55, 700), (b, 38, 50, 560)], highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk(SUB, "SUBMARINE (SIM)", W("p16", "submarine"), RED, "sub"),
+           mk([76.0, 40.0], "ABOUT 16 MINUTES", W("p16", "sixteen"), YELLOW)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a + 1.5, "t1": b - 0.3, "color": RED, "loft": 0.18}])
+a, b = b, S("p17")
+G("c2-board", a, b, [(a, 48, 45, 1000), (b, 55, 38, 2400)], highlight=[HL_RU],
+  markers=[mk(MOSCOW, "AIMED WHERE?", a + 0.2, YELLOW, "target"), mk([42.0, 57.5], "WHAT IS ON BOARD?", a + 1.2, WHITE)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 12.0, "t1": b + 1.0, "color": RED, "loft": 0.18}])
+
+# ================================================================== chapter 03: the trigger
+a = chapter("c3-card", S("p17"), "CHAPTER 03", "The trigger", "SIMULATION", 2.9)
+b = W("p17", "the", 1)
+C("c3-nocrisis", a, b, [(a, off(GZ, 0, 0), 30.0), (b, GZ, 14.0)], outlines=roads(*ALLROADS), sites=[dot(GZ, W("p17", "city"), RED)],
+  labels=[L(off(GZ, -3.5, 3), "NO CRISIS", a + 0.2, WHITE), L(off(GZ, -3.5, 1.6), "NO ULTIMATUM", W("p17", "ultimatum") - 0.3, WHITE),
+          L(off(GZ, -3.5, 0.2), "NO NAMED ATTACKER", W("p17", "named"), WHITE), L(off(GZ, 1.5, -2), "ONE MISSILE, ONE CITY", W("p17", "city") - 1.2, YELLOW)])
+a, b = b, S("p18")
+C("c3-question", a, b, [(off(GZ, 1, 0), 6.0), (GZ, 24.0)], sites=[dot(GZ, None, RED)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, -2, 1), "WHAT DOES IT DO?", a + 0.4, WHITE), L(off(GZ, 2, -2), "WHERE DOES IT STOP?", W("p17", "where"), YELLOW)])
+a, b = b, W("p18", "the", 2)
+G("c3-launchpt", a, b, [(a, 20, 66, 1100), (b, 24, 62, 760)], highlight=[HL_RU],
+  markers=[mk(SUB, "LAUNCH POINT (ARBITRARY)", a + 0.4, RED, "sub"), mk([64.0, 8.0], "IT POINTS AT NO ONE", W("p18", "points"), WHITE)])
+a, b = b, S("p19")
+G("c3-range", a, b, [(a, 30, 56, 760), (b, 42, 48, 620)], highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk(SUB, None, None, RED, "sub"), mk([66.0, 40.0], "ABOUT 4,700 KM", W("p18", "four"), YELLOW)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a + 0.3, "t1": b - 0.8, "color": RED, "loft": 0.18}])
+a, b = b, W("p19", "russia") - 0.1
+CARD("c3-800", "number", a, b, "SIMULATION", value="800 KT", countTo=800, suffix=" KT", label="one warhead", sub="our simulation choice", color=RED)
+a, b = b, W("p19", "the", 2) - 0.1
+G("c3-russia", a, b, [(a, 58, 60, 620), (b, 60, 85, 760)], "REAL DATA", highlight=[HL_RU], source="Bulletin 2026; CSIS Missile Threat",
+  markers=[mk([70.0, 63.0], "RUSSIA HAS ABOUT THIS SIZE", a + 0.2, AMBER)])
+a, b = b, W("p19", "it", 2) - 0.1
+CARD("c3-sizes", "bars", a, b, "REAL DATA", title="An illustrative size", sub="kilotons, US maximums beside our choice",
+     bars=[{"label": "US largest submarine warhead, about", "value": 475, "display": "~475", "color": BLUE},
+           {"label": "US largest bomb, up to", "value": 1200, "display": "1,200", "color": BLUE},
+           {"label": "Our choice (no US weapon listed at 800)", "value": 800, "display": "800", "color": WHITE}],
+     source="Bulletin 2026; Wikipedia (W88, B83)")
+a, b = b, W("p19", "though") - 0.1
+CARD("c3-hiro", "bars", a, b, "REAL DATA", title="About fifty times Hiroshima", sub="yield in kilotons",
+     bars=[{"label": "Hiroshima, 1945", "value": 15, "display": "~15", "color": MUTED}, {"label": "Our warhead", "value": 800, "display": "800", "color": RED}],
+     source="Wikipedia; NUKEMAP FAQ")
+a, b = b, S("p20")
+C("c3-notfifty", a, b, [(off(GZ, 0, 0), 9.0), (GZ, 30.0)], sites=[dot(GZ, None, RED)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, 0, 1.5), "DAMAGE: NOT 50 TIMES FARTHER", a + 0.5, YELLOW)])
+a, b = b, W("p20", "the", 4)
+C("c3-aim", a, b, [(a, GZ, 40.0), (W("p20", "centre"), GZ, 16.0), (b, GZ, 11.0)], outlines=roads(*ALLROADS), sites=[dot(GZ, W("p20", "kremlin"), RED)],
+  labels=[L(off(GZ, 0, 0), "AIM POINT: THE KREMLIN", W("p20", "kremlin"), RED), L(off(GZ, -3.5, -4), "THE RING ROADS", W("p20", "centre"), ROAD)])
+a, b = b, S("p21")
+C("c3-air", a, b, [(GZ, 7.0), (GZ, 3.0)], sites=[dot(GZ, None, RED)], outlines=roads("garden"),
+  labels=[L(off(GZ, 0, 0.5), "BURSTS IN THE AIR ABOVE", a + 0.2, WHITE)])
+a, b = b, W("p21", "what") - 0.1
+CARD("c3-split", "split", a, b, "SIMULATION", left={"title": "Burst in the air", "sub": "our choice: little local fallout", "color": TEAL, "kind": "airburst"},
+     right={"title": "On the ground", "sub": "heavy local fallout", "color": AMBER, "kind": "groundburst"})
+a, b = b, S("p22")
+C("c3-heat", a, b, [(GZ, 5.0), (GZ, 24.0)], sites=[dot(GZ, None, RED)], outlines=roads(*ALLROADS),
+  rings=[ring("fb", a + 0.2), ring("th", W("p21", "heat"), 250, "HEAT AND PRESSURE")],
+  labels=[L(off(GZ, -4, 4), "FAR BEYOND THE FIREBALL", W("p21", "reach") - 0.2, YELLOW)])
+a, b = b, W("p22", "what") - 0.1
+C("c3-845", a, b, [(off(GZ, -1, 0.5), 12.0), (GZ, 7.0)], clock="08:45", clockLabel="MOSCOW · SIMULATED", clockRate=1, outlines=roads("garden", "third"),
+  labels=[L(off(GZ, 0, 1.2), "LAUNCH: ABOUT 8:45 A.M.", a + 0.3, YELLOW), L(off(GZ, 0, -1.2), "16 MINUTES REMAIN", W("p22", "sixteen", 1), WHITE)])
+a, b = b, S("p23")
+C("c3-city", a, b, [(GZ, 16.0), (GZ, 40.0)], clock="08:45", clockLabel="MOSCOW · SIMULATED", clockRate=1, outlines=roads(*ALLROADS) + metro(),
+  labels=[L(off(GZ, 0, 0), "WHAT DOES THE CITY DO?", a + 0.1, WHITE)])
+
+# ================================================================== chapter 04: minute by minute
+a = chapter("c4-card", S("p23"), "CHAPTER 04", "Minute by minute", "SIMULATION", 2.6)
+b = S("p24")
+G("c4-m0", a, b, [(a, 20, 64, 1700), (b, 26, 60, 900)], **CK("T+00:00", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(SUB, "MINUTE ZERO", None, RED, "sub"), mk(MOSCOW, "MOSCOW", W("p23", "will"), WHITE, "target")],
+  arcs=[{"from": SUB, "to": GZ, "t0": a + 0.6, "t1": a + 40.0, "color": RED, "loft": 0.18}], caption="It will not be called back")
+a, b = b, W("p24", "so")
+C("c4-notwarn", a, b, [(a, GZ, 20.0), (W("p24", "when", 2), off(GZ, -3, 1), 9.0), (b, off(GZ, -2, 1), 6.0)], **CK("T+00:20", "SINCE LAUNCH"),
+  outlines=roads(*ALLROADS), labels=[L(off(GZ, -2, 2), "FLIGHT TIME IS NOT WARNING TIME", a + 0.4, YELLOW),
+                                    L(off(GZ, -2, 0.3), "DETECTED WHEN? UNKNOWN", W("p24", "detect"), WHITE),
+                                    L(off(GZ, -2, -1.2), "STREETS TOLD WHEN? UNKNOWN", W("p24", "street"), WHITE)])
+a, b = b, S("p25")
+C("c4-nosiren", a, b, [(off(GZ, -1, 0), 3.4), (GZ, 7.0)], **CK("T+00:30", "SINCE LAUNCH"), outlines=roads("garden"),
+  labels=[L(off(GZ, -0.3, 0.4), "NO SIRENS IN OUR STORY", a + 0.3, WHITE)])
+a, b = b, W("p25", "in")
+G("c4-m5", a, b, [(a, 38, 52, 700), (b, 46, 44, 900)], **CK("T+05:00", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([66.0, 36.0], "MINUTE FIVE", a + 0.3, YELLOW)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 5.0, "t1": a + 11.0, "color": RED, "loft": 0.18}])
+a, b = b, S("p26")
+C("c4-escalators", a, b, [(off(GZ, -0.5, 0), 6.0), (off(GZ, 0.8, 0.8), 3.4)], **CK("T+05:05", "SINCE LAUNCH"), outlines=metro(),
+  source="Metro lines: OpenStreetMap", labels=[L(off(GZ, -0.6, 0.6), "ESCALATORS GOING DOWN", W("p25", "escalators") - 0.3, CYAN),
+                                               L(off(GZ, 0.2, -0.4), "PEOPLE ON PAVEMENTS", W("p25", "pavements") - 0.4, WHITE)])
+a, b = b, W("p26", "no")
+G("c4-m8", a, b, [(a, 46, 42, 900), (b, 50, 40, 1300)], **CK("T+08:00", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([50.0, 40.0], "ONE WARHEAD", W("p26", "one"), RED)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 8.0, "t1": a + 8.0, "color": RED, "loft": 0.18}])
+a, b = b, S("p27")
+G("c4-nothing", a, b, [(a, 30, 58, 640), (b, 36, 52, 540)], **CK("T+08:04", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk(SUB, "NO SECOND WAVE", a + 0.2, MUTED, "sub"),
+           mk([80.0, 30.0], "NOTHING ELSE COMING", W("p26", "nothing"), WHITE)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 12.2, "t1": a + 4.2, "color": RED, "loft": 0.18}])
+a, b = b, W("p27", "who")
+C("c4-metro", a, b, [(a, GZ, 14.0), (W("p27", "three"), GZ, 36.0), (b, off(GZ, -3, 0), 22.0)], **CK("T+10:00", "SINCE LAUNCH"), outlines=metro(),
+  source="Wikipedia (Moscow Metro); OpenStreetMap",
+  labels=[L(off(GZ, -2, 2), "THE METRO", W("p27", "metro"), CYAN), L(off(GZ, -3, -3), "ABOUT 300 STATIONS", W("p27", "three"), WHITE),
+          L([37.5146, 55.7366], "SOME OVER 70 M DOWN", W("p27", "seventy") - 0.3, YELLOW)])
+a, b = b, S("p28")
+C("c4-chance", a, b, [(off(GZ, -3, 0), 16.0), (GZ, 6.0)], **CK("T+10:20", "SINCE LAUNCH"), outlines=metro(), source="Metro lines: OpenStreetMap",
+  labels=[L(off(GZ, 0, 0.6), "WHO IS BELOW? CHANCE", a + 0.2, WHITE)])
+a, b = b, W("p28", "the", 3)
+G("c4-m15", a, b, [(a, 50, 42, 1100), (b, 55, 38, 2800)], **CK("T+15:00", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(MOSCOW, "MOSCOW", None, WHITE, "target"), mk([42.0, 57.0], "BACK INTO THE AIR", W("p28", "drop"), YELLOW)],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 15.0, "t1": a + 40.0, "color": RED, "loft": 0.18}])
+a, b = b, W("p28", "in", 1)
+sd, sl = site_dots(names=False)
+WIDE("c4-sites", a, b, [(a, off(GZ, 0, 5), 75.0), (W("p28", "whether"), WC, 135.0), (b, WC, 110.0)], **CK("T+15:10", "SINCE LAUNCH"),
+     outlines=roads("mkad") + HALOS(), sites=sd + [dot(RADAR, a + 0.4, WHITE)], legend=A135_LEGEND, source=MAPSRC,
+     labels=[L(off(GZ, 0, 0), "WELL OUT FROM THE CENTRE", a + 0.3, WHITE), L(off(GZ, -20, -12), "DO THEY FIRE?", W("p28", "fire"), YELLOW),
+             L(off(GZ, 18, -12), "DO THEY HIT? UNSAID", W("p28", "hit"), YELLOW)])
+a, b = b, S("p29")
+G("c4-through", a, b, [(a, 55, 39, 2600), (b, 55.7, 37.6, 4200)], **CK("T+15:40", "SINCE LAUNCH"), highlight=[HL_RU],
+  markers=[mk(MOSCOW, "IN OUR STORY, IT ARRIVES", a + 0.2, RED, "target")],
+  arcs=[{"from": SUB, "to": GZ, "t0": a - 16.0, "t1": b + 1.0, "color": RED, "loft": 0.18}])
+FL2 = W("p29", "fires")
+a, b = b, FL2
+C("c4-m16", a, b, [(a, GZ, 34.0), (b, GZ, 9.0)], **CK("T+16:12", "SINCE LAUNCH"), outlines=roads(*ALLROADS), sites=[dot(GZ, None, RED)],
+  labels=[L(off(GZ, -3, 3), "MINUTE SIXTEEN", a + 0.2, YELLOW), L(off(GZ, -2.2, -2), "JUST AFTER 9:00", W("p29", "nine"), WHITE)])
+a, b = b, S("p30")
+C("c4-burst", a, b, [(a, GZ, 9.0), (a + 2.5, GZ, 14.0), (W("p29", "how"), GZ, 30.0), (b, GZ, 40.0)], flash=a + 0.07, **CK("T+00:00", "AFTER THE BURST"),
+  rings=[ring("fb", a + 0.25)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, -5, 5), "OVER THE KREMLIN", a + 1.5, WHITE), L(off(GZ, -8, -6), "HOW FAR AWAY ARE YOU?", W("p29", "how"), YELLOW)])
+
+# ================================================================== chapter 05: ring by ring
+a = chapter("c5-card", S("p30"), "CHAPTER 05", "Ring by ring", "SIMULATION", 2.6)
+b = S("p31")
+C("c5-light", a, b, [(a, GZ, 7.0), (W("p30", "even"), GZ, 4.0), (b, GZ, 9.0)], **CK("T+00:01", "AFTER THE BURST"), rings=[ring("fb", a - 30)], flash=-30,
+  outlines=roads("garden"), labels=[L(off(GZ, -1.6, 1.2), "LIGHT ARRIVES FIRST", a + 0.3, YELLOW), L(off(GZ, -1.6, -1.3), "IT CAN BLIND, BRIEFLY", W("p30", "blind"), WHITE)])
+# s2 hook: the flash over the Kremlin
+a, b = b, S("p32")
+C("s2-hook", a, b, [(a, GZ, 8.0), (a + 2.4, GZ, 12.0), (W("p31", "which"), GZ, 26.0), (b, GZ, 40.0)], flash=a + 0.06, **CK("T+00:00", "AFTER THE BURST"),
+  rings=[ring("fb", a + 0.2)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, -2.5, 2), "800 KT OVER THE KREMLIN", a + 1.0, RED), L(off(GZ, 0, -5.6), "WHICH RING ROAD?", W("p31", "which"), YELLOW),
+          L(off(GZ, -16, 3), "OUTER RING ROAD", W("p31", "ring") + 0.4, ROAD)])
+a, b = b, S("p33")
+C("c5-fireball", a, b, [(a, GZ, 8.0), (W("p32", "everything"), GZ, 5.4), (b, GZ, 4.6)], **CK("T+00:01", "AFTER THE BURST"),
+  rings=[ring("fb", a + 0.3, 300)], flash=-30, outlines=roads("garden"),
+  labels=[L(off(GZ, -0.6, 0.5), "ABOUT 880 M RADIUS", W("p32", "eight"), WHITE), L(off(GZ, 0.1, -0.25), "KREMLIN: VAPORISED", W("p32", "kremlin"), RED)])
+a, b = b, S("p34")
+C("c5-20psi", a, b, [(a, GZ, 4.6), (W("p33", "garden") - 0.4, GZ, 9.0), (b, GZ, 8.0)], **CK("T+00:02", "AFTER THE BURST"),
+  rings=[ring("fb", a - 30, 300), ring("p20", W("p33", "one") - 0.2)], flash=-30, outlines=roads("garden"),
+  labels=[L(off(GZ, -1.8, 1.5), "HEAVY CONCRETE WRECKED", W("p33", "concrete"), ORANGE), L(off(GZ, -0.3, -2.6), "GARDEN RING", W("p33", "garden"), ROAD)])
+a, b = b, S("p35")
+C("c5-5psi", a, b, [(a, GZ, 10.0), (W("p34", "six") + 1.0, GZ, 26.0), (W("p34", "that"), GZ, 24.0), (b, GZ, 19.0)], **CK("T+00:05", "AFTER THE BURST"),
+  rings=[ring("fb", a - 30), ring("p20", a - 30), ring("p5", W("p34", "six") - 0.3)], flash=-30, outlines=roads("garden", "third"),
+  labels=[L(off(GZ, -6, 4), "MOST BUILDINGS FALL", W("p34", "most"), RED), L(off(GZ, -0.3, -2.6), "GARDEN RING", W("p34", "garden"), ROAD),
+          L(off(GZ, -1, -5.4), "THIRD RING ROAD", W("p34", "third") - 0.2, ROAD)])
+split_at(W("p34", "that"), "c5-third")
+a, b = b, S("p36")
+C("c5-inside", a, b, [(a, GZ, 26.0), (W("p35", "inside"), off(GZ, 0, 0.6), 17.0), (b, off(GZ, 0.3, 1.2), 14.0)], **CK("T+00:20", "AFTER THE BURST"),
+  rings=[ring("p5", a - 30)], outlines=roads("third"), sites=[dot(WHITEHOUSE, W("p35", "white") - 0.3, WHITE), dot(KOMSOMOL, W("p35", "komsomolskaya") - 0.4, WHITE)],
+  source="OpenStreetMap; scenario engine estimate",
+  labels=[L(off(GZ, 0, -3.5), "ABOUT 124 SQ KM", W("p35", "square") - 1.0, RED), L(WHITEHOUSE, "GOVERNMENT WHITE HOUSE", W("p35", "white") - 0.3, WHITE),
+          L(KOMSOMOL, "THREE RAIL TERMINALS", W("p35", "komsomolskaya") - 0.4, WHITE), L(off(GZ, 3, -1.5), "HEAVY DAMAGE EXPECTED", W("p35", "expect"), YELLOW)])
+split_at(W("p35", "we") - 0.1, "c5-expect")
+a, b = b, S("p37")
+C("c5-command", a, b, [(a, off(GZ, -1.5, -1.5), 10.0), (W("p36", "so"), off(GZ, 0, 0.8), 17.0), (b, off(GZ, -0.5, 1.2), 15.0)], **CK("T+00:25", "AFTER THE BURST"),
+  rings=[ring("p5", a - 30)], outlines=roads("third"), source="OpenStreetMap; scenario engine estimate",
+  sites=[dot(NDMC, W("p36", "defence"), WHITE), dot(SKLIF, W("p36", "sklifosovsky") - 0.2, WHITE), dot(BOTKIN, W("p36", "botkin") - 0.3, WHITE)],
+  labels=[L(NDMC, "DEFENCE COMMAND CENTRE", W("p36", "defence"), WHITE), L(SKLIF, "SKLIFOSOVSKY INSTITUTE", W("p36", "sklifosovsky") - 0.2, YELLOW),
+          L(BOTKIN, "BOTKIN HOSPITAL", W("p36", "botkin") - 0.3, YELLOW), L(GZ, "KREMLIN", None, WHITE),
+          L(off(GZ, -3.2, -4.2), "A FEW KM SOUTH-WEST", W("p36", "south-west"), MUTED)])
+split_at(W("p36", "so"), "c5-beds2")
+a, b = b, S("p38")
+C("c5-burns", a, b, [(a, GZ, 18.0), (W("p37", "nine") + 1.2, GZ, 38.0), (W("p37", "for"), GZ, 36.0), (b, off(GZ, 2, -1), 22.0)], **CK("T+00:30", "AFTER THE BURST"),
+  rings=[ring("p5", a - 30), ring("th", W("p37", "nine") - 0.3)], outlines=roads("third"),
+  labels=[L(off(GZ, -5, 5), "HEAT: AT THE SPEED OF LIGHT", a + 0.4, YELLOW), L(off(GZ, -1, -6), "THIRD RING ROAD", W("p37", "third"), ROAD),
+          L(off(GZ, 4, 1), "EXPOSED SKIN, CLEAR SIGHT", W("p37", "exposed"), WHITE), L(off(GZ, 3, -4), "A WALL CAN MATTER", W("p37", "wall"), TEAL)])
+split_at(W("p37", "for"), "c5-shade")
+a, b = b, W("p38", "we")
+C("c5-fire", a, b, [(a, off(GZ, 2, 0), 16.0), (W("p38", "study"), off(GZ, -3, 1), 30.0), (b, GZ, 24.0)], **CK("T+00:40", "AFTER THE BURST"),
+  rings=[ring("th", a - 30)], outlines=roads("third"),
+  source="Eden; National Security Archive EBB 108", labels=[L(off(GZ, 0, 4), "HEAT STARTS FIRES", a + 0.4, ORANGE),
+                                                           L(off(GZ, -3, -2), "STUDY: SMALLER WARHEAD", W("p38", "study"), WHITE),
+                                                           L(off(GZ, -3, -4.5), "ANOTHER CITY: MASS FIRE", W("p38", "mass"), ORANGE)])
+a, b = b, S("p39")
+C("c5-nofire", a, b, [(off(GZ, -1, 0), 24.0), (GZ, 13.0)], **CK("T+00:45", "AFTER THE BURST"), rings=[ring("th", a - 30)], outlines=roads("third"),
+  labels=[L(off(GZ, 0, 1), "NO FIRE RING DRAWN", a + 0.4, WHITE), L(off(GZ, 0, -1.5), "FUEL AND WEATHER DECIDE", W("p38", "fuel") - 0.3, MUTED)])
+a, b = b, S("p40")
+C("c5-1psi", a, b, [(a, GZ, 16.0), (W("p39", "seventeen"), GZ, 34.0), (W("p39", "seventeen") + 2.2, GZ, 68.0), (W("p39", "that"), off(GZ, 0, 0), 60.0), (b, off(GZ, -3, 0), 52.0)],
+  **CK("T+00:50", "AFTER THE BURST"), rings=[ring("p5", a - 30), ring("th", a - 30), ring("p1", W("p39", "seventeen") - 0.3)],
+  outlines=roads("mkad"),
+  labels=[L(off(GZ, -4, 3), "THE BLAST WAVE ARRIVES LAST", a + 0.5, YELLOW), L(off(GZ, -6, -8), "FLYING GLASS INJURES", W("p39", "glass") - 0.3, TEAL),
+          L(off(GZ, -16, 0), "OUTER RING ROAD", W("p39", "outer"), ROAD), L(off(GZ, 9, -9), "ABOUT 900 SQ KM", W("p39", "nine"), WHITE)])
+split_at(W("p39", "that"), "c5-outer")
+a, b = b, S("p41")
+sd, _ = site_dots(a=W("p40", "five"), step=0.2, names=False)
+WIDE("c5-past", a, b, [(a, off(GZ, 0, 5), 90.0), (W("p40", "five"), WC, 145.0), (b, WC, 128.0)], **CK("T+01:00", "AFTER THE BURST"),
+     rings=[ring("p1", a - 30, 75)], outlines=roads("mkad") + HALOS(),
+     sites=sd + [dot(RADAR, W("p40", "radar"), WHITE)] + [dot(p, W("p40", "airports") + i * 0.15, CYAN) for i, (_, p) in enumerate(AIRPORTS)],
+     legend=A135_LEGEND + [{"text": "Main airport", "color": CYAN}], source=MAPSRC,
+     labels=[L(off(GZ, 0, 0), "OUTSIDE THIS BLAST'S RINGS", W("p40", "outside"), WHITE), L(off(GZ, -12, -26), "NOT THE SAME AS WORKING", W("p40", "keep") - 0.4, MUTED)])
+a, b = b, W("p41", "what")
+C("c5-nocount", a, b, [(a, GZ, 46.0), (W("p41", "rings") - 0.2, GZ, 30.0), (b, GZ, 22.0)], **CK("T+01:10", "AFTER THE BURST"),
+  rings=[ring("fb", a - 30), ring("p20", a - 30), ring("p5", a - 30), ring("th", a - 30), ring("p1", a - 30)], flash=-30,
+  labels=[L(off(GZ, -6, 8), "NO CASUALTY NUMBER", a + 0.4, WHITE), L(off(GZ, -6, -8), "WE WILL NOT INVENT ONE", W("p41", "invent") - 0.3, WHITE),
+          L(off(GZ, 3, 3), "WHERE THE HARM FALLS", W("p41", "rings"), YELLOW)])
+a, b = b, S("p42")
+C("c5-now", a, b, [(off(GZ, 0, 0), 14.0), (GZ, 6.0)], **CK("T+01:18", "AFTER THE BURST"), rings=[ring("p5", a - 30)], outlines=metro(),
+  labels=[L(off(GZ, 0, 0.8), "WHAT THE CITY CAN DO NOW", a + 0.2, TEAL)])
+
+# ================================================================== chapter 06: the day after
+a = chapter("c6-card", S("p42"), "CHAPTER 06", "The day after", "SIMULATION", 2.6)
+
+
+def LASTING(a):
+    return [ring(k, a - 30) for k in ("p5", "th", "p1")]
+
+
+b = W("p42", "american")
+C("c6-reach", a, b, [(a, GZ, 30.0), (b, GZ, 62.0)], clock="DAY 1", clockLabel="AFTER THE BURST", rings=LASTING(a), outlines=roads("mkad"),
+  labels=[L(off(GZ, -7, 6), "DAMAGE TO THE OUTER RING", W("p42", "reached"), WHITE), L(off(GZ, -7, -7), "FIRST HOURS: SHELTER", W("p42", "shelter") - 0.4, TEAL)])
+a, b = b, W("p42", "and", 2)
+C("c6-advice", a, b, [(a, off(GZ, 1, 0), 9.0), (W("p42", "sturdy"), off(GZ, 0, 0.5), 6.0), (b, off(GZ, -0.5, 0.5), 4.0)],
+  clock="DAY 1", clockLabel="AFTER THE BURST", source="FEMA / HHS guidance, 2023 (US advice)", outlines=metro(),
+  labels=[L(off(GZ, -0.8, 1.3), "US ADVICE: GET INSIDE", a + 0.3, WHITE), L(off(GZ, -0.8, 0.5), "A BASEMENT", W("p42", "basement") - 0.2, TEAL),
+          L(off(GZ, -0.8, -0.3), "THE MIDDLE OF A BUILDING", W("p42", "middle"), TEAL), L(off(GZ, -0.8, -1.1), "SUBWAYS INCLUDED", W("p42", "subways") - 0.3, CYAN)])
+a, b = b, S("p43")
+CARD("c6-day", "number", a, b, "REAL DATA", value="1 DAY +", label="Stay sheltered at least this long", color=TEAL,
+     sub="Unless officials say otherwise or the building becomes unsafe", source="FEMA / HHS guidance, 2023 (US advice)")
+# s3 hook: the metro glowing under the damaged centre
+a, b = b, S("p44")
+C("s3-hook", a, b, [(a, GZ, 10.0), (W("p43", "how"), GZ, 22.0), (b, GZ, 30.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  rings=[ring("p20", a - 30), ring("p5", a - 30)], outlines=metro(), source="Metro lines: OpenStreetMap; scenario engine",
+  labels=[L(off(GZ, -2.5, 2.5), "THE METRO AS A SHELTER", a + 0.5, CYAN), L(off(GZ, -3, -3), "HOW MANY STATIONS?", W("p43", "how"), YELLOW)])
+a, b = b, S("p45")
+C("c6-1953", a, b, [(a, GZ, 28.0), (W("p44", "deep"), off(GZ, -2, 0.5), 18.0), (b, off(GZ, 1, 0), 12.0)], clock="1953", clockLabel="BUILT WITH WAR IN MIND", clockRate=0,
+  outlines=metro(color="#35586B", skip=("3",)) + metro(color=YELLOW, only=("3",)), tag="REAL HISTORY", source="Wikipedia; Onliner; OpenStreetMap",
+  labels=[L(off(GZ, -2.5, 2), "PARTS WERE BUILT FOR THIS", a + 0.3, WHITE), L([37.55, 55.745], "ARBATSKO-POKROVSKAYA LINE", W("p44", "deep"), YELLOW),
+          L(off(GZ, -1.5, -2.6), "DEEP SECTION, DONE 1953", W("p44", "finished"), WHITE)])
+a, b = b, W("p45", "nobody")
+C("c6-reachit", a, b, [(a, off(GZ, -1, 0), 4.0), (W("p45", "depth"), off(GZ, 0.5, 0.5), 8.0), (b, GZ, 14.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  outlines=metro(), rings=[ring("p5", a - 30)],
+  labels=[L(off(GZ, -0.9, 0.8), "ONLY IF YOU REACH IT", a + 0.3, YELLOW), L(off(GZ, -1.2, -0.9), "AIR? WATER? POWER?", W("p45", "air"), WHITE)])
+a, b = b, S("p46")
+C("c6-nobody", a, b, [(off(GZ, 0, 0), 30.0), (GZ, 18.0)], clock="DAY 1", clockLabel="AFTER THE BURST", outlines=metro(), rings=[ring("p5", a - 30)],
+  labels=[L(off(GZ, 0, 0.8), "HOW MANY WOULD WORK? UNKNOWN", a + 0.3, WHITE)])
+a, b = b, W("p46", "the", 3)
+C("c6-hospitals", a, b, [(a, off(GZ, 0, 1.5), 22.0), (W("p46", "two"), off(GZ, -1, 2), 13.0), (b, off(GZ, -1, 2), 16.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  rings=[ring("p5", a - 30)], outlines=roads("third"), sites=[dot(SKLIF, W("p46", "two"), WHITE), dot(BOTKIN, W("p46", "two") + 0.5, WHITE)],
+  source="mos.ru; OpenStreetMap; scenario engine",
+  labels=[L(off(GZ, 0, -1), "THE HOSPITAL MAP SHRINKS", a + 0.3, WHITE), L(SKLIF, "SKLIFOSOVSKY", W("p46", "two"), YELLOW),
+          L(BOTKIN, "BOTKIN", W("p46", "two") + 0.5, YELLOW), L(off(GZ, 1, 3.5), "INSIDE THE COLLAPSE ZONE", W("p46", "inside"), RED)])
+a, b = b, W("p46", "them") + 0.2
+CARD("c6-burnbeds", "number", a, b, "REAL DATA", value="100+", label="Beds in the two main adult burn centres", color=AMBER,
+     sub="A little over a hundred, by the city's own listings. Not every burn bed in Moscow.", source="Sklifosovsky; Moscow Health Department")
+a, b = b, S("p47")
+C("c6-icrc", a, b, [(a, GZ, 12.0), (W("p46", "no"), GZ, 24.0), (b, GZ, 38.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  rings=[ring("p5", a - 30), ring("th", a - 30)], outlines=roads("third", "mkad"), source="ICRC; Humanitarian Initiative, Oslo 2013",
+  labels=[L(off(GZ, -4, 3), "HUMANITARIAN BODIES:", a + 0.3, WHITE), L(off(GZ, -4, 0.5), "NO SERVICE COULD COPE", W("p46", "adequately") - 0.3, AMBER),
+          L(off(GZ, -4, -3), "WITH A BLAST ON A CITY", W("p46", "nuclear"), AMBER)])
+a, b = b, W("p47", "heat")
+C("c6-dark", a, b, [(a, GZ, 22.0), (W("p47", "expect"), GZ, 16.0), (b, off(GZ, -1, 0), 12.0)], clock="DAY 1", clockLabel="AFTER THE BURST", roadTone=0.55,
+  rings=[ring("p5", a - 30)], outlines=roads("third"),
+  labels=[L(off(GZ, 0, 3.5), "WE WOULD EXPECT TO STOP:", a + 0.4, YELLOW), L(off(GZ, -3, 1.5), "POWER", W("p47", "power"), WHITE),
+          L(off(GZ, 3, 1.5), "PHONES", W("p47", "phones"), WHITE), L(off(GZ, -3, -1.5), "ROADS", W("p47", "roads"), WHITE),
+          L(off(GZ, 3, -1.5), "RAIL", W("p47", "rail"), WHITE)])
+a, b = b, S("p48")
+C("c6-grid", a, b, [(a, GZ, 30.0), (W("p47", "we", 2), off(GZ, 0, 0), 55.0), (b, GZ, 46.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  outlines=roads("mkad"), rings=[ring("p5", a - 30)], source="ACRA; mos.ru",
+  labels=[L(off(GZ, -6, 5), "HEAT, POWER, TAP WATER", a + 0.4, WHITE), L(off(GZ, -6, -7), "A FEW LARGE PLANTS", W("p47", "few") - 0.3, AMBER),
+          L(off(GZ, 6, -9), "WHICH SURVIVE? NOT SAID", W("p47", "which") - 0.6, MUTED)])
+a, b = b, S("p49")
+C("c6-2005", a, b, [(a, off(GZ, 2, -2), 55.0), (W("p48", "stranded"), off(GZ, 4, -5), 34.0), (b, off(GZ, 2, -3), 28.0)], tag="REAL HISTORY", clock="2005", clockLabel="25 MAY", clockRate=0,
+  outlines=metro(), source="Lenta.ru; Wikipedia (2005 blackout)",
+  labels=[L(off(GZ, 4, 1), "2005: A SUBSTATION FAULT", a + 0.3, YELLOW), L(off(GZ, 6, -5), "PARTS OF MOSCOW DARK", W("p48", "parts") - 0.3, WHITE),
+          L(off(GZ, -6, -5), "METRO PASSENGERS STRANDED", W("p48", "stranded"), CYAN), L(off(GZ, -3, -9), "NO BOMB INVOLVED", W("p48", "bomb") - 0.4, TEAL)])
+
+
+def plume(length, half):
+    """illustrative teardrop toward the east-northeast; no size is implied by any source"""
+    brg = math.radians(72)
+    u, v = (math.sin(brg), math.cos(brg)), (math.cos(brg), -math.sin(brg))
+    n = 16
+    pts = []
+    for side in (1, -1):
+        for i in (range(n + 1) if side == 1 else range(n, -1, -1)):
+            s = i / n
+            d, w = length * s, half * math.sin(math.pi * min(1.0, s * 0.9 + 0.05)) ** 0.8
+            pts.append(off(GZ, u[0] * d + v[0] * w * side, u[1] * d + v[1] * w * side))
+    return [{"points": pts, "color": "#B9A58A"}]
+
+
+a, b = b, W("p49", "the", 2)
+C("c6-plume", a, b, [(a, off(GZ, 6, 2), 38.0), (W("p49", "wind"), off(GZ, 12, 4), 58.0), (b, off(GZ, 9, 3), 52.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  outlines=roads("mkad") + plume(27, 4.5), sites=[dot(GZ, None, RED)], caption="Illustrative shape only",
+  labels=[L(off(GZ, -6, 4), "WIND WE ASSUMED", W("p49", "wind"), WHITE), L(off(GZ, 16, 2), "LEANS EAST", a + 0.6, WHITE),
+          L(off(GZ, 9, 10), "LIGHT FALLOUT, IF ANY", W("p49", "light") - 0.3, MUTED)])
+a, b = b, S("p50")
+C("c6-illus", a, b, [(off(GZ, 9, 3), 46.0), (off(GZ, 4, 1), 68.0)], clock="DAY 1", clockLabel="AFTER THE BURST",
+  outlines=roads("mkad") + plume(27, 4.5), sites=[dot(GZ, None, RED)], caption="Illustrative shape only", source="Wind: our assumption; no plume size or dose",
+  labels=[L(off(GZ, -8, 6), "NO SIZE, NO DOSE", W("p49", "no") - 0.2, WHITE), L(off(GZ, 6, -8), "ONLY AN ILLUSTRATION", W("p49", "only"), YELLOW)])
+a, b = b, W("p50", "far")
+R("c6-help", a, b, [([37.6, 55.75], 700), ([40.0, 56.0], 1800)], highlight=[HL_RU], clock="DAY 1", clockLabel="AFTER THE BURST",
+  cities=[mk(MOSCOW, "MOSCOW", None, RED, "target"), mk([30.31, 59.94], "ST PETERSBURG", None, MUTED), mk([44.0, 56.33], "NIZHNY NOVGOROD", None, MUTED)], rings=[{"at": GZ, "km": 17, "color": TEAL, "dashed": False}],
+  labels=[L([37.6, 58.5], "HELP FROM OUTSIDE", a + 0.3, TEAL)],
+  lines=[{"from": p, "to": GZ, "color": TEAL, "t0": 0.4, "t1": 2.0, "width": 3} for p in ([30.3, 59.9], [44.0, 56.3], [39.9, 51.7])])
+a, b = b, S("p51")
+G("c6-country", a, b, [(a, 57, 55, 900), (b, 60, 80, 560)], highlight=[HL_RU], clock="DAY 1", clockLabel="AFTER THE BURST",
+  markers=[mk(MOSCOW, "THE ONE CITY HIT", None, RED, "target"), mk([95.0, 62.0], "THE REST: UNTOUCHED", W("p50", "untouched"), WHITE)])
+a, b = b, W("p51", "the")
+C("c6-sofar", a, b, [(GZ, 24.0), (GZ, 12.0)], clock="DAY 2", clockLabel="AFTER THE BURST", sites=[dot(GZ, None, RED)], outlines=roads(*ALLROADS),
+  labels=[L(off(GZ, 0, 1), "HOW FAR IT REACHES", a + 0.2, YELLOW)])
+a, b = b, W("p51", "it", 2) - 0.1
+C("c6-answer", a, b, [(a, GZ, 14.0), (W("p51", "glass"), GZ, 30.0), (W("p51", "beyond"), GZ, 66.0), (b, GZ, 68.0)], clock="DAY 2", clockLabel="AFTER THE BURST",
+  rings=[ring("p5", W("p51", "six") - 0.4), ring("p1", W("p51", "seventeen") - 0.4)], outlines=roads("mkad"),
+  labels=[L(off(GZ, 0, 0), "CENTRE RUINED", W("p51", "ruined"), RED), L(off(GZ, -18, 13), "STILL STANDING, BY THIS MODEL", W("p51", "model") - 0.3, WHITE)])
+a, b = b, S("p52")
+C("c6-not", a, b, [(GZ, 66.0), (GZ, 45.0)], clock="DAY 2", clockLabel="AFTER THE BURST", rings=[ring("p5", a - 30), ring("p1", a - 30)],
+  outlines=roads("mkad"), labels=[L(off(GZ, 0, 0), "IT HAS NOT HAPPENED", a + 0.1, WHITE)])
+
+CARD("end", "endslate", S("p52"), END, "", title="Full nuclear war", line="Minute by minute, from the first launch to what is left.", drift=True)
+
+# ------------------------------------------------------------------ audio, banner, episode
+# s2 first frame: the Short opens on the fireball, not on a blank white frame, so this flash starts 0.45 s "earlier"
+hook2 = next(s for s in shots if s["id"] == "s2-hook")
+hook2["flashT"] = -0.45
+booms = sorted(round(s["start"] + s["flashT"], 2) for s in shots if s.get("flashT") is not None and s["flashT"] >= 0)
+b0 = round(min(FL + 0.07 - 0.3, W("p01", "simulation") - 0.3), 2)
+S3 = S("p43")
+episode = {"slug": EP.name, "fps": 60, "width": 1920, "height": 1080, "durationSeconds": END,
+           "narration": f"episodes/{EP.name}/narration.wav",
+           "banner": {"start": b0, "end": round(b0 + 3.5, 2), "line": "BUILT FROM PUBLISHED MODELS"},
+           "musicPlan": [
+               {"src": "bed_tense.mp3", "from": 0, "to": S("p05") + 1, "loop": [3, 92], "gain_db": -15},
+               {"src": "bed.mp3", "from": S("p05") - 1, "to": S("p17") + 1, "loop": [2, 174], "gain_db": -17},
+               {"src": "bed_tense.mp3", "from": S("p17") - 1, "to": S3 + 0.3, "loop": [3, 92], "gain_db": -15},
+               # s3 first_sound: drop to near silence
+               {"src": "bed_tense.mp3", "from": S3 - 0.3, "to": S3 + 3.3, "loop": [3, 92], "gain_db": -36},
+               {"src": "bed_tense.mp3", "from": S3 + 2.8, "to": END, "loop": [3, 92], "gain_db": -15},
+           ],
+           "sfxPlan": [{"src": "impact.mp3", "t": round(s["start"] + 0.15, 2), "gain_db": -10} for s in shots if s["type"] == "chapter"]
+                    + [{"src": "radar.mp3", "t": round(S1A, 2), "gain_db": -9}]
+                    + [{"src": "boom.mp3", "t": t, "gain_db": -5} for t in booms]
+                    + [{"src": "boom.mp3", "t": round(S("p31"), 2), "gain_db": -5}],
+           "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap, OpenMapTiles and the Overpass API. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated.",
+           "shots": shots}
+for s in shots:
+    for key in ("markers", "cities"):
+        for m in s.get(key, []):
+            if m.get("label") is None:
+                m.pop("label", None)
+(EP / "episode.json").write_text(json.dumps(episode, indent=1, ensure_ascii=False), encoding="utf-8")
+prev = 0
+for s in shots:
+    flag = "" if abs(s["start"] - prev) < 0.01 else f"  <-- gap/overlap {s['start'] - prev:+.2f}"
+    dur = s["end"] - s["start"]
+    flag += "  <-- SHORT" if dur < 1.5 else ""
+    flag += "  <-- LONG" if dur > (8 if s["start"] < 90 else 17) and s["type"] != "endslate" else ""
+    print(f"{s['id']:16} {s['type']:9} {s['start']:7.1f} {s['end']:7.1f} {dur:5.1f}{flag}")
+    prev = s["end"]
+print(len(shots), "shots,", END, "s")
