@@ -1,0 +1,92 @@
+PASS
+
+## Round 2 (2026-12-28): PASS
+
+The first line of this file is the current verdict. 156 stills across the long video (every shot), a few re-checks, and 21 frames at 1080x1920 for the three Shorts. shorts.json is not written yet, so I built temporary test windows from the hooks.json passages (66.65 to 103.13 s, 386.33 to 431.23 s, 564.04 to 595.80 s). Thumbnails do not exist yet and were not judged. build/validate.txt is ok: 0 retention lines, 0 pace lines. `studio hooks` is ON with no WARN.
+
+Round 1 findings
+
+1. Clocks: fixed. Sampled T clocks only move forward, from T-15:59 to T-15:24 and T+00:01 to T+01:21; o-fires carries on from o-earlier.
+2. Map edges: fixed. No blank band on c1-ne (f03103), c1-watch or s1-hook.
+3. s1 in 9:16: fixed. The map fills the frame and all five sites show at frame 0.
+4. Plume: fixed. Stroke-only arrow, "WIND WE ASSUMED", no filled area (f38940 to f39390).
+5. Help lines: fixed. Globe with captions (f39480, f39690).
+6. "Outside this blast's rings": fixed. It is outside the 17 km ring, and sites and airports are clear of the caption (f31540).
+7. c1-10kt: fixed. Both named sites have their markers (f05168).
+8. "This one is real": fixed, marker gone (f12150).
+9. Floating phrase labels: fixed, now captions.
+10. "The rest" collision: fixed (f39888).
+11. 1961: fixed. Globe with captions, no location claimed (f08125).
+12. Near-empty frames: fixed. c2-petrov keeps three cities and the border (f10488); c1-radar has the ring road (f03486).
+13. Garden Ring label: fixed, clear of the glow (f24800).
+14. Day card: fixed, cut and followed by a city shot (f33511, f33805).
+15. No change needed.
+
+Short openings match their planned first_frame: s1 five sites around the city, s2 flash over the Kremlin, s3 metro lines under the damaged centre with rings. Title bands and tags are inside the safe area.
+
+Non-blocking notes (no new round needed)
+
+- c5-command and c5-beds2 (f27181 to f27596): "DEFENCE COMMAND CENTRE" loses its dot when the camera drifts and the site leaves the bottom of the frame or goes under the source caption. The label stays at the correct edge. If the shot list is touched again, keep the site about 0.5 km higher in frame.
+- o-ring first frame (f01279, 21.3 s): the basemap town name "SOLNECHNOGORSK" has the tops of its letters cut by the top edge. It is gone by 21.8 s. I treat this as map background moving with the camera, not an episode label.
+- Short s1 holds one map view for about 36 s with only label changes. A push toward a site at the re-hook would help retention.
+
+## Round 1 (superseded)
+
+Visual screen, round 1. 126 stills across the runtime (build/stills), plus 5 test frames at 1080x1920 for the Short openings. build/validate.txt reads "ok": 0 retention lines, 0 pace lines. Banner, corner tags, the flash by 4 s and the end slate (10 s after the last word, half-empty layout) are good. Thumbnails and shorts.json do not exist yet and were not judged.
+
+Blocking
+
+1. Clock runs backwards (split_at copies the clock string, so the second half restarts). f26490 c5-inside shows T+00:30, then f26773 c5-expect shows T+00:22. The same happens at c5-command to c5-beds2 (f27168 T+00:31, f27584 T+00:30), c5-burns to c5-shade (T+00:37, T+00:36), c5-5psi to c5-third (f25353 T+00:13, f25808 T+00:11) and c5-1psi to c5-outer (f30376 T+01:02, f30814 T+00:55). o-earlier to o-fires also resets (f00764 T-15:56, f00968 T-15:57).
+Fix: in split_at, set second["clock"] to the old clock plus d * clockRate. Give o-fires a clock that carries on from o-earlier (T-15:56).
+
+2. Map data ends inside the frame.
+- f03093 c1-ne: the top 28% is blank, and the radar dot and "NEAR SOFRINO" sit in the void, the dot almost on the top edge.
+- f03742 c1-watch: the bottom of the map is cut off in a hard line.
+- f04002 s1-hook: blank band across the top.
+Fix: keep these cameras inside the moscow-wide tile extent (move centre south or north, narrow widthKm), or fetch a larger moscow-wide.
+
+3. s1 opens on a dim, small map in 9:16 (my test render of f04002 and f04500 at 1080x1920; shorts.json is not written yet). The map is a band in the middle, about 60% of the frame is empty, and the five sites are tiny dots. s2 and s3 openings fill the frame.
+Fix: fetch a moscow-wide tile tall enough for 9:16 (height about 1.8 times width), or narrow s1-hook and s1-loop to about 70 km so the sites and roads fill the vertical frame.
+
+4. Plume with a scale bar (f39188 c6-plume, f39427 c6-illus): yes, a viewer can read a length from it. It is a hard-edged shape with a sharp tip, about five "5 KM" bars long, crossing the outer ring road, on a real street map. "Illustrative shape only" does not undo that.
+Fix: remove the closed teardrop. Show the wind as a short arrow inside the city, labelled "WIND WE ASSUMED", with no area filled. City shots always draw the scale bar (CityMap.tsx line 209 ignores scaleBar), so hiding it needs an engine change, and the ring road would still give scale.
+
+5. Help lines (f39492, f39578, f39594 c6-help): yes, they read as a claim. Solid lines run into Moscow from St Petersburg, Nizhny Novgorod and a third, unnamed origin off the bottom edge, like dispatched convoys. The St Petersburg dot is cut by the top edge. At 658.2 s the frame is a near-empty olive field with only Moscow.
+Fix: delete `lines` and the origin cities in c6-help. Merge the shot into c6-country (globe) with "HELP FROM OUTSIDE" on the highlighted country, or use the city map at MKAD width with that one label.
+
+6. "OUTSIDE THIS BLAST'S RINGS" is in the wrong place (f31516 c5-past). The label sits on the Kremlin, inside the 17 km ring, so it says the opposite. In the same frame the radar and most airports are out of view and one interceptor site is under the source caption.
+Fix: move the label to a point well outside the ring (for example off(GZ, 20, 14)), move "NOT THE SAME AS WORKING" outside too, and widen or re-centre so all sites and airports sit clear of the caption.
+
+7. Site label with no site (f05161 c1-10kt): "VNUKOVO SITE" floats over streets with no dot, because the site is out of frame and the label was clamped in. The Skhodnya disc is cut by the top edge.
+Fix: in c1-10kt, centre between the two sites with widthKm of about 80 or more.
+
+8. "THIS ONE IS REAL" (f12136 c2-nodoubt) is a red marker on a point in Central Asia in a SIMULATION shot. On a phone it reads as "this is a real attack, happening there".
+Fix: delete the marker. The existing caption "In our scenario there is no doubt" is enough.
+
+9. Question and phrase labels are pinned to random places with dots, so they read as named locations or targets:
+- f01927 o-how: "HOW FAR?", "STREET BY STREET", "WHAT IS LEFT?"
+- f07752 c1-ask: "EVER HIT A WARHEAD?", "HOW CLOSE HAS IT COME?"
+- f12954 c2-board: "AIMED WHERE?", "WHAT IS ON BOARD?"
+- f18862 c4-m5: "MINUTE FIVE" (dot in Central Asia, away from the arc head)
+- f19809 c4-nothing: "NOTHING ELSE COMING" (dot in China)
+- f14956 c3-russia: "RUSSIA HAS ABOUT THIS SIZE" (dot in Siberia)
+- f38021 c6-grid: "A FEW LARGE PLANTS" reads as a plant position, which the director notes say is not sourced.
+Fix: move these to `caption`, keeping dots only for real places (Moscow, the launch point).
+
+10. "THE ONE CITY HIT" and "THE REST: UNTOUCHED" collide (f39872 c6-country). The second marker's dot is hidden under the first label and the two plates read as one line.
+Fix: move "THE REST" to about [110, 66] or [100, 55], clear of the first plate, or make it a caption.
+
+11. 1961 is in the wrong place and nearly empty (f08297 c2-1961). "A SOVIET TEST RANGE" sits at 66E 51N with no marker, on a blank field with a border line. To my knowledge the range was Sary Shagan near Lake Balkhash, about 46N 73E. research.md B4 names no site, so have it sourced before naming it.
+Fix: source the range and put a marker on it, with Moscow also in frame. Otherwise drop the location and use a globe of the USSR or Russia with "4 MARCH 1961" as a caption.
+
+12. Other near-empty frames (dark field with a dot or two):
+- f10474 c2-petrov: only Moscow and Nizhny Novgorod on a blank field. St Petersburg and Minsk have left the frame by the end. Fix: hold widthKm at 1800 or more, or use a city shot.
+- f03474 c1-radar: three labels on empty countryside. Fix: widen to about 75 km so the ring road is in view.
+
+Fix in the same pass
+
+13. f24779 c5-20psi: "GARDEN RING" is washed out under the fireball glow and barely readable. Fix: move it to off(GZ, -3.2, -1.5), on the ring and outside the glow.
+
+14. Near-still risk: every map and globe camera moves, and no map shot goes much over 6 s without a new item, so I see low risk there. The exception is f33773 c6-day, a static "1 DAY +" card held 7.7 s. Fix: cut it at about 4 s and return to c6-advice or go early to a city view for the "unless" sentence. c3-split and c3-sizes (5.7 s each) are acceptable.
+
+15. Who is against whom: Russia is highlighted and the launch point is labelled arbitrary with no attacker, which matches the script. No change.
