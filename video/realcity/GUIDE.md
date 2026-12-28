@@ -82,5 +82,10 @@ Shot fields: `id`, `a`, `b`, `w` (world), `ex` (extra worlds shown too), `say`, 
 - The small line under a title needs `pl:1` unless plain dark sky is behind it. Look at it full size against roofs, white objects and the horizon.
 - A real attack on real people is never acted out: no attackers, no victims, no moment of violence. Show the place, quiet, or an empty chair or a candle.
 - After a direct hit the target is wrecked. If it survives in the picture, say it is a different place.
+- The tag in the corner is fixed by the approved episode. Under REAL DATA never show an attack that has not happened (missiles in flight, a hit on a real city): show the fact itself, for example a ruler and a clock. A small "illustrative" note is not enough.
+- When paths or missiles cross a map, name both ends, keep the two starting points well apart, colour each path by country, and stop at the foot of the pin.
+- A disputed border (Kashmir, for one) is drawn dashed with the words "disputed" or "Line of Control", or kept out of frame.
+- Things never fade away like ghosts to show a shortage. Start with less, or show someone taking the last one.
+- A field of plants redrawn with shadows on every frame is far too slow: hundreds of plants, not thousands. The check times every shot.
 
 Worked example: `scenes/043/scenes.js` (written by hand; blind score 3.7 of 5). Read it for technique, not for ideas to copy.
