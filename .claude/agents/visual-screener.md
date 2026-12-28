@@ -26,3 +26,6 @@ SCENARIO" box and the space bottom-left are YouTube end-screen targets, not defe
 
 Write the requested review file: first line exactly `PASS` or `FAIL`, then numbered
 findings with the frame name, the problem and the specific fix (shot id and field when you can tell).
+
+Hook plan: run `python -m studio hooks <id>`. If it says ON, judge the Shorts windows by `pipeline/hooks.md` and
+`hooks.json` (each opens on its planned `first_frame`), instead of any rule above about which Shorts open on the strike.

@@ -68,7 +68,10 @@ and the reference packages of episode 002: `metadata.json`, `thumbs.json`, `shor
    - Do not reuse the previous two episodes' thumbnail text pattern ("N MINUTES TO <CITY>" has run four times).
    - `align` puts the text on the side with empty space; the subject goes on the other side. Vary it between episodes
      (001 to 005 all had text left, subject right).
-3. `shorts.json`: three windows on the episode timeline (`start` = a paragraph start from timing.json, `end` = just
+3. (Hook plan: run `python -m studio hooks <id>`. If it says ON, the three windows are the passages in `hooks.json`, cut as
+   `pipeline/hooks.md` says; the rules below still apply to titles, chapter cards and kinds. Run it again after writing
+   shorts.json and fix the WARN lines. If it says OFF, ignore it.)
+   `shorts.json`: three windows on the episode timeline (`start` = a paragraph start from timing.json, `end` = just
    after a paragraph end), each a self-contained idea that ends on a payoff, not a cliffhanger. Pick by type (from the
    first six Shorts: the simulated carrier strike got 1,199 views at 88% viewed; history lists and explainers got 37
    and 82 and lost half their viewers early):

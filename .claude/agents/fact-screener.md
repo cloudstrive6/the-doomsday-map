@@ -19,6 +19,10 @@ Check every paragraph:
 5. Hook: the first 20 seconds land the stakes; the day-after chapter closes on a quiet, true line.
 6. The `End slate` paragraph is one short sentence naming the next `backlog` scenario in `data/ideas.md`; it promises
    no date, day or schedule and nothing the video or channel cannot keep.
+7. Only if `python -m studio hooks <id>` says ON: read `pipeline/hooks.md` and `hooks.json`. A hook, loop or reward
+   that is untrue, misleading (it promises more than the passage gives) or simulated without saying so is a FAIL.
+   Everything else about the plan, WARN lines included, is a note. If only the plan still fails after round 2, say so:
+   the writer deletes hooks.json and the episode goes on under the normal rules.
 
 Write `episodes/<id>/script_review.md`. First line exactly `PASS` or `FAIL`. Then numbered issues, each with the
 paragraph quote, the problem and the fix. PASS only if nothing factual is wrong; style nits may pass with notes.

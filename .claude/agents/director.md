@@ -85,3 +85,7 @@ music early).
    plus context, labels inside the safe area, colour equals meaning, route draw-ons) and
    `.claude/skills/video-director/` (read and hold times, new information every few seconds, type floors).
 4. `python -m studio stage <id> shotlisted --note "<n> shots, <seconds> s"`.
+
+Hook plan: run `python -m studio hooks <id>`. If it says ON, read `pipeline/hooks.md`: start a new shot exactly on each Short's
+hook paragraph with the `first_frame` picture from `hooks.json`, already moving, and land a visible change on every re-hook,
+and add each `first_sound` to the sound plan at that moment.

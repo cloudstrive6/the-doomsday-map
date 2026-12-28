@@ -38,6 +38,7 @@ skills in `.claude/skills/` each agent uses).
 | `research.md` | researcher | sections A real data, B real history, C simulation assumptions, D figures not to use; `| # | Claim | Sources |` tables with full URLs |
 | `scenario.json` → `scenario.computed.json` | scenario-designer | strikes (launch, target, weapon_class, yield_kt, burst air/ground/conventional, launch_offset_min); run `python -m studio scenario <id>` |
 | `script.md` | script-writer | `## Section [TAG]` headers, one paragraph = one narration unit, `[A1, C]` refs at paragraph ends (not read aloud). 1,400 to 1,800 words |
+| `hooks.json` | script-writer | only when `python -m studio hooks <id>` says ON: the hook, loop, re-hook and reward of the long video and the three Shorts (`pipeline/hooks.md`) |
 | `script_review.md` | fact-screener | PASS or FAIL with numbered issues |
 | `narration/` | `python -m studio narrate <id>` then `python -m studio align <id>` | narration.wav, timing.json, words.json (word times) |
 | `shotlist.py` → `episode.json` | director | Python that builds the shot list from timing; see episodes 001 and 002 as the reference implementations |

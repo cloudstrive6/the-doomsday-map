@@ -42,6 +42,10 @@ scenario.json, `python -m studio scenario <id>`, research.md section C written.
 ## 3. Script → script-writer ⇄ fact-screener (max 4 rounds)
 Shape from 2026-11-09 (see script-writer.md): a one-sentence spoken disclaimer in the cold open, real history and close
 calls early, the last chapter is the simulation's day after, then one spoken next-scenario line.
+Hook plan: `python -m studio hooks <id>` says whether `pipeline/hooks.md` is ON for this episode. If ON, tell every agent so
+and run the command again after the script, after any script change, and after packaging. Before narration, send WARN lines
+back to the writer once. After narration script.md is frozen: only shorts.json may change for a WARN. A WARN never stops the
+episode.
 Writer → `scripted`; screener writes script_review.md; FAIL goes back to the writer with the review. PASS →
 `script_approved`. After 4 failed rounds: simplify the brief once and retry; if it still fails, notify and stop.
 

@@ -36,6 +36,9 @@ episode id is in `.current_episode`. Headless mode: do the work yourself, no bac
    conflict as news; anything misleading. Scores below 3 are findings, not a FAIL, until the engine upgrades (label
    clamp, hard cuts, pace) ship; then the pass bar becomes no score under 3, and later a mean of 4.
 
+If `python -m studio hooks <id>` says ON, add the "Hook plan" section that `pipeline/hooks.md` asks for (scores and evidence
+only: a low score there is a finding, never a FAIL by itself).
+
 Write `episodes/<id>/review_final.md`: first line exactly `PASS` or `FAIL`, then the rubric table (score and evidence
 per criterion, and the mean), then numbered findings. FAIL for any P0, for defects a viewer would notice, or anything
 misleading; never file a P0 as "polish". Commit:

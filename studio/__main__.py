@@ -140,6 +140,11 @@ def cmd_slot(a):
     print(json.dumps({"long": iso(t), "long_local": local(t), "shorts": shorts_times(t)}, indent=1))
 
 
+def cmd_hooks(a):
+    from .hooks import run
+    run(episode_dir(a.episode))
+
+
 def cmd_queue(a):
     from .pipeline import queue
     q = queue()
@@ -212,6 +217,7 @@ def main(argv=None):
     s = sub.add_parser("package"); s.add_argument("episode"); s.set_defaults(fn=cmd_package)
     s = sub.add_parser("thumbimages"); s.add_argument("episode"); s.add_argument("--force", action="store_true"); s.set_defaults(fn=cmd_thumbimages)
     s = sub.add_parser("thumbcheck"); s.add_argument("episode"); s.add_argument("--strict", action="store_true"); s.set_defaults(fn=cmd_thumbcheck)
+    s = sub.add_parser("hooks"); s.add_argument("episode"); s.set_defaults(fn=cmd_hooks)
     s = sub.add_parser("slot"); s.set_defaults(fn=cmd_slot)
     s = sub.add_parser("queue"); s.add_argument("--github-output", action="store_true"); s.set_defaults(fn=cmd_queue)
     s = sub.add_parser("notify"); s.add_argument("text"); s.set_defaults(fn=cmd_notify)

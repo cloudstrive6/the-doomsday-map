@@ -70,6 +70,8 @@ Shorts
 20. No history-list Shorts; no two Shorts with the same rings; 30 to 45 s.
 21. Title band: the weapon or number, then the named target; the first sentence makes sense to a stranger.
 22. End on the biggest line, echoing the title, so it loops.
+23. Test from 2026-12-29: `python -m studio hooks <id>` says whether the hook plan (`pipeline/hooks.md`) is ON for an episode.
+    When ON it replaces rule 2 and the way Shorts windows are chosen. One episode first, then the owner decides.
 
 ## Engine work (rules that wait for it are warnings until it ships and two episodes pass)
 

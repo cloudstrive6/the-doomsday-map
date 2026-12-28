@@ -52,6 +52,10 @@ government's decision), and say each honesty line ("no published yield", "no dea
 drop a label to save words: the CLAUDE.md editorial rules win, and the fact-screener decides any sentence that could
 read as fact. (004 and 005 used 23 and 24 hedge phrases against 10 in 001, and their day-after chapters read as lists.)
 
+Hook plan: run `python -m studio hooks <id>`. If it says ON, read `pipeline/hooks.md`, write its beats and the three Short
+passages into the script, write `hooks.json`, and run the command again until it prints OK or only WARN lines you can
+explain. If it says OFF, ignore that file.
+
 Hooks: the skill `.claude/skills/yt-script/` (hook formulas, the first-15-seconds test: confirm the click, open a
 question, prove the payoff) is your reference for the cold open. Its `hookscore.py` rewards "you" and creator-advice
 words, so read only its CURIOSITY and BREVITY parts, and rewrite any hook that scores under 30.
