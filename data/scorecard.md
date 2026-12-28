@@ -1,4 +1,4 @@
-# Scorecard (2026-12-27, latest snapshot 2026-12-27)
+# Scorecard (2026-12-28, latest snapshot 2026-12-28)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -14,12 +14,12 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | C4 Long views | 7d | 150 | 27 | 9 | no |
 | C5a Shorts views | 7d | 300 | 293.5 | 68 | no |
 | C5b Shorts avg % viewed | 7d | 80% | 61% | 68 | no |
-| C1 Long CTR | 28d | 5.0% | 4.2% | 16 | no |
+| C1 Long CTR | 28d | 5.0% | 4.2% | 17 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 36% | 3 | no |
-| C4 Long views | 28d | 150 | 68 | 3 | no |
-| C5a Shorts views | 28d | 300 | 309 | 33 | yes |
-| C5b Shorts avg % viewed | 28d | 80% | 59% | 33 | no |
+| C3 Avg % viewed | 28d | 40% | 39% | 4 | no |
+| C4 Long views | 28d | 150 | 63.0 | 4 | no |
+| C5a Shorts views | 28d | 300 | 293 | 35 | no |
+| C5b Shorts avg % viewed | 28d | 80% | 59% | 35 | no |
 
 ## Long videos
 
@@ -64,7 +64,7 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 020 | 5QuZrxLGi5c | 7 | measured | - | 1.1% | 985 | - | - | - |
 | 020 | 5QuZrxLGi5c | 28 | measured | - | 1.1% | 1,043 | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
-| 021 | ExwBlJYHn0c | 28 | due 2026-12-28 | - | - | - | - | - | - |
+| 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.8% | 295 | - | 42% | 260 |
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
@@ -227,11 +227,11 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 020 | N7VXzq-uIjs | 7 | measured | 58 | 52% | 18 |
 | 020 | N7VXzq-uIjs | 28 | measured | 58 | 52% | 18 |
 | 020 | wC_etxHVsSY | 7 | measured | 95 | 51% | 19 |
-| 020 | wC_etxHVsSY | 28 | due 2026-12-28 | - | - | - |
+| 020 | wC_etxHVsSY | 28 | measured | 96 | 49% | 18 |
 | 021 | 66LiPJTJ59g | 7 | measured | 58 | 80% | 26 |
-| 021 | 66LiPJTJ59g | 28 | due 2026-12-28 | - | - | - |
+| 021 | 66LiPJTJ59g | 28 | measured | 59 | 80% | 26 |
 | 021 | KG5LV5126Bw | 7 | measured | - | - | - |
-| 021 | KG5LV5126Bw | 28 | due 2026-12-28 | - | - | - |
+| 021 | KG5LV5126Bw | 28 | measured | - | - | - |
 | 021 | GAotXzyRdLM | 7 | measured | 75 | 49% | 19 |
 | 021 | GAotXzyRdLM | 28 | due 2026-12-29 | - | - | - |
 | 022 | 19wqXkZy9X4 | 7 | measured | - | - | - |

@@ -86,6 +86,10 @@ and the reference packages of episode 002: `metadata.json`, `thumbs.json`, `shor
    consequence ("ON CHICAGO"); never process words ("RING BY RING", "MINUTE ZERO"). Also a `yt_title` ending in
    `#shorts` (same title rules: place and "nuke" early) and a one-sentence `hook`. Do not start a window inside a shot
    that began earlier than the window (choose paragraph starts that are shot starts).
+   From 046 (2026-12-28): no window may run across a chapter card. A `chapter` shot in `episode.json` may sit only at
+   the very start of a window (its start equals the window start), never later in it: the vertical cut drops the card
+   and leaves a blank screen for 2 to 4 s (13 of 132 windows so far). Check all three windows against `episode.json`
+   and move or shorten any that crosses one.
 4. Run `python -m studio thumbimages <id>` (makes the missing images; `--force` remakes them after you change a
    prompt), then `python -m studio package <id>`, and look at `build/thumb_a.png`, `thumb_b.png`, `thumb_c.png`. If an
    image is wrong (wrong place, wrong count, the subject under the text, a face, letters), change its `image_prompt` and

@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-27",
-  "latest_snapshot": "2026-12-27",
+  "built": "2026-12-28",
+  "latest_snapshot": "2026-12-28",
   "subscribers": 57,
   "subs_target": [
     50,
@@ -52,8 +52,8 @@
     "C1@28d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.04185,
-      "n": 16,
+      "median": 0.042,
+      "n": 17,
       "met": false
     },
     "C2@28d": {
@@ -66,29 +66,29 @@
     "C3@28d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 36,
-      "n": 3,
+      "median": 38.85,
+      "n": 4,
       "met": false
     },
     "C4@28d": {
       "label": "Long views",
       "target": 150,
-      "median": 68,
-      "n": 3,
+      "median": 63.0,
+      "n": 4,
       "met": false
     },
     "C5a@28d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 309,
-      "n": 33,
-      "met": true
+      "median": 293,
+      "n": 35,
+      "met": false
     },
     "C5b@28d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
       "median": 59.27,
-      "n": 33,
+      "n": 35,
       "met": false
     }
   },
@@ -2957,8 +2957,15 @@
       "publish_at": "2026-11-30T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-28",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-28",
+      "status": "measured",
+      "views": 96,
+      "avp": 48.63,
+      "avd": 18,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 59
     },
     {
       "episode": "021-london-four-submarines-one-warhead",
@@ -2988,8 +2995,15 @@
       "publish_at": "2026-11-30T00:00:00Z",
       "horizon": 28,
       "due": "2026-12-28",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-28",
+      "status": "measured",
+      "views": 58,
+      "avp": 41.7,
+      "avd": 260,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0576,
+      "impressions": 295
     },
     {
       "episode": "021-london-four-submarines-one-warhead",
@@ -3019,8 +3033,15 @@
       "publish_at": "2026-11-30T14:00:00Z",
       "horizon": 28,
       "due": "2026-12-28",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-28",
+      "status": "measured",
+      "views": 59,
+      "avp": 79.91,
+      "avd": 26,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0066,
+      "impressions": 152
     },
     {
       "episode": "021-london-four-submarines-one-warhead",
@@ -3050,8 +3071,15 @@
       "publish_at": "2026-11-30T19:00:00Z",
       "horizon": 28,
       "due": "2026-12-28",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2026-12-28",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0111,
+      "impressions": 90
     },
     {
       "episode": "021-london-four-submarines-one-warhead",
