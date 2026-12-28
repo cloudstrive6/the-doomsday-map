@@ -64,7 +64,7 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 020 | 5QuZrxLGi5c | 7 | measured | - | 1.1% | 985 | - | - | - |
 | 020 | 5QuZrxLGi5c | 28 | measured | - | 1.1% | 1,043 | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
-| 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.8% | 295 | - | 42% | 260 |
+| 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.9% | 303 | - | 42% | 260 |
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
