@@ -29,6 +29,7 @@ function ground(k){const pal=PAL[k],near=K.groundTex(D,1300,4096,pal),mid=K.grou
   b.position.y=-.25;for(const o of[a,b,c]){o.receiveShadow=true;G[k].add(o)}return mid}
 const flatH=(x,z)=>Math.max(Math.abs(x),Math.abs(z))<1310?0:Hh(x,z);
 const need=new Set((q.get('w')||'now,old').split(','));
+const BR=[];for(const l of D.roads.bridge)for(let i=0;i<l.length-1;i++)BR.push([l[i],l[i+1]]);const onBridge=(x,z)=>BR.some(([a,b])=>{const dx=b[0]-a[0],dz=b[1]-a[1],t=clamp(((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz||1));return Math.hypot(x-a[0]-t*dx,z-a[1]-t*dz)<19});
 let WET=()=>false,cityN,cityO,HALL=[-138,92];
 if(need.has('now')){ground('now');
   const area=1;let g=K.buildings(D,flatH,{keep:(x,z,a)=>!(Math.hypot(x+118,z+97)<30)&&!(Math.hypot(x+170,z+212)<0)});cityN=new T.Mesh(g,K.cityMat('#ffffff'));cityN.castShadow=cityN.receiveShadow=true;cityN.frustumCulled=false;G.now.add(cityN);console.log('now verts',g.attributes.position.count);
@@ -42,7 +43,7 @@ const TP=[[-722.6,-312],[-364.8,-247],[-268.7,-225.7],[-150.5,-192.3],[-20,-166]
 const tram=K.tram(),tram2=K.tram();G.now.add(tram,tram2);const putTram=(o,k,s=1)=>{const p=tc.getPointAt(clamp(k)),d=tc.getTangentAt(clamp(k));o.position.copy(p);o.rotation.y=-Math.atan2(d.z,d.x)+(s<0?Math.PI:0);if(s<0)o.position.add(V(-d.z,0,d.x).multiplyScalar(4))};
 {const rm=mat('#6f7476',{metalness:.5,roughness:.4});for(const off of[-.75,.75,3.25,4.75]){const p=tc.getPoints(80).map((v,i)=>{const d=tc.getTangent(i/80);return V(v.x-d.z*off,.35,v.z+d.x*off)});G.now.add(mesh(new T.TubeGeometry(new T.CatmullRomCurve3(p),200,.12,4),rm))}}
 
-if(need.has('old')){const g2=ground('old'),wd=g2.c.getContext('2d').getImageData(0,0,g2.px,g2.px).data;WET=(x,z)=>{const o=((g2.S(z)|0)*g2.px+(g2.S(x)|0))*4;return wd[o+2]>wd[o]+8};const g=K.oldCity(g2,flatH,{skip:(x,z)=>Math.hypot(x-236,z-604)<40,gap:(x,z)=>Math.abs(z-560)<38||Math.hypot(x-HALL[0],z-HALL[1])<27});cityO=new T.Mesh(g,K.cityMat('#ffffff',{windows:false,old:true}));cityO.castShadow=cityO.receiveShadow=true;cityO.frustumCulled=false;G.old.add(cityO);console.log('old houses',g.userData.n);
+if(need.has('old')){const g2=ground('old'),wd=g2.c.getContext('2d').getImageData(0,0,g2.px,g2.px).data;WET=(x,z)=>{const o=((g2.S(z)|0)*g2.px+(g2.S(x)|0))*4;return wd[o+2]>wd[o]+8};const g=K.oldCity(g2,flatH,{skip:(x,z)=>Math.hypot(x-236,z-604)<40||onBridge(x,z),gap:(x,z)=>Math.abs(z-560)<38||Math.hypot(x-HALL[0],z-HALL[1])<27});cityO=new T.Mesh(g,K.cityMat('#ffffff',{windows:false,old:true}));cityO.castShadow=cityO.receiveShadow=true;cityO.frustumCulled=false;G.old.add(cityO);console.log('old houses',g.userData.n);
   const dm=K.dome();dm.position.set(-118,0,-97);// 1945 Industrial Promotion Hall: same place, whole dome roof
   dm.add(mesh(new T.SphereGeometry(6.4,24,12,0,7,0,1.57),mat('#6d8a78'),[0,17,0]));G.old.add(dm)}
 
@@ -150,7 +151,7 @@ const S=[
  cam:path([[-250,720,2500],[60,640,2250]],[[0,430,0],[0,440,0]],[36,35]),
  f(s){const g=eo((s-1.5)/.7),k=eo((s-2.9)/.7);b1.visible=g>.01;b2.visible=k>.01;b1.position.set(-330,600,0);b2.position.set(330,600,0);b1.scale.setScalar(Math.max(.01,g));b2.scale.setScalar(Math.max(.01,k));const m=ss(5.0,5.9,s);b1.position.x=lerp(-330,0,m);b2.position.x=lerp(330,0,m);b1.children[0].material.opacity=lerp(.85,.55,m);b2.children[0].material.opacity=lerp(.85,.55,m);
   vLine.set(V(0,2,0),V(0,lerp(2,600,eo((s-4.8)/.8)),0),4,ss(4.8,5,s));dG.visible=s>4.7;dG.position.set(0,4,0);dG.scale.setScalar(16);
-  lab('1945',V(-330,600,0),{c:'#ffc55a',t:1.6,out:5,dy:-250,big:96,pin:false,sub:'fireball about 360 m wide'});lab('THIS SIMULATION',V(330,600,0),{c:'#ff7d6e',t:3,out:5,dy:-250,dx:60,big:96,pin:false,sub:'fireball about 360 m wide'});lab('THE SAME SIZE, THE SAME PLACE',V(0,600,0),{t:5.5,dy:-265,big:88,pin:false})}},
+  lab('1945',V(-330,600,0),{c:'#ffc55a',t:1.6,out:5,dy:-250,dx:-40,big:96,pin:false,sub:'about 360 m wide'});lab('THIS SIMULATION',V(330,600,0),{c:'#ff7d6e',t:3,out:5,dy:-250,dx:60,big:96,pin:false,sub:'about 360 m wide'});lab('THE SAME SIZE, THE SAME PLACE',V(0,600,0),{t:5.5,dy:-265,big:88,pin:false})}},
 {id:'reach',a:25.377,b:29.298,tag:'SIMULATION',clock:s=>T0(164.7-s),w:'now',sh:[0,0,3000],
  cam:path([[420,250,760],[1300,800,2100],[2700,1800,4500]],[[0,30,-40],[0,40,0],[0,0,-200]],[42,38]),
  f(s){dG.visible=true;dG.position.set(0,10,0);dG.scale.setScalar(lerp(9,30,ss(0,3.6,s)));for(const[r,o]of[[rScan,0],[rScan2,1.25]]){const k=((s+.35-o)%2.5)/2.5,v=s+.35-o>0;r.set(v?4200*eo(k*1.02):0,18+16*k,45,v?(1-ss(.55,1,k))*.95:0,0)}
@@ -179,7 +180,7 @@ const S=[
  f(s){const m=lerp(12.6,15,ss(0,1.15,s));hands[1].rotation.z=-m/60*6.28319;hands[0].rotation.z=-(8+m/60)/12*6.28319;lab('THE FIRST NUCLEAR WEAPON',[960,170],{t:1.75,big:88,pin:false,sub:'used in war'})}},
 {id:'flash45',a:50.19,b:54.486,tag:'REAL HISTORY',clock:'08:15',cl:'HIROSHIMA 1945',w:'old',sh:[0,0,2400],src:'US Department of Energy; City of Hiroshima. Old city layout illustrative. Blast and cloud sped up',
  cam:path([[-1500,240,2300],[-1750,420,2900]],[[60,430,0],[60,430,0]],[38,38]),
- f(s){blast(s-.08,{old:true,cool:.8});const k=eo((s-1.1)/.6);vLine.set(V(0,2,0),V(0,2+598*k,0),5,k);dG.visible=k>.01;dG.position.set(0,6,0);dG.scale.setScalar(18);lab('ABOUT 600 M UP',V(0,600,0),{c:'#ffd23f',t:1.2,dx:560,dy:20,big:92});lab('ABOVE THE CITY CENTRE',V(0,6,0),{t:2.45,dx:470,dy:-30,big:70})}},
+ f(s){blast(s-.08,{old:true,cool:.8});const k=eo((s-1.1)/.6);vLine.set(V(0,2,0),V(0,2+598*k,0),5,k);dG.visible=k>.01;dG.position.set(0,6,0);dG.scale.setScalar(18);lab('ABOUT 600 M UP',V(0,600,0),{c:'#ffd23f',t:1.2,dx:560,dy:20,big:84,pl:1});lab('ABOVE THE CITY CENTRE',V(0,6,0),{t:2.45,dx:470,dy:-30,big:70})}},
 {id:'yield',a:54.486,b:58.136,tag:'REAL HISTORY',w:'old',sh:[210,560,120],live:1,src:'US Department of Energy; City of Hiroshima. 15,000 crates of one tonne each',
  cam:path([[252,9,622],[246,15,612]],[[205,10,560],[206,12,560]],[44,42]),
  f(s){const n=15000*eo((s+.25)/2.1),M=new T.Matrix4;crates.count=15000;const[a,b,c]=CR;if(!crates.ok){for(let i=0;i<15000;i++){const y=i/(a*b)|0,r=i%(a*b);crates.setMatrixAt(i,M.makeTranslation(r%a-a/2+.5,y+.5,(r/a|0)-b/2+.5))}crates.instanceMatrix.needsUpdate=true;crates.ok=1}crates.count=Math.max(1,n|0);
@@ -197,7 +198,7 @@ const S=[
  f(s){hallState(s,'burn');lab('ROOF CRUSHED',V(1,12.4,2),{t:.5,out:1.75,dx:330,dy:-70,big:84});lab('INSIDE BURNED',V(6,7,5),{c:'#ff9a4d',t:1.85,out:3.2,dx:420,dy:-60,big:76,pl:1});lab('BASEMENT: NOT BURNED',V(4,-2.2,4),{c:'#6fe3d6',t:3.25,dx:430,dy:-60,big:68,pl:1})}},
 {id:'thirty7',a:76.193,b:79.73,tag:'REAL HISTORY',w:'hall',sh:[0,0,32],live:1,src:'City of Hiroshima. Figures illustrative',
  cam:path([[4,6.6,36],[9,5.6,37]],[[.5,4.2,0],[6.2,3.7,0]],[36,36]),
- f(s){hallState(s,'people');lab('37 PEOPLE WORKING HERE',[960,150],{t:.1,big:92,pin:false,out:2.3,sub:'just before 8:15'});lab('8 GOT OUT',[1330,420],{c:'#ffd23f',t:2.4,big:100,pin:false,pl:1})}},
+ f(s){hallState(s,'people');lab('37 PEOPLE WORKING HERE',[960,150],{t:.1,big:92,pin:false,out:2.3,sub:'just before 8:15'});lab('8 GOT OUT',[1640,440],{c:'#ffd23f',t:2.4,big:100,pin:false,pl:1})}},
 {id:'one',a:79.73,b:82.95,tag:'REAL HISTORY',w:'hall',sh:[0,0,32],live:1,src:'City of Hiroshima. Figure illustrative',
  cam:path([[14.5,3.4,24],[15.8,2.5,15.5]],[[16.2,2.2,4],[16.6,1.6,4.6]],[36,34]),
  f(s){hallState(s,'left');lab('1 REPORTED TO SURVIVE',[960,150],{t:.6,big:92,pin:false,sub:'in the long run'})}},
@@ -211,7 +212,7 @@ const S=[
   SM.forEach((e,i)=>{const[x,z,a,b]=e.p;e.visible=true;const y=((s*.09+a)%1);e.position.set(x-y*260,120+y*900,z-y*260);e.scale.setScalar(260+y*620);e.material.opacity=.55*Math.sin(y*3.14)*ss(0,.6,k+.2)});
   lab('FIRES MERGED',[960,170],{c:'#ffb070',t:.3,big:100,pin:false,out:1.65});lab('INTO A FIRESTORM',[960,170],{c:'#ff8a4a',t:1.7,big:120,pin:false})}},
 ];
-const setOp=(p,o)=>p.traverse(q=>{if(q.isMesh){q.material.transparent=o<1;q.material.opacity=o;q.castShadow=o>.6}});
+const setOp=(p,o)=>p.traverse(q=>{if(q.isMesh){if(!q.material.transparent){q.material.transparent=true;q.material.needsUpdate=true}q.material.opacity=o;q.castShadow=o>.6}});
 // neighbouring wooden houses behind and beside the cutaway: standing before, flattened after
 const ctx=[];{const r=rng(44),wa=['#8a7354','#a08a66','#75603f'],ro=['#5b5650','#66604f','#4e4a47'];for(let i=0;i<46;i++){const back=i<30,x=back?-66+(i%10)*14.5+(r()-.5)*3:(i%2?1:-1)*(33+r()*30),z=back?-25-(i/10|0)*13:-9+((i-30)>>1)*4.5-12,h=new T.Group(),w=10+r()*2,d=7.5,hh=3.4+(r()<.5?2.4:0);h.add(box(w,hh,d,mat(wa[i%3]),[0,hh/2,0]));for(const s of[-1,1])h.add(box(w+1.4,.25,d*.66,mat(ro[i%3]),[0,hh+1,s*d*.27],[s*.5,0,0]));h.position.set(x,.1,z);h.rotation.y=(r()-.5)*.2;h.f=.12+r()*.1;G.hall.add(h);ctx.push(h)}
   G.hall.add(box(260,.3,70,mat('#b39d78'),[0,-.1,-50.5]),box(70,.3,30,mat('#b39d78'),[-73,-.1,0]),box(70,.3,30,mat('#b39d78'),[73,-.1,0]))}
@@ -220,12 +221,12 @@ function hallState(s,m){const T1=m=='burn'?s:99,cr=ss(.45,.95,T1),fi=m=='burn'?s
   fireL.forEach((l,i)=>l.intensity=fi*(60+18*Math.sin(s*13+i*2)));lampB.intensity=m=='base'?34:m=='burn'?26*ss(3,3.5,s)+8:14;
   flames.forEach(e=>{const i=e.i,f=i%3,x=-10.6+((i*7.3)%21.2),fl=.75+.25*Math.sin(s*12+i*1.7);e.visible=fi>.02;e.position.set(x,f*4.1+1+fl*.5,-5.5+(i*3.1)%8);e.scale.set(2.4*fi,3.2*fi*fl,1);e.material.opacity=.5*fi});
   const ch=before?0:(m=='burn'?ss(2,4,s)*.75:.75);hc.traverse(o=>{if(o.isMesh){if(!o.b0){o.material=o.material.clone();o.b0=o.material.color.clone()}o.material.color.copy(o.b0).lerp(greyD,ch*.8)}});
-  const after=(m=='people'&&s>2.3)||m=='left',k=m=='left'?1.24+s:s-2.3;ctx.forEach(h=>{h.scale.y=before?1:h.f});
-  const slow=(p,x,z,w,o)=>{p.visible=o>.02;setOp(p,o);dust(p,.55);p.position.set(x+k*.5,.16,z);p.rotation.set(.2+.04*Math.sin(w*1.3),Math.PI/2,0);p.walk(w);p.L[1].rotation.x*=.35;p.L[3].rotation.x*=.35};
+  const after=(m=='people'&&s>2.3)||m=='left',k=m=='left'?1.24+s:s-2.3;ctx.forEach(h=>{h.scale.y=before?1:m=='burn'?lerp(1,h.f,cr):h.f});
+  const slow=(p,x,z,w,o)=>{p.visible=o>.02;setOp(p,o);dust(p,.55);p.position.set(x+k*.75,.16,z);p.rotation.set(.2+.04*Math.sin(w*1.3),Math.PI/2,0);p.walk(w);p.L[1].rotation.x*=.35;p.L[3].rotation.x*=.35};
   F37.forEach((p,i)=>{p.visible=before;if(before){setOp(p,1);dust(p,0);p.position.copy(p.home);p.ry??=[.4,2.7,-.9,3.4,1.5,-2.2][i%6]+p.rotation.y*.3;p.rotation.set(0,p.ry+.18*Math.sin(s*1.1+i*2.4),0);p.walk(0);const w=i%3;p.L[1].rotation.x=w==0?-1.15+.12*Math.sin(s*3+i):w==1?-.35:.05;p.L[3].rotation.x=w==0?-1.05+.12*Math.sin(s*3.6+i):w==1?-1.5+.2*Math.sin(s*2.2+i):.05;if(w==2)p.position.x+=.25*Math.sin(s*.8+i)}
-    else if(after&&p.out)slow(p,14.6+p.oi*1.25,6.8-(p.oi%3)*1.5,p.oi*1.3+s*2.7,m=='left'?1-ss(.9,1.9,s):ss(0,.4,k))});
+    else if(after&&p.out)slow(p,14.6+p.oi*1.25,6.8-(p.oi%3)*1.5,p.oi*1.3+s*2.7,m=='left'?1-ss(.9,2.1,s):1)});
   RS.forEach((e,i)=>{e.visible=after||m=='burn'&&s>2.2;const y=(s*.07+e.p[2])%1;e.position.set(e.p[0]-y*7,1+e.p[3]*6+y*17,e.p[1]);e.scale.setScalar(5+y*13);e.material.opacity=.5*Math.sin(y*3.14)});
-  man.visible=m!='burn';if(after){slow(man,13.3,6.2,s*2.7+.6,m=='left'?1:ss(0,.4,k));man.L[1].rotation.x=man.L[3].rotation.x=-1.25}
+  man.visible=m!='burn';if(after){slow(man,13.3,6.2,s*2.7+.6,1);man.L[1].rotation.x=man.L[3].rotation.x=-1.25}
   else{setOp(man,1);dust(man,0);man.position.set(-6.9,-4.1,-2.6);man.rotation.set(0,.9-.75*ss(.6,1.8,s),0);man.walk(0);man.L[1].rotation.x=man.L[3].rotation.x=-1.25-.12*Math.sin(s*1.6)}}
 const dustC=new T.Color('#8d8375'),dust=(p,k)=>p.traverse(o=>{if(o.isMesh){o.c0??=o.material.color.clone();o.material.color.copy(o.c0).lerp(dustC,k)}});
 const RS=[];{const r=rng(12);for(let i=0;i<26;i++){const e=K.sprite(smokeT,8,{blending:T.NormalBlending});e.p=[-13+r()*27,-7+r()*9,r(),r()];G.hall.add(e);RS.push(e)}}
