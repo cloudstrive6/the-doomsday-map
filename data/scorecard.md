@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 57 (target 50 by 2026-12-10)
+Subscribers: 59 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -16,7 +16,7 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | C5b Shorts avg % viewed | 7d | 80% | 61% | 68 | no |
 | C1 Long CTR | 28d | 5.0% | 4.2% | 17 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 39% | 4 | no |
+| C3 Avg % viewed | 28d | 40% | 38% | 4 | no |
 | C4 Long views | 28d | 150 | 63.0 | 4 | no |
 | C5a Shorts views | 28d | 300 | 293 | 35 | no |
 | C5b Shorts avg % viewed | 28d | 80% | 59% | 35 | no |
@@ -64,7 +64,7 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 020 | 5QuZrxLGi5c | 7 | measured | - | 1.1% | 985 | - | - | - |
 | 020 | 5QuZrxLGi5c | 28 | measured | - | 1.1% | 1,043 | - | - | - |
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
-| 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.9% | 303 | - | 42% | 260 |
+| 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.9% | 303 | - | 41% | 255 |
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
@@ -109,6 +109,8 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 043 | OHxbAD7grlA | 28 | due 2027-01-28 | - | - | - | - | - | - |
 | 045 | yh_dsyja_qc | 7 | due 2027-01-08 | - | - | - | - | - | - |
 | 045 | yh_dsyja_qc | 28 | due 2027-01-29 | - | - | - | - | - | - |
+| 046 | Z04rbfGwjns | 7 | due 2027-01-09 | - | - | - | - | - | - |
+| 046 | Z04rbfGwjns | 28 | due 2027-01-30 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -366,3 +368,9 @@ Subscribers: 57 (target 50 by 2026-12-10)
 | 045 | uP-glLqEDxI | 28 | due 2027-01-29 | - | - | - |
 | 045 | omvXMuUdA9Y | 7 | due 2027-01-09 | - | - | - |
 | 045 | omvXMuUdA9Y | 28 | due 2027-01-30 | - | - | - |
+| 046 | eWI3-zw5hqw | 7 | due 2027-01-09 | - | - | - |
+| 046 | eWI3-zw5hqw | 28 | due 2027-01-30 | - | - | - |
+| 046 | Rm_6ZfvsH3o | 7 | due 2027-01-09 | - | - | - |
+| 046 | Rm_6ZfvsH3o | 28 | due 2027-01-30 | - | - | - |
+| 046 | ICyV7T-LZDM | 7 | due 2027-01-10 | - | - | - |
+| 046 | ICyV7T-LZDM | 28 | due 2027-01-31 | - | - | - |

@@ -1,7 +1,7 @@
 {
   "built": "2026-12-28",
   "latest_snapshot": "2026-12-28",
-  "subscribers": 57,
+  "subscribers": 59,
   "subs_target": [
     50,
     "2026-12-10"
@@ -66,7 +66,7 @@
     "C3@28d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 38.85,
+      "median": 38.465,
       "n": 4,
       "met": false
     },
@@ -2998,8 +2998,8 @@
       "snapshot": "2026-12-28",
       "status": "measured",
       "views": 58,
-      "avp": 41.7,
-      "avd": 260,
+      "avp": 40.93,
+      "avd": 255,
       "hold": null,
       "subs": 0,
       "ctr": 0.0594,
@@ -5529,6 +5529,102 @@
       "publish_at": "2027-01-02T00:00:00Z",
       "horizon": 28,
       "due": "2027-01-30",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "long",
+      "id": "Z04rbfGwjns",
+      "title": "What If the US Nuked Russia With Its Whole Arsenal?",
+      "publish_at": "2027-01-02T00:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-09",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "long",
+      "id": "Z04rbfGwjns",
+      "title": "What If the US Nuked Russia With Its Whole Arsenal?",
+      "publish_at": "2027-01-02T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-30",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "eWI3-zw5hqw",
+      "title": "US Nukes Russia From Submarines: How Fast? #shorts",
+      "publish_at": "2027-01-02T14:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-09",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "eWI3-zw5hqw",
+      "title": "US Nukes Russia From Submarines: How Fast? #shorts",
+      "publish_at": "2027-01-02T14:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-30",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "Rm_6ZfvsH3o",
+      "title": "US Nukes: How Many Could Launch in Minutes? #shorts",
+      "publish_at": "2027-01-02T19:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-09",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "Rm_6ZfvsH3o",
+      "title": "US Nukes: How Many Could Launch in Minutes? #shorts",
+      "publish_at": "2027-01-02T19:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-30",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "ICyV7T-LZDM",
+      "title": "US Nuke Strike on Russia: Can It Still Fire Back? #shorts",
+      "publish_at": "2027-01-03T00:00:00Z",
+      "horizon": 7,
+      "due": "2027-01-10",
+      "snapshot": null,
+      "status": "pending"
+    },
+    {
+      "episode": "046-whole-us-nuclear-arsenal-one-order",
+      "num": 46,
+      "kind": "short",
+      "id": "ICyV7T-LZDM",
+      "title": "US Nuke Strike on Russia: Can It Still Fire Back? #shorts",
+      "publish_at": "2027-01-03T00:00:00Z",
+      "horizon": 28,
+      "due": "2027-01-31",
       "snapshot": null,
       "status": "pending"
     }
