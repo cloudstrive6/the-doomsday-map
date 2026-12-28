@@ -75,5 +75,11 @@ Shot fields: `id`, `a`, `b`, `w` (world), `ex` (extra worlds shown too), `say`, 
 - Do not put a label across the edge of a wall or over fire without `pl:1`.
 - Dark objects on dark ground vanish. Give the subject a lighter colour or a brighter mood.
 - More than about 3,000 separate meshes is slow. Repeat things with `T.InstancedMesh`, `stack` or `field`.
+- Two amounts side by side must look right at a glance: same distance from the camera or a view from above, both labelled. A nearer group looks bigger, and that is a false picture.
+- On a cut to a boom, start the shot on the flash (`E.flash(k)` with the cut at the boom), never on an empty untouched scene.
+- Nothing cartoonish in serious places: no big red button, no toy rockets, no cheering crowd at a launch.
+- The same object looks the same in every shot (a missile keeps its colours and shape).
+- The small line under a title needs `pl:1` unless plain dark sky is behind it. Look at it full size against roofs, white objects and the horizon.
+- After a direct hit the target is wrecked. If it survives in the picture, say it is a different place.
 
 Worked example: `scenes/043/scenes.js` (written by hand; blind score 3.7 of 5). Read it for technique, not for ideas to copy.

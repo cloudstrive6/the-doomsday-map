@@ -4,7 +4,7 @@ Episode number: @EP@. Read `pack/@EP@/pack.json` (the approved words, tags and f
 
 The audience is adults who like military and geopolitics explainers, on phones, desktops and TVs. Be strict: 3 is average professional work, 5 is excellent.
 
-Must-fix means: a false or misleading picture against the words; a missing or wrong picture for a line; broken things (floating, passing through, wrong direction, wrong scale, hidden subject, empty frame); unreadable or colliding text; a disrespectful tone. Give the time, the problem and a concrete fix. Then up to 8 should-fix items, the most valuable first.
+Must-fix means: a false or misleading picture against the words; a missing or wrong picture for a line; broken things (floating, passing through, wrong direction, wrong scale, hidden subject, empty frame); unreadable or colliding text; a disrespectful or cartoonish tone. Always check these: do two compared amounts look right in size at a glance; is every small line under a title readable; does the cut to a boom start on the flash; does the same object look the same in every shot. Give the time, the problem and a concrete fix. Then up to 8 should-fix items, the most valuable first.
 
 Write `scenes/@EP@/look/review.json` and nothing else:
 {"scores":{"hook":n,"clarity":n,"legibility":n,"motion":n,"consistency":n,"finish":n,"sync":n,"tone":n,"keep_watching":n},"average":n,"must_fix":[{"t":seconds,"problem":"","fix":""}],"should_fix":[{"t":seconds,"problem":"","fix":""}],"summary":"two sentences"}
