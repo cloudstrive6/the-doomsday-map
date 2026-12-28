@@ -1,0 +1,780 @@
+{
+ "subtitles": [
+  {
+   "start": 0.753,
+   "end": 2.12,
+   "text": "The silo fields may"
+  },
+  {
+   "start": 2.12,
+   "end": 3.73,
+   "text": "hold empty holes."
+  },
+  {
+   "start": 4.632,
+   "end": 7.42,
+   "text": "Russian doctrine allows a launch once"
+  },
+  {
+   "start": 7.42,
+   "end": 9.74,
+   "text": "there is reliable data that ballistic"
+  },
+  {
+   "start": 9.74,
+   "end": 11.31,
+   "text": "missiles are on the way,"
+  },
+  {
+   "start": 11.519,
+   "end": 12.62,
+   "text": "and its silo missiles"
+  },
+  {
+   "start": 12.62,
+   "end": 14.45,
+   "text": "can leave within minutes."
+  },
+  {
+   "start": 14.994,
+   "end": 17.01,
+   "text": "The garrisons may be empty too."
+  },
+  {
+   "start": 17.179,
+   "end": 18.14,
+   "text": "By one estimate,"
+  },
+  {
+   "start": 18.14,
+   "end": 19.22,
+   "text": "most of Russia's land"
+  },
+  {
+   "start": 19.22,
+   "end": 21.403,
+   "text": "launchers ride on wheels."
+  },
+  {
+   "start": 21.403,
+   "end": 22.64,
+   "text": "Any that drove out in time"
+  },
+  {
+   "start": 22.64,
+   "end": 24.49,
+   "text": "are somewhere else on the map."
+  },
+  {
+   "start": 24.738,
+   "end": 25.58,
+   "text": "At sea,"
+  },
+  {
+   "start": 25.58,
+   "end": 27.28,
+   "text": "Russian missile submarines that had"
+  },
+  {
+   "start": 27.28,
+   "end": 29.535,
+   "text": "already sailed were not reached."
+  },
+  {
+   "start": 29.535,
+   "end": 32.22,
+   "text": "So this launch does not remove"
+  },
+  {
+   "start": 32.22,
+   "end": 34.81,
+   "text": "Russia's ability to fire back."
+  }
+ ],
+ "slug": "046-whole-us-nuclear-arsenal-one-order-s3",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 34.87,
+ "shots": [
+  {
+   "id": "c6-empty",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.482,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     45.6,
+     52.5
+    ],
+    "widthKm": 4000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 4000
+    },
+    {
+     "t": 4.48,
+     "center": [
+      45.6,
+      52.5
+     ],
+     "widthKm": 3100
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "398",
+     "color": "#C8D2DC"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 9
+    },
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "KOZELSK FIELD"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "km": 150,
+     "color": "#FFFFFF",
+     "t": 2.33
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      45.6,
+      46.0
+     ],
+     "text": "MAY BE EMPTY HOLES",
+     "color": "#FFD23F",
+     "t": 2.33
+    },
+    {
+     "at": [
+      45.6,
+      49.5
+     ],
+     "text": "TATISHCHEVO FIELD",
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      59.6,
+      48.5
+     ],
+     "text": "YASNY FIELD",
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "c6-doctrine",
+   "type": "region",
+   "start": 4.482,
+   "end": 14.992,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     62.0,
+     56.0
+    ],
+    "widthKm": 6600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      62.0,
+      56.0
+     ],
+     "widthKm": 6600
+    },
+    {
+     "t": 6.05,
+     "center": [
+      62.0,
+      55.0
+     ],
+     "widthKm": 6200
+    },
+    {
+     "t": 10.51,
+     "center": [
+      62.0,
+      55.0
+     ],
+     "widthKm": 5900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Bulletin, Russian nuclear weapons 2026; CRS IF12672",
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "KOZELSK"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "TATISHCHEVO"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "YASNY FIELD"
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#F2B01E",
+     "size": 8,
+     "label": "UZHUR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      55,
+      61.0
+     ],
+     "text": "LAUNCH ON WARNING ALLOWED",
+     "color": "#F2B01E",
+     "t": 0.75
+    },
+    {
+     "at": [
+      55,
+      57.5
+     ],
+     "text": "IF MISSILES ARE DETECTED",
+     "color": "#FFFFFF",
+     "t": 3.61
+    },
+    {
+     "at": [
+      55.0,
+      45.0
+     ],
+     "text": "SILOS CAN LAUNCH IN MINUTES",
+     "color": "#FFD23F",
+     "t": 8.27
+    }
+   ]
+  },
+  {
+   "id": "c6-wheels",
+   "type": "region",
+   "start": 14.992,
+   "end": 24.721,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     70.0,
+     57.0
+    ],
+    "widthKm": 6800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      57.0
+     ],
+     "widthKm": 6800
+    },
+    {
+     "t": 6.6,
+     "center": [
+      65.0,
+      57.0
+     ],
+     "widthKm": 5000
+    },
+    {
+     "t": 9.73,
+     "center": [
+      68.0,
+      57.0
+     ],
+     "widthKm": 5800
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "russianforces.org, 2026-01 (one estimate)",
+   "cities": [
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "TEYKOVO"
+    },
+    {
+     "at": [
+      47.9,
+      56.63
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "YOSHKAR-OLA"
+    },
+    {
+     "at": [
+      60.0,
+      57.9
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7,
+     "label": "NOVOSIBIRSK"
+    },
+    {
+     "at": [
+      83.8,
+      53.35
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#FF7A1A",
+     "size": 7
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      40.55,
+      56.85
+     ],
+     "to": [
+      37.15,
+      58.85
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.6,
+     "t1": 8.6
+    },
+    {
+     "from": [
+      47.9,
+      56.63
+     ],
+     "to": [
+      53.0,
+      58.230000000000004
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.8,
+     "t1": 8.8
+    },
+    {
+     "from": [
+      82.9,
+      55.0
+     ],
+     "to": [
+      77.80000000000001,
+      57.2
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.0,
+     "t1": 9.0
+    },
+    {
+     "from": [
+      104.3,
+      52.3
+     ],
+     "to": [
+      109.39999999999999,
+      54.099999999999994
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.2,
+     "t1": 9.2
+    },
+    {
+     "from": [
+      83.8,
+      53.35
+     ],
+     "to": [
+      79.55,
+      51.35
+     ],
+     "color": "#F2B01E",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.4,
+     "t1": 9.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      60,
+      66.0
+     ],
+     "text": "BASES MAY BE EMPTY",
+     "color": "#FFD23F",
+     "t": 0.96
+    },
+    {
+     "at": [
+      75,
+      64.0
+     ],
+     "text": "MOST LAUNCHERS HAVE WHEELS",
+     "color": "#FFFFFF",
+     "t": 5.28
+    },
+    {
+     "at": [
+      85,
+      49.0
+     ],
+     "text": "ROUTES ARE ILLUSTRATIVE",
+     "color": "#8FA0B5",
+     "t": 7.84
+    }
+   ]
+  },
+  {
+   "id": "c6-sea",
+   "type": "globe",
+   "start": 24.721,
+   "end": 29.385,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 74,
+     "lon": 20,
+     "scale": 750
+    },
+    {
+     "t": 2.75,
+     "lat": 72,
+     "lon": 90,
+     "scale": 650
+    },
+    {
+     "t": 4.66,
+     "lat": 68,
+     "lon": 130,
+     "scale": 700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "source": "Bulletin, Russian nuclear weapons 2026; russianforces.org",
+   "markers": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "HARBOUR HIT",
+     "t": 0.3
+    },
+    {
+     "at": [
+      10,
+      75
+     ],
+     "kind": "sub",
+     "color": "#F2B01E",
+     "size": 10,
+     "label": "SUBMARINES ALREADY AT SEA",
+     "t": 1.43
+    },
+    {
+     "at": [
+      163,
+      49
+     ],
+     "kind": "sub",
+     "color": "#FFFFFF",
+     "size": 10,
+     "label": "NOT REACHED",
+     "t": 3.25
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c6-back",
+   "type": "region",
+   "start": 29.385,
+   "end": 34.87,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     70.0,
+     63.0
+    ],
+    "widthKm": 7600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      70.0,
+      63.0
+     ],
+     "widthKm": 7600
+    },
+    {
+     "t": 5.63,
+     "center": [
+      60.0,
+      60.0
+     ],
+     "widthKm": 6000
+    },
+    {
+     "t": 11.67,
+     "center": [
+      66.0,
+      60.0
+     ],
+     "widthKm": 7000
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      75,
+      62.0
+     ],
+     "text": "RUSSIA CAN STILL FIRE BACK",
+     "color": "#F2B01E",
+     "t": 3.47
+    },
+    {
+     "at": [
+      75,
+      55.0
+     ],
+     "text": "HOW MUCH? NOT KNOWN",
+     "color": "#FFFFFF",
+     "t": 5.63
+    },
+    {
+     "at": [
+      75,
+      49.5
+     ],
+     "text": "RESPONSE NOT SIMULATED",
+     "color": "#FFD23F",
+     "t": 9.9
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      35.78,
+      54.03
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "KOZELSK"
+    },
+    {
+     "at": [
+      45.6,
+      51.67
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "TATISHCHEVO"
+    },
+    {
+     "at": [
+      59.63,
+      51.11
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      89.83,
+      55.32
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6,
+     "label": "UZHUR"
+    },
+    {
+     "at": [
+      40.55,
+      56.85
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      82.9,
+      55.0
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    },
+    {
+     "at": [
+      104.3,
+      52.3
+     ],
+     "kind": "dot",
+     "color": "#8FA0B5",
+     "size": 6
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "US NUKE STRIKE",
+  "CAN RUSSIA FIRE BACK?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}

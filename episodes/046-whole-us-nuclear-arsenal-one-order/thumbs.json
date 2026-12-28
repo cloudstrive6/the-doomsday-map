@@ -1,0 +1,208 @@
+[
+  {
+    "id": "a",
+    "variant": "image",
+    "concept": "orbit",
+    "palette": "fire-night",
+    "line1": "960 WARHEADS",
+    "line2": "ONE ORDER",
+    "tag": "WHAT SURVIVES?",
+    "align": "left",
+    "image": "thumbs/046-a.jpg",
+    "source_note": "Never-uploaded 006-b (Gemini HTTP 402), cropped and colour-lifted; the incoming arc was painted out (the video shows no route across Europe), only the fireball in Russia remains. Do not run thumbimages --force."
+  },
+  {
+    "id": "b",
+    "variant": "image",
+    "concept": "launch",
+    "palette": "fire-night",
+    "line1": "NO CALLING",
+    "line2": "THEM BACK",
+    "tag": "",
+    "align": "left",
+    "image": "thumbs/046-b.jpg",
+    "source_note": "Reuses 004-c (never uploaded): one ballistic missile leaving the ocean. Gemini 402, no new image."
+  },
+  {
+    "id": "c",
+    "variant": "map",
+    "concept": "map",
+    "palette": "map",
+    "line1": "HARBORS",
+    "line2": "HIT FIRST",
+    "tag": "",
+    "align": "right",
+    "region": {
+      "theme": "bright",
+      "t": 30,
+      "view": {
+        "center": [
+          76,
+          70
+        ],
+        "widthKm": 8900
+      },
+      "highlight": [
+        {
+          "iso": "643",
+          "color": "#F2B01E"
+        }
+      ],
+      "cities": [
+        {
+          "at": [
+            33.3,
+            69.2
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            33.4,
+            69.1
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            158.4,
+            52.9
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            40.6,
+            62.9
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            35.8,
+            54.0
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            45.6,
+            51.7
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            46.2,
+            51.5
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            128.4,
+            51.2
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            60.0,
+            57.9
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            40.5,
+            56.9
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            47.9,
+            56.6
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            89.8,
+            55.3
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            82.9,
+            55.0
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            104.3,
+            52.3
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            83.8,
+            53.4
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            59.6,
+            51.0
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        },
+        {
+          "at": [
+            59.6,
+            51.1
+          ],
+          "kind": "target",
+          "color": "#E01E1E",
+          "size": 20
+        }
+      ]
+    }
+  }
+]

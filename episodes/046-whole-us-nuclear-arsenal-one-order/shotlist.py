@@ -799,6 +799,40 @@ add("c6-never", "stamp", a, b, "REAL HISTORY", text="NEVER FOUGHT", line="A nucl
 add("end", "endslate", b, END, "", drift=True, title="Where the fallout goes",
     line="One ground burst in eastern Ukraine, and where the wind could carry its fallout.")
 
+# ------------------------------------------------------------------ Shorts only: vertical overrides (the long video ignores `short`)
+BY = {s["id"]: s for s in shots}
+
+
+def split_label(sid, at, to, text=None):
+    """vertical cut: a city keeps its marker and its name moves to a separate label below, so plates do not collide"""
+    s = BY[sid]
+    over = s.setdefault("short", {})
+    cities = over.get("cities", s["cities"])
+    old = next(c for c in cities if c["at"] == at)
+    lab = L(to, text or old["label"], None, old["color"])
+    if "t" in old:
+        lab["t"] = old["t"]
+    over["cities"] = [{k: v for k, v in c.items() if k != "label"} if c["at"] == at else c for c in cities]
+    over["labels"] = over.get("labels", s.get("labels", [])) + [lab]
+
+
+# s2: everything on screen from the first frame; Malmstrom's plate no longer hides Minot
+BY["c1-holds"]["short"] = {"cities": [{k: v for k, v in c.items() if k != "t"} for c in BY["c1-holds"]["cities"]],
+                           "labels": [{k: v for k, v in x.items() if k != "t"} for x in BY["c1-holds"]["labels"]]}
+split_label("c1-deployed", MALM, MALM)
+split_label("c1-estimate-map", MALM, MALM)
+BY["c1-deployed"]["short"]["labels"] = [dict(x, at=[-100.0, 43.0]) if x["text"] == "INDEPENDENT ESTIMATE" else x for x in BY["c1-deployed"]["short"]["labels"]
+                                      if x["text"] != "SOUTH DAKOTA"]
+BY["c1-estimate"]["short"] = {"label": "warheads in the first minutes"}
+# s1: both launch areas and their routes from the first frame
+BY["c4-subs"]["short"] = {"markers": [{k: v for k, v in m.items() if k != "t"} for m in BY["c4-subs"]["markers"][:2]] + BY["c4-subs"]["markers"][2:],
+                          "arcs": [dict(x, t0=0.0, t1=4.0 + 0.5 * i) for i, x in enumerate(BY["c4-subs"]["arcs"])]}
+# s3: names under their own markers, and the launch line clear of Yasny
+split_label("c6-empty", TAT, [45.6, 49.5])
+split_label("c6-empty", DOM, [59.6, 48.5])
+BY["c6-empty"]["short"]["labels"] = [dict(x, at=[45.6, 46.0]) if x["text"] == "MAY BE EMPTY HOLES" else x for x in BY["c6-empty"]["short"]["labels"]]
+BY["c6-doctrine"]["short"] = {"labels": [dict(x, at=[55.0, 45.0]) if x["text"] == "SILOS CAN LAUNCH IN MINUTES" else x for x in BY["c6-doctrine"]["labels"]]}
+
 # ------------------------------------------------------------------ audio, banner, episode
 booms = []
 for s in shots:

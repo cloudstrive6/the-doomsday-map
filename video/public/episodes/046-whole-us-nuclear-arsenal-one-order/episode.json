@@ -1961,7 +1961,92 @@
      "color": "#FFD23F",
      "t": 1.96
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -122.71,
+       47.72
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -81.53,
+       30.78
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -101.36,
+       48.42
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -104.87,
+       41.13
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -93.55,
+       38.73
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     },
+     {
+      "at": [
+       -93.66,
+       32.5
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 8
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -98,
+       44.0
+      ],
+      "text": "US MILITARY STOCKPILE",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       -98,
+       36.0
+      ],
+      "text": "ABOUT 3,700 WARHEADS",
+      "color": "#FFD23F"
+     }
+    ]
+   }
   },
   {
    "id": "c1-deployed",
@@ -2076,7 +2161,84 @@
      "color": "#FFD23F",
      "t": 2.31
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 10
+     },
+     {
+      "at": [
+       -101.36,
+       48.42
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 10,
+      "label": "MINOT"
+     },
+     {
+      "at": [
+       -104.87,
+       41.13
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 10,
+      "label": "F.E. WARREN"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -114.6,
+       44.2
+      ],
+      "text": "IDAHO",
+      "color": "#8FA0B5"
+     },
+     {
+      "at": [
+       -99.8,
+       41.5
+      ],
+      "text": "NEBRASKA",
+      "color": "#8FA0B5"
+     },
+     {
+      "at": [
+       -100.0,
+       43.0
+      ],
+      "text": "INDEPENDENT ESTIMATE",
+      "color": "#FFFFFF",
+      "t": 0.2
+     },
+     {
+      "at": [
+       -100,
+       38.5
+      ],
+      "text": "ABOUT 1,770 DEPLOYED",
+      "color": "#FFD23F",
+      "t": 2.31
+     },
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "text": "MALMSTROM",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c1-bars",
@@ -2487,7 +2649,10 @@
    "label": "warheads could leave in the first minutes",
    "color": "#FFD23F",
    "sub": "Our estimate, not an official figure",
-   "source": "Our calculation from Bulletin Nuclear Notebook 2026"
+   "source": "Our calculation from Bulletin Nuclear Notebook 2026",
+   "short": {
+    "label": "warheads in the first minutes"
+   }
   },
   {
    "id": "c1-estimate-map",
@@ -2578,7 +2743,68 @@
      "text": "OUR ESTIMATE",
      "color": "#FFFFFF"
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 9
+     },
+     {
+      "at": [
+       -101.36,
+       48.42
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 9,
+      "label": "MINOT"
+     },
+     {
+      "at": [
+       -104.87,
+       41.13
+      ],
+      "kind": "base",
+      "color": "#6EA8FF",
+      "size": 9,
+      "label": "F.E. WARREN"
+     },
+     {
+      "at": [
+       -122.71,
+       47.72
+      ],
+      "kind": "sub",
+      "color": "#A9C8FF",
+      "size": 9,
+      "label": "BANGOR"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -100,
+       40.5
+      ],
+      "text": "OUR ESTIMATE",
+      "color": "#FFFFFF"
+     },
+     {
+      "at": [
+       -111.19,
+       47.5
+      ],
+      "text": "MALMSTROM",
+      "color": "#6EA8FF"
+     }
+    ]
+   }
   },
   {
    "id": "c1-treaty",
@@ -6041,6 +6267,88 @@
    "sun": {
     "lat": 8.97,
     "lon": 157.62
+   },
+   "short": {
+    "markers": [
+     {
+      "at": [
+       0.0,
+       68.0
+      ],
+      "kind": "sub",
+      "color": "#A9C8FF",
+      "size": 10,
+      "label": "NORWEGIAN SEA"
+     },
+     {
+      "at": [
+       175.0,
+       45.0
+      ],
+      "kind": "sub",
+      "color": "#A9C8FF",
+      "size": 10,
+      "label": "NORTH PACIFIC"
+     },
+     {
+      "at": [
+       160,
+       38
+      ],
+      "kind": "ring",
+      "color": "#FFD23F",
+      "size": 2,
+      "label": "PATROL AREAS INVENTED",
+      "t": 9.1
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       0.0,
+       68.0
+      ],
+      "to": [
+       33.31,
+       69.25
+      ],
+      "t0": 0.0,
+      "t1": 4.0,
+      "color": "#A9C8FF",
+      "loft": 0.1,
+      "width": 3
+     },
+     {
+      "from": [
+       0.0,
+       68.0
+      ],
+      "to": [
+       45.6,
+       51.67
+      ],
+      "t0": 0.0,
+      "t1": 4.5,
+      "color": "#A9C8FF",
+      "loft": 0.12,
+      "width": 3
+     },
+     {
+      "from": [
+       175.0,
+       45.0
+      ],
+      "to": [
+       158.4,
+       52.93
+      ],
+      "t0": 0.0,
+      "t1": 5.0,
+      "color": "#A9C8FF",
+      "loft": 0.1,
+      "width": 3
+     }
+    ]
    }
   },
   {
@@ -10408,7 +10716,84 @@
      "color": "#FFD23F",
      "t": 2.33
     }
-   ]
+   ],
+   "short": {
+    "cities": [
+     {
+      "at": [
+       45.6,
+       51.67
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 9
+     },
+     {
+      "at": [
+       35.78,
+       54.03
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 8,
+      "label": "KOZELSK FIELD"
+     },
+     {
+      "at": [
+       59.63,
+       51.11
+      ],
+      "kind": "target",
+      "color": "#FF3B3B",
+      "size": 8
+     },
+     {
+      "at": [
+       40.55,
+       56.85
+      ],
+      "kind": "dot",
+      "color": "#FF7A1A",
+      "size": 7
+     },
+     {
+      "at": [
+       47.9,
+       56.63
+      ],
+      "kind": "dot",
+      "color": "#FF7A1A",
+      "size": 7
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       45.6,
+       46.0
+      ],
+      "text": "MAY BE EMPTY HOLES",
+      "color": "#FFD23F",
+      "t": 2.33
+     },
+     {
+      "at": [
+       45.6,
+       49.5
+      ],
+      "text": "TATISHCHEVO FIELD",
+      "color": "#FF3B3B"
+     },
+     {
+      "at": [
+       59.6,
+       48.5
+      ],
+      "text": "YASNY FIELD",
+      "color": "#FF3B3B"
+     }
+    ]
+   }
   },
   {
    "id": "c6-doctrine",
@@ -10526,7 +10911,38 @@
      "color": "#FFD23F",
      "t": 8.27
     }
-   ]
+   ],
+   "short": {
+    "labels": [
+     {
+      "at": [
+       55,
+       61.0
+      ],
+      "text": "LAUNCH ON WARNING ALLOWED",
+      "color": "#F2B01E",
+      "t": 0.75
+     },
+     {
+      "at": [
+       55,
+       57.5
+      ],
+      "text": "IF MISSILES ARE DETECTED",
+      "color": "#FFFFFF",
+      "t": 3.61
+     },
+     {
+      "at": [
+       55.0,
+       45.0
+      ],
+      "text": "SILOS CAN LAUNCH IN MINUTES",
+      "color": "#FFD23F",
+      "t": 8.27
+     }
+    ]
+   }
   },
   {
    "id": "c6-wheels",

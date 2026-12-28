@@ -1,0 +1,586 @@
+{
+ "subtitles": [
+  {
+   "start": 0.254,
+   "end": 2.573,
+   "text": "About 15 minutes after the order,"
+  },
+  {
+   "start": 2.573,
+   "end": 4.143,
+   "text": "the submarines fire."
+  },
+  {
+   "start": 4.38,
+   "end": 5.853,
+   "text": "We place them in the Norwegian"
+  },
+  {
+   "start": 5.853,
+   "end": 7.983,
+   "text": "Sea and the North Pacific,"
+  },
+  {
+   "start": 8.23,
+   "end": 10.003,
+   "text": "in patrol areas we invented."
+  },
+  {
+   "start": 10.814,
+   "end": 11.293,
+   "text": "From there,"
+  },
+  {
+   "start": 11.293,
+   "end": 13.143,
+   "text": "the trip is far shorter."
+  },
+  {
+   "start": 14.036,
+   "end": 15.493,
+   "text": "At about 22 minutes,"
+  },
+  {
+   "start": 15.493,
+   "end": 17.743,
+   "text": "their first warheads arrive."
+  },
+  {
+   "start": 18.41,
+   "end": 19.453,
+   "text": "They burst in the air"
+  },
+  {
+   "start": 19.453,
+   "end": 20.973,
+   "text": "over the submarine and naval"
+  },
+  {
+   "start": 20.973,
+   "end": 24.106,
+   "text": "bases at Gadzhiyevo and Severomorsk,"
+  },
+  {
+   "start": 24.106,
+   "end": 27.203,
+   "text": "on the Arctic coast. Moments later,"
+  },
+  {
+   "start": 27.39,
+   "end": 30.623,
+   "text": "Vilyuchinsk, on the Pacific, is hit."
+  }
+ ],
+ "slug": "046-whole-us-nuclear-arsenal-one-order-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 30.883,
+ "shots": [
+  {
+   "id": "c4-subs",
+   "type": "globe",
+   "start": 0.0,
+   "end": 10.664,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 62,
+     "lon": -20,
+     "scale": 620
+    },
+    {
+     "t": 6.72,
+     "lat": 62,
+     "lon": -150,
+     "scale": 560
+    },
+    {
+     "t": 10.66,
+     "lat": 66,
+     "lon": 120,
+     "scale": 560
+    }
+   ],
+   "clock": "T+15:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": 0.0,
+     "t1": 4.0,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      45.6,
+      51.67
+     ],
+     "t0": 0.0,
+     "t1": 4.5,
+     "color": "#A9C8FF",
+     "loft": 0.12,
+     "width": 3
+    },
+    {
+     "from": [
+      175.0,
+      45.0
+     ],
+     "to": [
+      158.4,
+      52.93
+     ],
+     "t0": 0.0,
+     "t1": 5.0,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "NORWEGIAN SEA"
+    },
+    {
+     "at": [
+      175.0,
+      45.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "NORTH PACIFIC"
+    },
+    {
+     "at": [
+      160,
+      38
+     ],
+     "kind": "ring",
+     "color": "#FFD23F",
+     "size": 2,
+     "label": "PATROL AREAS INVENTED",
+     "t": 9.1
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-shorter",
+   "type": "region",
+   "start": 10.664,
+   "end": 13.593,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     18.0,
+     70.0
+    ],
+    "widthKm": 3000
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      18.0,
+      70.0
+     ],
+     "widthKm": 3000
+    },
+    {
+     "t": 2.93,
+     "center": [
+      20.0,
+      70.0
+     ],
+     "widthKm": 2500
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+16:00",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 4,
+   "lines": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "color": "#A9C8FF",
+     "width": 4,
+     "dashed": false,
+     "t0": 0.0,
+     "t1": 3.0
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 10,
+     "label": "PATROL AREA (SIM)"
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FFD23F",
+     "size": 8,
+     "label": "FAR SHORTER TRIP",
+     "t": 0.74
+    }
+   ]
+  },
+  {
+   "id": "c4-22",
+   "type": "globe",
+   "start": 13.593,
+   "end": 18.26,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0,
+     "lat": 72,
+     "lon": -10,
+     "scale": 700
+    },
+    {
+     "t": 4.67,
+     "lat": 72,
+     "lon": 25,
+     "scale": 1100
+    }
+   ],
+   "clock": "T+21:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 3,
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.31,
+      69.25
+     ],
+     "t0": -6.0,
+     "t1": 4.0,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    },
+    {
+     "from": [
+      0.0,
+      68.0
+     ],
+     "to": [
+      33.42,
+      69.07
+     ],
+     "t0": -5.6,
+     "t1": 4.2,
+     "color": "#A9C8FF",
+     "loft": 0.1,
+     "width": 3
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      0.0,
+      68.0
+     ],
+     "kind": "sub",
+     "color": "#FFD23F",
+     "size": 9,
+     "label": "ABOUT MINUTE 22",
+     "t": 0.4
+    },
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#FF3B3B",
+     "size": 8,
+     "label": "FIRST WARHEADS",
+     "t": 2.23
+    }
+   ],
+   "sun": {
+    "lat": 8.97,
+    "lon": 157.62
+   }
+  },
+  {
+   "id": "c4-kola",
+   "type": "region",
+   "start": 18.26,
+   "end": 25.85,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     33.4,
+     69.2
+    ],
+    "widthKm": 700
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      33.4,
+      69.2
+     ],
+     "widthKm": 700
+    },
+    {
+     "t": 3.42,
+     "center": [
+      33.4,
+      69.2
+     ],
+     "widthKm": 480
+    },
+    {
+     "t": 7.59,
+     "center": [
+      33.4,
+      69.0
+     ],
+     "widthKm": 620
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    },
+    {
+     "iso": "578",
+     "color": "#C8D2DC"
+    }
+   ],
+   "clock": "T+22:30",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     33.31,
+     69.25
+    ],
+    "t": 0.1,
+    "km": 12,
+    "fade": 6
+   },
+   "cities": [
+    {
+     "at": [
+      33.31,
+      69.25
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "GADZHIYEVO",
+     "t": 3.42
+    },
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "SEVEROMORSK",
+     "t": 4.5
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      33.42,
+      69.07
+     ],
+     "km": 25,
+     "color": "#FF3B3B",
+     "t": 4.5,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      33.4,
+      69.75
+     ],
+     "text": "AIR BURSTS",
+     "color": "#FFD23F",
+     "t": 0.74
+    },
+    {
+     "at": [
+      33.4,
+      68.45
+     ],
+     "text": "ARCTIC COAST",
+     "color": "#FFFFFF",
+     "t": 5.96
+    }
+   ]
+  },
+  {
+   "id": "c4-vil",
+   "type": "region",
+   "start": 25.85,
+   "end": 30.883,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     158.4,
+     53.5
+    ],
+    "widthKm": 1800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      158.4,
+      53.5
+     ],
+     "widthKm": 1800
+    },
+    {
+     "t": 5.25,
+     "center": [
+      158.4,
+      53.2
+     ],
+     "widthKm": 900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E"
+    }
+   ],
+   "clock": "T+22:50",
+   "clockLabel": "SINCE THE ORDER (SIM)",
+   "clockRate": 1,
+   "burst": {
+    "at": [
+     158.4,
+     52.93
+    ],
+    "t": 1.39,
+    "km": 14,
+    "fade": 5
+   },
+   "cities": [
+    {
+     "at": [
+      158.4,
+      52.93
+     ],
+     "kind": "target",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "VILYUCHINSK",
+     "t": 1.39
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      158.4,
+      54.4
+     ],
+     "text": "PACIFIC COAST",
+     "color": "#FFFFFF",
+     "t": 2.91
+    },
+    {
+     "at": [
+      158.4,
+      52.1
+     ],
+     "text": "SUBMARINE BASE",
+     "color": "#FFD23F",
+     "t": 0.2
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "US SUBMARINE NUKES",
+  "7 MINUTES TO RUSSIA"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}

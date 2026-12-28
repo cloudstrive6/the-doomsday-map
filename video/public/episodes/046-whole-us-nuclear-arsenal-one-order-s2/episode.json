@@ -1,0 +1,871 @@
+{
+ "subtitles": [
+  {
+   "start": 0.381,
+   "end": 2.108,
+   "text": "The American military holds about"
+  },
+  {
+   "start": 2.108,
+   "end": 4.598,
+   "text": "3,700 warheads."
+  },
+  {
+   "start": 4.941,
+   "end": 7.248,
+   "text": "Independent experts estimate that about"
+  },
+  {
+   "start": 7.248,
+   "end": 9.268,
+   "text": "1770"
+  },
+  {
+   "start": 9.268,
+   "end": 10.278,
+   "text": "are deployed."
+  },
+  {
+   "start": 10.83,
+   "end": 11.488,
+   "text": "The rest of that"
+  },
+  {
+   "start": 11.488,
+   "end": 13.418,
+   "text": "stockpile sits in storage."
+  },
+  {
+   "start": 14.726,
+   "end": 16.048,
+   "text": "Deployed does not mean"
+  },
+  {
+   "start": 16.048,
+   "end": 17.598,
+   "text": "ready to leave now."
+  },
+  {
+   "start": 18.033,
+   "end": 19.488,
+   "text": "There are 400"
+  },
+  {
+   "start": 19.488,
+   "end": 22.058,
+   "text": "Minuteman missiles in silos,"
+  },
+  {
+   "start": 22.297,
+   "end": 23.938,
+   "text": "one warhead each."
+  },
+  {
+   "start": 24.801,
+   "end": 27.438,
+   "text": "Submarines carry the largest share,"
+  },
+  {
+   "start": 27.885,
+   "end": 29.128,
+   "text": "but some boats are"
+  },
+  {
+   "start": 29.128,
+   "end": 30.598,
+   "text": "always in port."
+  },
+  {
+   "start": 31.055,
+   "end": 32.228,
+   "text": "Bomber weapons sit in"
+  },
+  {
+   "start": 32.228,
+   "end": 33.738,
+   "text": "storage at their bases,"
+  },
+  {
+   "start": 34.098,
+   "end": 35.318,
+   "text": "not on the aircraft."
+  },
+  {
+   "start": 35.64,
+   "end": 37.288,
+   "text": "Our estimate of what could leave"
+  },
+  {
+   "start": 37.288,
+   "end": 39.388,
+   "text": "in the first minutes is somewhere"
+  },
+  {
+   "start": 39.388,
+   "end": 40.708,
+   "text": "between 600 and"
+  },
+  {
+   "start": 40.708,
+   "end": 42.858,
+   "text": "850 warheads."
+  }
+ ],
+ "slug": "046-whole-us-nuclear-arsenal-one-order-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 43.238,
+ "shots": [
+  {
+   "id": "c1-holds",
+   "type": "region",
+   "start": 0.0,
+   "end": 4.791,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -98.0,
+     40.0
+    ],
+    "widthKm": 6600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -98.0,
+      40.0
+     ],
+     "widthKm": 6600
+    },
+    {
+     "t": 4.79,
+     "center": [
+      -98.0,
+      40.0
+     ],
+     "widthKm": 5600
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98,
+      44.0
+     ],
+     "text": "US MILITARY STOCKPILE",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -98,
+      36.0
+     ],
+     "text": "ABOUT 3,700 WARHEADS",
+     "color": "#FFD23F"
+    }
+   ]
+  },
+  {
+   "id": "c1-deployed",
+   "type": "region",
+   "start": 4.791,
+   "end": 10.68,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -101.0,
+     42.0
+    ],
+    "widthKm": 3600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101.0,
+      42.0
+     ],
+     "widthKm": 3600
+    },
+    {
+     "t": 5.89,
+     "center": [
+      -103.0,
+      44.0
+     ],
+     "widthKm": 2900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "F.E. WARREN"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -114.6,
+      44.2
+     ],
+     "text": "IDAHO",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100.0,
+      43.0
+     ],
+     "text": "INDEPENDENT ESTIMATE",
+     "color": "#FFFFFF",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -100,
+      38.5
+     ],
+     "text": "ABOUT 1,770 DEPLOYED",
+     "color": "#FFD23F",
+     "t": 2.31
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "text": "MALMSTROM",
+     "color": "#6EA8FF"
+    }
+   ]
+  },
+  {
+   "id": "c1-bars",
+   "type": "bars",
+   "start": 10.68,
+   "end": 14.096,
+   "tag": "REAL DATA",
+   "title": "US stockpile",
+   "sub": "About, early 2026",
+   "source": "Bulletin Nuclear Notebook 2026; SIPRI Yearbook 2026",
+   "bars": [
+    {
+     "label": "Deployed",
+     "value": 1770,
+     "display": "ABOUT 1,770",
+     "color": "#6EA8FF"
+    },
+    {
+     "label": "In storage",
+     "value": 1930,
+     "display": "THE REST",
+     "color": "#8FA0B5"
+    }
+   ]
+  },
+  {
+   "id": "c1-silos",
+   "type": "region",
+   "start": 14.096,
+   "end": 24.651,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -106.0,
+     44.6
+    ],
+    "widthKm": 4200
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -106.0,
+      44.6
+     ],
+     "widthKm": 4200
+    },
+    {
+     "t": 5.28,
+     "center": [
+      -106.0,
+      44.6
+     ],
+     "widthKm": 3000
+    },
+    {
+     "t": 10.56,
+     "center": [
+      -105.5,
+      44.6
+     ],
+     "widthKm": 2700
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -111.19,
+      47.5
+     ],
+     "to": [
+      -111.19,
+      55.60811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 6.84,
+     "t1": 9.34
+    },
+    {
+     "from": [
+      -101.36,
+      48.42
+     ],
+     "to": [
+      -101.36,
+      56.52811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.24,
+     "t1": 9.74
+    },
+    {
+     "from": [
+      -104.87,
+      41.13
+     ],
+     "to": [
+      -104.87,
+      49.23811
+     ],
+     "color": "#6EA8FF",
+     "width": 3,
+     "dashed": true,
+     "t0": 7.64,
+     "t1": 10.14
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; CRS RL33640",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MALMSTROM",
+     "t": 2.48
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 4.36
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "F.E. WARREN",
+     "t": 4.68
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -107.5,
+      43.3
+     ],
+     "text": "WYOMING",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -100.3,
+      46.7
+     ],
+     "text": "NORTH DAKOTA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      49.7
+     ],
+     "text": "DEPLOYED IS NOT READY",
+     "color": "#FFFFFF",
+     "t": 1.8
+    },
+    {
+     "at": [
+      -106,
+      44.5
+     ],
+     "text": "400 MINUTEMAN III",
+     "color": "#FFD23F",
+     "t": 5.24
+    },
+    {
+     "at": [
+      -109,
+      40.4
+     ],
+     "text": "ONE WARHEAD EACH",
+     "color": "#FFFFFF",
+     "t": 8.05
+    }
+   ]
+  },
+  {
+   "id": "c1-subs",
+   "type": "region",
+   "start": 24.651,
+   "end": 31.049,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -101.0,
+     41.0
+    ],
+    "widthKm": 5800
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5800
+    },
+    {
+     "t": 6.4,
+     "center": [
+      -101.0,
+      41.0
+     ],
+     "widthKm": 5200
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; DoD Nuclear Matters Handbook",
+   "cities": [
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "BANGOR: 8 BOATS",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -81.53,
+      30.78
+     ],
+     "kind": "sub",
+     "color": "#6EA8FF",
+     "size": 11,
+     "label": "KINGS BAY: 6 BOATS",
+     "t": 0.75
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -101,
+      44.0
+     ],
+     "text": "SUBMARINES: LARGEST SHARE",
+     "color": "#FFD23F",
+     "t": 1.33
+    },
+    {
+     "at": [
+      -101,
+      35.0
+     ],
+     "text": "SOME ARE ALWAYS IN PORT",
+     "color": "#FFFFFF",
+     "t": 3.25
+    }
+   ]
+  },
+  {
+   "id": "c1-bombers",
+   "type": "region",
+   "start": 31.049,
+   "end": 35.49,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -97.0,
+     40.5
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 4.44,
+     "center": [
+      -97.0,
+      40.5
+     ],
+     "widthKm": 4300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Bulletin Nuclear Notebook 2026; CRS RL33640",
+   "cities": [
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "MINOT",
+     "t": 0.3
+    },
+    {
+     "at": [
+      -93.55,
+      38.73
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "WHITEMAN",
+     "t": 1.03
+    },
+    {
+     "at": [
+      -93.66,
+      32.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 10,
+     "label": "BARKSDALE",
+     "t": 1.75
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -98.4,
+      38.5
+     ],
+     "text": "KANSAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.3,
+      31.5
+     ],
+     "text": "TEXAS",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -99.8,
+      41.5
+     ],
+     "text": "NEBRASKA",
+     "color": "#8FA0B5"
+    },
+    {
+     "at": [
+      -106,
+      36.0
+     ],
+     "text": "WEAPONS IN STORAGE",
+     "color": "#FFD23F",
+     "t": 0.59
+    },
+    {
+     "at": [
+      -106,
+      34.2
+     ],
+     "text": "NOT ON THE AIRCRAFT",
+     "color": "#FFFFFF",
+     "t": 2.9
+    }
+   ]
+  },
+  {
+   "id": "c1-estimate",
+   "type": "number",
+   "start": 35.49,
+   "end": 40.49,
+   "tag": "REAL DATA",
+   "value": "600 to 850",
+   "label": "warheads in the first minutes",
+   "color": "#FFD23F",
+   "sub": "Our estimate, not an official figure",
+   "source": "Our calculation from Bulletin Nuclear Notebook 2026"
+  },
+  {
+   "id": "c1-estimate-map",
+   "type": "region",
+   "start": 40.49,
+   "end": 43.238,
+   "tag": "REAL DATA",
+   "view": {
+    "center": [
+     -100.0,
+     45.0
+    ],
+    "widthKm": 4600
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -100.0,
+      45.0
+     ],
+     "widthKm": 4600
+    },
+    {
+     "t": 2.92,
+     "center": [
+      -106.0,
+      46.0
+     ],
+     "widthKm": 3400
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF"
+    }
+   ],
+   "source": "Our calculation from Bulletin Nuclear Notebook 2026",
+   "cities": [
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9
+    },
+    {
+     "at": [
+      -101.36,
+      48.42
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "MINOT"
+    },
+    {
+     "at": [
+      -104.87,
+      41.13
+     ],
+     "kind": "base",
+     "color": "#6EA8FF",
+     "size": 9,
+     "label": "F.E. WARREN"
+    },
+    {
+     "at": [
+      -122.71,
+      47.72
+     ],
+     "kind": "sub",
+     "color": "#A9C8FF",
+     "size": 9,
+     "label": "BANGOR"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -100,
+      40.5
+     ],
+     "text": "OUR ESTIMATE",
+     "color": "#FFFFFF"
+    },
+    {
+     "at": [
+      -111.19,
+      47.5
+     ],
+     "text": "MALMSTROM",
+     "color": "#6EA8FF"
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "3,700 US NUKES",
+  "HOW MANY CAN FIRE?"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Narration: AI-generated."
+}

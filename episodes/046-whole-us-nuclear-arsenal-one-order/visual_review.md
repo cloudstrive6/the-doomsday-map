@@ -1,4 +1,4 @@
-PASS
+FAIL
 
 Visual screen round 1, episode 046. Frames are in build/stills/ (name = fNNNNN at 60 fps; shot id and time given). 123 stills, one near the end of every non-chapter shot plus the cold open. build/validate.txt reads "ok" (no retention: or pace: lines). No thumbnails or Shorts exist yet, so none were judged.
 
@@ -64,3 +64,28 @@ Non-blocking polish
 3. c1-treaty f07771: "NEW START" uses a reticle-style marker on the US east coast; a plain label would avoid reading as a target.
 4. open-doors f00816 (13.6 s) and c4-silos f19585: the map is bare for the first second or so before the base markers arrive.
 5. open-flash: the banner fades at 8.7 s while "it has not happened" runs to about 9.5 s (the 3.5 s limit does not allow both words; "simulation" is covered).
+
+---
+
+## Shorts and thumbnail screen, 2026-12-28: FAIL
+
+This sets the first line of the file. The long-video round 2 PASS above still stands. Frames are 9:16 stills named s<short>/f<frame at 60 fps>. Audio and a full render were not checked. Windows pass the structure checks: s1 30.9 s, s2 43.2 s, s3 40.8 s; each starts on a paragraph (p23, p07, p37) and ends on a paragraph end; no chapter card inside; title band and subtitles clear of YouTube's bottom overlay. The fixes below use per-shot `short` overrides in shotlist.py (so the long video does not change) or shorts.json.
+
+### Blocking
+
+1. s2/f02189, f02405 (c1-estimate): the label is cut at both edges, reading "VARHEADS COULD LEAVE IN THE FIRST MINUTES" / "...MINUTE". Fix: c1-estimate `short={"label": "warheads in the first minutes"}`, then re-check the width.
+2. s1 title band "US SUBMARINE NUKES / 22 MINUTES TO RUSSIA": reads as a 22 minute flight. The submarines fire about 15 minutes after the order and arrive at about 22, so the flight is about 7 minutes (p23, p24). Fix: shorts.json s1 title line 2 "7 MINUTES TO RUSSIA" (yt_title can stay).
+3. s3/f00060, f00247 (c6-empty): the "TATISHCHEVO FIELD" plate covers the Yasny marker, and "YASNY FIELD" sits about 300 px west of it with no marker. Fix: `short` override removing the city labels for Tatishchevo and Yasny and adding separate `labels` below each marker (about [45.6, 49.5] and [59.6, 48.5]); move "MAY BE EMPTY HOLES" to about [45.6, 46].
+4. s3/f00849 (c6-doctrine): "SILOS CAN LAUNCH IN MINUTES" is printed over "YASNY FIELD". Fix: `short` labels with that line at about [55, 45].
+5. s2/f00347, f02485, f02534, f02581 (c1-deployed, c1-estimate-map): the "MALMSTROM" plate hides the Minot square, so "MINOT" floats north of the US border, in Canada, with no marker. Fix: in the `short` override, drop Malmstrom's city label and add it as a separate label below its marker (about [-112, 45.5]); check that the Minot square shows.
+6. Thumbnail A (build/thumb_a.png): the strike arc enters from the Atlantic and crosses western Europe into the fireball. On a picture with real coastlines this reads as the route, and the video shows no such route (silo missiles go over the Arctic; submarines fire from the Norwegian Sea and North Pacific). It implies US warheads overfly NATO Europe, so it is a factual misrepresentation on the only auto-uploaded variant. Fix without the image model: paint the streak out of video/public/thumbs/046-a.jpg left of the fireball (the fireball and text carry the frame), update `source_note`, run `package` and `thumbcheck` again. thumb_review.md counted the arc as illustration; this screen disagrees.
+
+### Also fix in this pass
+
+7. s1/f00000, f00060 (c4-subs): a globe with no marker, label or arc for the first 3 s; the route Short shows no route. Fix: `short` override with the two submarine markers at t 0 and the arcs starting at t0 0.
+8. s2/f00000, f00060 (c1-holds): a dim US outline with no marker or number. Fix: `short` override with "ABOUT 3,700 WARHEADS" at t 0 and the base squares from the start.
+9. s3 end: the window ends on "we do not simulate". Ending at about 607.4 (after "Russia's ability to fire back") lands on the line that answers the title, at about 35 s.
+
+### Passed
+
+s3 opens on named silo fields and its title band names Russia, so "The silo fields" is understandable with the band. s1 and s2 title bands are otherwise clear to a stranger. Corner tags and clock are present and unobstructed. All three thumbnails read at phone size with four words or fewer in the headline. B and C have no number in the headline (not auto-uploaded, not blocking). B's and C's claims are kept by the video.
