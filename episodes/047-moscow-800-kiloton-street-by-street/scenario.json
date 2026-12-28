@@ -1,0 +1,11 @@
+{
+  "slug": "047-moscow-800-kiloton-street-by-street",
+  "title": "One 800-kiloton nuclear warhead over Moscow, street by street",
+  "t0_utc": "2027-09-14T05:45:00Z",
+  "strikes": [
+    {"id": "sub-moscow", "launch_name": "Arabian Sea, submarine (location simulated)", "launch_lat": 18.0, "launch_lon": 64.0,
+     "target_name": "The Kremlin, central Moscow", "target_lat": 55.752, "target_lon": 37.6175, "weapon": "Unattributed submarine-launched ballistic missile, one warhead", "weapon_class": "slbm",
+     "yield_kt": 800, "burst": "air", "warheads": 1, "launch_offset_min": 0,
+     "notes": "Hero strike and the only strike. 800 kt is an illustrative simulation choice, the same as episode 004; real Russian warheads of about this size exist (research A25) but no US weapon is listed at 800 kt (A26), and the attacker is deliberately unattributed. The launch point is an arbitrary open-ocean position chosen so as not to point at any one country. Air burst: little local fallout. The warhead arriving is a choice of the simulation, not a claim about the A-135 ring (A11, A12). Ground zero at the Kremlin (A5). A weekday morning with no real-event date."}
+  ]
+}
