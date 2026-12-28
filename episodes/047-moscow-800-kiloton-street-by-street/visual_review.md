@@ -1,5 +1,18 @@
 PASS
 
+## Shorts re-check (2026-12-28): PASS
+
+Checked only the director's two fixes and the s2 map edge: 15 stills from s1, 14 from s2 and 5 from the long video (421 to 431 s). The Shorts FAIL further down is superseded.
+
+1. s2 c5-third (f02340 to f02676) and long video 429.5 s (f25770): fixed. The marker tick of "THIRD RING ROAD" is just inside the west side of the Third Ring, and "GARDEN RING" is on the inner ring.
+2. s1 camera: fixed. All five sites are below the title band and the corner tag in all 15 stills. "TODAY: NOT PUBLIC" and "EVEN FULLY LOADED" are clear of the subtitle.
+3. s2 straight map edge (director observation): NOT blocking. In f02520 the building detail stops at about y 1600 of 1920, inside the area YouTube's bottom overlay covers. Roads and rivers carry on to the frame edge, so the frame is not empty and no label is affected.
+
+Non-blocking notes
+
+- s2, f00360 and f00540 (about 6 to 9 s): the same detail limit is more visible here than at the bottom. When the camera is wide, the building layer is a lighter rectangle in the middle of the frame (about y 640 to 1280), with hard edges on all four sides. It does not read as a damage ring, but it looks like a pasted patch. If it is changed, widen the building detail in the city map or fade its edge.
+- s2, f02520: the "THIRD RING ROAD" plate runs right across the west side of the Garden Ring. It is readable and the tick identifies the right road.
+
 ## Round 2 (2026-12-28): PASS
 
 The first line of this file is the current verdict. 156 stills across the long video (every shot), a few re-checks, and 21 frames at 1080x1920 for the three Shorts. shorts.json is not written yet, so I built temporary test windows from the hooks.json passages (66.65 to 103.13 s, 386.33 to 431.23 s, 564.04 to 595.80 s). Thumbnails do not exist yet and were not judged. build/validate.txt is ok: 0 retention lines, 0 pace lines. `studio hooks` is ON with no WARN.
@@ -90,3 +103,29 @@ Fix in the same pass
 14. Near-still risk: every map and globe camera moves, and no map shot goes much over 6 s without a new item, so I see low risk there. The exception is f33773 c6-day, a static "1 DAY +" card held 7.7 s. Fix: cut it at about 4 s and return to c6-advice or go early to a city view for the "unless" sentence. c3-split and c3-sizes (5.7 s each) are acceptable.
 
 15. Who is against whom: Russia is highlighted and the launch point is labelled arbitrary with no attacker, which matches the script. No change.
+
+## Shorts (2026-12-28): FAIL
+
+Checked against shorts.json: 41 stills at 1080x1920 from the three staged Shorts, plus 3 extra on the s1 number card. Hook plan is ON and `studio hooks` is OK.
+
+What passes
+- Lengths are 40.2 s (s1), 44.7 s (s2) and 31.6 s (s3). They start on p07, p31 and p43, and end 0.35 to 0.37 s after the reward. None crosses a chapter card. Ids, kinds and titles match hooks.json.
+- First frames are full and match the plan: s1 five sites ringing the city, s2 flash and fireball over the Kremlin, s3 metro lines under the damaged centre with rings.
+- Title bands are readable and in the safe area. Corner tags and clocks are present and clear. No label is clipped at a frame edge. The end pill covers no text.
+- thumb_a.png and the title "What If an 800 kt Nuke Hit Moscow?": 17 km matches the glass-breakage figure in the narration and the description, and the title is framed as a hypothetical. The video keeps the promise.
+
+Blocking
+
+1. s2, shot c5-third, f02520 and f02682 (42 to 44.7 s), "THIRD RING ROAD" is in the wrong place. The label sits inside the Garden Ring, about 1.5 km from ground zero and above the "GARDEN RING" label. A phone viewer reads the Third Ring as the inner ring, on the line that pays off the Short ("about as far as the Third Ring Road"). Its anchor (37.60154, 55.70335) is 5.4 km south, under the subtitle area in 9:16, so the label is pushed up.
+Fix: in shotlist.py give c5-third a `short` override for `labels` (it replaces the whole list, so repeat "MOST BUILDINGS FALL" and "GARDEN RING" unchanged) and anchor "THIRD RING ROAD" at [37.534, 55.7433], the west side of that ring in geo.json, keeping t 3.55. Re-run shotlist and check f02520.
+
+Fix in the same pass (not blocking)
+
+2. s1, f01188 and f01800: the northern interceptor site drifts behind the title band, so the frame shows four clear sites while the Short says five. Fix: a `short` override on those c1 cameras that centres a few km further north.
+
+Notes
+
+- s1 holds one map view for most of its 40 s, with only label changes and two number cards. A push toward a site at s1-rehook would help.
+- s2, f02100 to f02682: "MOST BUILDINGS FALL" repeats the ring label "BUILDINGS FALL · 6.3 KM". The `short` override in item 1 could drop it.
+- thumb_a: the "GLASS SHATTERS" tag is very small at 168x94, so "17 KM FROM KREMLIN" beside a large orange disc can read as destruction to 17 km. A larger tag would help.
+- Seen while checking item 1, long video unchanged in verdict: at 429.5 s the "THIRD RING ROAD" label is also pushed about 1 km north of its road (outside the Garden Ring, so it does not mislead as badly). The same west anchor would fix it.

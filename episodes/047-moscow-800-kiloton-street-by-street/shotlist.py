@@ -56,6 +56,7 @@ NDMC = [37.5865, 55.7260]
 KOMSOMOL = [37.6550, 55.7757]
 SKLIF = [37.6355, 55.7735]
 BOTKIN = [37.5555, 55.7815]
+THIRD_W = [37.534, 55.7433]                                     # west side of the Third Ring Road (geo.json)
 ANDOYA = [16.13, 69.3]
 MOSCOW = [37.62, 55.75]
 RUSSIA, USA, NORWAY = "643", "840", "578"
@@ -596,8 +597,10 @@ a, b = b, S("p35")
 C("c5-5psi", a, b, [(a, GZ, 10.0), (W("p34", "six") + 1.0, GZ, 26.0), (W("p34", "that"), GZ, 24.0), (b, GZ, 19.0)], **CK("T+00:05", "AFTER THE BURST"),
   rings=[ring("fb", a - 30), ring("p20", a - 30), ring("p5", W("p34", "six") - 0.3)], flash=-30, outlines=roads("garden", "third"),
   labels=[L(off(GZ, -6, 4), "MOST BUILDINGS FALL", W("p34", "most"), RED), L(off(GZ, -0.3, -2.6), "GARDEN RING", W("p34", "garden"), ROAD),
-          L(off(GZ, -1, -5.4), "THIRD RING ROAD", W("p34", "third") - 0.2, ROAD)])
+          L(THIRD_W, "THIRD RING ROAD", W("p34", "third") - 0.2, ROAD)])
 split_at(W("p34", "that"), "c5-third")
+# Short 2: its own label list (replaces the whole one), "THIRD RING ROAD" on the ring's west side
+shots[-1]["short"] = {"labels": [dict(i, at=THIRD_W) if i["text"] == "THIRD RING ROAD" else dict(i) for i in shots[-1]["labels"]]}
 a, b = b, S("p36")
 C("c5-inside", a, b, [(a, GZ, 26.0), (W("p35", "inside"), off(GZ, 0, 0.6), 17.0), (b, off(GZ, 0.3, 1.2), 14.0)], **CK("T+00:20", "AFTER THE BURST"),
   rings=[ring("p5", a - 30)], outlines=roads("third"), sites=[dot(WHITEHOUSE, W("p35", "white") - 0.3, WHITE), dot(KOMSOMOL, W("p35", "komsomolskaya") - 0.4, WHITE)],
@@ -766,7 +769,7 @@ CARD("end", "endslate", S("p52"), END, "", title="Full nuclear war", line="Minut
 
 # ------------------------------------------------------------------ Short 1: a 9:16 framing of the same shots
 # (CITY_ZOOM 0.8 applies on top: 90 km here shows 72 x 128 km, inside the 238 x 134 km tile)
-SC = [37.6, 55.895]
+SC = [37.6, 55.94]                        # north of the sites' middle: Sofrino stays clear of the title band
 BIG_HALOS = [halo(p, 2.2) for _, p in SITES]
 
 
@@ -785,7 +788,7 @@ def short1(sid, labels, w0=84.0, w1=79.0):
                   "legend": None, "source": None}
 
 
-HI, LO, MID = [37.6, 55.99], [37.6, 55.70], [37.6, 55.84]
+HI, LO, MID = [37.6, 55.99], [37.43, 55.70], [37.6, 55.84]
 short1("s1-hook", [(GZ, "MOSCOW", None, WHITE), (HI, "NUCLEAR-ARMED SHIELD", W("p07", "armed"), AMBER)], 84.0, 79.0)
 short1("s1-loop", [(GZ, "MOSCOW", None, WHITE), (HI, "HOW MANY MISSILES?", S("p07") + 4.5, YELLOW)], 79.0, 84.0)
 short1("c1-a135", [(GZ, "MOSCOW", None, WHITE), (HI, "A-135: MOSCOW'S SHIELD", W("p08", "a-135"), AMBER)], 84.0, 79.0)
