@@ -1,4 +1,4 @@
-# Hook plan (test, one episode)
+# Hook plan (standard from episode 048)
 
 Run `python -m studio hooks <id>` first. **OFF:** ignore this file. **ON:** follow it. Where it differs from an older
 hook or Shorts rule, this file wins. The editorial rules in `CLAUDE.md` always win over it: one spoken disclaimer, no

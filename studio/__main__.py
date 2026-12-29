@@ -123,7 +123,18 @@ def cmd_package(a):
 
 def cmd_thumbimages(a):
     from .imagegen import generate
-    generate(episode_dir(a.episode), force=a.force)
+    ep = episode_dir(a.episode)
+    try:
+        generate(ep, force=a.force)
+    except RuntimeError as e:
+        if "HTTP 402" in str(e):   # 039 to 047 lost their photoreal thumbnails and only decisions.md said so
+            try:
+                from .notify import send
+                send(f"The Doomsday Map: the Gemini picture credit is empty, so episode {ep.name[:3]} gets a drawn thumbnail "
+                     "instead of a photoreal one. Top up the prepaid credit in Google AI Studio.")
+            except Exception as n:
+                print(f"alert not sent: {type(n).__name__}")
+        raise
 
 
 def cmd_thumbcheck(a):

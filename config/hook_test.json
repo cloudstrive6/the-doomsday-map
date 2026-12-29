@@ -1,6 +1,6 @@
 {
-  "status": "test",
+  "status": "standard",
   "from_episode": 47,
   "episodes": 1,
-  "note": "status test: only the first finished or active episode from from_episode on uses pipeline/hooks.md. The owner reviews it, then status becomes standard (every new episode) or off."
+  "note": "standard: every new episode from from_episode on uses pipeline/hooks.md (owner, 2026-12-29, after the one-episode test on 047). test: only the first `episodes` of them. off: none."
 }
