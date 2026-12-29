@@ -1,4 +1,4 @@
-# Scorecard (2026-12-28, latest snapshot 2026-12-28)
+# Scorecard (2026-12-29, latest snapshot 2026-12-29)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,18 +8,18 @@ Subscribers: 59 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.6% | 27 | no |
+| C1 Long CTR | 7d | 5.0% | 2.5% | 28 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 293.5 | 68 | no |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 68 | no |
-| C1 Long CTR | 28d | 5.0% | 4.2% | 17 | no |
+| C5a Shorts views | 7d | 300 | 304.5 | 70 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 70 | no |
+| C1 Long CTR | 28d | 5.0% | 4.2% | 18 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 28d | 40% | 38% | 4 | no |
-| C4 Long views | 28d | 150 | 63.0 | 4 | no |
-| C5a Shorts views | 28d | 300 | 293 | 35 | no |
-| C5b Shorts avg % viewed | 28d | 80% | 59% | 35 | no |
+| C3 Avg % viewed | 28d | 40% | 36% | 5 | no |
+| C4 Long views | 28d | 150 | 68 | 5 | no |
+| C5a Shorts views | 28d | 300 | 289 | 37 | no |
+| C5b Shorts avg % viewed | 28d | 80% | 59% | 37 | no |
 
 ## Long videos
 
@@ -66,7 +66,7 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 021 | ExwBlJYHn0c | 7 | measured | - | 5.7% | 157 | - | - | - |
 | 021 | ExwBlJYHn0c | 28 | measured | 58 | 5.9% | 303 | - | 41% | 255 |
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
-| 022 | 33u0uVb4k_M | 28 | due 2026-12-29 | - | - | - | - | - | - |
+| 022 | 33u0uVb4k_M | 28 | measured | 135 | 2.6% | 2,866 | - | 36% | 224 |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
 | 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
 | 024 | NBUbRvJJmoc | 7 | measured | - | 1.8% | 513 | - | - | - |
@@ -87,7 +87,7 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 032 | kr0iHa_CFvw | 28 | due 2027-01-14 | - | - | - | - | - | - |
 | 033 | cf6I2xcxkLE | 7 | measured | - | 1.9% | 157 | - | - | - |
 | 033 | cf6I2xcxkLE | 28 | due 2027-01-15 | - | - | - | - | - | - |
-| 034 | Q92_z1nnNYg | 7 | due 2026-12-29 | - | - | - | - | - | - |
+| 034 | Q92_z1nnNYg | 7 | measured | - | 1.4% | 492 | - | - | - |
 | 034 | Q92_z1nnNYg | 28 | due 2027-01-19 | - | - | - | - | - | - |
 | 035 | IU_0IPa7ShY | 7 | due 2026-12-30 | - | - | - | - | - | - |
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
@@ -235,11 +235,11 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 021 | KG5LV5126Bw | 7 | measured | - | - | - |
 | 021 | KG5LV5126Bw | 28 | measured | - | - | - |
 | 021 | GAotXzyRdLM | 7 | measured | 75 | 49% | 19 |
-| 021 | GAotXzyRdLM | 28 | due 2026-12-29 | - | - | - |
+| 021 | GAotXzyRdLM | 28 | measured | 78 | 55% | 21 |
 | 022 | 19wqXkZy9X4 | 7 | measured | - | - | - |
-| 022 | 19wqXkZy9X4 | 28 | due 2026-12-29 | - | - | - |
+| 022 | 19wqXkZy9X4 | 28 | measured | - | - | - |
 | 022 | ttwKNhcLdUI | 7 | measured | 93 | 90% | 33 |
-| 022 | ttwKNhcLdUI | 28 | due 2026-12-29 | - | - | - |
+| 022 | ttwKNhcLdUI | 28 | measured | 94 | 88% | 32 |
 | 022 | gpMo-yxGTIU | 7 | measured | 133 | 44% | 16 |
 | 022 | gpMo-yxGTIU | 28 | due 2026-12-30 | - | - | - |
 | 023 | VcLQ3LjpboM | 7 | measured | 66 | 53% | 22 |
@@ -302,9 +302,9 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 033 | uG9qFqmX1Pk | 28 | due 2027-01-15 | - | - | - |
 | 033 | f9avMKXD3uc | 7 | measured | 107 | 49% | 21 |
 | 033 | f9avMKXD3uc | 28 | due 2027-01-16 | - | - | - |
-| 034 | E47tbmElNz4 | 7 | due 2026-12-29 | - | - | - |
+| 034 | E47tbmElNz4 | 7 | measured | 893 | 85% | 34 |
 | 034 | E47tbmElNz4 | 28 | due 2027-01-19 | - | - | - |
-| 034 | No1nlcMEVDI | 7 | due 2026-12-29 | - | - | - |
+| 034 | No1nlcMEVDI | 7 | measured | 351 | 57% | 25 |
 | 034 | No1nlcMEVDI | 28 | due 2027-01-19 | - | - | - |
 | 034 | V8MvQXo9peU | 7 | due 2026-12-30 | - | - | - |
 | 034 | V8MvQXo9peU | 28 | due 2027-01-20 | - | - | - |
