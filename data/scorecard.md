@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 59 (target 50 by 2026-12-10)
+Subscribers: 60 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -111,6 +111,10 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 045 | yh_dsyja_qc | 28 | due 2027-01-29 | - | - | - | - | - | - |
 | 046 | Z04rbfGwjns | 7 | due 2027-01-09 | - | - | - | - | - | - |
 | 046 | Z04rbfGwjns | 28 | due 2027-01-30 | - | - | - | - | - | - |
+| 047 | AOpuwgzDn_M | 7 | due 2027-01-10 | - | - | - | - | - | - |
+| 047 | AOpuwgzDn_M | 28 | due 2027-01-31 | - | - | - | - | - | - |
+| 048 | eEJcYLkhFm8 | 7 | due 2027-01-11 | - | - | - | - | - | - |
+| 048 | eEJcYLkhFm8 | 28 | due 2027-02-01 | - | - | - | - | - | - |
 
 ## Shorts
 
@@ -235,7 +239,7 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 021 | KG5LV5126Bw | 7 | measured | - | - | - |
 | 021 | KG5LV5126Bw | 28 | measured | - | - | - |
 | 021 | GAotXzyRdLM | 7 | measured | 75 | 49% | 19 |
-| 021 | GAotXzyRdLM | 28 | measured | 78 | 55% | 21 |
+| 021 | GAotXzyRdLM | 28 | measured | 79 | 55% | 21 |
 | 022 | 19wqXkZy9X4 | 7 | measured | - | - | - |
 | 022 | 19wqXkZy9X4 | 28 | measured | - | - | - |
 | 022 | ttwKNhcLdUI | 7 | measured | 93 | 90% | 33 |
@@ -304,7 +308,7 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 033 | f9avMKXD3uc | 28 | due 2027-01-16 | - | - | - |
 | 034 | E47tbmElNz4 | 7 | measured | 893 | 85% | 34 |
 | 034 | E47tbmElNz4 | 28 | due 2027-01-19 | - | - | - |
-| 034 | No1nlcMEVDI | 7 | measured | 351 | 57% | 25 |
+| 034 | No1nlcMEVDI | 7 | measured | 353 | 57% | 25 |
 | 034 | No1nlcMEVDI | 28 | due 2027-01-19 | - | - | - |
 | 034 | V8MvQXo9peU | 7 | due 2026-12-30 | - | - | - |
 | 034 | V8MvQXo9peU | 28 | due 2027-01-20 | - | - | - |
@@ -374,3 +378,15 @@ Subscribers: 59 (target 50 by 2026-12-10)
 | 046 | Rm_6ZfvsH3o | 28 | due 2027-01-30 | - | - | - |
 | 046 | ICyV7T-LZDM | 7 | due 2027-01-10 | - | - | - |
 | 046 | ICyV7T-LZDM | 28 | due 2027-01-31 | - | - | - |
+| 047 | 3nftpTTT3rU | 7 | due 2027-01-10 | - | - | - |
+| 047 | 3nftpTTT3rU | 28 | due 2027-01-31 | - | - | - |
+| 047 | -g_kdWe7CmY | 7 | due 2027-01-10 | - | - | - |
+| 047 | -g_kdWe7CmY | 28 | due 2027-01-31 | - | - | - |
+| 047 | uiSf9dOvm7k | 7 | due 2027-01-11 | - | - | - |
+| 047 | uiSf9dOvm7k | 28 | due 2027-02-01 | - | - | - |
+| 048 | AC-M_YvRHxs | 7 | due 2027-01-11 | - | - | - |
+| 048 | AC-M_YvRHxs | 28 | due 2027-02-01 | - | - | - |
+| 048 | OowmITXaI48 | 7 | due 2027-01-11 | - | - | - |
+| 048 | OowmITXaI48 | 28 | due 2027-02-01 | - | - | - |
+| 048 | Bf_nGY3w6Tk | 7 | due 2027-01-12 | - | - | - |
+| 048 | Bf_nGY3w6Tk | 28 | due 2027-02-02 | - | - | - |
