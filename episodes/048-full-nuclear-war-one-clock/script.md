@@ -102,4 +102,4 @@ So how much of this clock can anyone take back? None of the launches, because a 
 
 ## End slate
 
-Next on the map: what one Baltic capital sees in the first ten minutes after a launch warning. [ideas.md]
+Next on the map: what one Baltic capital sees in the first ten minutes after a launch warning.
