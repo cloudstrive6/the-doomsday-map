@@ -1,0 +1,52 @@
+{
+ "long": {
+  "hook": "Six fifty-two in the evening, Washington: a nuclear flash over the White House.",
+  "loop": "When that first missile flies, how much of what follows can anyone take back?",
+  "rehook": "But Russia sees one ballistic missile coming, and it cannot know what it carries or whether more are behind it.",
+  "reward": "None of the launches, because a missile in flight cannot be recalled."
+ },
+ "shorts": [
+  {
+   "id": "s1",
+   "kind": "clock",
+   "hook": "In our simulation, London is hit before America's land missiles even leave.",
+   "loop": "So who can answer for Europe, and how fast?",
+   "rehook": "But in this story, the British submarine's readiness was already raised, and its order was given before London was hit.",
+   "reward": "In about twelve minutes, their warheads will reach Russia.",
+   "first_frame": "Missile tracks from the Barents Sea closing on Faslane and London, clock running",
+   "first_text": [
+    "LONDON HIT BEFORE WASHINGTON",
+    "WHO ANSWERS? (SIMULATION)"
+   ],
+   "first_sound": "boom"
+  },
+  {
+   "id": "s2",
+   "kind": "strike",
+   "hook": "This simulation puts one warhead over the White House.",
+   "loop": "How far out does the damage go?",
+   "rehook": "And the burns reach farther than the collapse.",
+   "reward": "The last ring, almost seventeen kilometres out, is where windows still break.",
+   "first_frame": "Nuclear flash over the White House on the Washington city map, fireball growing",
+   "first_text": [
+    "750 KT OVER THE WHITE HOUSE",
+    "HOW FAR? (SIMULATION)"
+   ],
+   "first_sound": "boom"
+  },
+  {
+   "id": "s3",
+   "kind": "question",
+   "hook": "Our simulated Russia aims a warhead at every American missile silo.",
+   "loop": "Will the missiles still be inside?",
+   "rehook": "On one former launch officer's timeline, the American missiles are gone before the warheads arrive.",
+   "reward": "The warheads burst on the ground all the same, and leave heavy local fallout.",
+   "first_frame": "Three silo fields lighting up across Montana, North Dakota and Wyoming with tracks coming over the pole",
+   "first_text": [
+    "450 SILOS TARGETED",
+    "ARE THEY EMPTY? (SIM)"
+   ],
+   "first_sound": "drop to near silence"
+  }
+ ]
+}
