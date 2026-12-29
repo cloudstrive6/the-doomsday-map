@@ -1,0 +1,166 @@
+[
+ {
+  "id": "a",
+  "variant": "image",
+  "concept": "launch",
+  "palette": "fire-night",
+  "line1": "450 SILOS",
+  "line2": "EMPTY YET?",
+  "tag": "WARHEADS INBOUND",
+  "align": "right",
+  "image_prompt": "Extremely bright, intensely saturated photo of a mass missile launch at dusk, dominated by fire: an enormous wall of glowing orange and golden-yellow rocket fire and billowing fire-lit smoke fills the entire bottom half and the whole left side of the frame, towering high. Out of it four huge intercontinental ballistic missiles climb at different steep angles, fanning apart, each on a thick blazing yellow-orange flame trail, filling the left two thirds from bottom to top. Camera close and low. Snow on the ground glows vivid orange. Behind, a luminous saturated royal-blue sky, clear and empty in the upper right. No aircraft, no explosion, no mushroom cloud.",
+  "image": "thumbs/048-a4.jpg"
+ },
+ {
+  "id": "b",
+  "variant": "map",
+  "concept": "map",
+  "palette": "map",
+  "line1": "11 MINUTES",
+  "line2": "FROM SEA",
+  "tag": "",
+  "align": "left",
+  "region": {
+   "theme": "bright",
+   "t": 30,
+   "view": {
+    "center": [
+     4,
+     58
+    ],
+    "widthKm": 5400
+   },
+   "lines": [
+    {
+     "from": [
+      36,
+      74
+     ],
+     "to": [
+      -4.82,
+      56.07
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 10
+    },
+    {
+     "from": [
+      36,
+      74
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 10
+    },
+    {
+     "from": [
+      36,
+      74
+     ],
+     "to": [
+      -4.51,
+      48.31
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 10
+    },
+    {
+     "from": [
+      36,
+      74
+     ],
+     "to": [
+      4.43,
+      50.88
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 10
+    },
+    {
+     "from": [
+      36,
+      74
+     ],
+     "to": [
+      12.6,
+      46.03
+     ],
+     "color": "#E01E1E",
+     "t0": 0,
+     "t1": 0,
+     "width": 10
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -4.82,
+      56.07
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 22
+    },
+    {
+     "at": [
+      -0.13,
+      51.5
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 22
+    },
+    {
+     "at": [
+      -4.51,
+      48.31
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 22
+    },
+    {
+     "at": [
+      4.43,
+      50.88
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 22
+    },
+    {
+     "at": [
+      12.6,
+      46.03
+     ],
+     "kind": "target",
+     "color": "#E01E1E",
+     "size": 22
+    }
+   ]
+  }
+ },
+ {
+  "id": "c",
+  "variant": "image",
+  "concept": "control-room",
+  "palette": "radar-green",
+  "line1": "ONE BLIP",
+  "line2": "OR HUNDREDS?",
+  "tag": "",
+  "align": "left",
+  "image_prompt": "Very bright, crisp, high-contrast photo of a military early-warning room: one huge round radar scope glowing vivid bright green, placed in the lower right of the frame and filling about half of it, lighting the consoles and floor around it in bright green. On the lower right part of the scope, one single very large glowing amber-red blip like a hot spot with a short thick trail, the obvious focal point. The scope shows only rings and a sweep line, no land and no map. The whole upper left of the frame is a plain, evenly lit medium-teal wall with nothing on it. Clearly lit keyboards in the foreground. No black areas, no haze, no people.",
+  "image": "thumbs/048-c.jpg"
+ }
+]

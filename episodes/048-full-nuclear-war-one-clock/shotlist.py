@@ -939,6 +939,11 @@ for sid in ("s2-hook", "s2-how", "s2-yield", "s2-fireball", "s2-homes", "s2-burn
     for x in labs:
         x["at"] = [DC[0], x["at"][1]]      # keep the plates central in the narrow frame
     ov["labels"] = labs
+ov = byid["s2-glass"]["short"]          # the reward: the end pill would print over this label
+ov["labels"] = [x for x in ov["labels"] if x["text"] != "THE LAST RING"]
+ov = byid["s2-fireball"]["short"]       # one size only: the width (the ring label gives the radius)
+ov["rings"] = [{**r, "label": "Fireball radius"} for r in byid["s2-fireball"]["rings"]]
+ov["labels"][0]["text"] = "FIREBALL: 1.7 KM ACROSS"
 
 
 
@@ -965,21 +970,36 @@ s = byid["s1-hook"]
 ov = vcam("s1-hook", [([2.0, 48.0], 3900), ([0.0, 48.5], 3300)])
 ov["labels"] = [vl([-6.0, 44.0], "US LAND MISSILES: NOT YET", BLUE, W("p22", "before") - s["start"])]
 
+# Short 1: the Brussels plate sits off its dot so that Büchel's dot shows
+s = byid["s1-europe"]
+bru = next(c for c in s["cities"] if c.get("label") == "BRUSSELS")
+s["short"] = {"cities": [{k: v for k, v in c.items() if not (c is bru and k == "label")} for c in s["cities"]],
+              "labels": s["labels"] + [vl([2.7, 50.35], "BRUSSELS", RED, bru["t"])]}
+
 # Short 3
 s = byid["s3-hook"]
 byid["s3-hook"]["short"] = {"camera": [{"t": 0, "lat": 40, "lon": -103, "scale": 1250},
                                        {"t": round(s["end"] - s["start"], 2), "lat": 37, "lon": -104, "scale": 1550}]}
 # label plates sit beside the dots, not on them: each name is its own point with no dot
 byid["s3-hook"]["short"]["markers"] = [D(p, None, RED, None, "target", 9) for _, p in FIELDS] + [
-    D(q, None, RED, n, "dot", 0) for n, q in (("MONTANA", off(MALMSTROM, -1100, 0)), ("NORTH DAKOTA", off(MINOT, -150, 550)),
+    D(q, None, RED, n, "dot", 0) for n, q in (("MONTANA", off(MALMSTROM, -1100, 0)), ("NORTH DAKOTA", off(MINOT, -50, -220)),
                                              ("WYOMING", off(WARREN, -150, -450)))]
+# heads already below the title on frame 0
+byid["s3-hook"]["short"]["arcs"] = [{**x, "t0": x["t0"] - 9, "t1": x["t1"] - 5} for x in s["arcs"]]
+# loop shot: three unnamed squares, the names placed clear of them
+s = byid["s3-inside"]
+s["short"] = {"cities": [{k: v for k, v in c.items() if k != "label"} for c in s["cities"]],
+              "labels": [vl(off(MALMSTROM, -570, 110), "MONTANA", BLUE), vl(off(MINOT, 0, 500), "NORTH DAKOTA", BLUE),
+                         vl(off(WARREN, 0, -130), "WYOMING", BLUE), vl([-101.0, 57.5], "STILL INSIDE?", YELLOW, 0.2)]}
 s = byid["s3-fields"]
 ov = vcam("s3-fields", [([-106.0, 44.5], 1900), ([-106.0, 44.5], 1700)])
-ov.update({"legend": None, "labels": [vl(off(MALMSTROM, 0, 230), "MONTANA: 150", RED, W("p25", "Montana") - s["start"]),
+ov.update({"legend": None, "labels": [vl(off(MALMSTROM, 0, 230), "MONTANA: 150", RED, 0),
                                       vl(off(MINOT, -60, 230), "NORTH DAKOTA: 150", RED, W("p25", "North") - s["start"]),
                                       vl(off(WARREN, 0, -200), "WYOMING: 150", RED, W("p25", "Wyoming") - s["start"])]
               + [vl([-106.0, 37.5], "WARHEADS PER FIELD (SIM)", YELLOW, W("p25", "fifty") - s["start"]),
                  vl([-106.0, 35.8], "DOTS ILLUSTRATIVE", MUTED)]})
+# Montana's dots are on the map from the start of the shot
+ov["cities"] = [{**c, "t": 0} for c in s["cities"][:24]] + s["cities"][24:]
 s = byid["s3-rehook"]
 s["short"] = {"labels": [vl(off(MINOT, 0, 4), "MINOT AIR FORCE BASE", BLUE, 0.3), vl(MINOT_TOWN, "MINOT", WHITE, 0.8),
                          vl(off(MINOT, 1, -14), "GONE BEFORE THEY ARRIVE", YELLOW, W("p26", "gone") - s["start"])]}

@@ -1,0 +1,620 @@
+{
+ "subtitles": [
+  {
+   "start": 0.001,
+   "end": 2.603,
+   "text": "This simulation puts one warhead"
+  },
+  {
+   "start": 2.603,
+   "end": 3.993,
+   "text": "over the White House."
+  },
+  {
+   "start": 4.317,
+   "end": 5.623,
+   "text": "How far out does"
+  },
+  {
+   "start": 5.623,
+   "end": 7.022,
+   "text": "the damage go?"
+  },
+  {
+   "start": 7.022,
+   "end": 7.823,
+   "text": "The warhead is"
+  },
+  {
+   "start": 7.823,
+   "end": 10.053,
+   "text": "750 kilotons,"
+  },
+  {
+   "start": 10.319,
+   "end": 12.183,
+   "text": "within the estimates for one warhead"
+  },
+  {
+   "start": 12.183,
+   "end": 15.013,
+   "text": "on Russia's SS 18 missile,"
+  },
+  {
+   "start": 15.289,
+   "end": 17.013,
+   "text": "and it bursts in the air."
+  },
+  {
+   "start": 17.381,
+   "end": 18.963,
+   "text": "The fireball alone is about"
+  },
+  {
+   "start": 18.963,
+   "end": 21.433,
+   "text": "1.7 km across,"
+  },
+  {
+   "start": 21.872,
+   "end": 23.773,
+   "text": "and out to about 6 km,"
+  },
+  {
+   "start": 24.122,
+   "end": 25.263,
+   "text": "the pressure is enough to"
+  },
+  {
+   "start": 25.263,
+   "end": 26.933,
+   "text": "bring down most homes."
+  },
+  {
+   "start": 27.836,
+   "end": 28.843,
+   "text": "And the burns reach"
+  },
+  {
+   "start": 28.843,
+   "end": 30.493,
+   "text": "farther than the collapse."
+  },
+  {
+   "start": 30.873,
+   "end": 32.823,
+   "text": "Heat strong enough for third-degree burns"
+  },
+  {
+   "start": 32.823,
+   "end": 35.013,
+   "text": "extends nine and a half kilometres."
+  },
+  {
+   "start": 35.707,
+   "end": 36.643,
+   "text": "The last ring,"
+  },
+  {
+   "start": 36.643,
+   "end": 39.193,
+   "text": "almost 17 km out,"
+  },
+  {
+   "start": 39.352,
+   "end": 41.173,
+   "text": "is where windows still break."
+  }
+ ],
+ "slug": "048-full-nuclear-war-one-clock-s2",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 41.463,
+ "shots": [
+  {
+   "id": "s2-hook",
+   "type": "city",
+   "start": 0.0,
+   "end": 4.167,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 5.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 5.6
+    },
+    {
+     "t": 4.17,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 8.0
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.86,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": 0.25,
+     "angle": 300
+    }
+   ],
+   "flashT": -0.45,
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.90581
+     ],
+     "text": "ONE WARHEAD: WHITE HOUSE",
+     "color": "#FFFFFF",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s2-how",
+   "type": "city",
+   "start": 4.167,
+   "end": 6.872,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 9.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 2.71,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 19.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.86,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": -30,
+     "angle": 300
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.93374
+     ],
+     "text": "HOW FAR OUT?",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -77.0365,
+      38.871
+     ],
+     "text": "THE PENTAGON",
+     "color": "#FFFFFF",
+     "t": 0.5
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B"
+    },
+    {
+     "at": [
+      -77.056,
+      38.871
+     ],
+     "color": "#FFFFFF",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s2-yield",
+   "type": "city",
+   "start": 6.872,
+   "end": 17.231,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 9.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 9.6
+    },
+    {
+     "t": 10.36,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 6.4
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.86,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": -30,
+     "angle": 300
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.91031
+     ],
+     "text": "750 KILOTONS",
+     "color": "#FF3B3B",
+     "t": 1.14
+    },
+    {
+     "at": [
+      -77.0365,
+      38.88509
+     ],
+     "text": "SS-18 ESTIMATE",
+     "color": "#F2B01E",
+     "t": 5.94
+    },
+    {
+     "at": [
+      -77.0365,
+      38.91752
+     ],
+     "text": "BURSTS IN THE AIR",
+     "color": "#FFFFFF",
+     "t": 8.5
+    }
+   ],
+   "source": "Bulletin 2026; CSIS Missile Threat"
+  },
+  {
+   "id": "s2-fireball",
+   "type": "city",
+   "start": 17.231,
+   "end": 21.722,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 6.4
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 6.4
+    },
+    {
+     "t": 4.49,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 4.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.86,
+     "label": "Fireball radius",
+     "color": "#FFFFFF",
+     "t": 0.1,
+     "angle": 300
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.88869
+     ],
+     "text": "FIREBALL: 1.7 KM ACROSS",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "s2-homes",
+   "type": "city",
+   "start": 21.722,
+   "end": 27.424,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 8.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 8.0
+    },
+    {
+     "t": 5.7,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 17.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.86,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": -30,
+     "angle": 300
+    },
+    {
+     "km": 6.2,
+     "label": "Homes fall",
+     "color": "#FF3B3B",
+     "t": 0.27,
+     "angle": 55
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.94275
+     ],
+     "text": "MOST HOMES COME DOWN",
+     "color": "#FF3B3B",
+     "t": 3.39
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B"
+    }
+   ]
+  },
+  {
+   "id": "s2-burns",
+   "type": "city",
+   "start": 27.424,
+   "end": 35.557,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 16.0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 8.13,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 24.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 6.2,
+     "label": "Homes fall",
+     "color": "#FF3B3B",
+     "t": -30,
+     "angle": 55
+    },
+    {
+     "km": 9.5,
+     "label": "Third-degree burns",
+     "color": "#FFD23F",
+     "t": 3.3,
+     "angle": 250
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.85265
+     ],
+     "text": "BURNS REACH FARTHER",
+     "color": "#FFD23F",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s2-glass",
+   "type": "city",
+   "start": 35.557,
+   "end": 41.463,
+   "tag": "SIMULATION",
+   "city": "washington-wide",
+   "gz": [
+    -77.0365,
+    38.8977
+   ],
+   "view": {
+    "center": [
+     -77.0365,
+     38.8977
+    ],
+    "widthKm": 27.2
+   },
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 27.2
+    },
+    {
+     "t": 6.13,
+     "center": [
+      -77.0365,
+      38.8977
+     ],
+     "widthKm": 41.6
+    }
+   ],
+   "rings": [
+    {
+     "km": 6.2,
+     "label": "Homes fall",
+     "color": "#FF3B3B",
+     "t": -30,
+     "angle": 55
+    },
+    {
+     "km": 9.5,
+     "label": "Third-degree burns",
+     "color": "#FFD23F",
+     "t": -30,
+     "angle": 250
+    },
+    {
+     "km": 16.7,
+     "label": "Glass breaks",
+     "color": "#3ED6C8",
+     "t": 0.4,
+     "angle": 115
+    }
+   ],
+   "sites": [
+    {
+     "at": [
+      -77.0365,
+      38.8977
+     ],
+     "color": "#FF3B3B"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -77.0365,
+      38.96977
+     ],
+     "text": "WINDOWS STILL BREAK",
+     "color": "#3ED6C8",
+     "t": 3.96
+    }
+   ]
+  }
+ ],
+ "shortTitle": [
+  "750 KT OVER THE WHITE HOUSE",
+  "HOW FAR? (SIMULATION)"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}

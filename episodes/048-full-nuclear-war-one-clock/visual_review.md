@@ -1,6 +1,7 @@
 PASS
 
-First line is the latest verdict (round 3, at the end of this file). Round 1 was FAIL; its findings follow.
+First line is the latest verdict (Shorts round 2 at the end of this file: PASS; the long video passed in round 3).
+Round 1 was FAIL; its findings follow.
 
 Visual review of episode 048, 2026-12-29. Frames are given as frame number at 60 fps (seconds) and shot id.
 One frame near the end of every shot, frame 0, extra mid-shot checks and vertical test renders of the three Short
@@ -183,3 +184,65 @@ A. Fixed. f18150 to f18486 (`s1-hook`): the London dot, ring and label are fully
 
 B. Fixed. s3 f02482 to f02661 (`s3-burst`): "GROUND BURSTS" reads in full below the "FULL SIMULATION ON THE CHANNEL"
    pill. "RINGS ILLUSTRATIVE" and "HEAVY LOCAL FALLOUT" are readable, and the long-video version of the shot is unchanged.
+
+---
+
+# Shorts (2026-12-29)
+
+FAIL
+
+Vertical stills of the three staged Shorts (`shorts.json`, after `shotlist 048`): first frame, hook, loop, re-hook,
+reward, last 3 s, and the start, middle and end of every shot. Frames are Short frame numbers at 60 fps.
+
+What passes: each window starts on its hook sentence and ends on its reward, with nothing after it. Titles match
+`first_text`, stay on two lines and are clear of the tag and clock. Subtitles sit above the bottom overlay and do not
+start before their words. No chapter card falls in a window and there is no black stretch (s3 f02344 is the deliberate
+flash). Short 1 (`s1`) passes: the Barents Sea tracks close on Faslane and London at frame 0. Short 2 opens on the
+White House strike.
+
+## Blocking
+
+1. **s2 f02311 to f02484 (38.5 s to the end, `s2-glass`): "THE LAST RING" prints under the "FULL SIMULATION ON THE
+   CHANNEL" pill.** At f02340 the ghost letters run through "ON THE CHANNEL". This is the reward and the last 3 s.
+   Fix: in shotlist.py, after the Washington `short` loop, drop that label from the Short only:
+   `ov = byid["s2-glass"]["short"]; ov["labels"] = [x for x in ov["labels"] if x["text"] != "THE LAST RING"]`.
+
+2. **s3 f00368 to f00515 (6.1 to 8.7 s, `s3-inside`): North Dakota has no marker and its label is in Canada.** The
+   "MONTANA" plate covers the North Dakota square, so only two squares show and "NORTH DAKOTA" floats north of the
+   border. This is the loop, "Will the missiles still be inside?".
+   Fix: add a `short` override for `s3-inside` on the `s3-hook` pattern: three unnamed `cities` squares, with the three
+   names as separate labels placed clear of them (Montana well west, North Dakota just above its square, Wyoming
+   below). Render f00390 and check that all three squares show.
+
+## Fix in the same pass (not blocking)
+
+3. s3 f00530 to f00588 (8.8 to 9.8 s, `s3-fields`): a blank state map with "DOTS ILLUSTRATIVE" and no dots for over a
+   second. Fix: start the Montana dots and "MONTANA: 150" at the shot start in the `short` override, or hold the legend
+   until the first dots appear.
+4. s2 f01040 to f01294 (`s2-fireball`): "FIREBALL · 0.86 KM" and "FIREBALL: ABOUT 1.7 KM" are on screen together and
+   read as two different sizes (radius and width). Fix: in the `short` labels, say "1.7 KM ACROSS" and drop the ring
+   label for this shot, or mark the ring label as a radius.
+5. s1 f01482 (`s1-europe`): the "BRUSSELS" plate hides the Büchel dot, so "BÜCHEL" has no marker. Fix: nudge the
+   Brussels label clear in a `short` override.
+6. s3 f00000 (`s3-hook`): the planned "tracks coming over the pole" are only stubs above the title band, and the
+   "NORTH DAKOTA" plate sits over Canada. Fix: advance the three arcs so their heads are below the title at frame 0,
+   and lower that label (about `off(MINOT, -50, 250)`).
+
+## Shorts round 2 (2026-12-29)
+
+PASS
+
+Fresh vertical stills after `shotlist 048` (s1 0, 18.6, 21, 24.7 s; s2 0, 17.3, 19, 21.6, 35.7, 38.5, 39, 41.4 s; s3 0,
+1, 5.9 to 10, 12.5, 15, 17.9, 44.05 s). Only the round 1 findings and the shots around them were checked. Frames are
+Short frame numbers at 60 fps.
+
+1. Fixed. s2 f02142 to f02484 (`s2-glass`): "THE LAST RING" is gone, and nothing prints under the "FULL SIMULATION ON
+   THE CHANNEL" pill. "WINDOWS STILL BREAK" and the ring labels read clear of it.
+2. Fixed. s3 f00366 to f00522 (`s3-inside`): all three squares show, each with its own name. "NORTH DAKOTA" sits just
+   above its square and "MONTANA" is clear to the west.
+3. Fixed. s3 f00528 to f00600 (`s3-fields`): the Montana dots are on the map from the start, then "MONTANA: 150".
+4. Fixed. s2 f01140 and f01296 (`s2-fireball`): "FIREBALL RADIUS · 0.86 KM" and "FIREBALL: 1.7 KM ACROSS" now agree.
+5. Fixed. s1 f01482 (`s1-europe`): the Büchel dot shows beside its label.
+6. Fixed. s3 f00000 (`s3-hook`): the track heads are below the title band, and "NORTH DAKOTA" is off Canada.
+
+No new blocking defect in these frames. s3 f02643 (`s3-burst`, last 3 s) still reads clear of the pill.

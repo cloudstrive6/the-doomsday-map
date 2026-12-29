@@ -1,0 +1,1142 @@
+{
+ "subtitles": [
+  {
+   "start": 0.019,
+   "end": 1.441,
+   "text": "In our simulation,"
+  },
+  {
+   "start": 1.441,
+   "end": 3.461,
+   "text": "London is hit before America's"
+  },
+  {
+   "start": 3.461,
+   "end": 5.351,
+   "text": "land missiles even leave."
+  },
+  {
+   "start": 5.795,
+   "end": 8.191,
+   "text": "So who can answer for Europe,"
+  },
+  {
+   "start": 8.423,
+   "end": 10.721,
+   "text": "and how fast? Faslane,"
+  },
+  {
+   "start": 10.721,
+   "end": 13.351,
+   "text": "the submarine base outside Glasgow,"
+  },
+  {
+   "start": 13.761,
+   "end": 14.681,
+   "text": "is struck first,"
+  },
+  {
+   "start": 14.681,
+   "end": 16.171,
+   "text": "at minute 35,"
+  },
+  {
+   "start": 16.632,
+   "end": 18.706,
+   "text": "and London follows within a minute."
+  },
+  {
+   "start": 18.706,
+   "end": 20.171,
+   "text": "By minute 37,"
+  },
+  {
+   "start": 20.45,
+   "end": 22.681,
+   "text": "headquarters and air bases from Brussels"
+  },
+  {
+   "start": 22.681,
+   "end": 24.591,
+   "text": "to Italy have been hit."
+  },
+  {
+   "start": 25.306,
+   "end": 27.221,
+   "text": "Then France's submarine base"
+  },
+  {
+   "start": 27.221,
+   "end": 28.061,
+   "text": "at Île Longue,"
+  },
+  {
+   "start": 28.061,
+   "end": 29.959,
+   "text": "at minute 37."
+  },
+  {
+   "start": 29.959,
+   "end": 31.721,
+   "text": "But in this story,"
+  },
+  {
+   "start": 31.721,
+   "end": 33.261,
+   "text": "the British submarine's readiness"
+  },
+  {
+   "start": 33.261,
+   "end": 34.871,
+   "text": "was already raised,"
+  },
+  {
+   "start": 35.052,
+   "end": 36.161,
+   "text": "and its order was given"
+  },
+  {
+   "start": 36.161,
+   "end": 37.911,
+   "text": "before London was hit."
+  },
+  {
+   "start": 38.089,
+   "end": 39.911,
+   "text": "It fires at minute 45,"
+  },
+  {
+   "start": 40.364,
+   "end": 41.121,
+   "text": "and a French boat"
+  },
+  {
+   "start": 41.121,
+   "end": 42.391,
+   "text": "fires with it."
+  },
+  {
+   "start": 42.632,
+   "end": 44.154,
+   "text": "In about 12 minutes,"
+  },
+  {
+   "start": 44.154,
+   "end": 46.171,
+   "text": "their warheads will reach Russia."
+  }
+ ],
+ "slug": "048-full-nuclear-war-one-clock-s1",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 46.421,
+ "shots": [
+  {
+   "id": "s1-hook",
+   "type": "region",
+   "start": 0.0,
+   "end": 5.645,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     2.0,
+     48.0
+    ],
+    "widthKm": 3900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      2.0,
+      48.0
+     ],
+     "widthKm": 3900
+    },
+    {
+     "t": 5.65,
+     "center": [
+      0.0,
+      48.5
+     ],
+     "widthKm": 3300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.127,
+      51.504
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 9,
+     "label": "LONDON"
+    },
+    {
+     "at": [
+      -4.817,
+      56.067
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 9,
+     "label": "FASLANE"
+    },
+    {
+     "at": [
+      36.0,
+      74.0
+     ],
+     "color": "#F2B01E",
+     "kind": "sub",
+     "size": 9,
+     "label": "BARENTS SEA"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      36.0,
+      74.0
+     ],
+     "to": [
+      -0.127,
+      51.504
+     ],
+     "t0": -11.0,
+     "t1": 14.0,
+     "color": "#F2B01E",
+     "width": 6,
+     "dashed": false
+    },
+    {
+     "from": [
+      36.0,
+      74.0
+     ],
+     "to": [
+      -4.817,
+      56.067
+     ],
+     "t0": -11.0,
+     "t1": 13.0,
+     "color": "#F2B01E",
+     "width": 6,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -6.0,
+      44.0
+     ],
+     "text": "US LAND MISSILES: NOT YET",
+     "color": "#6EA8FF",
+     "t": 2.05
+    }
+   ],
+   "clock": "T+33:36",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 5.63
+  },
+  {
+   "id": "s1-who",
+   "type": "region",
+   "start": 5.645,
+   "end": 9.727,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     0.0,
+     56.0
+    ],
+    "widthKm": 2400
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      0.0,
+      56.0
+     ],
+     "widthKm": 2400
+    },
+    {
+     "t": 4.08,
+     "center": [
+      -3.0,
+      54.0
+     ],
+     "widthKm": 1700
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "250",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -0.127,
+      51.504
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 7,
+     "label": "LONDON"
+    },
+    {
+     "at": [
+      -4.817,
+      56.067
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 7,
+     "label": "FASLANE"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      36.0,
+      74.0
+     ],
+     "to": [
+      -0.127,
+      51.504
+     ],
+     "t0": -16.0,
+     "t1": 8.0,
+     "color": "#F2B01E",
+     "width": 5,
+     "dashed": false
+    },
+    {
+     "from": [
+      36.0,
+      74.0
+     ],
+     "to": [
+      -4.817,
+      56.067
+     ],
+     "t0": -16.0,
+     "t1": 7.0,
+     "color": "#F2B01E",
+     "width": 5,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      4.0,
+      57.0
+     ],
+     "text": "WHO ANSWERS FOR EUROPE?",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      3.0,
+      49.0
+     ],
+     "text": "HOW FAST?",
+     "color": "#FFD23F",
+     "t": 2.97
+    }
+   ],
+   "clock": "T+34:08",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 5.61
+  },
+  {
+   "id": "s1-clyde",
+   "type": "region",
+   "start": 9.727,
+   "end": 13.611,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -4.6,
+     56.0
+    ],
+    "widthKm": 800
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -4.6,
+      56.0
+     ],
+     "widthKm": 800
+    },
+    {
+     "t": 3.88,
+     "center": [
+      -4.8,
+      56.05
+     ],
+     "widthKm": 300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -4.817,
+      56.067
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 9,
+     "label": "FASLANE"
+    },
+    {
+     "at": [
+      -4.25,
+      55.86
+     ],
+     "color": "#AAB6C4",
+     "kind": "dot",
+     "size": 7,
+     "label": "GLASGOW",
+     "t": 1.82
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      36.0,
+      74.0
+     ],
+     "to": [
+      -4.817,
+      56.067
+     ],
+     "t0": -30.0,
+     "t1": 3.98,
+     "color": "#F2B01E",
+     "width": 6,
+     "dashed": false
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -4.817,
+      56.42736
+     ],
+     "text": "SUBMARINE BASE",
+     "color": "#FFFFFF",
+     "t": 1.06
+    }
+   ],
+   "clock": "T+34:31",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 5.6
+  },
+  {
+   "id": "s1-faslane",
+   "type": "city",
+   "start": 13.611,
+   "end": 16.482,
+   "tag": "SIMULATION",
+   "city": "faslane",
+   "gz": [
+    -4.817,
+    56.067
+   ],
+   "view": {
+    "center": [
+     -4.817,
+     56.067
+    ],
+    "widthKm": 7.2
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -4.817,
+      56.067
+     ],
+     "widthKm": 7.2
+    },
+    {
+     "t": 1.5,
+     "center": [
+      -4.817,
+      56.067
+     ],
+     "widthKm": 16.0
+    },
+    {
+     "t": 2.87,
+     "center": [
+      -4.817,
+      56.067
+     ],
+     "widthKm": 20.8
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.48,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": 0.32,
+     "angle": 300
+    },
+    {
+     "km": 2.5,
+     "label": "Homes fall",
+     "color": "#FF3B3B",
+     "t": 1.02,
+     "angle": 60
+    },
+    {
+     "km": 6.8,
+     "label": "Glass breaks",
+     "color": "#FFD23F",
+     "t": 1.62,
+     "angle": 120
+    }
+   ],
+   "flashT": 0.12,
+   "labels": [
+    {
+     "at": [
+      -4.84114,
+      56.07781
+     ],
+     "text": "FASLANE, MINUTE 35",
+     "color": "#FFFFFF",
+     "t": 0.62
+    }
+   ],
+   "clock": "T+34:53",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 16.11
+  },
+  {
+   "id": "s1-london",
+   "type": "city",
+   "start": 16.482,
+   "end": 18.556,
+   "tag": "SIMULATION",
+   "city": "london",
+   "gz": [
+    -0.127,
+    51.504
+   ],
+   "view": {
+    "center": [
+     -0.127,
+     51.504
+    ],
+    "widthKm": 11.2
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -0.127,
+      51.504
+     ],
+     "widthKm": 11.2
+    },
+    {
+     "t": 1.95,
+     "center": [
+      -0.127,
+      51.504
+     ],
+     "widthKm": 20.8
+    },
+    {
+     "t": 2.07,
+     "center": [
+      -0.127,
+      51.504
+     ],
+     "widthKm": 27.2
+    }
+   ],
+   "rings": [
+    {
+     "km": 0.38,
+     "label": "Fireball",
+     "color": "#FFFFFF",
+     "t": 0.75,
+     "angle": 300
+    },
+    {
+     "km": 3.1,
+     "label": "Homes fall",
+     "color": "#FF3B3B",
+     "t": 1.15,
+     "angle": 60
+    },
+    {
+     "km": 8.5,
+     "label": "Glass breaks",
+     "color": "#FFD23F",
+     "t": 1.65,
+     "angle": 120
+    }
+   ],
+   "flashT": 0.45,
+   "labels": [
+    {
+     "at": [
+      -0.17029,
+      51.52202
+     ],
+     "text": "LONDON, WITHIN A MINUTE",
+     "color": "#FFFFFF",
+     "t": 0.75
+    }
+   ],
+   "clock": "T+35:40",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 29.94
+  },
+  {
+   "id": "s1-europe",
+   "type": "region",
+   "start": 18.556,
+   "end": 24.848,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     5.0,
+     51.0
+    ],
+    "widthKm": 1500
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      5.0,
+      51.0
+     ],
+     "widthKm": 1500
+    },
+    {
+     "t": 4.33,
+     "center": [
+      8.0,
+      48.5
+     ],
+     "widthKm": 2100
+    },
+    {
+     "t": 6.29,
+     "center": [
+      7.0,
+      49.0
+     ],
+     "widthKm": 1900
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "276",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "056",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "528",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "380",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      5.708,
+      51.657
+     ],
+     "color": "#FF3B3B",
+     "kind": "target",
+     "size": 7,
+     "label": "VOLKEL",
+     "t": 0.3
+    },
+    {
+     "at": [
+      4.426,
+      50.879
+     ],
+     "color": "#FF3B3B",
+     "kind": "target",
+     "size": 7,
+     "t": 3.51
+    },
+    {
+     "at": [
+      7.063,
+      50.174
+     ],
+     "color": "#FF3B3B",
+     "kind": "target",
+     "size": 7,
+     "label": "BÜCHEL",
+     "t": 2.6
+    },
+    {
+     "at": [
+      12.596,
+      46.032
+     ],
+     "color": "#FF3B3B",
+     "kind": "target",
+     "size": 7,
+     "label": "AVIANO",
+     "t": 4.33
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      11.0,
+      54.0
+     ],
+     "text": "MINUTE 37",
+     "color": "#FFD23F",
+     "t": 0.2
+    },
+    {
+     "at": [
+      2.7,
+      50.35
+     ],
+     "text": "BRUSSELS",
+     "color": "#FF3B3B",
+     "t": 3.51
+    }
+   ],
+   "clock": "T+36:44",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 2.5
+  },
+  {
+   "id": "s1-brest",
+   "type": "region",
+   "start": 24.848,
+   "end": 29.809,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -4.0,
+     48.4
+    ],
+    "widthKm": 900
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -4.0,
+      48.4
+     ],
+     "widthKm": 900
+    },
+    {
+     "t": 4.96,
+     "center": [
+      -4.3,
+      48.3
+     ],
+     "widthKm": 420
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "250",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -4.51,
+      48.308
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 9,
+     "label": "ÎLE LONGUE"
+    }
+   ],
+   "burst": {
+    "at": [
+     -4.51,
+     48.308
+    ],
+    "t": 1.28,
+    "km": 7,
+    "fade": 4
+   },
+   "labels": [
+    {
+     "at": [
+      -4.10482,
+      48.93863
+     ],
+     "text": "FRENCH SUBMARINE BASE",
+     "color": "#FFFFFF",
+     "t": 0.3
+    }
+   ],
+   "clock": "T+37:00",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 4.78
+  },
+  {
+   "id": "s1-rehook",
+   "type": "region",
+   "start": 29.809,
+   "end": 37.939,
+   "tag": "SIMULATION",
+   "view": {
+    "center": [
+     -12.0,
+     55.0
+    ],
+    "widthKm": 4000
+   },
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      -12.0,
+      55.0
+     ],
+     "widthKm": 4000
+    },
+    {
+     "t": 5.32,
+     "center": [
+      -12.0,
+      54.0
+     ],
+     "widthKm": 2800
+    },
+    {
+     "t": 8.13,
+     "center": [
+      -14.0,
+      53.0
+     ],
+     "widthKm": 2300
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "826",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      -18.0,
+      58.0
+     ],
+     "color": "#6EA8FF",
+     "kind": "sub",
+     "size": 9,
+     "label": "BRITISH SUBMARINE (SIM)",
+     "t": 0.2
+    },
+    {
+     "at": [
+      -0.127,
+      51.504
+     ],
+     "color": "#FF3B3B",
+     "kind": "target",
+     "size": 7,
+     "label": "LONDON"
+    }
+   ],
+   "lines": [
+    {
+     "from": [
+      -0.127,
+      51.504
+     ],
+     "to": [
+      -18.0,
+      58.0
+     ],
+     "t0": 5.32,
+     "t1": 6.92,
+     "color": "#FFFFFF",
+     "width": 2,
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -22.0,
+      61.0
+     ],
+     "text": "READINESS ALREADY RAISED",
+     "color": "#6EA8FF",
+     "t": 2.88
+    },
+    {
+     "at": [
+      -12.0,
+      50.0
+     ],
+     "text": "ORDER GIVEN BEFORE LONDON HIT",
+     "color": "#FFD23F",
+     "t": 5.86
+    }
+   ],
+   "clock": "T+37:24",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 53.68
+  },
+  {
+   "id": "s1-fire",
+   "type": "globe",
+   "start": 37.939,
+   "end": 42.482,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 58,
+     "lon": -20,
+     "scale": 900
+    },
+    {
+     "t": 4.54,
+     "lat": 62,
+     "lon": 0,
+     "scale": 700
+    }
+   ],
+   "sun": {
+    "lat": -12.37,
+    "lon": -161.39
+   },
+   "markers": [
+    {
+     "at": [
+      -18.0,
+      58.0
+     ],
+     "color": "#6EA8FF",
+     "kind": "sub",
+     "size": 7,
+     "label": "BRITAIN: MINUTE 45"
+    },
+    {
+     "at": [
+      -22.0,
+      55.0
+     ],
+     "color": "#6EA8FF",
+     "kind": "sub",
+     "size": 7,
+     "label": "FRANCE",
+     "t": 2.47
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -18.0,
+      58.0
+     ],
+     "to": [
+      37.62,
+      55.75
+     ],
+     "t0": 0.11,
+     "t1": 12.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 5
+    },
+    {
+     "from": [
+      -22.0,
+      55.0
+     ],
+     "to": [
+      30.33,
+      59.94
+     ],
+     "t0": 2.47,
+     "t1": 11.5,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 5
+    }
+   ],
+   "highlight": [
+    {
+     "iso": "840",
+     "color": "#6EA8FF",
+     "fill": "rgba(110,168,255,0.13)"
+    },
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.13)"
+    }
+   ],
+   "clock": "T+44:43",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 8.93
+  },
+  {
+   "id": "s1-reward",
+   "type": "globe",
+   "start": 42.482,
+   "end": 46.421,
+   "tag": "SIMULATION",
+   "camera": [
+    {
+     "t": 0.0,
+     "lat": 66,
+     "lon": 15,
+     "scale": 850
+    },
+    {
+     "t": 4.13,
+     "lat": 62,
+     "lon": 32,
+     "scale": 1250
+    }
+   ],
+   "sun": {
+    "lat": -12.37,
+    "lon": -161.39
+   },
+   "highlight": [
+    {
+     "iso": "643",
+     "color": "#F2B01E",
+     "fill": "rgba(242,176,30,0.13)"
+    }
+   ],
+   "markers": [
+    {
+     "at": [
+      37.62,
+      55.75
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 7,
+     "label": "MOSCOW"
+    },
+    {
+     "at": [
+      30.33,
+      59.94
+     ],
+     "color": "#FFFFFF",
+     "kind": "target",
+     "size": 7,
+     "label": "ST PETERSBURG"
+    }
+   ],
+   "caption": "About 12 minutes to Russia",
+   "arcs": [
+    {
+     "from": [
+      -18.0,
+      58.0
+     ],
+     "to": [
+      37.62,
+      55.75
+     ],
+     "t0": -4.0,
+     "t1": 6.0,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 5
+    },
+    {
+     "from": [
+      -22.0,
+      55.0
+     ],
+     "to": [
+      30.33,
+      59.94
+     ],
+     "t0": -4.0,
+     "t1": 5.6,
+     "color": "#6EA8FF",
+     "loft": 0.16,
+     "width": 5
+    }
+   ],
+   "clock": "T+45:24",
+   "clockLabel": "ONE CLOCK · SIMULATION",
+   "clockRate": 8.6
+  }
+ ],
+ "shortTitle": [
+  "LONDON HIT BEFORE D.C.",
+  "WHO ANSWERS? (SIMULATION)"
+ ],
+ "attribution": "Maps: Natural Earth (public domain); OpenStreetMap contributors (ODbL) via OpenFreeMap and OpenMapTiles. Imagery: NASA Blue Marble and Black Marble. Narration: AI-generated."
+}
