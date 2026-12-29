@@ -29,3 +29,17 @@ Review round 2, 2026-12-28. Script draft 2, hooks.json and research.md row A30 a
 - No section D figure, no death toll, no real upcoming date, no named living victim, no em-dashes.
 - The cold open disclaimer is one short sentence. About 1,600 words. The episode ends on the simulation's day after. The end slate is one sentence.
 - Every hook, loop, re-hook and reward in hooks.json is in the script word for word and is paid off.
+
+## 2026-12-29: recheck after the final-gate hold (review_final.md finding 1): PASS
+
+Scope: the changed fireball sentence, the rest of script.md, shotlist.py on-screen labels, shorts.json, metadata.json, thumbs.json, hooks.json, the research.md section C fireball row and scenario.computed.json.
+
+1. "The Kremlin sits directly below it, and we would expect it to be destroyed." PASS. It makes no claim that the fireball reaches the ground. The aim point is the Kremlin, the burst is air (engine), and "we would expect" frames the damage as expectation. The radius (about 880 m) matches fireball_km 0.883.
+2. Context: "This warhead never touches the ground" and "reach far beyond the fireball" agree with the air burst and "little local fallout". The 20 psi, 5 psi, burn and 1 psi figures and areas match scenario.computed.json.
+3. On screen: the label is now "KREMLIN: DIRECTLY BELOW" (checked in episode.json, the s2 episode.json, stills/f24270.png and the s2 stills). No "vaporise" wording remains in episode.json or the Short episode files. The split card draws the air burst fireball above the ground.
+4. shorts.json, metadata.json, thumbs.json and hooks.json text: no claim that the fireball touches or vaporises anything on the ground, and no conflict with the engine.
+5. research.md section C fireball row: no longer claims vaporisation.
+
+Nothing needs to change. `python -m studio hooks 047`: ON, OK.
+
+Notes (not blocking, visual only): the burst glow on the maps and in thumbnail a (drawn at 3.4 km in thumbs.json) spreads beyond the 0.88 km ring. It reads as light, with no label claiming a fireball size. The thumbnail c source image has a blank rectangle at upper left; the thumbnail reviewer should confirm the rendered text covers it (the render was not checked here).

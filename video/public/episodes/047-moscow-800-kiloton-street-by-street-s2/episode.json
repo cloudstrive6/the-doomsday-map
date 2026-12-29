@@ -2,117 +2,122 @@
  "subtitles": [
   {
    "start": 0.605,
-   "end": 2.0,
+   "end": 1.532,
    "text": "In our simulation,"
   },
   {
-   "start": 2.0,
-   "end": 3.692,
+   "start": 1.532,
+   "end": 3.672,
    "text": "800 kilotons bursts"
   },
   {
-   "start": 3.692,
+   "start": 3.672,
    "end": 4.822,
    "text": "over the Kremlin."
   },
   {
    "start": 5.028,
-   "end": 6.892,
+   "end": 6.912,
    "text": "Which of Moscow's ring roads"
   },
   {
-   "start": 6.892,
-   "end": 8.622,
+   "start": 6.912,
+   "end": 8.702,
    "text": "does the destruction reach?"
   },
   {
    "start": 9.226,
-   "end": 11.162,
+   "end": 10.902,
    "text": "First, the fireball,"
   },
   {
-   "start": 11.162,
-   "end": 12.652,
+   "start": 11.065,
+   "end": 12.752,
    "text": "about 880 m"
   },
   {
-   "start": 12.652,
-   "end": 13.702,
+   "start": 12.752,
+   "end": 13.862,
    "text": "in radius."
   },
   {
-   "start": 14.127,
-   "end": 16.669,
-   "text": "Everything inside is vaporised,"
+   "start": 14.234,
+   "end": 16.716,
+   "text": "The Kremlin sits directly below it,"
   },
   {
-   "start": 16.669,
-   "end": 18.062,
-   "text": "the Kremlin included."
+   "start": 16.716,
+   "end": 17.512,
+   "text": "and we would expect"
   },
   {
-   "start": 18.85,
-   "end": 19.412,
+   "start": 17.512,
+   "end": 18.842,
+   "text": "it to be destroyed."
+  },
+  {
+   "start": 19.578,
+   "end": 20.152,
    "text": "Out to about"
   },
   {
-   "start": 19.412,
-   "end": 21.122,
+   "start": 20.152,
+   "end": 21.862,
    "text": "1.3 km,"
   },
   {
-   "start": 21.468,
-   "end": 23.292,
+   "start": 22.196,
+   "end": 24.032,
    "text": "even heavy concrete buildings are"
   },
   {
-   "start": 23.292,
-   "end": 25.722,
+   "start": 24.032,
+   "end": 26.442,
    "text": "destroyed or severely damaged,"
   },
   {
-   "start": 25.935,
-   "end": 27.602,
+   "start": 26.663,
+   "end": 28.282,
    "text": "all inside the Garden Ring."
   },
   {
-   "start": 28.571,
-   "end": 31.022,
+   "start": 29.299,
+   "end": 31.903,
    "text": "Then the collapse reaches much farther."
   },
   {
-   "start": 31.175,
-   "end": 32.772,
+   "start": 31.903,
+   "end": 33.492,
    "text": "Out to about 6 km,"
   },
   {
-   "start": 32.772,
-   "end": 34.812,
+   "start": 33.492,
+   "end": 35.572,
    "text": "most ordinary buildings fall"
   },
   {
-   "start": 34.812,
-   "end": 37.042,
+   "start": 35.572,
+   "end": 37.762,
    "text": "or are heavily damaged."
   },
   {
-   "start": 37.798,
-   "end": 39.922,
+   "start": 38.526,
+   "end": 40.662,
    "text": "That is past the Garden Ring,"
   },
   {
-   "start": 40.226,
-   "end": 41.392,
+   "start": 40.954,
+   "end": 42.112,
    "text": "and about as far as"
   },
   {
-   "start": 41.392,
-   "end": 42.912,
+   "start": 42.112,
+   "end": 43.672,
    "text": "the Third Ring Road or"
   },
   {
-   "start": 42.912,
-   "end": 44.442,
+   "start": 43.672,
+   "end": 45.083,
    "text": "just beyond it."
   }
  ],
@@ -120,7 +125,7 @@
  "fps": 60,
  "width": 1080,
  "height": 1920,
- "durationSeconds": 44.722,
+ "durationSeconds": 45.083,
  "shots": [
   {
    "id": "s2-hook",
@@ -185,7 +190,7 @@
    ],
    "clock": "T+00:00",
    "clockLabel": "AFTER THE BURST",
-   "clockRate": 0.036,
+   "clockRate": 0.035,
    "outlines": [
     {
      "points": [
@@ -2198,7 +2203,7 @@
    "id": "c5-fireball",
    "type": "city",
    "start": 9.224,
-   "end": 18.393,
+   "end": 19.121,
    "tag": "SIMULATION",
    "city": "moscow",
    "gz": [
@@ -2222,7 +2227,7 @@
      "widthKm": 6.4
     },
     {
-     "t": 4.75,
+     "t": 4.94,
      "center": [
       37.6175,
       55.752
@@ -2230,7 +2235,7 @@
      "widthKm": 4.32
     },
     {
-     "t": 9.17,
+     "t": 9.9,
      "center": [
       37.6175,
       55.752
@@ -2249,7 +2254,7 @@
    ],
    "clock": "T+00:00",
    "clockLabel": "AFTER THE BURST",
-   "clockRate": 0.072,
+   "clockRate": 0.068,
    "outlines": [
     {
      "points": [
@@ -2566,16 +2571,16 @@
      ],
      "text": "ABOUT 880 M RADIUS",
      "color": "#FFFFFF",
-     "t": 2.02
+     "t": 1.98
     },
     {
      "at": [
       37.6191,
       55.74975
      ],
-     "text": "KREMLIN: VAPORISED",
-     "color": "#FF3B3B",
-     "t": 7.4
+     "text": "KREMLIN: DIRECTLY BELOW",
+     "color": "#FFFFFF",
+     "t": 4.94
     }
    ],
    "flashT": -30,
@@ -2584,8 +2589,8 @@
   {
    "id": "c5-20psi",
    "type": "city",
-   "start": 18.393,
-   "end": 28.121,
+   "start": 19.121,
+   "end": 28.849,
    "tag": "SIMULATION",
    "city": "moscow",
    "gz": [
@@ -2609,7 +2614,7 @@
      "widthKm": 3.68
     },
     {
-     "t": 7.69,
+     "t": 7.7,
      "center": [
       37.6175,
       55.752
@@ -2637,7 +2642,7 @@
      "km": 1.3,
      "label": "CONCRETE WRECKED",
      "color": "#FF7A1A",
-     "t": 0.67,
+     "t": 0.68,
      "angle": 62
     }
    ],
@@ -2960,7 +2965,7 @@
      ],
      "text": "HEAVY CONCRETE WRECKED",
      "color": "#FF7A1A",
-     "t": 3.43
+     "t": 3.4
     },
     {
      "at": [
@@ -2969,7 +2974,7 @@
      ],
      "text": "GARDEN RING",
      "color": "#D7DEE8",
-     "t": 8.09
+     "t": 8.1
     }
    ],
    "flashT": -30,
@@ -2978,8 +2983,8 @@
   {
    "id": "c5-5psi",
    "type": "city",
-   "start": 28.121,
-   "end": 37.648,
+   "start": 28.849,
+   "end": 38.376,
    "tag": "SIMULATION",
    "city": "moscow",
    "gz": [
@@ -3003,7 +3008,7 @@
      "widthKm": 8.0
     },
     {
-     "t": 4.52,
+     "t": 4.53,
      "center": [
       37.6175,
       55.752
@@ -3038,7 +3043,7 @@
      "km": 6.3,
      "label": "BUILDINGS FALL",
      "color": "#FF3B3B",
-     "t": 3.22,
+     "t": 3.23,
      "angle": 50
     }
    ],
@@ -4067,7 +4072,7 @@
      ],
      "text": "MOST BUILDINGS FALL",
      "color": "#FF3B3B",
-     "t": 4.5
+     "t": 4.49
     }
    ],
    "flashT": -30,
@@ -4076,8 +4081,8 @@
   {
    "id": "c5-third",
    "type": "city",
-   "start": 37.648,
-   "end": 44.722,
+   "start": 38.376,
+   "end": 45.083,
    "tag": "SIMULATION",
    "city": "moscow",
    "gz": [
@@ -4128,7 +4133,7 @@
      "km": 6.3,
      "label": "BUILDINGS FALL",
      "color": "#FF3B3B",
-     "t": -6.31,
+     "t": -6.3,
      "angle": 50
     }
    ],
@@ -5165,7 +5170,7 @@
      ],
      "text": "GARDEN RING",
      "color": "#D7DEE8",
-     "t": 1.09
+     "t": 1.1
     },
     {
      "at": [
@@ -5174,7 +5179,7 @@
      ],
      "text": "THIRD RING ROAD",
      "color": "#D7DEE8",
-     "t": 3.55
+     "t": 3.54
     }
    ],
    "flashT": -30,

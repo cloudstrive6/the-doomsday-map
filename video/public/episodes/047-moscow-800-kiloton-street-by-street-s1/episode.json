@@ -2,12 +2,12 @@
  "subtitles": [
   {
    "start": 0.003,
-   "end": 1.712,
+   "end": 1.732,
    "text": "Moscow's missile shield is"
   },
   {
-   "start": 1.712,
-   "end": 3.702,
+   "start": 1.732,
+   "end": 3.682,
    "text": "armed with nuclear warheads."
   },
   {
@@ -22,37 +22,37 @@
   },
   {
    "start": 7.931,
-   "end": 11.142,
+   "end": 11.022,
    "text": "The system is called A-135."
   },
   {
    "start": 11.492,
-   "end": 13.852,
+   "end": 13.872,
    "text": "It holds 68 interceptors at"
   },
   {
-   "start": 13.852,
+   "start": 13.872,
    "end": 15.782,
    "text": "five sites around the city,"
   },
   {
    "start": 16.088,
-   "end": 17.392,
+   "end": 17.432,
    "text": "and each carries a nuclear"
   },
   {
-   "start": 17.392,
+   "start": 17.432,
    "end": 19.922,
    "text": "warhead of about 10 kilotons."
   },
   {
-   "start": 20.234,
-   "end": 21.692,
+   "start": 20.252,
+   "end": 21.712,
    "text": "Using them would mean nuclear"
   },
   {
-   "start": 21.692,
-   "end": 24.202,
+   "start": 21.712,
+   "end": 24.242,
    "text": "explosions near Moscow itself."
   },
   {
@@ -62,27 +62,27 @@
   },
   {
    "start": 25.952,
-   "end": 28.122,
+   "end": 28.142,
    "text": "to stop a large attack."
   },
   {
    "start": 28.9,
-   "end": 29.612,
+   "end": 29.632,
    "text": "How well it works"
   },
   {
-   "start": 29.612,
-   "end": 30.752,
+   "start": 29.632,
+   "end": 30.772,
    "text": "today is not public."
   },
   {
-   "start": 30.752,
+   "start": 30.772,
    "end": 33.611,
    "text": "But by one old Soviet estimate,"
   },
   {
    "start": 33.611,
-   "end": 35.162,
+   "end": 35.142,
    "text": "even fully loaded,"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "start": 37.312,
-   "end": 39.982,
+   "end": 39.922,
    "text": "or two intercontinental missiles."
   }
  ],
@@ -118,7 +118,7 @@
      37.6,
      55.94
     ],
-    "widthKm": 67.2
+    "widthKm": 72.0
    },
    "camera": [
     {
@@ -127,15 +127,15 @@
       37.6,
       55.94
      ],
-     "widthKm": 67.2
+     "widthKm": 72.0
     },
     {
      "t": 3.66,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 63.2
+     "widthKm": 59.2
     }
    ],
    "rings": [],
@@ -1668,7 +1668,7 @@
      ],
      "text": "NUCLEAR-ARMED SHIELD",
      "color": "#F2B01E",
-     "t": 1.56
+     "t": 1.58
     }
    ],
    "roadTone": 1.9
@@ -1687,26 +1687,26 @@
    "view": {
     "center": [
      37.6,
-     55.94
+     55.9
     ],
-    "widthKm": 63.2
+    "widthKm": 65.6
    },
    "camera": [
     {
      "t": 0,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 63.2
+     "widthKm": 65.6
     },
     {
      "t": 3.77,
      "center": [
-      37.6,
-      55.94
+      37.74,
+      56.08
      ],
-     "widthKm": 67.2
+     "widthKm": 32.0
     }
    ],
    "rings": [],
@@ -3226,16 +3226,16 @@
    "labels": [
     {
      "at": [
-      37.6175,
-      55.752
+      37.79,
+      56.18
      ],
-     "text": "MOSCOW",
-     "color": "#FFFFFF"
+     "text": "SOFRINO SITE",
+     "color": "#F2B01E"
     },
     {
      "at": [
-      37.6,
-      55.99
+      37.74,
+      56.01694
      ],
      "text": "HOW MANY MISSILES?",
      "color": "#FFD23F",
@@ -3258,29 +3258,30 @@
    "view": {
     "center": [
      37.6,
-     55.94
+     55.9
     ],
-    "widthKm": 67.2
+    "widthKm": 68.8
    },
    "camera": [
     {
      "t": 0,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 67.2
+     "widthKm": 68.8
     },
     {
      "t": 3.81,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 63.2
+     "widthKm": 56.0
     }
    ],
    "rings": [],
+   "roadTone": 1.9,
    "outlines": [
     {
      "points": [
@@ -4797,23 +4798,38 @@
    "labels": [
     {
      "at": [
-      37.6175,
-      55.752
+      37.79,
+      56.18
      ],
-     "text": "MOSCOW",
-     "color": "#FFFFFF"
+     "text": "SOFRINO",
+     "color": "#F2B01E"
     },
     {
      "at": [
-      37.6,
-      55.99
+      37.89,
+      55.88
      ],
-     "text": "A-135: MOSCOW'S SHIELD",
-     "color": "#F2B01E",
-     "t": 1.39
+     "text": "KOROLEV",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      37.31,
+      55.9
+     ],
+     "text": "SKHODNYA",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      37.6175,
+      55.752
+     ],
+     "text": "A-135 SHIELD",
+     "color": "#FFFFFF",
+     "t": 1.41
     }
-   ],
-   "roadTone": 1.9
+   ]
   },
   {
    "id": "c1-68",
@@ -4841,27 +4857,27 @@
    ],
    "view": {
     "center": [
-     37.6,
-     55.94
+     37.6175,
+     55.752
     ],
-    "widthKm": 63.2
+    "widthKm": 36.8
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      37.6,
-      55.94
+      37.6175,
+      55.752
      ],
-     "widthKm": 63.2
+     "widthKm": 36.8
     },
     {
      "t": 2.46,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 67.2
+     "widthKm": 72.0
     }
    ],
    "rings": [],
@@ -6402,7 +6418,7 @@
    "id": "c1-10kt",
    "type": "city",
    "start": 15.838,
-   "end": 19.984,
+   "end": 20.002,
    "tag": "REAL DATA",
    "city": "moscow-wide",
    "gz": [
@@ -6411,30 +6427,31 @@
    ],
    "view": {
     "center": [
-     37.6,
-     55.94
+     37.42,
+     55.72
     ],
-    "widthKm": 67.2
+    "widthKm": 65.6
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      37.6,
-      55.94
+      37.42,
+      55.72
      ],
-     "widthKm": 67.2
+     "widthKm": 65.6
     },
     {
-     "t": 4.15,
+     "t": 4.16,
      "center": [
-      37.6,
-      55.94
+      37.42,
+      55.72
      ],
-     "widthKm": 63.2
+     "widthKm": 59.2
     }
    ],
    "rings": [],
+   "roadTone": 1.9,
    "outlines": [
     {
      "points": [
@@ -7951,28 +7968,35 @@
    "labels": [
     {
      "at": [
-      37.6175,
-      55.752
+      37.39,
+      55.63
      ],
-     "text": "MOSCOW",
-     "color": "#FFFFFF"
+     "text": "VNUKOVO SITE",
+     "color": "#F2B01E"
     },
     {
      "at": [
-      37.6,
-      55.99
+      37.31,
+      55.9
      ],
-     "text": "EACH: ABOUT 10 KILOTONS",
+     "text": "SKHODNYA SITE",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      37.6175,
+      55.752
+     ],
+     "text": "EACH: ABOUT 10 KT",
      "color": "#FFD23F",
-     "t": 2.16
+     "t": 2.2
     }
-   ],
-   "roadTone": 1.9
+   ]
   },
   {
    "id": "c1-near",
    "type": "city",
-   "start": 19.984,
+   "start": 20.002,
    "end": 24.777,
    "tag": "REAL DATA",
    "city": "moscow-wide",
@@ -7982,30 +8006,31 @@
    ],
    "view": {
     "center": [
-     37.6,
-     55.94
+     37.74,
+     55.69
     ],
-    "widthKm": 63.2
+    "widthKm": 60.8
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      37.6,
-      55.94
+      37.74,
+      55.69
      ],
-     "widthKm": 63.2
+     "widthKm": 60.8
     },
     {
-     "t": 4.79,
+     "t": 4.77,
      "center": [
-      37.6,
-      55.94
+      37.74,
+      55.69
      ],
-     "widthKm": 67.2
+     "widthKm": 68.8
     }
    ],
    "rings": [],
+   "roadTone": 1.9,
    "outlines": [
     {
      "points": [
@@ -9522,29 +9547,36 @@
    "labels": [
     {
      "at": [
-      37.6175,
-      55.752
+      37.89,
+      55.88
      ],
-     "text": "MOSCOW",
-     "color": "#FFFFFF"
+     "text": "KOROLEV SITE",
+     "color": "#F2B01E"
     },
     {
      "at": [
-      37.6,
-      55.99
+      37.77,
+      55.58
      ],
-     "text": "NUCLEAR BLASTS NEAR MOSCOW",
+     "text": "LYTKARINO SITE",
+     "color": "#F2B01E"
+    },
+    {
+     "at": [
+      37.6175,
+      55.752
+     ],
+     "text": "NEAR MOSCOW ITSELF",
      "color": "#FF7A1A",
      "t": 1.56
     }
-   ],
-   "roadTone": 1.9
+   ]
   },
   {
    "id": "s1-rehook",
    "type": "city",
    "start": 24.777,
-   "end": 30.502,
+   "end": 30.522,
    "tag": "REAL DATA",
    "city": "moscow-wide",
    "gz": [
@@ -9556,7 +9588,7 @@
      37.6,
      55.94
     ],
-    "widthKm": 67.2
+    "widthKm": 72.0
    },
    "camera": [
     {
@@ -9565,15 +9597,15 @@
       37.6,
       55.94
      ],
-     "widthKm": 67.2
+     "widthKm": 72.0
     },
     {
-     "t": 5.73,
+     "t": 5.75,
      "center": [
       37.6,
-      55.94
+      55.9
      ],
-     "widthKm": 63.2
+     "widthKm": 60.8
     }
    ],
    "rings": [],
@@ -11098,16 +11130,16 @@
      ],
      "text": "NOT FOR A LARGE ATTACK",
      "color": "#FFD23F",
-     "t": 0.27
+     "t": 0.28
     },
     {
      "at": [
-      37.43,
-      55.7
+      37.6,
+      55.74
      ],
      "text": "TODAY: NOT PUBLIC",
      "color": "#AAB6C4",
-     "t": 4.23
+     "t": 4.25
     }
    ],
    "roadTone": 1.9
@@ -11115,7 +11147,7 @@
   {
    "id": "c1-estimate",
    "type": "city",
-   "start": 30.502,
+   "start": 30.522,
    "end": 36.482,
    "tag": "REAL DATA",
    "city": "moscow-wide",
@@ -11125,30 +11157,31 @@
    ],
    "view": {
     "center": [
-     37.6,
-     55.94
+     37.74,
+     56.08
     ],
-    "widthKm": 63.2
+    "widthKm": 44.8
    },
    "camera": [
     {
      "t": 0,
      "center": [
-      37.6,
-      55.94
+      37.74,
+      56.08
      ],
-     "widthKm": 63.2
+     "widthKm": 44.8
     },
     {
-     "t": 5.98,
+     "t": 5.96,
      "center": [
-      37.6,
-      55.94
+      37.74,
+      56.08
      ],
-     "widthKm": 67.2
+     "widthKm": 30.4
     }
    ],
    "rings": [],
+   "roadTone": 1.9,
    "outlines": [
     {
      "points": [
@@ -12665,24 +12698,31 @@
    "labels": [
     {
      "at": [
-      37.6,
-      55.99
+      37.77,
+      56.173
      ],
-     "text": "AN OLD SOVIET ESTIMATE",
-     "color": "#FFFFFF",
-     "t": 1.02
+     "text": "DON-2N RADAR",
+     "color": "#FFFFFF"
     },
     {
      "at": [
-      37.43,
-      55.7
+      37.74,
+      56.03495
+     ],
+     "text": "OLD SOVIET ESTIMATE",
+     "color": "#FFFFFF",
+     "t": 1.0
+    },
+    {
+     "at": [
+      37.74,
+      55.98991
      ],
      "text": "EVEN FULLY LOADED",
      "color": "#F2B01E",
-     "t": 2.86
+     "t": 2.88
     }
-   ],
-   "roadTone": 1.9
+   ]
   },
   {
    "id": "c1-1to2",

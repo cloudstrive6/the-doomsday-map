@@ -34,3 +34,21 @@
 - Top three titles (lint): 100 "What If an 800 kt Nuke Hit Moscow?" (shipped); 84 "What If a Nuke Hit Moscow? 68 Missiles Guard It"; 84 "What If One Nuke Got Through to Moscow?".
 - Risks: Moscow is a live wartime target in real news, so the framing stays hypothetical (re-check news before upload; holiday ceasefires reported 2026-12-31 to 2027-01-02 and 2027-01-06 to 2027-01-08). Gemini image credits are depleted (HTTP 402), so no photoreal thumbnail; owner should top up. In Short 2 the building detail has a visible edge (non-blocking).
 - Hard craft rules to meet: a clock that never runs backwards while following story times; map coverage on wide pans (CityMap sizes its base by width only, worth an engine fix); something new every 4 to 6 s on a single-city map.
+
+## Director fixes after final-gate hold (2026-12-29)
+- 1 (P0, air burst): script p32 now says "The Kremlin sits directly below it, and we would expect it to be destroyed." (only script change); research.md section C fireball row no longer claims vaporisation; label is "KREMLIN: DIRECTLY BELOW" (white); the camera key that waited on "everything" now waits on "Kremlin". Re-narrated and re-aligned (script_review.md predates this sentence; the wording is the final screener's own suggestion).
+- 2 (number cards count up): no change, both reach the right value; engine behaviour.
+- 3 (1961 test range not marked): no change, research B4 gives no location, so none is claimed.
+- 4 (Short s1 near static): every s1 map shot now has its own vertical framing (full ring, north site, west pair, east pair, ring, radar close-up).
+- Rubric, thin labels: "About 48 km north-east" and "Our one warhead must pass this ring" are now captions.
+- Rubric, run of similar dark maps: brighter road tone on several, west, east and north close framings in the long video.
+- Shorts windows: s1 66.648 to 106.8 (40.2 s), s2 386.328 to 431.411 (45.1 s), s3 564.77 to 595.981 (31.2 s). No chapter card inside any; hooks check OK.
+- 131 shots, 698.2 s, end slate 10 s after the last word; validate.txt ok: retention: lines 0, pace: lines 0.
+
+## Showrunner: final-gate hold 1 of 2 fixed (2026-12-29)
+- P0: "the Kremlin vaporised" did not fit an air burst. Sentence, research row and label corrected, paragraph re-narrated and re-aligned. Fact recheck PASS; visual recheck PASS (1 round), findings 1 and 4 fixed, 2 and 3 accepted as minor.
+- Shorts: s1 40.2 s, s2 45.1 s, s3 31.2 s. 131 shots, 698.2 s. pace: lines left: 0. retention: lines: 0. Hook check OK.
+- Title, description and thumbnail specs unchanged. Thumbnail A checklist 17/20; top titles (lint): 100 "What If an 800 kt Nuke Hit Moscow?", 84 "What If a Nuke Hit Moscow? 68 Missiles Guard It", 84 "What If One Nuke Got Through to Moscow?". thumbcheck ok.
+- Non-blocking, left as is (visual_review.md): a site marker under the corner tag near 143 to 146 s; Sofrino marker behind the Short 1 title band; Short 2 label near the button column.
+- Hard craft rule: map readability for small labels on large dark maps.
+- News re-check 2026-12-29 (one search): no event seen that changes the hypothetical framing; holiday truces and strikes on Ukraine are in the news.

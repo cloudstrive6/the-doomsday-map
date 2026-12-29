@@ -334,8 +334,8 @@ a = chapter("c1-card", S("p05"), "CHAPTER 01", "The shield over Moscow", "REAL D
 b = W("p05", "it")
 WIDE("c1-ne", a, b, [(GZ, 66.0), (off(RADAR, -5, -9), 68.0)], "REAL DATA", source=MAPSRC,
      sites=[dot(RADAR, W("p05", "sofrino"), WHITE)], outlines=roads("mkad"),
-     labels=[L(GZ, "MOSCOW", None, WHITE), L(RADAR, "NEAR SOFRINO", W("p05", "sofrino"), WHITE),
-             L(off(GZ, 0, 24), "ABOUT 48 KM NORTH-EAST", W("p05", "stands") + 0.6, YELLOW)])
+     labels=[L(GZ, "MOSCOW", None, WHITE), L(RADAR, "NEAR SOFRINO", W("p05", "pyramid"), WHITE)],
+     caption="About 48 km north-east of central Moscow", roadTone=1.5)
 a, b = b, S("p06")
 WIDE("c1-radar", a, b, [(a, off(RADAR, -6, -18), 120.0), (W("p05", "every"), off(RADAR, -3, -17), 100.0), (b, off(RADAR, -3, -17), 110.0)], "REAL DATA",
      outlines=[halo(RADAR, 1.0, WHITE)] + roads("mkad"),
@@ -361,7 +361,7 @@ WIDE("s1-loop", a, b, [(WC, 172.0), (off(WC, 0, -1), 148.0)], "REAL DATA", sourc
      labels=[L(off(GZ, -3, 3), "HOW MANY MISSILES?", a + 0.3, YELLOW)])
 a, b = b, W("p08", "it") - 0.1
 sd, _ = site_dots()
-WIDE("c1-a135", a, b, [(WC, 162.0), (WC, 146.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd + [dot(RADAR, None, WHITE)],
+WIDE("c1-a135", a, b, [(WC, 162.0), (WC, 132.0)], "REAL DATA", source=FAS, roadTone=1.8, outlines=roads("mkad") + HALOS(), sites=sd + [dot(RADAR, None, WHITE)],
      labels=[L(off(GZ, 0, 0), "A-135: MOSCOW'S SHIELD", W("p08", "a-135"), AMBER)], legend=A135_LEGEND)
 a, b = b, W("p08", "at") - 0.1
 CARD("c1-68", "number", a, b, "REAL DATA", value="68", countTo=68, label="nuclear interceptors", sub="at five sites around Moscow", color=AMBER, source=FAS)
@@ -371,22 +371,23 @@ WIDE("c1-five", a, b, [(WC, 148.0), (WC, 166.0)], "REAL DATA", source=MAPSRC, ou
      labels=[L(off(GZ, 0, 0), "AT FIVE SITES", a + 0.2, AMBER)])
 a, b = b, W("p08", "using") - 0.1
 sd, sl = site_dots()
-WIDE("c1-10kt", a, b, [([37.46, 55.765], 112.0), ([37.41, 55.765], 96.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
+WIDE("c1-10kt", a, b, [([37.44, 55.765], 92.0), ([37.38, 55.765], 68.0)], "REAL DATA", source=FAS, roadTone=1.5, outlines=roads("mkad") + HALOS(), sites=sd,
      labels=[L(SITES[3][1], "VNUKOVO SITE", None, AMBER), L(SITES[4][1], "SKHODNYA SITE", None, AMBER),
              L(off(GZ, -12, 0), "EACH: ABOUT 10 KILOTONS", W("p08", "ten") - 0.3, YELLOW)])
 a, b = b, S("p09")
 sd, sl = site_dots(names=False)
-WIDE("c1-near", a, b, [(off(WC, 0, -1), 145.0), (WC, 164.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
-     labels=[L(off(GZ, 0, 0), "NUCLEAR BLASTS NEAR MOSCOW", W("p08", "explosions"), ORANGE)])
+WIDE("c1-near", a, b, [([37.78, 55.73], 95.0), ([37.76, 55.73], 110.0)], "REAL DATA", source=FAS, roadTone=1.9, outlines=roads("mkad") + HALOS(), sites=sd,
+     labels=[L(SITES[1][1], "KOROLEV SITE", None, AMBER), L(SITES[2][1], "LYTKARINO SITE", None, AMBER),
+             L(GZ, "MOSCOW", W("p08", "moscow"), WHITE)], caption="Nuclear blasts near Moscow itself")
 a, b = b, W("p09", "but") - 0.1
 sd, sl = site_dots()
 WIDE("s1-rehook", a, b, [(WC, 172.0), (WC, 150.0)], "REAL DATA", source=FAS, outlines=roads("mkad") + HALOS(), sites=sd,
      labels=sl + [L(off(GZ, -68, 2), "NOT FOR A LARGE ATTACK", W("p09", "never"), YELLOW),
                   L(off(GZ, -68, -10), "TODAY: NOT PUBLIC", W("p09", "today") - 0.3, MUTED)])
 a, b = b, W("p09", "about")
-WIDE("c1-estimate", a, b, [(WC, 165.0), (WC, 148.0)], "REAL DATA", source="Podvig 2017 (Soviet estimate)",
-     outlines=roads("mkad") + HALOS(), sites=sd, labels=[L(off(GZ, 0, 0), "AN OLD SOVIET ESTIMATE", W("p09", "soviet") - 0.4, WHITE),
-                                               L(off(GZ, -10, -10), "EVEN FULLY LOADED", W("p09", "fully") - 0.3, AMBER)])
+WIDE("c1-estimate", a, b, [(off(RADAR, -8, -14), 90.0), (off(RADAR, -4, -8), 62.0)], "REAL DATA", source="Podvig 2017 (Soviet estimate)", roadTone=1.6,
+     outlines=roads("mkad") + HALOS(), sites=sd, labels=[L(SITES[0][1], "SOFRINO SITE", None, AMBER), L(off(RADAR, -6, -10), "AN OLD SOVIET ESTIMATE", W("p09", "soviet") - 0.4, WHITE),
+                                               L(off(RADAR, -6, -17), "EVEN FULLY LOADED", W("p09", "fully") - 0.3, AMBER)])
 a, b = b, S("p10")
 CARD("c1-1to2", "number", a, b, "REAL DATA", value="1 OR 2", label="intercontinental missiles", sub="about, by one old Soviet estimate",
      color=AMBER, source="Podvig 2017")
@@ -415,6 +416,9 @@ a, b = b, S("p13")
 sd, sl = site_dots(names=False)
 WIDE("c2-grew", a, b, [(off(GZ, 0, 2), 70.0), (WC, 156.0)], "REAL HISTORY", source=MAPSRC, outlines=roads("mkad") + HALOS(), sites=sd,
      labels=[L(off(GZ, 0, -5), "THE SHIELD GREW FROM THIS", a + 0.3, AMBER), L(off(GZ, -66, 6), "OUR WARHEAD MUST PASS IT", W("p12", "our") - 0.3, RED)])
+split_at(W("p12", "and") - 0.1, "c2-pass")
+shots[-1]["labels"] = [i for i in shots[-1]["labels"] if i["text"] != "OUR WARHEAD MUST PASS IT"]
+shots[-1].update(caption="Our one warhead must pass this ring", roadTone=1.6)
 a, b = b, W("p13", "the")
 GC("c2-1972", a, b, [(a, 55, 20, 560), (W("p13", "treaty"), 62, -25, 520), (b, 62, -55, 560)],
    [(a, "1972: a treaty signed in Moscow"), (W("p13", "two"), "Two defence sites each"), (W("p13", "later"), "Later cut to one")],
@@ -586,9 +590,9 @@ C("s2-hook", a, b, [(a, GZ, 8.0), (a + 2.4, GZ, 12.0), (W("p31", "which"), GZ, 2
   labels=[L(off(GZ, -2.5, 2), "800 KT OVER THE KREMLIN", a + 1.0, RED), L(off(GZ, 0, -5.6), "WHICH RING ROAD?", W("p31", "which"), YELLOW),
           L(off(GZ, -16, 3), "OUTER RING ROAD", W("p31", "ring") + 0.4, ROAD)])
 a, b = b, S("p33")
-C("c5-fireball", a, b, [(a, GZ, 8.0), (W("p32", "everything"), GZ, 5.4), (b, GZ, 4.6)], **CK("T+00:01", "AFTER THE BURST"),
+C("c5-fireball", a, b, [(a, GZ, 8.0), (W("p32", "kremlin"), GZ, 5.4), (b, GZ, 4.6)], **CK("T+00:01", "AFTER THE BURST"),
   rings=[ring("fb", a + 0.3, 300)], flash=-30, outlines=roads("garden"),
-  labels=[L(off(GZ, -0.6, 0.5), "ABOUT 880 M RADIUS", W("p32", "eight"), WHITE), L(off(GZ, 0.1, -0.25), "KREMLIN: VAPORISED", W("p32", "kremlin"), RED)])
+  labels=[L(off(GZ, -0.6, 0.5), "ABOUT 880 M RADIUS", W("p32", "eight"), WHITE), L(off(GZ, 0.1, -0.25), "KREMLIN: DIRECTLY BELOW", W("p32", "kremlin"), WHITE)])
 a, b = b, S("p34")
 C("c5-20psi", a, b, [(a, GZ, 4.6), (W("p33", "garden") - 0.4, GZ, 9.0), (b, GZ, 8.0)], **CK("T+00:02", "AFTER THE BURST"),
   rings=[ring("fb", a - 30, 300), ring("p20", W("p33", "one") - 0.2)], flash=-30, outlines=roads("garden"),
@@ -773,30 +777,37 @@ SC = [37.6, 55.94]                        # north of the sites' middle: Sofrino 
 BIG_HALOS = [halo(p, 2.2) for _, p in SITES]
 
 
-def short1(sid, labels, w0=84.0, w1=79.0):
+def short1(sid, c0, w0, c1, w1, labels):
+    """each shot gets its own framing so the picture visibly changes (final-gate hold, 2026-12-29)"""
     s = next(x for x in shots if x["id"] == sid)
     d = round(s["end"] - s["start"], 2)
-    cam = [{"t": 0, "center": SC, "widthKm": w0}, {"t": d, "center": SC, "widthKm": w1}]
+    cam = [{"t": 0, "center": c0, "widthKm": w0}, {"t": d, "center": c1, "widthKm": w1}]
     labs = []
     for at, text, t, color in labels:
         lab = L(at, text, None, color)
         if t is not None:
             lab["t"] = round(max(0.0, min(t - s["start"], d - 1.5)), 2)
         labs.append(lab)
-    s["short"] = {"view": {"center": SC, "widthKm": w0}, "camera": cam, "roadTone": 1.9, "outlines": roads("mkad") + BIG_HALOS,
+    s["short"] = {"view": {"center": c0, "widthKm": w0}, "camera": cam, "roadTone": 1.9, "outlines": roads("mkad") + BIG_HALOS,
                   "sites": [dot(p, None, AMBER) for _, p in SITES] + [dot(RADAR, None, WHITE)], "labels": labs,
-                  "legend": None, "source": None}
+                  "legend": None, "source": None, "caption": None}
 
 
-HI, LO, MID = [37.6, 55.99], [37.43, 55.70], [37.6, 55.84]
-short1("s1-hook", [(GZ, "MOSCOW", None, WHITE), (HI, "NUCLEAR-ARMED SHIELD", W("p07", "armed"), AMBER)], 84.0, 79.0)
-short1("s1-loop", [(GZ, "MOSCOW", None, WHITE), (HI, "HOW MANY MISSILES?", S("p07") + 4.5, YELLOW)], 79.0, 84.0)
-short1("c1-a135", [(GZ, "MOSCOW", None, WHITE), (HI, "A-135: MOSCOW'S SHIELD", W("p08", "a-135"), AMBER)], 84.0, 79.0)
-short1("c1-five", [(GZ, "MOSCOW", None, WHITE), (HI, "AT FIVE SITES", None, AMBER)], 79.0, 84.0)
-short1("c1-10kt", [(GZ, "MOSCOW", None, WHITE), (HI, "EACH: ABOUT 10 KILOTONS", W("p08", "ten") - 0.3, YELLOW)], 84.0, 79.0)
-short1("c1-near", [(GZ, "MOSCOW", None, WHITE), (HI, "NUCLEAR BLASTS NEAR MOSCOW", W("p08", "explosions"), ORANGE)], 79.0, 84.0)
-short1("s1-rehook", [(HI, "NOT FOR A LARGE ATTACK", W("p09", "never"), YELLOW), (LO, "TODAY: NOT PUBLIC", W("p09", "today") - 0.3, MUTED)], 84.0, 79.0)
-short1("c1-estimate", [(HI, "AN OLD SOVIET ESTIMATE", W("p09", "soviet") - 0.4, WHITE), (LO, "EVEN FULLY LOADED", W("p09", "fully") - 0.3, AMBER)], 79.0, 84.0)
+SITE = dict(SITES)
+ALL = [37.6, 55.9]                        # the whole ring
+NORTH, WEST, EAST = [37.74, 56.08], [37.42, 55.72], [37.74, 55.69]
+HI, LO = [37.6, 55.99], [37.6, 55.74]
+short1("s1-hook", SC, 90.0, ALL, 74.0, [(GZ, "MOSCOW", None, WHITE), (HI, "NUCLEAR-ARMED SHIELD", W("p07", "armed"), AMBER)])
+short1("s1-loop", ALL, 82.0, NORTH, 40.0, [(SITE["SOFRINO"], "SOFRINO SITE", None, AMBER), (off(NORTH, 0, -7), "HOW MANY MISSILES?", S("p07") + 4.5, YELLOW)])
+short1("c1-a135", ALL, 86.0, ALL, 70.0, [(p, n, None, AMBER) for n, p in SITES if n in ("SOFRINO", "KOROLEV", "SKHODNYA")] + [(GZ, "A-135 SHIELD", W("p08", "a-135"), WHITE)])
+short1("c1-five", GZ, 46.0, ALL, 90.0, [(GZ, "MOSCOW", None, WHITE), (HI, "AT FIVE SITES", None, AMBER)])
+short1("c1-10kt", WEST, 82.0, WEST, 74.0, [(SITE["VNUKOVO"], "VNUKOVO SITE", None, AMBER), (SITE["SKHODNYA"], "SKHODNYA SITE", None, AMBER),
+                                          (GZ, "EACH: ABOUT 10 KT", W("p08", "ten") - 0.3, YELLOW)])
+short1("c1-near", EAST, 76.0, EAST, 86.0, [(SITE["KOROLEV"], "KOROLEV SITE", None, AMBER), (SITE["LYTKARINO"], "LYTKARINO SITE", None, AMBER),
+                                           (GZ, "NEAR MOSCOW ITSELF", W("p08", "explosions"), ORANGE)])
+short1("s1-rehook", SC, 90.0, ALL, 76.0, [(HI, "NOT FOR A LARGE ATTACK", W("p09", "never"), YELLOW), (LO, "TODAY: NOT PUBLIC", W("p09", "today") - 0.3, MUTED)])
+short1("c1-estimate", NORTH, 56.0, NORTH, 38.0, [(RADAR, "DON-2N RADAR", None, WHITE), (off(NORTH, 0, -5), "OLD SOVIET ESTIMATE", W("p09", "soviet") - 0.4, WHITE),
+                                                (off(NORTH, 0, -10), "EVEN FULLY LOADED", W("p09", "fully") - 0.3, AMBER)])
 for s in shots:
     if s["type"] == "city" and S("p31") - 0.1 <= s["start"] < S("p35"):
         s.setdefault("short", {})["roadTone"] = 1.5

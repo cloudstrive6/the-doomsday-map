@@ -129,3 +129,32 @@ Notes
 - s2, f02100 to f02682: "MOST BUILDINGS FALL" repeats the ring label "BUILDINGS FALL · 6.3 KM". The `short` override in item 1 could drop it.
 - thumb_a: the "GLASS SHATTERS" tag is very small at 168x94, so "17 KM FROM KREMLIN" beside a large orange disc can read as destruction to 17 km. A larger tag would help.
 - Seen while checking item 1, long video unchanged in verdict: at 429.5 s the "THIRD RING ROAD" label is also pushed about 1 km north of its road (outside the Garden Ring, so it does not mislead as badly). The same west anchor would fix it.
+
+## 2026-12-29: re-screen after the final-gate hold: PASS
+
+Checked: build/stills, build/stills_s1b, the opening and ending frames of build/stills_s1, build/stills_s2, plus new renders (16 long, 9 Short 1, 7 Short 2, 8 Short 3, kept in /tmp so build/stills is untouched). validate.txt is "ok" (no retention: or pace: lines). Hook plan ON, `studio hooks 047` OK.
+
+Final-gate findings
+
+1. P0, air burst: FIXED. f24270 and s2 at 15 s show "KREMLIN: DIRECTLY BELOW". The s2 subtitle reads "The Kremlin sits directly below it," and words.json continues "and we would expect it to be destroyed". A search finds no "vaporis" in the script, shot list, staged episode.json files, words or metadata. The only hits are research.md:94 (now says not to claim it) and the director note. captions.srt is not built yet, so it must come from the new words.json at package time.
+2. Count-up number cards: unchanged, accepted (minor). The final values are right.
+3. 1961 range not marked: unchanged, accepted (minor). research B4 gives no location, so none is claimed.
+4. Short 1 static: FIXED. The framing now changes between the full ring, the Sofrino close view, the five-site push out, the west and east pairs and the radar close-up. All five sites are in frame by the end of c1-five (15.7 s).
+
+Low scores
+
+- Map readability (thin labels): FIXED. "About 48 km north-east of central Moscow" (f03000) and "Our one warhead must pass this ring" (f08730) are captions and read clearly.
+- Subject and fidelity: the 1961 globe is unchanged (item 3).
+
+Shorts windows: PASS
+
+- s1 66.648 to 106.8 (40.2 s), ends on "1 OR 2". s2 386.328 to 431.411 (45.1 s), ends on "the Third Ring Road or just beyond it". s3 564.77 to 595.981 (31.2 s), ends on "today." Each starts on its paragraph and none crosses a chapter card.
+- First frames match hooks.json (five sites ringing the city, flash over the Kremlin, metro lines under the damaged centre). Title bands, tags and clocks are clear. "THIRD RING ROAD" is now on the west side of its own ring.
+
+End slate: 680.76 to 698.2, 10.0 s after the last word (688.2). Banner 3.67 to 7.17 s is over the moving flash, clear of tag and clock.
+
+Non-blocking, fix only if the shot list is touched again
+
+1. c2-pass, f08580 (143 s): a site disc sits under the "REAL HISTORY" tag, and the caption says "this ring" while only two sites are in view. At f08730 to f08772 (145.5 to 146.2 s) two of the five discs are hidden behind the source line and the caption. The tag and text stay readable. Fix: in the c2-pass camera, start at about 110 km instead of 50 km, and end at about 180 km centred near [37.6, 55.84].
+2. Short 1: the Sofrino disc passes behind the title band in some c1 frames (stills_s1b f00570). Fix: centre those `short1` cameras a few km further north.
+3. Short 2: "KREMLIN: DIRECTLY BELOW" ends close to the right edge (inside the frame), near the YouTube button column. Fix: a `short` override moving it about 0.2 km west.

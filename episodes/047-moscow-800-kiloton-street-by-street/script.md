@@ -76,7 +76,7 @@ In our simulation, the fireball forms, and its light arrives first. Even in dayl
 
 In our simulation, eight hundred kilotons bursts over the Kremlin. Which of Moscow's ring roads does the destruction reach? [A5, C]
 
-First, the fireball, about eight hundred and eighty metres in radius. Everything inside is vaporised, the Kremlin included. [C, engine]
+First, the fireball, about eight hundred and eighty metres in radius. The Kremlin sits directly below it, and we would expect it to be destroyed. [C, engine]
 
 Out to about one point three kilometres, even heavy concrete buildings are destroyed or severely damaged, all inside the Garden Ring. [A4, C, engine]
 

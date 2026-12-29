@@ -91,7 +91,7 @@ City file: `video/public/city/moscow.json` (OpenStreetMap, 72 km wide, detail pa
 
 | Ring | Radius (engine) | Area (engine for 5 psi, otherwise our arithmetic) | What it means | Against the city |
 |---|---|---|---|---|
-| Fireball | 0.883 km | about 2.4 km2 | Everything inside is vaporised | The Kremlin is at the centre |
+| Fireball | 0.883 km | about 2.4 km2 | This is an air burst: the fireball is in the air and does not reach the ground, so do not claim that anything on the ground is vaporised | The Kremlin is directly below; we would expect it to be destroyed |
 | 20 psi | 1.28 km | about 5.1 km2 | Heavily built concrete structures destroyed or severely damaged | Inside the Garden Ring (radius about 2.5 km, A4) |
 | 5 psi | 6.286 km | 124 km2 | Most ordinary buildings collapse or are heavily damaged | Beyond the Garden Ring, about as far as or just past the Third Ring (A4, about 5.6 km as a circle) |
 | Third-degree burns | 9.752 km | about 299 km2 | Exposed skin with a clear line of sight | Well past the Third Ring |

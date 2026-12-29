@@ -2,37 +2,37 @@
  "subtitles": [
   {
    "start": 0.05,
-   "end": 1.548,
+   "end": 1.52,
    "text": "In our simulation,"
   },
   {
-   "start": 1.778,
-   "end": 4.138,
+   "start": 1.79,
+   "end": 4.11,
    "text": "Moscow's metro becomes the shelter"
   },
   {
-   "start": 4.138,
-   "end": 6.248,
+   "start": 4.11,
+   "end": 6.24,
    "text": "under a nuclear blast."
   },
   {
    "start": 6.44,
-   "end": 7.878,
+   "end": 7.89,
    "text": "How many of its stations"
   },
   {
-   "start": 7.878,
-   "end": 9.848,
+   "start": 7.89,
+   "end": 9.86,
    "text": "could still shelter people?"
   },
   {
    "start": 10.211,
-   "end": 10.918,
+   "end": 10.91,
    "text": "Parts of it were"
   },
   {
-   "start": 10.918,
-   "end": 12.088,
+   "start": 10.91,
+   "end": 12.12,
    "text": "built for this."
   },
   {
@@ -42,52 +42,52 @@
   },
   {
    "start": 14.816,
-   "end": 16.448,
+   "end": 16.46,
    "text": "finished in 1953,"
   },
   {
    "start": 17.065,
-   "end": 18.598,
+   "end": 18.61,
    "text": "was designed with nuclear"
   },
   {
-   "start": 18.598,
-   "end": 20.368,
+   "start": 18.61,
+   "end": 20.34,
    "text": "war in mind."
   },
   {
    "start": 20.681,
-   "end": 22.238,
+   "end": 22.23,
    "text": "But a shelter only helps those"
   },
   {
-   "start": 22.238,
-   "end": 23.848,
+   "start": 22.23,
+   "end": 23.84,
    "text": "who reach it in time."
   },
   {
    "start": 24.335,
-   "end": 25.138,
+   "end": 25.11,
    "text": "Depth is not a"
   },
   {
-   "start": 25.138,
-   "end": 26.258,
+   "start": 25.11,
+   "end": 26.21,
    "text": "promise of air,"
   },
   {
-   "start": 26.258,
-   "end": 27.428,
+   "start": 26.21,
+   "end": 27.4,
    "text": "water or power."
   },
   {
    "start": 27.767,
-   "end": 29.318,
+   "end": 29.33,
    "text": "Nobody outside can say how many"
   },
   {
-   "start": 29.318,
-   "end": 31.448,
+   "start": 29.33,
+   "end": 31.211,
    "text": "stations would work as shelters today."
   }
  ],
@@ -95,7 +95,7 @@
  "fps": 60,
  "width": 1080,
  "height": 1920,
- "durationSeconds": 31.558,
+ "durationSeconds": 31.211,
  "shots": [
   {
    "id": "s3-hook",
@@ -5009,7 +5009,7 @@
      "widthKm": 22.4
     },
     {
-     "t": 2.23,
+     "t": 2.22,
      "center": [
       37.58558,
       55.7565
@@ -9846,7 +9846,7 @@
      ],
      "text": "ARBATSKO-POKROVSKAYA LINE",
      "color": "#FFD23F",
-     "t": 2.23
+     "t": 2.22
     },
     {
      "at": [
@@ -14731,7 +14731,7 @@
      ],
      "text": "AIR? WATER? POWER?",
      "color": "#FFFFFF",
-     "t": 4.92
+     "t": 4.91
     }
    ],
    "roadTone": 1.6
@@ -14740,7 +14740,7 @@
    "id": "c6-nobody",
    "type": "city",
    "start": 27.617,
-   "end": 31.558,
+   "end": 31.211,
    "tag": "SIMULATION",
    "city": "moscow",
    "gz": [
