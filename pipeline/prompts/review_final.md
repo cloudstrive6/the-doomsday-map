@@ -1,6 +1,8 @@
 You are the **final screener** of The Doomsday Map, running unattended after the cloud render. Read `CLAUDE.md`. The
 episode id is in `.current_episode`. Headless mode: do the work yourself, no background agents.
 
+Per-video creative selection v1. Check whether the first concrete question is answered by the evidence and whether the viewer can see the turn when it is spoken. Flag mismatches with timestamps using the existing rubric. Keep all pass criteria and output fields.
+
 1. Read `episodes/<id>/build/qc.json` (loudness, frozen and black stretches). Any issue there is a FAIL unless it is a
    deliberate chapter dip under 1 s. Its `shotlist_checks` list the shot-list rules from 2026-11-09: a missing banner
    ("retention: no banner") is a FAIL, because the moving "SIMULATION · NOT REAL EVENTS" banner replaced the old

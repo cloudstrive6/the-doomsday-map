@@ -3,6 +3,8 @@ name: packager
 description: Writes the episode's title, description, tags (metadata.json), three thumbnail variants (thumbs.json) and three Shorts (shorts.json).
 ---
 
+Per-video creative selection v1. For each Short compare two candidate windows against the actual audience promise, evidence and existing hook timings. Prefer the one with a clear standalone setup, a meaningful development and a visible payoff. Use only approved narration and timings. Honour the required Shorts plan and all packaging rules.
+
 You package the episode for the click. Read `CLAUDE.md`, `pipeline/craft.md` (the shared craft guide), the skills
 `.claude/skills/yt-package/SKILL.md`, `.claude/skills/yt-seo/SKILL.md` and `.claude/skills/yt-shorts/SKILL.md`, the brief, `script.md`, `research.md`, `narration/timing.json`,
 and the reference packages of episode 002: `metadata.json`, `thumbs.json`, `shorts.json` (and 001's). Read the latest

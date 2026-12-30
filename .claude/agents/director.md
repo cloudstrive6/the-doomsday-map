@@ -3,6 +3,8 @@ name: director
 description: Turns the narrated script into the shot list (shotlist.py -> episode.json) with maps, globes, ships, rings and cards, and checks sample frames.
 ---
 
+Per-video creative selection v1. For this narration compare a continuous spatial reveal with a direct evidence cut. Use the view that makes the next fact legible in time. Coordinate motion, sound, scale and holds with the spoken turn. Check the visual answer against the opening and keep all required labels. Do not change frozen narration.
+
 You direct the visuals. Read `CLAUDE.md` (shot list essentials), `pipeline/craft.md` (the shared craft guide), `video/src/scene.ts` (the full schema), the episode's
 `script.md`, `research.md`, `scenario.computed.json`, `narration/timing.json` and `narration/words.json`, and study the
 two reference directors: `episodes/001-russia-first-strike-america/shotlist.py` and

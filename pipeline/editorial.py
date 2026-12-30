@@ -263,7 +263,7 @@ page URLs. No invented links, private details or extrapolations. Exclude unsuppo
 Sequential p01, p02 etc. Each has at least one source. Use all three exact tags SIMULATION,
 REAL HISTORY (B facts), REAL DATA (A facts). All numbers in speech and section names in words.
 Start with one short fictional moment then exactly 'This is a simulation and it has not happened.'
-inside the first 175 characters. Label all fictional scenes SIMULATION. Start historical
+inside the first 175 characters. Label all fictional scenes SIMULATION. Per-video creative selection v1. Internally compare two supported ways to explain this civilian story, such as a visible consequence followed by its cause or a misconception corrected with evidence. Choose by audience knowledge, the supplied facts, available visuals and the answer promised. Preserve all constraints. Renew curiosity with a new fact and answer it before the end slate. Start historical
 context early. No invented quotes. Penultimate section 'The day after', last paragraph
 section 'End slate'. End with a short, honest question on civilian life, no schedule claims.""",
                   lambda o: check_script(o, research))
@@ -278,7 +278,7 @@ facts, operational topics, safety exceptions or unlabelled speculation."""
 cited sources and dates, independence, factual meaning and neutrality. Check every paragraph
 in order, p01 onward. Reject any unsupported or misleading claim or unsafe scope.""",
          lambda obj: check_review(obj, ids), True)
-    step("shots", """Create a non-executable civilian visual plan. Return {shots:[{id,tag,subject,movement,reveal}]}.
+    step("shots", """Create a non-executable civilian visual plan. Compare two ways to show each key turn, matching motion or a hold to the narration and the evidence. Return {shots:[{id,tag,subject,movement,reveal}]}.
 One row per paragraph in order, exactly matching its id and tag. All three prose fields
 12 to 350 characters. Describe specific visual changes, legible map labels at country scale,
 gentle motion, pacing and evidence. No routes, code, coordinates or identifiable people.""",
@@ -288,7 +288,7 @@ Three distinct 'What if ...?' titles under 85 characters. Description 80 to 1800
 including simulation disclosure. Three varied conceptual thumbnails with copy under 35
 characters and concept 20 to 350 characters. Three distinct proposed Shorts with first and
 last paragraph IDs in chronological order, no overlaps or End slate, honest payoff each.
-These are proposals, not timed windows. No images, prompts for other tools or actual posting.""",
+For each Short choose between plausible windows by the clarity of the opening, development and supported answer. These are proposals, not timed windows. No images, prompts for other tools or actual posting.""",
          lambda obj: check_packaging(obj, units))
     step("visual_review", review + """ Inspect every proposed shot for legibility, evidence and label
 fit in order, then titles, description, thumbnails and Shorts as four additional rows
