@@ -2,7 +2,7 @@
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 60 (target 50 by 2026-12-10)
+Subscribers: 61 (target 50 by 2026-12-10)
 
 ## Targets
 
@@ -10,8 +10,8 @@ Subscribers: 60 (target 50 by 2026-12-10)
 |---|---|---|---|---|---|
 | C1 Long CTR | 7d | 5.0% | 2.6% | 29 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 7d | 40% | 34% | 10 | no |
-| C4 Long views | 7d | 150 | 33.0 | 10 | no |
+| C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
+| C4 Long views | 7d | 150 | 27 | 9 | no |
 | C5a Shorts views | 7d | 300 | 311 | 73 | yes |
 | C5b Shorts avg % viewed | 7d | 80% | 61% | 73 | no |
 | C1 Long CTR | 28d | 5.0% | 4.2% | 19 | no |
@@ -68,7 +68,7 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | measured | 135 | 2.6% | 2,866 | - | 36% | 224 |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
-| 023 | HNq5al-_Ze8 | 28 | measured | - | 5.2% | 153 | - | - | - |
+| 023 | HNq5al-_Ze8 | 28 | measured | - | 4.9% | 162 | - | - | - |
 | 024 | NBUbRvJJmoc | 7 | measured | - | 1.8% | 513 | - | - | - |
 | 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
 | 025 | RoMXXUnjbTI | 7 | measured | - | 1.8% | 114 | - | - | - |
@@ -89,7 +89,7 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 033 | cf6I2xcxkLE | 28 | due 2027-01-15 | - | - | - | - | - | - |
 | 034 | Q92_z1nnNYg | 7 | measured | - | 1.4% | 492 | - | - | - |
 | 034 | Q92_z1nnNYg | 28 | due 2027-01-19 | - | - | - | - | - | - |
-| 035 | IU_0IPa7ShY | 7 | measured | 50 | 2.8% | 669 | - | 36% | 242 |
+| 035 | IU_0IPa7ShY | 7 | measured | - | 2.8% | 678 | - | - | - |
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 7 | due 2026-12-31 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
@@ -310,7 +310,7 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 034 | E47tbmElNz4 | 28 | due 2027-01-19 | - | - | - |
 | 034 | No1nlcMEVDI | 7 | measured | 353 | 57% | 25 |
 | 034 | No1nlcMEVDI | 28 | due 2027-01-19 | - | - | - |
-| 034 | V8MvQXo9peU | 7 | measured | 167 | 60% | 24 |
+| 034 | V8MvQXo9peU | 7 | measured | 167 | 59% | 24 |
 | 034 | V8MvQXo9peU | 28 | due 2027-01-20 | - | - | - |
 | 035 | P71sQpmQ9O8 | 7 | measured | 1,017 | 62% | 27 |
 | 035 | P71sQpmQ9O8 | 28 | due 2027-01-20 | - | - | - |

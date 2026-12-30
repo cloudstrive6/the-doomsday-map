@@ -1,7 +1,7 @@
 {
   "built": "2026-12-30",
   "latest_snapshot": "2026-12-30",
-  "subscribers": 60,
+  "subscribers": 61,
   "subs_target": [
     50,
     "2026-12-10"
@@ -24,15 +24,15 @@
     "C3@7d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 34.42,
-      "n": 10,
+      "median": 33.29,
+      "n": 9,
       "met": false
     },
     "C4@7d": {
       "label": "Long views",
       "target": 150,
-      "median": 33.0,
-      "n": 10,
+      "median": 27,
+      "n": 9,
       "met": false
     },
     "C5a@7d": {
@@ -3268,8 +3268,8 @@
       "avd": 15,
       "hold": null,
       "subs": 0,
-      "ctr": 0.0159,
-      "impressions": 377
+      "ctr": 0.0157,
+      "impressions": 381
     },
     {
       "episode": "023-seoul-artillery-shield-north-korea",
@@ -3306,8 +3306,8 @@
       "avd": null,
       "hold": null,
       "subs": null,
-      "ctr": 0.0523,
-      "impressions": 153
+      "ctr": 0.0494,
+      "impressions": 162
     },
     {
       "episode": "023-seoul-artillery-shield-north-korea",
@@ -3344,8 +3344,8 @@
       "avd": 24,
       "hold": null,
       "subs": 0,
-      "ctr": 0.0171,
-      "impressions": 234
+      "ctr": 0.0169,
+      "impressions": 237
     },
     {
       "episode": "023-seoul-artillery-shield-north-korea",
@@ -3382,8 +3382,8 @@
       "avd": 13,
       "hold": null,
       "subs": 0,
-      "ctr": 0.0125,
-      "impressions": 80
+      "ctr": 0.0122,
+      "impressions": 82
     },
     {
       "episode": "023-seoul-artillery-shield-north-korea",
@@ -4637,12 +4637,12 @@
       "snapshot": "2026-12-30",
       "status": "measured",
       "views": 167,
-      "avp": 60.260000000000005,
+      "avp": 59.46,
       "avd": 24,
       "hold": null,
       "subs": 0,
-      "ctr": 0.025,
-      "impressions": 120
+      "ctr": 0.0207,
+      "impressions": 145
     },
     {
       "episode": "034-cuban-missile-crisis-hour-by-hour-today",
@@ -4667,13 +4667,13 @@
       "due": "2026-12-30",
       "snapshot": "2026-12-30",
       "status": "measured",
-      "views": 50,
-      "avp": 35.55,
-      "avd": 242,
+      "views": null,
+      "avp": null,
+      "avd": null,
       "hold": null,
-      "subs": 0,
-      "ctr": 0.0284,
-      "impressions": 669
+      "subs": null,
+      "ctr": 0.028,
+      "impressions": 678
     },
     {
       "episode": "035-ukraine-nuke-escalation-strike-by-strike",
@@ -4703,8 +4703,8 @@
       "avd": 27,
       "hold": 1.185,
       "subs": 2,
-      "ctr": 0.036,
-      "impressions": 139
+      "ctr": 0.0338,
+      "impressions": 148
     },
     {
       "episode": "035-ukraine-nuke-escalation-strike-by-strike",
@@ -4734,8 +4734,8 @@
       "avd": 29,
       "hold": 1.39,
       "subs": 0,
-      "ctr": 0.0172,
-      "impressions": 58
+      "ctr": 0.0149,
+      "impressions": 67
     },
     {
       "episode": "035-ukraine-nuke-escalation-strike-by-strike",
