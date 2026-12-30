@@ -1,4 +1,4 @@
-# Scorecard (2026-12-29, latest snapshot 2026-12-29)
+# Scorecard (2026-12-30, latest snapshot 2026-12-30)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,18 +8,18 @@ Subscribers: 60 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.5% | 28 | no |
+| C1 Long CTR | 7d | 5.0% | 2.6% | 29 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
-| C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 304.5 | 70 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 70 | no |
-| C1 Long CTR | 28d | 5.0% | 4.2% | 18 | no |
+| C3 Avg % viewed | 7d | 40% | 34% | 10 | no |
+| C4 Long views | 7d | 150 | 33.0 | 10 | no |
+| C5a Shorts views | 7d | 300 | 311 | 73 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 73 | no |
+| C1 Long CTR | 28d | 5.0% | 4.2% | 19 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 36% | 5 | no |
 | C4 Long views | 28d | 150 | 68 | 5 | no |
-| C5a Shorts views | 28d | 300 | 289 | 37 | no |
-| C5b Shorts avg % viewed | 28d | 80% | 59% | 37 | no |
+| C5a Shorts views | 28d | 300 | 263.5 | 40 | no |
+| C5b Shorts avg % viewed | 28d | 80% | 57% | 40 | no |
 
 ## Long videos
 
@@ -68,7 +68,7 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 022 | 33u0uVb4k_M | 7 | measured | 104 | 2.3% | 2,645 | - | 38% | 240 |
 | 022 | 33u0uVb4k_M | 28 | measured | 135 | 2.6% | 2,866 | - | 36% | 224 |
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
-| 023 | HNq5al-_Ze8 | 28 | due 2026-12-30 | - | - | - | - | - | - |
+| 023 | HNq5al-_Ze8 | 28 | measured | - | 5.2% | 153 | - | - | - |
 | 024 | NBUbRvJJmoc | 7 | measured | - | 1.8% | 513 | - | - | - |
 | 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
 | 025 | RoMXXUnjbTI | 7 | measured | - | 1.8% | 114 | - | - | - |
@@ -89,7 +89,7 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 033 | cf6I2xcxkLE | 28 | due 2027-01-15 | - | - | - | - | - | - |
 | 034 | Q92_z1nnNYg | 7 | measured | - | 1.4% | 492 | - | - | - |
 | 034 | Q92_z1nnNYg | 28 | due 2027-01-19 | - | - | - | - | - | - |
-| 035 | IU_0IPa7ShY | 7 | due 2026-12-30 | - | - | - | - | - | - |
+| 035 | IU_0IPa7ShY | 7 | measured | 50 | 2.8% | 669 | - | 36% | 242 |
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 7 | due 2026-12-31 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
@@ -245,11 +245,11 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 022 | ttwKNhcLdUI | 7 | measured | 93 | 90% | 33 |
 | 022 | ttwKNhcLdUI | 28 | measured | 94 | 88% | 32 |
 | 022 | gpMo-yxGTIU | 7 | measured | 133 | 44% | 16 |
-| 022 | gpMo-yxGTIU | 28 | due 2026-12-30 | - | - | - |
+| 022 | gpMo-yxGTIU | 28 | measured | 134 | 41% | 15 |
 | 023 | VcLQ3LjpboM | 7 | measured | 66 | 53% | 22 |
-| 023 | VcLQ3LjpboM | 28 | due 2026-12-30 | - | - | - |
+| 023 | VcLQ3LjpboM | 28 | measured | 73 | 58% | 24 |
 | 023 | 6RpNieumRy4 | 7 | measured | 66 | 29% | 12 |
-| 023 | 6RpNieumRy4 | 28 | due 2026-12-30 | - | - | - |
+| 023 | 6RpNieumRy4 | 28 | measured | 66 | 32% | 13 |
 | 023 | YoJLw7YgO5s | 7 | measured | - | - | - |
 | 023 | YoJLw7YgO5s | 28 | due 2026-12-31 | - | - | - |
 | 024 | ZaN9cA2RaUM | 7 | measured | 61 | 41% | 16 |
@@ -310,11 +310,11 @@ Subscribers: 60 (target 50 by 2026-12-10)
 | 034 | E47tbmElNz4 | 28 | due 2027-01-19 | - | - | - |
 | 034 | No1nlcMEVDI | 7 | measured | 353 | 57% | 25 |
 | 034 | No1nlcMEVDI | 28 | due 2027-01-19 | - | - | - |
-| 034 | V8MvQXo9peU | 7 | due 2026-12-30 | - | - | - |
+| 034 | V8MvQXo9peU | 7 | measured | 167 | 60% | 24 |
 | 034 | V8MvQXo9peU | 28 | due 2027-01-20 | - | - | - |
-| 035 | P71sQpmQ9O8 | 7 | due 2026-12-30 | - | - | - |
+| 035 | P71sQpmQ9O8 | 7 | measured | 1,017 | 62% | 27 |
 | 035 | P71sQpmQ9O8 | 28 | due 2027-01-20 | - | - | - |
-| 035 | YQIX1IN-A5k | 7 | due 2026-12-30 | - | - | - |
+| 035 | YQIX1IN-A5k | 7 | measured | 1,011 | 84% | 29 |
 | 035 | YQIX1IN-A5k | 28 | due 2027-01-20 | - | - | - |
 | 035 | PC-R8LnnKek | 7 | due 2026-12-31 | - | - | - |
 | 035 | PC-R8LnnKek | 28 | due 2027-01-21 | - | - | - |
