@@ -1,7 +1,7 @@
 {
   "built": "2026-12-31",
   "latest_snapshot": "2026-12-31",
-  "subscribers": 61,
+  "subscribers": 63,
   "subs_target": [
     50,
     "2026-12-10"
@@ -24,15 +24,15 @@
     "C3@7d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 35.76,
-      "n": 10,
+      "median": 33.29,
+      "n": 9,
       "met": false
     },
     "C4@7d": {
       "label": "Long views",
       "target": 150,
-      "median": 33.0,
-      "n": 10,
+      "median": 27,
+      "n": 9,
       "met": false
     },
     "C5a@7d": {
@@ -3491,7 +3491,7 @@
       "due": "2026-12-31",
       "snapshot": "2026-12-31",
       "status": "measured",
-      "views": 75,
+      "views": 79,
       "avp": 48.1,
       "avd": 18,
       "hold": null,
@@ -4789,9 +4789,9 @@
       "snapshot": "2026-12-31",
       "status": "measured",
       "views": 1014,
-      "avp": 85.21,
+      "avp": 85.11,
       "avd": 35,
-      "hold": 1.397,
+      "hold": 1.396,
       "subs": 0,
       "ctr": 0.0388,
       "impressions": 206
@@ -4819,11 +4819,11 @@
       "due": "2026-12-31",
       "snapshot": "2026-12-31",
       "status": "measured",
-      "views": 50,
-      "avp": 42.62,
-      "avd": 288,
+      "views": null,
+      "avp": null,
+      "avd": null,
       "hold": null,
-      "subs": 0,
+      "subs": null,
       "ctr": 0.0236,
       "impressions": 592
     },
@@ -4882,7 +4882,7 @@
       "snapshot": "2026-12-31",
       "status": "measured",
       "views": 931,
-      "avp": 55.92,
+      "avp": 55.82,
       "avd": 18,
       "hold": null,
       "subs": 0,
