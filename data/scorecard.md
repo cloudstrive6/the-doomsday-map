@@ -1,4 +1,4 @@
-# Scorecard (2026-12-30, latest snapshot 2026-12-30)
+# Scorecard (2026-12-31, latest snapshot 2026-12-31)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,18 +8,18 @@ Subscribers: 61 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.6% | 29 | no |
+| C1 Long CTR | 7d | 5.0% | 2.5% | 30 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
-| C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 311 | 73 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 73 | no |
-| C1 Long CTR | 28d | 5.0% | 4.2% | 19 | no |
+| C3 Avg % viewed | 7d | 40% | 36% | 10 | no |
+| C4 Long views | 7d | 150 | 33.0 | 10 | no |
+| C5a Shorts views | 7d | 300 | 332.0 | 76 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 76 | no |
+| C1 Long CTR | 28d | 5.0% | 4.2% | 20 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 36% | 5 | no |
 | C4 Long views | 28d | 150 | 68 | 5 | no |
-| C5a Shorts views | 28d | 300 | 263.5 | 40 | no |
-| C5b Shorts avg % viewed | 28d | 80% | 57% | 40 | no |
+| C5a Shorts views | 28d | 300 | 251.0 | 42 | no |
+| C5b Shorts avg % viewed | 28d | 80% | 57% | 42 | no |
 
 ## Long videos
 
@@ -70,7 +70,7 @@ Subscribers: 61 (target 50 by 2026-12-10)
 | 023 | HNq5al-_Ze8 | 7 | measured | - | 4.7% | 86 | - | - | - |
 | 023 | HNq5al-_Ze8 | 28 | measured | - | 4.9% | 162 | - | - | - |
 | 024 | NBUbRvJJmoc | 7 | measured | - | 1.8% | 513 | - | - | - |
-| 024 | NBUbRvJJmoc | 28 | due 2026-12-31 | - | - | - | - | - | - |
+| 024 | NBUbRvJJmoc | 28 | measured | - | 2.8% | 615 | - | - | - |
 | 025 | RoMXXUnjbTI | 7 | measured | - | 1.8% | 114 | - | - | - |
 | 025 | RoMXXUnjbTI | 28 | due 2027-01-05 | - | - | - | - | - | - |
 | 026 | 2xkdBDEjLw0 | 7 | measured | - | 1.2% | 430 | - | - | - |
@@ -91,7 +91,7 @@ Subscribers: 61 (target 50 by 2026-12-10)
 | 034 | Q92_z1nnNYg | 28 | due 2027-01-19 | - | - | - | - | - | - |
 | 035 | IU_0IPa7ShY | 7 | measured | - | 2.8% | 678 | - | - | - |
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
-| 036 | Bo2ikEZgJVI | 7 | due 2026-12-31 | - | - | - | - | - | - |
+| 036 | Bo2ikEZgJVI | 7 | measured | 50 | 2.4% | 592 | - | 43% | 288 |
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
 | 037 | asAiI_zBAfw | 7 | due 2027-01-01 | - | - | - | - | - | - |
 | 037 | asAiI_zBAfw | 28 | due 2027-01-22 | - | - | - | - | - | - |
@@ -251,11 +251,11 @@ Subscribers: 61 (target 50 by 2026-12-10)
 | 023 | 6RpNieumRy4 | 7 | measured | 66 | 29% | 12 |
 | 023 | 6RpNieumRy4 | 28 | measured | 66 | 32% | 13 |
 | 023 | YoJLw7YgO5s | 7 | measured | - | - | - |
-| 023 | YoJLw7YgO5s | 28 | due 2026-12-31 | - | - | - |
+| 023 | YoJLw7YgO5s | 28 | measured | - | - | - |
 | 024 | ZaN9cA2RaUM | 7 | measured | 61 | 41% | 16 |
-| 024 | ZaN9cA2RaUM | 28 | due 2026-12-31 | - | - | - |
+| 024 | ZaN9cA2RaUM | 28 | measured | 75 | 48% | 18 |
 | 024 | SFcVOoVj48s | 7 | measured | 114 | 62% | 24 |
-| 024 | SFcVOoVj48s | 28 | due 2026-12-31 | - | - | - |
+| 024 | SFcVOoVj48s | 28 | measured | 114 | 62% | 24 |
 | 024 | MgmNgFHroSQ | 7 | measured | - | - | - |
 | 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
 | 025 | fub963G0nq0 | 7 | measured | 428 | 77% | 24 |
@@ -316,11 +316,11 @@ Subscribers: 61 (target 50 by 2026-12-10)
 | 035 | P71sQpmQ9O8 | 28 | due 2027-01-20 | - | - | - |
 | 035 | YQIX1IN-A5k | 7 | measured | 1,011 | 84% | 29 |
 | 035 | YQIX1IN-A5k | 28 | due 2027-01-20 | - | - | - |
-| 035 | PC-R8LnnKek | 7 | due 2026-12-31 | - | - | - |
+| 035 | PC-R8LnnKek | 7 | measured | 1,014 | 85% | 35 |
 | 035 | PC-R8LnnKek | 28 | due 2027-01-21 | - | - | - |
-| 036 | 5aYtu4Qj4LM | 7 | due 2026-12-31 | - | - | - |
+| 036 | 5aYtu4Qj4LM | 7 | measured | 269 | 64% | 23 |
 | 036 | 5aYtu4Qj4LM | 28 | due 2027-01-21 | - | - | - |
-| 036 | syZbG0qUR3A | 7 | due 2026-12-31 | - | - | - |
+| 036 | syZbG0qUR3A | 7 | measured | 931 | 56% | 18 |
 | 036 | syZbG0qUR3A | 28 | due 2027-01-21 | - | - | - |
 | 036 | plUVhsubdmM | 7 | due 2027-01-01 | - | - | - |
 | 036 | plUVhsubdmM | 28 | due 2027-01-22 | - | - | - |
