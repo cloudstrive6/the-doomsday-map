@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
  "channel": {
-  "viewCount": "53940",
+  "viewCount": "54122",
   "subscriberCount": "64",
   "hiddenSubscriberCount": false,
-  "videoCount": "165"
+  "videoCount": "168"
  },
  "videos": [
   {
@@ -251,7 +251,109 @@
    "shares": 0,
    "title": "What If Russia Fired a Kalibr Across the Gulf of Finland? #shorts",
    "published": "2026-12-15T19:00:30Z",
-   "lifetime_views": 1054
+   "lifetime_views": 1054,
+   "retention_curve": [
+    [
+     0.01,
+     1.699,
+     0.636
+    ],
+    [
+     0.06,
+     1.662,
+     0.54
+    ],
+    [
+     0.11,
+     1.59,
+     0.521
+    ],
+    [
+     0.16,
+     1.445,
+     0.517
+    ],
+    [
+     0.21,
+     1.319,
+     0.514
+    ],
+    [
+     0.26,
+     1.245,
+     0.51
+    ],
+    [
+     0.31,
+     1.178,
+     0.505
+    ],
+    [
+     0.36,
+     1.134,
+     0.502
+    ],
+    [
+     0.41,
+     1.1,
+     0.5
+    ],
+    [
+     0.46,
+     1.056,
+     0.5
+    ],
+    [
+     0.51,
+     0.954,
+     0.501
+    ],
+    [
+     0.56,
+     0.9,
+     0.505
+    ],
+    [
+     0.61,
+     0.85,
+     0.518
+    ],
+    [
+     0.66,
+     0.82,
+     0.551
+    ],
+    [
+     0.71,
+     0.803,
+     0.623
+    ],
+    [
+     0.76,
+     0.775,
+     0.71
+    ],
+    [
+     0.81,
+     0.755,
+     0.776
+    ],
+    [
+     0.86,
+     0.734,
+     0.82
+    ],
+    [
+     0.91,
+     0.724,
+     0.852
+    ],
+    [
+     0.96,
+     0.711,
+     0.874
+    ]
+   ]
   },
   {
    "video": "BucGsSqS320",
@@ -381,7 +483,225 @@
    "shares": 0,
    "title": "Could a Science Rocket Start a Russian Nuclear Launch? 1995 #shorts",
    "published": "2026-12-11T14:00:29Z",
-   "lifetime_views": 1020
+   "lifetime_views": 1020,
+   "retention_curve": [
+    [
+     0.01,
+     1.506,
+     0.636
+    ],
+    [
+     0.06,
+     1.409,
+     0.533
+    ],
+    [
+     0.11,
+     1.305,
+     0.501
+    ],
+    [
+     0.16,
+     1.149,
+     0.487
+    ],
+    [
+     0.21,
+     0.976,
+     0.479
+    ],
+    [
+     0.26,
+     0.857,
+     0.477
+    ],
+    [
+     0.31,
+     0.807,
+     0.482
+    ],
+    [
+     0.36,
+     0.76,
+     0.491
+    ],
+    [
+     0.41,
+     0.74,
+     0.505
+    ],
+    [
+     0.46,
+     0.725,
+     0.528
+    ],
+    [
+     0.51,
+     0.691,
+     0.567
+    ],
+    [
+     0.56,
+     0.652,
+     0.633
+    ],
+    [
+     0.61,
+     0.619,
+     0.726
+    ],
+    [
+     0.66,
+     0.604,
+     0.808
+    ],
+    [
+     0.71,
+     0.593,
+     0.858
+    ],
+    [
+     0.76,
+     0.578,
+     0.884
+    ],
+    [
+     0.81,
+     0.563,
+     0.897
+    ],
+    [
+     0.86,
+     0.545,
+     0.903
+    ],
+    [
+     0.91,
+     0.545,
+     0.913
+    ],
+    [
+     0.96,
+     0.535,
+     0.933
+    ]
+   ]
+  },
+  {
+   "video": "plUVhsubdmM",
+   "views": 1018,
+   "estimatedMinutesWatched": 281,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 59.85,
+   "subscribersGained": 1,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "title": "Can US Missile Defense Stop a Russian Nuke? Simulated #shorts",
+   "published": "2026-12-25T00:00:18Z",
+   "lifetime_views": 1018,
+   "retention_curve": [
+    [
+     0.01,
+     1.27,
+     0.599
+    ],
+    [
+     0.06,
+     1.194,
+     0.469
+    ],
+    [
+     0.11,
+     1.109,
+     0.416
+    ],
+    [
+     0.16,
+     0.929,
+     0.376
+    ],
+    [
+     0.21,
+     0.849,
+     0.355
+    ],
+    [
+     0.26,
+     0.769,
+     0.35
+    ],
+    [
+     0.31,
+     0.711,
+     0.346
+    ],
+    [
+     0.36,
+     0.669,
+     0.345
+    ],
+    [
+     0.41,
+     0.599,
+     0.347
+    ],
+    [
+     0.46,
+     0.518,
+     0.348
+    ],
+    [
+     0.51,
+     0.489,
+     0.352
+    ],
+    [
+     0.56,
+     0.469,
+     0.371
+    ],
+    [
+     0.61,
+     0.45,
+     0.409
+    ],
+    [
+     0.66,
+     0.438,
+     0.463
+    ],
+    [
+     0.71,
+     0.428,
+     0.534
+    ],
+    [
+     0.76,
+     0.407,
+     0.611
+    ],
+    [
+     0.81,
+     0.363,
+     0.665
+    ],
+    [
+     0.86,
+     0.336,
+     0.698
+    ],
+    [
+     0.91,
+     0.309,
+     0.727
+    ],
+    [
+     0.96,
+     0.285,
+     0.769
+    ]
+   ]
   },
   {
    "video": "P71sQpmQ9O8",
@@ -496,122 +816,6 @@
      0.96,
      0.411,
      0.935
-    ]
-   ]
-  },
-  {
-   "video": "plUVhsubdmM",
-   "views": 1016,
-   "estimatedMinutesWatched": 280,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 59.78,
-   "subscribersGained": 1,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
-   "title": "Can US Missile Defense Stop a Russian Nuke? Simulated #shorts",
-   "published": "2026-12-25T00:00:18Z",
-   "lifetime_views": 1018,
-   "retention_curve": [
-    [
-     0.01,
-     1.269,
-     0.599
-    ],
-    [
-     0.06,
-     1.194,
-     0.469
-    ],
-    [
-     0.11,
-     1.109,
-     0.416
-    ],
-    [
-     0.16,
-     0.929,
-     0.376
-    ],
-    [
-     0.21,
-     0.849,
-     0.355
-    ],
-    [
-     0.26,
-     0.769,
-     0.35
-    ],
-    [
-     0.31,
-     0.711,
-     0.347
-    ],
-    [
-     0.36,
-     0.668,
-     0.346
-    ],
-    [
-     0.41,
-     0.599,
-     0.347
-    ],
-    [
-     0.46,
-     0.517,
-     0.348
-    ],
-    [
-     0.51,
-     0.488,
-     0.352
-    ],
-    [
-     0.56,
-     0.468,
-     0.371
-    ],
-    [
-     0.61,
-     0.449,
-     0.409
-    ],
-    [
-     0.66,
-     0.437,
-     0.462
-    ],
-    [
-     0.71,
-     0.427,
-     0.533
-    ],
-    [
-     0.76,
-     0.406,
-     0.61
-    ],
-    [
-     0.81,
-     0.362,
-     0.664
-    ],
-    [
-     0.86,
-     0.335,
-     0.698
-    ],
-    [
-     0.91,
-     0.308,
-     0.726
-    ],
-    [
-     0.96,
-     0.284,
-     0.768
     ]
    ]
   },
@@ -733,7 +937,7 @@
   },
   {
    "video": "YQIX1IN-A5k",
-   "views": 1011,
+   "views": 1012,
    "estimatedMinutesWatched": 230,
    "averageViewDuration": 29,
    "averageViewPercentage": 83.64,
@@ -975,7 +1179,21 @@
    "shares": 0,
    "title": "What If Russia Nuked Germany? An 8 Minute Clock #shorts",
    "published": "2026-12-18T19:00:09Z",
-   "lifetime_views": 968
+   "lifetime_views": 969
+  },
+  {
+   "video": "W1TAeVRBwvU",
+   "views": 960,
+   "estimatedMinutesWatched": 375,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 88.65,
+   "subscribersGained": 1,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "title": "Would Russia Go Nuclear Over Its Submarines? Norway Scenario #shorts",
+   "published": "2026-12-29T00:00:12Z",
+   "lifetime_views": 961
   },
   {
    "video": "syZbG0qUR3A",
@@ -993,10 +1211,10 @@
   },
   {
    "video": "PeyyfxEVgaw",
-   "views": 924,
+   "views": 925,
    "estimatedMinutesWatched": 188,
    "averageViewDuration": 21,
-   "averageViewPercentage": 63.35000000000001,
+   "averageViewPercentage": 63.3,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -1004,20 +1222,6 @@
    "title": "China Nukes the Sea Off Taiwan: America's Answer in 60 Minutes #shorts",
    "published": "2026-12-09T00:00:12Z",
    "lifetime_views": 925
-  },
-  {
-   "video": "W1TAeVRBwvU",
-   "views": 909,
-   "estimatedMinutesWatched": 356,
-   "averageViewDuration": 43,
-   "averageViewPercentage": 87.99,
-   "subscribersGained": 1,
-   "likes": 1,
-   "comments": 0,
-   "shares": 1,
-   "title": "Would Russia Go Nuclear Over Its Submarines? Norway Scenario #shorts",
-   "published": "2026-12-29T00:00:12Z",
-   "lifetime_views": 960
   },
   {
    "video": "E47tbmElNz4",
@@ -1062,6 +1266,20 @@
    "lifetime_views": 753
   },
   {
+   "video": "7ti8dMJOJDo",
+   "views": 746,
+   "estimatedMinutesWatched": 196,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 93.42,
+   "subscribersGained": 1,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "title": "North Korea Salvo Scenario: 48 Missiles, Seoul to Busan #shorts",
+   "published": "2026-12-29T19:00:05Z",
+   "lifetime_views": 800
+  },
+  {
    "video": "HBwUPjSDQ-A",
    "views": 666,
    "estimatedMinutesWatched": 205,
@@ -1077,7 +1295,7 @@
   },
   {
    "video": "F0CTUv9Qv5g",
-   "views": 643,
+   "views": 645,
    "estimatedMinutesWatched": 170,
    "averageViewDuration": 27,
    "averageViewPercentage": 80.41,
@@ -1133,7 +1351,7 @@
   },
   {
    "video": "Qsa8Sa04-xk",
-   "views": 533,
+   "views": 537,
    "estimatedMinutesWatched": 113,
    "averageViewDuration": 25,
    "averageViewPercentage": 60.5,
@@ -1147,7 +1365,7 @@
   },
   {
    "video": "GZC7EIfPXus",
-   "views": 526,
+   "views": 527,
    "estimatedMinutesWatched": 150,
    "averageViewDuration": 28,
    "averageViewPercentage": 63.95000000000001,
@@ -1158,20 +1376,6 @@
    "title": "Russian Nuke Route to Latvia: Then No Flash, Simulated #shorts",
    "published": "2026-12-27T19:00:19Z",
    "lifetime_views": 527
-  },
-  {
-   "video": "7ti8dMJOJDo",
-   "views": 513,
-   "estimatedMinutesWatched": 139,
-   "averageViewDuration": 32,
-   "averageViewPercentage": 96.78,
-   "subscribersGained": 0,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0,
-   "title": "North Korea Salvo Scenario: 48 Missiles, Seoul to Busan #shorts",
-   "published": "2026-12-29T19:00:05Z",
-   "lifetime_views": 800
   },
   {
    "video": "Rk96MkVOwu4",
@@ -1189,17 +1393,17 @@
   },
   {
    "video": "pCLgBr1lLbw",
-   "views": 484,
-   "estimatedMinutesWatched": 122,
+   "views": 486,
+   "estimatedMinutesWatched": 123,
    "averageViewDuration": 25,
-   "averageViewPercentage": 54.32,
+   "averageViewPercentage": 54.400000000000006,
    "subscribersGained": 0,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "title": "Russian Nuke Heading to Norway? 54 Minutes, Simulated #shorts",
    "published": "2026-12-28T14:00:28Z",
-   "lifetime_views": 486
+   "lifetime_views": 487
   },
   {
    "video": "fub963G0nq0",
@@ -1244,6 +1448,20 @@
    "lifetime_views": 392
   },
   {
+   "video": "KPV0IlC-Aqo",
+   "views": 353,
+   "estimatedMinutesWatched": 113,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 63.7,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "title": "What One Nuke Would Do to a Norway Air Base #shorts",
+   "published": "2026-12-28T19:00:35Z",
+   "lifetime_views": 353
+  },
+  {
    "video": "No1nlcMEVDI",
    "views": 353,
    "estimatedMinutesWatched": 84,
@@ -1258,20 +1476,6 @@
    "lifetime_views": 353
   },
   {
-   "video": "KPV0IlC-Aqo",
-   "views": 335,
-   "estimatedMinutesWatched": 111,
-   "averageViewDuration": 36,
-   "averageViewPercentage": 65.21,
-   "subscribersGained": 0,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "title": "What One Nuke Would Do to a Norway Air Base #shorts",
-   "published": "2026-12-28T19:00:35Z",
-   "lifetime_views": 353
-  },
-  {
    "video": "GnC-LXEGjzA",
    "views": 300,
    "estimatedMinutesWatched": 171,
@@ -1283,7 +1487,7 @@
    "shares": 0,
    "title": "Nuke to Taiwan's Chip City in 6 Minutes (Simulation) #shorts",
    "published": "2026-12-25T19:00:03Z",
-   "lifetime_views": 300
+   "lifetime_views": 301
   },
   {
    "video": "6ioSnYdM4v4",
@@ -1301,7 +1505,7 @@
   },
   {
    "video": "5aYtu4Qj4LM",
-   "views": 268,
+   "views": 269,
    "estimatedMinutesWatched": 55,
    "averageViewDuration": 23,
    "averageViewPercentage": 64.09,
@@ -1311,7 +1515,35 @@
    "shares": 0,
    "title": "What If One Russian Nuke Became Ten? Sarmat, Simulated #shorts",
    "published": "2026-12-24T14:00:08Z",
-   "lifetime_views": 269
+   "lifetime_views": 270
+  },
+  {
+   "video": "rJXBjr4K_3k",
+   "views": 256,
+   "estimatedMinutesWatched": 44,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 53.67999999999999,
+   "subscribersGained": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "title": "North Korea Nuke Salvo: Could All 68 Missiles Be Stopped? #shorts",
+   "published": "2026-12-30T00:00:24Z",
+   "lifetime_views": 287
+  },
+  {
+   "video": "pa5K2ygutyo",
+   "views": 216,
+   "estimatedMinutesWatched": 53,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 64.45,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "title": "Seoul Holds, Busan Runs Short: Nuke Salvo Scenario #shorts",
+   "published": "2026-12-29T14:00:10Z",
+   "lifetime_views": 220
   },
   {
    "video": "RqLyoNpXkV4",
@@ -1329,7 +1561,7 @@
   },
   {
    "video": "gijI8JtnlgY",
-   "views": 172,
+   "views": 173,
    "estimatedMinutesWatched": 31,
    "averageViewDuration": 30,
    "averageViewPercentage": 74.87,
@@ -1340,20 +1572,6 @@
    "title": "What If One Nuke Hit Rzeszow, Poland? 4 Minutes, Simulated #shorts",
    "published": "2026-12-09T14:00:09Z",
    "lifetime_views": 173
-  },
-  {
-   "video": "pa5K2ygutyo",
-   "views": 169,
-   "estimatedMinutesWatched": 42,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 66.36,
-   "subscribersGained": 0,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "title": "Seoul Holds, Busan Runs Short: Nuke Salvo Scenario #shorts",
-   "published": "2026-12-29T14:00:10Z",
-   "lifetime_views": 221
   },
   {
    "video": "V8MvQXo9peU",
@@ -1412,20 +1630,6 @@
    "lifetime_views": 134
   },
   {
-   "video": "rJXBjr4K_3k",
-   "views": 119,
-   "estimatedMinutesWatched": 21,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 57.93000000000001,
-   "subscribersGained": 0,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "title": "North Korea Nuke Salvo: Could All 68 Missiles Be Stopped? #shorts",
-   "published": "2026-12-30T00:00:24Z",
-   "lifetime_views": 288
-  },
-  {
    "video": "f9avMKXD3uc",
    "views": 108,
    "estimatedMinutesWatched": 17,
@@ -1455,17 +1659,17 @@
   },
   {
    "video": "Sx2Ve3qyhp0",
-   "views": 83,
-   "estimatedMinutesWatched": 263,
-   "averageViewDuration": 231,
-   "averageViewPercentage": 37.3,
+   "views": 85,
+   "estimatedMinutesWatched": 282,
+   "averageViewDuration": 236,
+   "averageViewPercentage": 38.05,
    "subscribersGained": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "title": "What If Poseidon Nuked New York? The 500 m Wave Tested",
    "published": "2026-12-10T00:00:18Z",
-   "lifetime_views": 86
+   "lifetime_views": 88
   },
   {
    "video": "SFcVOoVj48s",
@@ -1497,21 +1701,21 @@
   },
   {
    "video": "99ElcnLKHbA",
-   "views": 53,
-   "estimatedMinutesWatched": 129,
-   "averageViewDuration": 191,
-   "averageViewPercentage": 28.309999999999995,
+   "views": 54,
+   "estimatedMinutesWatched": 130,
+   "averageViewDuration": 188,
+   "averageViewPercentage": 27.860000000000003,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 1,
    "shares": 2,
    "title": "What If Russia Fired 1 Nuke at Norway? 54 Minute Flight",
    "published": "2026-12-28T00:00:31Z",
-   "lifetime_views": 55
+   "lifetime_views": 56
   },
   {
    "video": "IU_0IPa7ShY",
-   "views": 50,
+   "views": 51,
    "estimatedMinutesWatched": 139,
    "averageViewDuration": 238,
    "averageViewPercentage": 34.92,
@@ -1524,10 +1728,7 @@
    "lifetime_views": 51
   }
  ],
- "errors": [
-  "audienceWatchRatio,relativeRetentionPerformance: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-04&endDate=2027-01-01&metrics=audienceWatchRatio%2CrelativeRetentionPerformance&dimensions=elapsedVideoTimeRatio&filters=video%3D%3DjyPrjzSKCNA&alt=json returned \"Internal error encountered.\". Details: \"[{'message': 'Internal error encountered.', 'domain': 'global', 'reason': 'backendError'}]\">",
-  "audienceWatchRatio,relativeRetentionPerformance: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-04&endDate=2027-01-01&metrics=audienceWatchRatio%2CrelativeRetentionPerformance&dimensions=elapsedVideoTimeRatio&filters=video%3D%3DeaFBduySNus&alt=json returned \"Internal error encountered.\". Details: \"[{'message': 'Internal error encountered.', 'domain': 'global', 'reason': 'backendError'}]\">"
- ],
+ "errors": [],
  "traffic_sources": {
   "columns": [
    "insightTrafficSourceType",
@@ -1537,42 +1738,42 @@
   "rows": [
    [
     "SHORTS",
-    25713,
-    6854
+    26233,
+    6968
    ],
    [
     "YT_SEARCH",
-    1062,
-    496
+    1114,
+    559
    ],
    [
     "YT_OTHER_PAGE",
-    370,
-    126
+    374,
+    127
    ],
    [
     "YT_CHANNEL",
-    211,
+    212,
     562
    ],
    [
     "RELATED_VIDEO",
-    182,
-    736
+    186,
+    753
    ],
    [
     "SUBSCRIBER",
-    108,
+    109,
     150
    ],
    [
     "NO_LINK_OTHER",
-    29,
-    101
+    30,
+    102
    ],
    [
     "EXT_URL",
-    16,
+    17,
     57
    ],
    [
@@ -1605,19 +1806,19 @@
   "rows": [
    [
     "US",
-    7602
+    7651
    ],
    [
     "PL",
-    2345
+    2398
    ],
    [
     "RU",
-    1757
+    1802
    ],
    [
     "UA",
-    1453
+    1473
    ],
    [
     "DE",
@@ -1625,7 +1826,7 @@
    ],
    [
     "GB",
-    1113
+    1134
    ],
    [
     "CA",
@@ -1633,15 +1834,15 @@
    ],
    [
     "JP",
-    630
+    652
    ],
    [
     "IN",
-    496
+    519
    ],
    [
     "NL",
-    420
+    455
    ],
    [
     "FI",
@@ -1652,12 +1853,12 @@
     295
    ],
    [
-    "AU",
-    276
+    "KR",
+    293
    ],
    [
-    "KR",
-    259
+    "AU",
+    276
    ],
    [
     "SE",

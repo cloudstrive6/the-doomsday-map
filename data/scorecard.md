@@ -326,7 +326,7 @@ Subscribers: 64 (target 50 by 2026-12-10)
 | 036 | plUVhsubdmM | 28 | due 2027-01-22 | - | - | - |
 | 037 | MovZPLJPgpk | 7 | measured | 426 | 55% | 29 |
 | 037 | MovZPLJPgpk | 28 | due 2027-01-22 | - | - | - |
-| 037 | GnC-LXEGjzA | 7 | measured | 300 | 107% | 63 |
+| 037 | GnC-LXEGjzA | 7 | measured | 301 | 107% | 63 |
 | 037 | GnC-LXEGjzA | 28 | due 2027-01-22 | - | - | - |
 | 037 | N1GiAn4Ws1I | 7 | due 2027-01-02 | - | - | - |
 | 037 | N1GiAn4Ws1I | 28 | due 2027-01-23 | - | - | - |
