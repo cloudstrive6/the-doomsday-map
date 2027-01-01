@@ -12,6 +12,12 @@ if python -I pipeline/cooldown.py active; then
   exit 0
 fi
 rc=0
-claude -p "$3" --dangerously-skip-permissions --max-turns "$2" \
+prompt=$3
+if [[ "${out##*/}" == claude_create.jsonl ]]; then
+  if current=$(printf '%s' "$prompt" | python -I pipeline/creative_guidance.py --stdin); then
+    prompt="$current"
+  fi
+fi
+claude -p "$prompt" --dangerously-skip-permissions --max-turns "$2" \
   --output-format stream-json --verbose < /dev/null > "$out" || rc=$?
 python -I pipeline/subscription.py classify "$out" "$rc"

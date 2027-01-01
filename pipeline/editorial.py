@@ -177,7 +177,7 @@ def check_packaging(obj, units):
         previous = last
 
 
-def build(call, base=Path("data/continuity")):
+def build(call, base=Path("data/continuity"), *, live_guidance=False):
     """One editorial project per invocation. Never treat planning as a publication approval."""
     require(not base.is_symlink() and not base.parent.is_symlink(), "Unexpected continuity path")
     for slug, topic in TOPICS.items():
@@ -222,6 +222,10 @@ def build(call, base=Path("data/continuity")):
             else:
                 evidence[key] = cached
                 return cached
+        if live_guidance and key in ("script", "shots", "packaging"):
+            import creative_guidance
+            current = creative_guidance.refresh(instructions) if key == "script" else instructions + "\n" + creative_guidance.guidance()
+            prompt = prompt.replace(RULES + instructions, RULES + current, 1)
         for attempt in range(2):
             raw = call(prompt, search=search)
             try:

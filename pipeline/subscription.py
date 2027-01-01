@@ -113,7 +113,7 @@ def research():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import editorial
     try:
-        editorial.build(call)
+        editorial.build(call, live_guidance=True)
     except editorial.Hold as exc:
         print(f"::warning::Civilian editorial checkpoint pending: {exc}")
     return 75
