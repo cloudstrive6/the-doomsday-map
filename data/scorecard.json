@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-31",
-  "latest_snapshot": "2026-12-31",
-  "subscribers": 63,
+  "built": "2027-01-01",
+  "latest_snapshot": "2027-01-01",
+  "subscribers": 64,
   "subs_target": [
     50,
     "2026-12-10"
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0252,
-      "n": 30,
+      "median": 0.0244,
+      "n": 31,
       "met": false
     },
     "C2@7d": {
@@ -38,15 +38,15 @@
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 332.0,
-      "n": 76,
+      "median": 353,
+      "n": 79,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.635000000000005,
-      "n": 76,
+      "median": 60.6,
+      "n": 79,
       "met": false
     },
     "C1@28d": {
@@ -3565,8 +3565,15 @@
       "publish_at": "2026-12-04T00:00:00Z",
       "horizon": 28,
       "due": "2027-01-01",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-01",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.011,
+      "impressions": 91
     },
     {
       "episode": "025-taiwan-strait-nuclear-warning-shot",
@@ -4910,8 +4917,15 @@
       "publish_at": "2026-12-25T00:00:00Z",
       "horizon": 7,
       "due": "2027-01-01",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-01",
+      "status": "measured",
+      "views": 1018,
+      "avp": 59.78,
+      "avd": 27,
+      "hold": 1.109,
+      "subs": 1,
+      "ctr": 0.013,
+      "impressions": 154
     },
     {
       "episode": "036-sarmat-ten-warheads-ten-cities",
@@ -4934,8 +4948,15 @@
       "publish_at": "2026-12-25T00:00:00Z",
       "horizon": 7,
       "due": "2027-01-01",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-01",
+      "status": "measured",
+      "views": null,
+      "avp": null,
+      "avd": null,
+      "hold": null,
+      "subs": null,
+      "ctr": 0.0098,
+      "impressions": 613
     },
     {
       "episode": "037-taiwan-chip-fabs-hsinchu",
@@ -4958,8 +4979,15 @@
       "publish_at": "2026-12-25T14:00:00Z",
       "horizon": 7,
       "due": "2027-01-01",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-01",
+      "status": "measured",
+      "views": 426,
+      "avp": 54.50000000000001,
+      "avd": 29,
+      "hold": null,
+      "subs": 3,
+      "ctr": 0.0,
+      "impressions": 20
     },
     {
       "episode": "037-taiwan-chip-fabs-hsinchu",
@@ -4982,8 +5010,15 @@
       "publish_at": "2026-12-25T19:00:00Z",
       "horizon": 7,
       "due": "2027-01-01",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-01",
+      "status": "measured",
+      "views": 300,
+      "avp": 107.1,
+      "avd": 63,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0179,
+      "impressions": 56
     },
     {
       "episode": "037-taiwan-chip-fabs-hsinchu",

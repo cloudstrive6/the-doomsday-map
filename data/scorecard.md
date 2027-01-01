@@ -1,19 +1,19 @@
-# Scorecard (2026-12-31, latest snapshot 2026-12-31)
+# Scorecard (2027-01-01, latest snapshot 2027-01-01)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
-Subscribers: 63 (target 50 by 2026-12-10)
+Subscribers: 64 (target 50 by 2026-12-10)
 
 ## Targets
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.5% | 30 | no |
+| C1 Long CTR | 7d | 5.0% | 2.4% | 31 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
 | C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 332.0 | 76 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 76 | no |
+| C5a Shorts views | 7d | 300 | 353 | 79 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 79 | no |
 | C1 Long CTR | 28d | 5.0% | 4.2% | 20 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 36% | 5 | no |
@@ -93,7 +93,7 @@ Subscribers: 63 (target 50 by 2026-12-10)
 | 035 | IU_0IPa7ShY | 28 | due 2027-01-20 | - | - | - | - | - | - |
 | 036 | Bo2ikEZgJVI | 7 | measured | - | 2.4% | 592 | - | - | - |
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
-| 037 | asAiI_zBAfw | 7 | due 2027-01-01 | - | - | - | - | - | - |
+| 037 | asAiI_zBAfw | 7 | measured | - | 1.0% | 613 | - | - | - |
 | 037 | asAiI_zBAfw | 28 | due 2027-01-22 | - | - | - | - | - | - |
 | 038 | co72k-5xhT0 | 7 | due 2027-01-02 | - | - | - | - | - | - |
 | 038 | co72k-5xhT0 | 28 | due 2027-01-23 | - | - | - | - | - | - |
@@ -257,7 +257,7 @@ Subscribers: 63 (target 50 by 2026-12-10)
 | 024 | SFcVOoVj48s | 7 | measured | 114 | 62% | 24 |
 | 024 | SFcVOoVj48s | 28 | measured | 114 | 62% | 24 |
 | 024 | MgmNgFHroSQ | 7 | measured | - | - | - |
-| 024 | MgmNgFHroSQ | 28 | due 2027-01-01 | - | - | - |
+| 024 | MgmNgFHroSQ | 28 | measured | - | - | - |
 | 025 | fub963G0nq0 | 7 | measured | 428 | 77% | 24 |
 | 025 | fub963G0nq0 | 28 | due 2027-01-05 | - | - | - |
 | 025 | iAjqj2lHVr0 | 7 | measured | 573 | 99% | 45 |
@@ -322,11 +322,11 @@ Subscribers: 63 (target 50 by 2026-12-10)
 | 036 | 5aYtu4Qj4LM | 28 | due 2027-01-21 | - | - | - |
 | 036 | syZbG0qUR3A | 7 | measured | 931 | 56% | 18 |
 | 036 | syZbG0qUR3A | 28 | due 2027-01-21 | - | - | - |
-| 036 | plUVhsubdmM | 7 | due 2027-01-01 | - | - | - |
+| 036 | plUVhsubdmM | 7 | measured | 1,018 | 60% | 27 |
 | 036 | plUVhsubdmM | 28 | due 2027-01-22 | - | - | - |
-| 037 | MovZPLJPgpk | 7 | due 2027-01-01 | - | - | - |
+| 037 | MovZPLJPgpk | 7 | measured | 426 | 55% | 29 |
 | 037 | MovZPLJPgpk | 28 | due 2027-01-22 | - | - | - |
-| 037 | GnC-LXEGjzA | 7 | due 2027-01-01 | - | - | - |
+| 037 | GnC-LXEGjzA | 7 | measured | 300 | 107% | 63 |
 | 037 | GnC-LXEGjzA | 28 | due 2027-01-22 | - | - | - |
 | 037 | N1GiAn4Ws1I | 7 | due 2027-01-02 | - | - | - |
 | 037 | N1GiAn4Ws1I | 28 | due 2027-01-23 | - | - | - |
