@@ -1,18 +1,16 @@
 {
   "findings": [
-    "Some cited pages could be read only through hosted search extracts or companion sources. Full direct verification of every citation remains incomplete.",
-    "The source pairs do not uniformly provide independent corroboration. The Council’s cash-launch account cites the ECB, and the national portal and ministry summaries describe the same statutory rules.",
-    "p04 leaves the twelve-country scope of the 2002 cash launch unstated. In a Baltic documentary, that omission can blur the distinction between the initial launch and the three later Baltic changeovers.",
-    "p07 adds an unsupported generalization about when children encounter letters and numbers and includes a reference to songs outside the requested scope.",
-    "p08 and p09 add judgments about growing independence and a steady school path that the cited programme structures do not establish.",
-    "p10 and p12 present opening-day customs and bell practices as documented general routines, while the sources establish the calendar and time rules.",
-    "p17 calls the standard a single measure, and p26 gives it categorically. Latvian law also provides for a 30-minute lesson before national holidays.",
-    "p18 and p41 infer a policy purpose from workload limits. The cited provisions establish lesson counts and do not establish that purpose or the elapsed length of a school day.",
-    "p30 omits the lesson-duration references needed for its closing comparison.",
-    "p35 leaves the requirement to pass the examinations implicit.",
-    "p43 leaves the destination and basis of its primary-school comparison ambiguous, and p44 carries the fictional chronology into a real-data paragraph without restating its status.",
-    "p47 conflates three national comparisons into two classrooms and uses lengths of childhood for differences in school programme structure."
+    "p02 overstates the provenance of later claims because the historical and enrolment material also relies on European institutions.",
+    "p06 misleadingly describes January 2011, January 2014 and January 2015 as successive January dates.",
+    "p17 and p39 compare different educational stages and therefore fail to establish a national difference in ordinary primary entry age.",
+    "p20 expands assessment without numerical marks into an unsupported assertion about the absence of numbers from progress records.",
+    "p24 presents one documented vocational entry option as a categorical educational sequence.",
+    "p47 leaves the Lithuanian scope of the ungraded assessment practice unclear.",
+    "Source independence is insufficient for A18 through A25 because [Education Estonia's own documentation](https://www.educationestonia.org/wp-content/uploads/2021/09/Education-Estonia-directives-2021_ENG.pdf#page=1) identifies it as a ministry-launched initiative.",
+    "The Latvian calendar announcement and regulation document the same government decision, and the two cited versions of Regulation 768 are duplicate publications of one legal instrument.",
+    "The Academic Information Centre page was available through indexed search text but failed direct opening, preventing complete source verification for A2, A3 and A5.",
+    "The script maintains civilian educational scope and generally neutral framing, but the factual and verification defects prevent approval."
   ],
-  "rejected": "1f84a91a0defbaa97d691ab6fb7c811d5a2b9317004becbaf7bde7862bdf50ac",
-  "round": 2
+  "rejected": "e36703e4614b1d66a956887a5fecba862b7483ce1272253f4df5e00b05cd863b",
+  "round": 3
 }
