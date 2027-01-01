@@ -1,16 +1,18 @@
 {
   "findings": [
-    "p02 overstates the provenance of later claims because the historical and enrolment material also relies on European institutions.",
-    "p06 misleadingly describes January 2011, January 2014 and January 2015 as successive January dates.",
-    "p17 and p39 compare different educational stages and therefore fail to establish a national difference in ordinary primary entry age.",
-    "p20 expands assessment without numerical marks into an unsupported assertion about the absence of numbers from progress records.",
-    "p24 presents one documented vocational entry option as a categorical educational sequence.",
-    "p47 leaves the Lithuanian scope of the ungraded assessment practice unclear.",
-    "Source independence is insufficient for A18 through A25 because [Education Estonia's own documentation](https://www.educationestonia.org/wp-content/uploads/2021/09/Education-Estonia-directives-2021_ENG.pdf#page=1) identifies it as a ministry-launched initiative.",
-    "The Latvian calendar announcement and regulation document the same government decision, and the two cited versions of Regulation 768 are duplicate publications of one legal instrument.",
-    "The Academic Information Centre page was available through indexed search text but failed direct opening, preventing complete source verification for A2, A3 and A5.",
-    "The script maintains civilian educational scope and generally neutral framing, but the factual and verification defects prevent approval."
+    "p06 changes the brief's hypothetical premise to parental employment without establishing the requested connection.",
+    "p09 presents an undocumented classroom arrival image under a real-history label.",
+    "p12 asserts the prevalence of a misconception without supporting evidence.",
+    "p13 risks implying that equal admission conditions guarantee immediate placement or eliminate all waiting periods.",
+    "p19 and p20 infer individual grade-placement differences from programme structures without sufficient evidence.",
+    "p32 through p40 rely on closely related Estonian education descriptions whose institutional and textual overlap limits their independence.",
+    "p38 extends programme-level course requirements to individual weekly schedules without supporting timetable evidence.",
+    "p39 misleadingly compares a three-year course minimum with a single school year and conflates courses with subjects.",
+    "p41 implies cross-country calendar and educational-stage correspondences that the cited records do not establish.",
+    "p42 incorrectly associates the day immediately following the winter holiday with the second semester opening.",
+    "p43 inherits the unresolved chronological ambiguity from p42.",
+    "p45 introduces a misleading choice between compatible educational rights and programme differences, weakening editorial neutrality."
   ],
-  "rejected": "e36703e4614b1d66a956887a5fecba862b7483ce1272253f4df5e00b05cd863b",
-  "round": 3
+  "rejected": "86e2464067c5943d020beaa58d69ee65cc777d52b0766f45f524e809d4415df1",
+  "round": 4
 }
