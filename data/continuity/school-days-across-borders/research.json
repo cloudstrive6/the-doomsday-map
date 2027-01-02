@@ -1,89 +1,145 @@
 {
-  "checked_on": "2027-01-01",
+  "checked_on": "2027-01-02",
   "facts": [
     {
-      "claim": "Children residing in another EU member state where an EU parent works have access to general education under the same conditions as local nationals.",
+      "claim": "Children who are EU citizens can attend school in another EU country under the same conditions as local nationals.",
       "id": "A1",
       "sources": [
-        "https://europa.eu/youreurope/citizens/education/school/enrol/indexamp_en.htm",
-        "https://eur-lex.europa.eu/eli/reg/2011/492/oj/eng/pdf#page=3"
+        "https://europa.eu/youreurope/citizens/education/school/enrol/faq/index_en.htm",
+        "https://eures.europa.eu/moving-abroad-children-here-are-some-tips-smooth-transition-new-school-environment-2025-02-14_en"
+      ]
+    },
+    {
+      "claim": "EU school placement guidance takes the child's age and previous educational level into account.",
+      "id": "A2",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/education/school/enrol/faq/index_en.htm",
+        "https://eures.europa.eu/moving-abroad-children-here-are-some-tips-smooth-transition-new-school-environment-2025-02-14_en"
+      ]
+    },
+    {
+      "claim": "Children of EU nationals moving to another EU country for work are entitled to free language tuition to help them adjust to school.",
+      "id": "A3",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/education/school/enrol/faq/index_en.htm",
+        "https://eures.europa.eu/moving-abroad-children-here-are-some-tips-smooth-transition-new-school-environment-2025-02-14_en"
+      ]
+    },
+    {
+      "claim": "School enrolment documentation requirements vary between EU countries.",
+      "id": "A4",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/education/school/enrol/faq/index_en.htm",
+        "https://eures.europa.eu/moving-abroad-children-here-are-some-tips-smooth-transition-new-school-environment-2025-02-14_en"
+      ]
+    },
+    {
+      "claim": "EU guidance recommends retaining previous school transcripts and their originals for enrolment abroad.",
+      "id": "A5",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/education/school/enrol/faq/index_en.htm",
+        "https://eures.europa.eu/moving-abroad-children-here-are-some-tips-smooth-transition-new-school-environment-2025-02-14_en"
+      ]
+    },
+    {
+      "claim": "Estonian basic education spans nine grades.",
+      "id": "A6",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "Estonia divides basic education into three stages.",
+      "id": "A7",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "The first stage of Estonian basic education covers grades 1 through 3.",
+      "id": "A8",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "The second stage of Estonian basic education covers grades 4 through 6.",
+      "id": "A9",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "The third stage of Estonian basic education covers grades 7 through 9.",
+      "id": "A10",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "Estonian primary schools can provide the first six grades of basic education.",
+      "id": "A11",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "After basic school, Estonian pupils can pursue general upper secondary education or vocational studies.",
+      "id": "A12",
+      "sources": [
+        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
+        "https://www.harno.ee/en/principles-and-organisation-kindergartens-and-schools-estonia"
+      ]
+    },
+    {
+      "claim": "Latvia provides preschool education from the age of 18 months.",
+      "id": "A13",
+      "sources": [
+        "https://www.izm.gov.lv/en/general-education",
+        "https://www.viaa.gov.lv/en/education-system"
       ]
     },
     {
       "claim": "Latvia requires children aged five and six to participate in preparation for basic education.",
-      "id": "A2",
+      "id": "A14",
       "sources": [
         "https://www.izm.gov.lv/en/general-education",
-        "https://aic.lv/en/education-in-latvia/"
+        "https://www.viaa.gov.lv/en/education-system"
       ]
     },
     {
-      "claim": "Latvia's compulsory basic education programme covers grades 1 through 9.",
-      "id": "A3",
+      "claim": "Latvian basic education is compulsory and lasts nine years.",
+      "id": "A15",
       "sources": [
         "https://www.izm.gov.lv/en/general-education",
-        "https://aic.lv/en/education-in-latvia/"
+        "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-latvia_en"
       ]
     },
     {
       "claim": "Latvian primary schools can provide part of the basic education programme.",
-      "id": "A4",
+      "id": "A16",
       "sources": [
         "https://www.izm.gov.lv/en/general-education",
         "https://www.viaa.gov.lv/en/education-system"
       ]
     },
     {
-      "claim": "Latvia offers both general and vocational education at secondary level.",
-      "id": "A5",
-      "sources": [
-        "https://aic.lv/en/education-in-latvia/",
-        "https://www.viaa.gov.lv/en/education-system"
-      ]
-    },
-    {
-      "claim": "Latvian gymnasiums provide general secondary education.",
-      "id": "A6",
+      "claim": "Latvia offers general secondary education through distance-learning schools.",
+      "id": "A17",
       "sources": [
         "https://www.izm.gov.lv/en/general-education",
-        "https://www.viaa.gov.lv/en/education-system"
+        "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-latvia_en"
       ]
     },
     {
-      "claim": "Latvia offers general secondary education through distance learning.",
-      "id": "A7",
-      "sources": [
-        "https://www.izm.gov.lv/en/general-education",
-        "https://www.viaa.gov.lv/en/education-system"
-      ]
-    },
-    {
-      "claim": "Latvia's scheduled winter school holiday runs from 2026-12-21 through 2027-01-01.",
-      "id": "A8",
-      "sources": [
-        "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
-        "https://m.likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
-      ]
-    },
-    {
-      "claim": "Latvia's second school semester is scheduled to begin on 2027-01-04.",
-      "id": "A9",
-      "sources": [
-        "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
-        "https://m.likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
-      ]
-    },
-    {
-      "claim": "Latvia's spring school holiday is scheduled for 2027-03-08 through 2027-03-12.",
-      "id": "A10",
-      "sources": [
-        "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
-        "https://m.likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
-      ]
-    },
-    {
-      "claim": "Children in Lithuania ordinarily begin primary school at age seven.",
-      "id": "A11",
+      "claim": "Lithuanian primary education normally begins at age seven, with earlier entry possible.",
+      "id": "A18",
       "sources": [
         "https://smsm.lrv.lt/en/sector-activities/education_1/primary/",
         "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
@@ -91,7 +147,7 @@
     },
     {
       "claim": "Lithuanian primary education lasts four years.",
-      "id": "A12",
+      "id": "A19",
       "sources": [
         "https://smsm.lrv.lt/en/sector-activities/education_1/primary/",
         "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
@@ -99,156 +155,100 @@
     },
     {
       "claim": "Lithuanian primary pupils receive assessments of their progress without numerical marks.",
-      "id": "A13",
-      "sources": [
-        "https://smsm.lrv.lt/en/sector-activities/education_1/primary/",
-        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
-      ]
-    },
-    {
-      "claim": "Lithuanian families can choose primary education based on Montessori or Waldorf teaching approaches.",
-      "id": "A14",
-      "sources": [
-        "https://smsm.lrv.lt/en/sector-activities/education_1/primary/",
-        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
-      ]
-    },
-    {
-      "claim": "Lithuania's lower secondary programme lasts six years and ends in grade 10.",
-      "id": "A15",
-      "sources": [
-        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/",
-        "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-lithuania_60dfcafb-en/full-report/overview-of-the-school-system-and-digital-education-in-lithuania_07d93c69.html"
-      ]
-    },
-    {
-      "claim": "Lithuania's general upper secondary programme covers the final two school years.",
-      "id": "A16",
-      "sources": [
-        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/",
-        "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-lithuania_60dfcafb-en/full-report/overview-of-the-school-system-and-digital-education-in-lithuania_07d93c69.html"
-      ]
-    },
-    {
-      "claim": "Lithuanian pupils can pursue vocational training after completing basic education.",
-      "id": "A17",
-      "sources": [
-        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/",
-        "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-lithuania_60dfcafb-en/full-report/overview-of-the-school-system-and-digital-education-in-lithuania_07d93c69.html"
-      ]
-    },
-    {
-      "claim": "Estonian preschool institutions serve children from 18 months to seven years of age.",
-      "id": "A18",
-      "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
-      ]
-    },
-    {
-      "claim": "Estonian preschool education follows an educational curriculum.",
-      "id": "A19",
-      "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
-      ]
-    },
-    {
-      "claim": "Estonia's basic education programme covers grades 1 through 9.",
       "id": "A20",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/primary/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
       ]
     },
     {
-      "claim": "Estonian schools develop their own curricula within the national curriculum framework.",
+      "claim": "Lithuanian lower secondary education covers grades 5 through 10.",
       "id": "A21",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/lower-secondary-education/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
       ]
     },
     {
-      "claim": "Completing Estonian basic education allows pupils to continue into secondary education.",
+      "claim": "Lithuanian lower secondary education can be provided by pre-gymnasiums and basic schools.",
       "id": "A22",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/lower-secondary-education/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
       ]
     },
     {
-      "claim": "Estonia's general upper secondary programme normally lasts three years.",
+      "claim": "Lithuania allows lower secondary education to be combined with vocational training.",
       "id": "A23",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/lower-secondary-education/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
       ]
     },
     {
-      "claim": "Estonian upper secondary education combines compulsory and elective courses.",
+      "claim": "Lithuanian upper secondary education lasts two years.",
       "id": "A24",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/uper-secondary-education/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
       ]
     },
     {
-      "claim": "Estonia's standard full-time upper secondary curriculum requires at least 96 courses.",
+      "claim": "Lithuanian upper secondary pupils take state-level leaving examinations to obtain their school-leaving qualification.",
       "id": "A25",
       "sources": [
-        "https://hm.ee/en/education-research-and-youth-affairs/general-education/general-education-estonia",
-        "https://www.educationestonia.org/about-education-system/"
+        "https://smsm.lrv.lt/en/sector-activities/education_1/uper-secondary-education/",
+        "https://skvc.lrv.lt/en/education-in-lithuania/general-education/"
+      ]
+    },
+    {
+      "claim": "On 1999-01-01, the euro was introduced for accounting and electronic payments.",
+      "id": "B1",
+      "sources": [
+        "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+        "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
+      ]
+    },
+    {
+      "claim": "On 2002-01-01, euro banknotes and coins entered circulation.",
+      "id": "B2",
+      "sources": [
+        "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+        "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
       ]
     },
     {
       "claim": "On 2004-05-01, Estonia, Latvia and Lithuania joined the European Union alongside seven other countries.",
-      "id": "B1",
+      "id": "B3",
       "sources": [
-        "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en",
-        "https://www.ecb.europa.eu/ecb/history-arts-culture/history/enlargement/html/index.en.html"
+        "https://www.consilium.europa.eu/en/infographics/2004-enlargement-facts-and-figures/",
+        "https://www.ecb.europa.eu/ecb/history-arts-culture/history/enlargement/html/faqenlarge.en.html"
       ]
     },
     {
       "claim": "On 2011-01-01, Estonia joined the euro area.",
-      "id": "B2",
+      "id": "B4",
       "sources": [
-        "https://european-union.europa.eu/principles-countries-history/eu-countries/estonia_en",
-        "https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html"
+        "https://www.ecb.europa.eu/euro/changeover/estonia/html/index.en.html",
+        "https://www.consilium.europa.eu/en/policies/join-the-euro-area/timeline-joining-the-euro-area/"
       ]
     },
     {
       "claim": "On 2014-01-01, Latvia joined the euro area.",
-      "id": "B3",
+      "id": "B5",
       "sources": [
-        "https://european-union.europa.eu/principles-countries-history/eu-countries/latvia_en",
-        "https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html"
+        "https://www.ecb.europa.eu/euro/changeover/latvia/html/index.en.html",
+        "https://www.consilium.europa.eu/en/policies/join-the-euro-area/timeline-joining-the-euro-area/"
       ]
     },
     {
       "claim": "On 2015-01-01, Lithuania joined the euro area.",
-      "id": "B4",
-      "sources": [
-        "https://european-union.europa.eu/principles-countries-history/eu-countries/lithuania_en",
-        "https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html"
-      ]
-    },
-    {
-      "claim": "On 2025-12-16, Latvia's government approved the calendar for the 2026/2027 school year.",
-      "id": "B5",
-      "sources": [
-        "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
-        "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-bridi-kad-uzsakama-un-noslegta-izglitibas-programmas-apguve"
-      ]
-    },
-    {
-      "claim": "On 2026-09-01, Latvia's 2026/2027 school year began under the national school calendar.",
       "id": "B6",
       "sources": [
-        "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
-        "https://m.likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
+        "https://www.ecb.europa.eu/euro/changeover/lithuania/html/index.en.html",
+        "https://www.consilium.europa.eu/en/policies/join-the-euro-area/timeline-joining-the-euro-area/"
       ]
     }
   ],
-  "framing": "As of 2027-01-01, Latvia is on its scheduled winter school break. The documentary premise is hypothetical. An unnamed family divides a school year between Latvia and Lithuania, with Estonia providing regional context. The classroom story can explore differences in school calendars, grade structures, assessment and educational continuity. The family and the circumstances behind the move are fictional. The historical events below establish background only."
+  "framing": "As of 2027-01-02, the proposed family and its interrupted school year are hypothetical. Follow an unnamed family through an imagined change of schools between two Baltic countries. Focus on classroom routines, school records, language learning and differences in educational stages. Use the historical timeline for a classroom exercise about European integration and everyday currency. The documented events do not establish that the imagined crisis occurred."
 }
