@@ -1,6 +1,6 @@
 {
-  "built": "2027-01-01",
-  "latest_snapshot": "2027-01-01",
+  "built": "2027-01-02",
+  "latest_snapshot": "2027-01-02",
   "subscribers": 64,
   "subs_target": [
     50,
@@ -10,8 +10,8 @@
     "C1@7d": {
       "label": "Long CTR",
       "target": 0.05,
-      "median": 0.0244,
-      "n": 31,
+      "median": 0.024,
+      "n": 32,
       "met": false
     },
     "C2@7d": {
@@ -24,29 +24,29 @@
     "C3@7d": {
       "label": "Avg % viewed",
       "target": 40.0,
-      "median": 33.29,
-      "n": 9,
+      "median": 33.265,
+      "n": 10,
       "met": false
     },
     "C4@7d": {
       "label": "Long views",
       "target": 150,
-      "median": 27,
-      "n": 9,
+      "median": 33.0,
+      "n": 10,
       "met": false
     },
     "C5a@7d": {
       "label": "Shorts views",
       "target": 300,
-      "median": 353,
-      "n": 79,
+      "median": 372.0,
+      "n": 82,
       "met": true
     },
     "C5b@7d": {
       "label": "Shorts avg % viewed",
       "target": 80.0,
-      "median": 60.6,
-      "n": 79,
+      "median": 60.635000000000005,
+      "n": 82,
       "met": false
     },
     "C1@28d": {
@@ -5041,8 +5041,15 @@
       "publish_at": "2026-12-26T00:00:00Z",
       "horizon": 7,
       "due": "2027-01-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-02",
+      "status": "measured",
+      "views": 134,
+      "avp": 51.84000000000001,
+      "avd": 21,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 36
     },
     {
       "episode": "037-taiwan-chip-fabs-hsinchu",
@@ -5065,8 +5072,15 @@
       "publish_at": "2026-12-26T00:00:00Z",
       "horizon": 7,
       "due": "2027-01-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-02",
+      "status": "measured",
+      "views": 62,
+      "avp": 32.77,
+      "avd": 229,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0206,
+      "impressions": 1308
     },
     {
       "episode": "038-is-it-nuclear-missiles-nobody-can-tell-apart",
@@ -5089,8 +5103,15 @@
       "publish_at": "2026-12-26T14:00:00Z",
       "horizon": 7,
       "due": "2027-01-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-02",
+      "status": "measured",
+      "views": 645,
+      "avp": 80.41,
+      "avd": 27,
+      "hold": null,
+      "subs": 1,
+      "ctr": 0.0455,
+      "impressions": 22
     },
     {
       "episode": "038-is-it-nuclear-missiles-nobody-can-tell-apart",
@@ -5113,8 +5134,15 @@
       "publish_at": "2026-12-26T19:00:00Z",
       "horizon": 7,
       "due": "2027-01-02",
-      "snapshot": null,
-      "status": "pending"
+      "snapshot": "2027-01-02",
+      "status": "measured",
+      "views": 753,
+      "avp": 75.27,
+      "avd": 30,
+      "hold": null,
+      "subs": 0,
+      "ctr": 0.0,
+      "impressions": 26
     },
     {
       "episode": "038-is-it-nuclear-missiles-nobody-can-tell-apart",

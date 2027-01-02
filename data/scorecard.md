@@ -1,4 +1,4 @@
-# Scorecard (2027-01-01, latest snapshot 2027-01-01)
+# Scorecard (2027-01-02, latest snapshot 2027-01-02)
 
 Built by `python -m studio scorecard` from data/analytics/. Targets judged on the median of episodes 004 onward; earlier episodes are the baseline. Small samples: read as tests, not proof.
 
@@ -8,12 +8,12 @@ Subscribers: 64 (target 50 by 2026-12-10)
 
 | Criterion | Horizon | Target | Median | Episodes measured | Met |
 |---|---|---|---|---|---|
-| C1 Long CTR | 7d | 5.0% | 2.4% | 31 | no |
+| C1 Long CTR | 7d | 5.0% | 2.4% | 32 | no |
 | C2 Hold at 11% | 7d | 60.0% | - | 0 | - |
-| C3 Avg % viewed | 7d | 40% | 33% | 9 | no |
-| C4 Long views | 7d | 150 | 27 | 9 | no |
-| C5a Shorts views | 7d | 300 | 353 | 79 | yes |
-| C5b Shorts avg % viewed | 7d | 80% | 61% | 79 | no |
+| C3 Avg % viewed | 7d | 40% | 33% | 10 | no |
+| C4 Long views | 7d | 150 | 33.0 | 10 | no |
+| C5a Shorts views | 7d | 300 | 372.0 | 82 | yes |
+| C5b Shorts avg % viewed | 7d | 80% | 61% | 82 | no |
 | C1 Long CTR | 28d | 5.0% | 4.2% | 20 | no |
 | C2 Hold at 11% | 28d | 60.0% | - | 0 | - |
 | C3 Avg % viewed | 28d | 40% | 36% | 5 | no |
@@ -95,7 +95,7 @@ Subscribers: 64 (target 50 by 2026-12-10)
 | 036 | Bo2ikEZgJVI | 28 | due 2027-01-21 | - | - | - | - | - | - |
 | 037 | asAiI_zBAfw | 7 | measured | - | 1.0% | 613 | - | - | - |
 | 037 | asAiI_zBAfw | 28 | due 2027-01-22 | - | - | - | - | - | - |
-| 038 | co72k-5xhT0 | 7 | due 2027-01-02 | - | - | - | - | - | - |
+| 038 | co72k-5xhT0 | 7 | measured | 62 | 2.1% | 1,308 | - | 33% | 229 |
 | 038 | co72k-5xhT0 | 28 | due 2027-01-23 | - | - | - | - | - | - |
 | 039 | QQXz2zkbzJs | 7 | due 2027-01-03 | - | - | - | - | - | - |
 | 039 | QQXz2zkbzJs | 28 | due 2027-01-24 | - | - | - | - | - | - |
@@ -328,11 +328,11 @@ Subscribers: 64 (target 50 by 2026-12-10)
 | 037 | MovZPLJPgpk | 28 | due 2027-01-22 | - | - | - |
 | 037 | GnC-LXEGjzA | 7 | measured | 301 | 107% | 63 |
 | 037 | GnC-LXEGjzA | 28 | due 2027-01-22 | - | - | - |
-| 037 | N1GiAn4Ws1I | 7 | due 2027-01-02 | - | - | - |
+| 037 | N1GiAn4Ws1I | 7 | measured | 134 | 52% | 21 |
 | 037 | N1GiAn4Ws1I | 28 | due 2027-01-23 | - | - | - |
-| 038 | F0CTUv9Qv5g | 7 | due 2027-01-02 | - | - | - |
+| 038 | F0CTUv9Qv5g | 7 | measured | 645 | 80% | 27 |
 | 038 | F0CTUv9Qv5g | 28 | due 2027-01-23 | - | - | - |
-| 038 | 836y57YeBCQ | 7 | due 2027-01-02 | - | - | - |
+| 038 | 836y57YeBCQ | 7 | measured | 753 | 75% | 30 |
 | 038 | 836y57YeBCQ | 28 | due 2027-01-23 | - | - | - |
 | 038 | HBwUPjSDQ-A | 7 | due 2027-01-03 | - | - | - |
 | 038 | HBwUPjSDQ-A | 28 | due 2027-01-24 | - | - | - |
